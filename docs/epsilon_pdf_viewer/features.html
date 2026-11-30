@@ -308,7 +308,7 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
   <a class="btn btn-sm" data-get="chrome-mac firefox-mac" href="./#get">Get Epsilon</a>
 </header>
 
-<header class="page-band on-art"><div class="art-band"><picture class="art " aria-hidden="true"><source media="(min-width: 601px)" type="image/avif" srcset="assets/paintings/prism-800.avif 800w, assets/paintings/prism-1200.avif 1200w, assets/paintings/prism-1536.avif 1536w, assets/paintings/prism-2048.avif 2048w, assets/paintings/prism-2800.avif 2800w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/avif" srcset="assets/paintings/prism-800.avif 800w, assets/paintings/prism-1200.avif 1200w, assets/paintings/prism-1536.avif 1536w, assets/paintings/prism-2048.avif 2048w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/webp" srcset="assets/paintings/prism-800.webp 800w, assets/paintings/prism-1200.webp 1200w, assets/paintings/prism-1536.webp 1536w, assets/paintings/prism-2048.webp 2048w" sizes="(max-width: 600px) 600px, 100vw"><img src="assets/paintings/prism-1200.webp" width="1536" height="1024" alt="" decoding="async" fetchpriority="high"></picture></div><div class="band-in"><h1>Features</h1><p class="date">Version 1.5.3, November 2026</p></div></header>
+<header class="page-band on-art"><div class="art-band"><picture class="art " aria-hidden="true"><source media="(min-width: 601px)" type="image/avif" srcset="assets/paintings/prism-800.avif 800w, assets/paintings/prism-1200.avif 1200w, assets/paintings/prism-1536.avif 1536w, assets/paintings/prism-2048.avif 2048w, assets/paintings/prism-2800.avif 2800w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/avif" srcset="assets/paintings/prism-800.avif 800w, assets/paintings/prism-1200.avif 1200w, assets/paintings/prism-1536.avif 1536w, assets/paintings/prism-2048.avif 2048w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/webp" srcset="assets/paintings/prism-800.webp 800w, assets/paintings/prism-1200.webp 1200w, assets/paintings/prism-1536.webp 1536w, assets/paintings/prism-2048.webp 2048w" sizes="(max-width: 600px) 600px, 100vw"><img src="assets/paintings/prism-1200.webp" width="1536" height="1024" alt="" decoding="async" fetchpriority="high"></picture></div><div class="band-in"><h1>Features</h1><p class="date">Version 1.5.4, November 2026</p></div></header>
 <main id="main" class="feats">
   <div class="plat-filter" role="group" aria-label="Show the features of">
     <div class="seg"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="chrome" aria-pressed="false">Chrome</button><button type="button" data-f="firefox" aria-pressed="false">Firefox</button><button type="button" data-f="mac" aria-pressed="false">Mac app</button></div>
@@ -318,16 +318,10 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
     <ul class="list">
       <li><h3>Formula search</h3><p>Open the search with <kbd>⌘</kbd> <kbd>F</kbd> and type TeX, e.g. <code>\alpha_1</code>, to find every formula that contains it.</p></li>
       <li><h3>Plain queries</h3><p>Input without backslashes is read as a formula too, e.g. <code>alpha_1</code>, <code>psi(t,x)</code>, <code>n -&gt; \infty</code>, <code>1/2 m v^2</code>, <code>O(N^-1)</code>. A fraction typed with a slash, e.g. <code>(a+b)/2</code> or <code>1/x^2</code>, finds the stacked one too.</p></li>
-      <li><h3>Equivalent spellings</h3><p>Spellings that draw the same thing match each other, e.g. <code>\sqrt t</code> and <code>\sqrt{t}</code>, <code>\to</code> and <code>\rightarrow</code>, <code>\rm</code> and <code>\mathrm</code>.</p></li>
-      <li><h3>Words and symbols</h3><p>A symbol's name finds the word and the symbol, e.g. <code>phi</code> finds "phi" and φ, <code>log</code> the word and the operator; in <code>$…$</code>, e.g. <code>$phi$</code>, only formulas are searched.</p></li>
-      <li><h3>Whole words <span class="badge">New in 1.5.3</span></h3><p>A space typed before or after a word marks its edge, e.g. " ai " finds the word AI but not the ai in "contains", and " ai" finds words that start with ai. Formulas still ignore spacing.</p></li>
-      <li><h3>Text and formulas together</h3><p>A query mixing words and formulas finds the sentence, e.g. "C is a cylinder" finds "<i>C</i> is a cylinder", as does a copied passage with <code>$…$</code> formulas.</p></li>
-      <li><h3>Fonts and accents</h3><p>A plain letter also finds its other fonts and accented forms, e.g. <code>B</code> finds 𝓑, B̄ and B′, while <code>\mathcal{B}</code> finds only 𝓑.</p></li>
-      <li><h3>Script positions</h3><p>A query without <code>_</code> or <code>^</code> ignores position, e.g. <code>q3</code> finds q₃, q³ and q3.</p></li>
-      <li><h3>Hyphenated words</h3><p>A word also finds its forms hyphenated at a line end or with a hyphen, e.g. electromagnetic finds electro-magnetic.</p></li>
-      <li><h3>Citation numbers</h3><p>A number in brackets, e.g. <code>[23]</code>, finds each citation of that reference, also inside groups (<code>[4, 23, 31]</code>) and ranges (<code>[20–25]</code>), and its entry in the bibliography.</p></li>
-      <li><h3>Equation numbers</h3><p>A number in parentheses, e.g. <code>(2.1)</code>, finds that equation, marked on its number.</p></li>
-      <li><h3>Highlights</h3><p>Only the matching symbols are highlighted, not the whole equation.</p></li>
+      <li><h3>Words and symbols</h3><p>A symbol's name finds the word and the symbol, e.g. <code>phi</code> finds "phi" and φ; in <code>$…$</code>, e.g. <code>$phi$</code>, only formulas are searched.</p></li>
+      <li><h3>Narrowing a search</h3><p>A plain letter also finds its other fonts, accents and positions, e.g. <code>B</code> finds 𝓑 and B̄, <code>q3</code> finds q₃ and q³; <code>\mathcal{B}</code> or <code>q_3</code> finds only that.</p></li>
+      <li><h3>Citation numbers</h3><p>A number in brackets, e.g. <code>[23]</code>, finds each citation of that reference, also inside groups and ranges such as <code>[20–25]</code>, and its entry in the bibliography.</p></li>
+      <li><h3>Equation numbers</h3><p>A number in parentheses, e.g. <code>(2.1)</code>, finds that equation.</p></li>
       <li><h3>Search a selection</h3><p>Select text or part of a formula and press <kbd>⌘</kbd> <kbd>F</kbd> to search for it.</p></li>
     </ul>
   </section>
@@ -336,10 +330,7 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
     <h2 id="h-peek">Peek</h2>
     <ul class="list">
       <li><h3>Open</h3><p>Click a reference to the bibliography, <kbd>⌘</kbd> + click any other link, or right-click a link and choose "Open in peek", to show its target in a panel at the bottom while the page above stays where it is. <kbd>⌘</kbd> + click on a reference goes there instead.</p></li>
-      <li><h3>Target mark</h3><p>The target is marked: an equation with its number, a figure or table with its caption; a figure is shown whole; a footnote, its number and its lines.</p></li>
-      <li><h3>Zoom</h3><p>The peek opens at the page's zoom; its own − and + buttons, pinch, or <kbd>⌘</kbd> <kbd>+</kbd>/<kbd>−</kbd> with the pointer over it zoom the peek alone, and <kbd>⌘</kbd> <kbd>0</kbd> returns it to the page's zoom.</p></li>
-      <li><h3>Resize and expand</h3><p>Drag its top edge to resize it; drag it up to the toolbar, or click Expand, to move the main view to the target and close the peek (Back returns).</p></li>
-      <li><h3>Links in the peek</h3><p>A click moves the peek to the link's target; <kbd>⌘</kbd> + click opens the target in the main view.</p></li>
+      <li><h3>Go there</h3><p>Click Expand, drag the peek's top edge up to the toolbar, or <kbd>⌘</kbd> + click a link inside it, to move the main view to the target; Back returns.</p></li>
     </ul>
   </section>
 
@@ -348,40 +339,25 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
     <ul class="list">
       <li><h3>Select by formula</h3><p>In a formula a selection takes whole elements, e.g. a fraction or bracket entered from outside, and what is highlighted is what is copied; "Select as text" in the ⋮ menu switches to the browser's own selection.</p></li>
       <li><h3>Copy as LaTeX</h3><p><kbd>⌘</kbd> <kbd>C</kbd> copies inline formulas as <code>$…$</code>, displayed equations as <code>\[…\]</code>, and part of a formula as the TeX of that part.</p></li>
-      <li><h3>Copied TeX</h3><p>Symbols copy as their commands, e.g. α as <code>\alpha</code>, matrices and cases as environments, and text inside formulas as <code>\text{…}</code>.</p></li>
       <li><h3>Copy as Mathematica</h3><p><span class="mac"><kbd>Ctrl</kbd> <kbd>⌘</kbd> <kbd>C</kbd></span><span class="pc"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>C</kbd></span>, or "Copy as Mathematica" in the right-click menu, copies the selected formula, or the one under the pointer, as Mathematica input; an ordinary copy where it cannot convert.</p></li>
       <li><h3>Keyboard</h3><p>With a selection, <kbd>Shift</kbd> + <kbd>←</kbd>/<kbd>→</kbd> extends it by one element (a letter with its scripts, a whole fraction), <span class="mac"><kbd>⌥</kbd></span><span class="pc"><kbd>Ctrl</kbd></span> <kbd>Shift</kbd> + <kbd>←</kbd>/<kbd>→</kbd> by a word, and <kbd>Shift</kbd> + <kbd>↑</kbd>/<kbd>↓</kbd> by a line.</p></li>
       <li><h3>Triple click</h3><p>Selects the sentence, across lines; on a displayed formula, the whole formula with all its rows, without its number.</p></li>
-      <li><h3>Submatrix</h3><p>Drag from one matrix entry to another to select the block between them, copied as <code>\begin{matrix}…\end{matrix}</code>.</p></li>
-      <li><h3>Table block</h3><p>Drag from one cell of a table to another to select the block of cells between them, copied as <code>\begin{tabular}…\end{tabular}</code>. Tables ruled by horizontal lines only (booktabs) too; a heading over several columns is copied as <code>\multicolumn</code> when the block holds all its columns.</p></li>
-      <li><h3>Scanned papers</h3><p>A scan with a text layer (OCR) can be selected and copied, also when the scan is tilted.</p></li>
+      <li><h3>Matrix and table blocks</h3><p>Drag from one entry of a matrix, or cell of a table, to another to select the block between them, copied as a <code>matrix</code> or <code>tabular</code>.</p></li>
     </ul>
   </section>
 
   <section class="cat" id="translate" aria-labelledby="h-translate" data-plat="chrome mac">
     <h2 id="h-translate">Translate <span class="badge plat">Chrome</span><span class="badge plat">Mac app</span></h2>
     <ul class="list">
-      <li><h3>Translate in place</h3><p>Experimental. Translate in the ⋮ menu, or its button in the toolbar on a paper not in English, draws the pages' text translated in place, in a font like the paper's, with every formula exactly as it is; Show original switches back. It runs on your computer, by Chrome's own translator, or by macOS's in the Mac app (macOS 15 and later); a language may need a one-time download.</p></li>
-      <li><h3>Search the translation</h3><p>While a translation is shown, the find bar searches it; pages not yet translated are translated as it searches, nearest first.</p></li>
-      <li><h3>Copy the translation</h3><p>Translated text can be selected and copied, each formula as its LaTeX.</p></li>
-      <li><h3>Links in the translation <span class="badge">New in 1.5.3</span></h3><p>The paper's links (citations, equation references, footnotes, URLs) sit on their words in the translation and work as on the original.</p></li>
-    </ul>
-  </section>
-
-  <section class="cat" id="links" aria-labelledby="h-links">
-    <h2 id="h-links">Links</h2>
-    <ul class="list">
-      <li><h3>Generated links</h3><p>In a PDF without internal links, references to sections, equations, figures, tables, theorems, footnotes and citations, and table of contents entries, become links; a PDF with its own links is left as it is.</p></li>
-      <li><h3>Link tooltip</h3><p>Hovering a link shows its target and what <kbd>⌘</kbd> + click does: on a reference, e.g. "Ref. [4] (page 30) · ⌘+click to go there"; on any other link, e.g. "Eq. (2.3) (page 12) · ⌘+click to peek".</p></li>
+      <li><h3>Translate in place</h3><p>Experimental. Translate in the ⋮ menu, or its button in the toolbar on a paper not in English, draws the pages' text translated in place, with every formula exactly as it is; Show original switches back. It runs on your computer, by Chrome's own translator, or by macOS's in the Mac app (macOS 15 and later); a language may need a one-time download.</p></li>
     </ul>
   </section>
 
   <section class="cat" id="navigation" aria-labelledby="h-nav">
-    <h2 id="h-nav">Outline and navigation</h2>
+    <h2 id="h-nav">Links and navigation</h2>
     <ul class="list">
-      <li><h3>Outline on hover</h3><p>Hovering the sidebar button shows the outline over the page; a click docks it beside the page.</p></li>
-      <li><h3>Generated outline</h3><p>A PDF without an outline gets one from its numbered headings (chapters for books), with TeX in titles typeset, e.g. <code>\alpha'</code> as α′.</p></li>
-      <li><h3>Remembered state</h3><p>Each PDF reopens at the last position read, with the sidebar open or closed as left.</p></li>
+      <li><h3>Generated links</h3><p>In a PDF without internal links, references to sections, equations, figures, tables, theorems, footnotes and citations become links.</p></li>
+      <li><h3>Generated outline</h3><p>A PDF without an outline gets one from its numbered headings.</p></li>
       <li><h3>Navigate in viewer</h3><p>An option in the ⋮ menu, off by default: jumps from links, the outline and search go into the viewer's own history, with Back and Forward buttons left of the search and <span class="mac"><kbd>⌘</kbd> <kbd>[</kbd>/<kbd>]</kbd></span><span class="pc"><kbd>Alt</kbd> + <kbd>←</kbd>/<kbd>→</kbd></span>, and the browser's Back leaves the PDF. In the Mac app it is always on.</p></li>
     </ul>
   </section>
@@ -391,20 +367,20 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
     <ul class="list">
       <li data-plat="firefox"><h3>Local files <span class="badge plat">Firefox</span></h3><p>A PDF opened from your computer stays in Firefox's own viewer. To read it in Epsilon, use its Open File button, or drop the file onto it.</p></li>
       <li><h3>One page at a time</h3><p>In the ⋮ menu, beside Continuous scroll and Two pages side by side. <kbd>Space</kbd> goes to the next page and <kbd>Shift</kbd> <kbd>Space</kbd> back, a page taller than the window read down first; the scroll wheel and the trackpad turn the pages.</p></li>
-      <li><h3>Steady opening <span class="badge">New in 1.5.3</span></h3><p>A PDF opens with the toolbar complete, and nothing in it moves as the paper loads; an outline the paper opens with is in place from the start.</p></li>
-      <li data-plat="mac"><h3>Reopen <span class="badge plat">Mac app</span> <span class="badge">New in 1.5.3</span></h3><p>File &gt; Reopen (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd>) opens the most recent PDF that isn't open; again, the one before it.</p></li>
-      <li><h3>Tab title</h3><p>The tab shows the paper's title, read from its first page when the PDF names none.</p></li>
+      <li data-plat="mac"><h3>Reopen <span class="badge plat">Mac app</span></h3><p>File &gt; Reopen (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd>) opens the most recent PDF that isn't open; again, the one before it.</p></li>
       <li><h3>Copy link to page</h3><p>⋮ menu: copies a link that opens the PDF at the current page.</p></li>
-      <li data-plat="chrome"><h3>Tabs restored <span class="badge plat">Chrome</span></h3><p>PDF tabs that Chrome closes when the extension updates reopen at their page.</p></li>
     </ul>
   </section>
 
   <section class="cat" id="annotate" aria-labelledby="h-annotate">
     <h2 id="h-annotate">Annotate and sign</h2>
+    <p class="cat-lead">The tools are in the toolbar once "Show markup tools" is on in the ⋮ menu.</p>
     <ul class="list">
-      <li><h3>Markup tools</h3><p>The highlight, text, draw and signature tools show in the toolbar once "Show markup tools" is on in the ⋮ menu.</p></li>
-      <li><h3>Highlight</h3><p>Select text and click the highlighter in the toolbar; five colors.</p></li>
-      <li><h3>Sign</h3><p>The toolbar's signature tool: type, draw or upload a signature and place it on the page; up to five are kept.</p></li>
+      <li><h3>Highlight</h3><p>Select text, then click the highlighter, or right-click and choose "Highlight selection".</p></li>
+      <li><h3>Comments <span class="badge">New in 1.5.4</span></h3><p>With Comment chosen, click anywhere on the page to add a note, or on a highlight or drawing to comment on it. Hovering a comment's marker in the margin shows it, and a click keeps it open beside the page; the sidebar's Comments view lists them all, and its Show all opens every one.</p></li>
+      <li><h3>Text and drawing</h3><p>A text box anywhere on the page, or freehand ink in a color, thickness and opacity of your choice.</p></li>
+      <li><h3>Sign</h3><p>Type, draw or upload a signature and place it on the page; up to five are kept for next time.</p></li>
+      <li data-plat="mac"><h3>Save <span class="badge plat">Mac app</span> <span class="badge">New in 1.5.4</span></h3><p>File &gt; Save (<kbd>⌘</kbd> <kbd>S</kbd>) writes the PDF over with the highlights, drawings, notes and form values made in it; Save a Copy is <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>S</kbd>.</p></li>
     </ul>
   </section>
 
@@ -412,10 +388,8 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
     <h2 id="h-settings">Settings</h2>
     <ul class="list">
       <li><h3>Look and theme</h3><p>Look: Epsilon's or the browser's; Theme: light, dark, or as the system is set.</p></li>
-      <li><h3>Link borders</h3><p>Off by default; on, it draws the colored boxes some PDFs put around their links.</p></li>
-      <li><h3>Peek at references</h3><p>On by default: a click on a reference to the bibliography opens it in the peek, and <kbd>⌘</kbd> + click goes there. Off, a click on a reference goes there, as on any other link.</p></li>
-      <li><h3>Sections</h3><p>The settings in four groups: Appearance, Behavior, Default view and Advanced.</p></li>
-      <li data-plat="browser"><h3>Sync <span class="badge plat">Browser</span></h3><p>With Chrome Sync on, or Firefox Sync with Add-ons ticked, settings are copied to your other computers.</p></li>
+      <li><h3>Peek at references</h3><p>On by default. Off, a click on a reference to the bibliography goes there, as on any other link, instead of opening the peek.</p></li>
+      <li data-plat="chrome"><h3>Keep tab group names <span class="badge plat">Chrome</span> <span class="badge">New in 1.5.4</span></h3><p>Off by default. On, PDF tabs reopened after an update come back in their tab groups with their names, colors and folding; Chrome asks for the tab groups permission as it is turned on.</p></li>
     </ul>
   </section>
 
@@ -432,13 +406,8 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
   <section class="cat" id="latex" aria-labelledby="h-latex">
     <h2 id="h-latex">LaTeX support</h2>
     <ul class="list">
-      <li><h3>Publishers</h3><p>arXiv preprints and journal PDFs (e.g. APS Physical Review, Springer and JHEP, Elsevier, IOP, Cambridge University Press) are read as they are typeset.</p></li>
+      <li><h3>Publishers</h3><p>arXiv preprints, older ones in plain TeX or harvmac too, and journal PDFs (e.g. APS Physical Review, Springer and JHEP, Elsevier, IOP, Cambridge University Press) are read as they are typeset.</p></li>
       <li><h3>Fonts</h3><p>Computer Modern, Latin Modern, Times (txfonts, newtx), Palatino (pxfonts, mathpazo), STIX and STIX Two, MathTime, MnSymbol, and publishers' own math fonts.</p></li>
-      <li><h3>Layout rules</h3><p>Fraction bars, roots, overlines, scripts and limits are told apart by TeX's own placement rules for the font in use.</p></li>
-      <li><h3>Structures</h3><p>Fractions, roots, scripts and limits, matrices and cases, sized brackets, accents, <code>\atop</code> and <code>\genfrac</code>, and multi-row displays.</p></li>
-      <li><h3>Symbols</h3><p>AMS symbols, bold symbols (<code>\boldsymbol</code>), and blackboard, calligraphic, script and fraktur letters.</p></li>
-      <li><h3>Plain TeX</h3><p>Papers set in plain TeX or harvmac (e.g. <code>\pmatrix</code>, <code>\eqalign</code>, <code>\cal</code>) are read as their LaTeX equivalents.</p></li>
-      <li><h3>Figure labels</h3><p>Labels made with matplotlib's mathtext are read as formulas.</p></li>
     </ul>
   </section>
 
