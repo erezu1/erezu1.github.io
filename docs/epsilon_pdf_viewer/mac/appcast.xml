@@ -3,12 +3,12 @@
   <channel>
     <title>Epsilon PDF</title>
     <item>
-      <title>Epsilon PDF 1.5.4</title>
-      <pubDate>Mon, 30 Nov 2026 15:04:18 GMT</pubDate>
-      <sparkle:version>202611301503</sparkle:version>
-      <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+      <title>Epsilon PDF 1.5.5</title>
+      <pubDate>Wed, 02 Dec 2026 09:52:10 GMT</pubDate>
+      <sparkle:version>202612020951</sparkle:version>
+      <sparkle:shortVersionString>1.5.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://erezu1.github.io/epsilon_pdf_viewer/mac/Epsilon-PDF-1.5.4-202611301503.zip" length="7516907" type="application/octet-stream" sparkle:edSignature="8mEsR5uB9kmsRUAvdTSqKq21UTF6Naeey1kS/cUFt7XZGlyf5RlcCWVayvu81jW7IHl8GvP+daKfduWE0jOsBQ=="/>
+      <enclosure url="https://erezu1.github.io/epsilon_pdf_viewer/mac/Epsilon-PDF-1.5.5-202612020951.zip" length="7443833" type="application/octet-stream" sparkle:edSignature="d01d9HQPnLhsxtboy1tqB+iv+jDLjcwf38+lutN9U/ts/lwyUBsRQzfZM19xzMLJk2PUWYSdWnNtbUvugotyDA=="/>
     </item>
   </channel>
 </rss>
