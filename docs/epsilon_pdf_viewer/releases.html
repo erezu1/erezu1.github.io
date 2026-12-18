@@ -292,13 +292,53 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
   <a class="btn btn-sm" data-get="chrome-mac firefox-mac" href="./#get">Get Epsilon</a>
 </header>
 
-<header class="page-band on-art"><div class="art-band"><picture class="art " aria-hidden="true"><source media="(min-width: 601px)" type="image/avif" srcset="assets/paintings/garden-800.avif 800w, assets/paintings/garden-1200.avif 1200w, assets/paintings/garden-1672.avif 1672w, assets/paintings/garden-2048.avif 2048w, assets/paintings/garden-2800.avif 2800w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/avif" srcset="assets/paintings/garden-800.avif 800w, assets/paintings/garden-1200.avif 1200w, assets/paintings/garden-1672.avif 1672w, assets/paintings/garden-2048.avif 2048w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/webp" srcset="assets/paintings/garden-800.webp 800w, assets/paintings/garden-1200.webp 1200w, assets/paintings/garden-1672.webp 1672w, assets/paintings/garden-2048.webp 2048w" sizes="(max-width: 600px) 600px, 100vw"><img src="assets/paintings/garden-1200.webp" width="1672" height="942" alt="" decoding="async" fetchpriority="high"></picture></div><div class="band-in"><h1>Release notes</h1><p class="date">Updated December 17, 2026</p></div></header>
+<header class="page-band on-art"><div class="art-band"><picture class="art " aria-hidden="true"><source media="(min-width: 601px)" type="image/avif" srcset="assets/paintings/garden-800.avif 800w, assets/paintings/garden-1200.avif 1200w, assets/paintings/garden-1672.avif 1672w, assets/paintings/garden-2048.avif 2048w, assets/paintings/garden-2800.avif 2800w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/avif" srcset="assets/paintings/garden-800.avif 800w, assets/paintings/garden-1200.avif 1200w, assets/paintings/garden-1672.avif 1672w, assets/paintings/garden-2048.avif 2048w" sizes="(max-width: 600px) 600px, 100vw"><source type="image/webp" srcset="assets/paintings/garden-800.webp 800w, assets/paintings/garden-1200.webp 1200w, assets/paintings/garden-1672.webp 1672w, assets/paintings/garden-2048.webp 2048w" sizes="(max-width: 600px) 600px, 100vw"><img src="assets/paintings/garden-1200.webp" width="1672" height="942" alt="" decoding="async" fetchpriority="high"></picture></div><div class="band-in"><h1>Release notes</h1><p class="date">Updated December 18, 2026</p></div></header>
 <main id="main" class="policy notes">
 
 
+  <section class="rel" id="v1.6" aria-labelledby="h1.6">
+    <header class="rel-head">
+      <h2 id="h1.6"><a href="#v1.6">Version 1.6</a> <span class="badge">Latest</span></h2>
+      <p class="date"><time datetime="2026-12-18">December 18, 2026</time></p>
+    </header>
+    <div class="rel-body">
+      <h3>Equations in comments and text boxes <span class="badge plat">Chrome</span> <span class="badge plat">Firefox</span> <span class="badge plat">Mac app</span></h3>
+      <ul>
+        <li>Type LaTeX between dollar signs in a comment, a highlight's note or a text box: <code>$E=mc^2$</code> in the line, <code>$$...$$</code> for an equation on a line of its own. It is typeset as soon as you finish editing, and the text stays as you typed it, ready to edit again. "$5 and $10" stays money.</li>
+        <li>A text box is saved with its equations drawn in the PDF, so any PDF reader shows them, and with its LaTeX kept, so Epsilon opens it for editing again.</li>
+        <li>Text boxes saved before with <code>$...$</code> in their text, by Epsilon or another program, show their equations typeset too; the file changes only if you edit them.</li>
+        <li>An equation wider than its comment's card scrolls sideways.</li>
+      </ul>
+      <h3>Comments and text boxes <span class="badge plat">Chrome</span> <span class="badge plat">Firefox</span> <span class="badge plat">Mac app</span></h3>
+      <ul>
+        <li>A selected text box has an Edit button, a pencil between its color and its trash; while you type it is a check mark that finishes.</li>
+        <li>With Comment chosen, a selected sticky note has the same pencil beside its trash.</li>
+        <li>A double click on a comment's marker edits its comment, whichever tool is chosen, and with Comment chosen, hovering a marker shows its comment too.</li>
+        <li>A highlight's comment marker and a sticky note's icon are now the same drawing.</li>
+      </ul>
+      <h3>PDFs inside other pages <span class="badge plat">Chrome</span> <span class="badge plat">Firefox</span></h3>
+      <ul>
+        <li>A PDF shown inside another page, such as a site's PDF preview, opens with its sidebar closed, whatever the Sidebar setting. Opening the sidebar there changes neither the setting nor how that PDF opens in its own tab.</li>
+        <li><span class="mac">⌘S</span><span class="pc">Ctrl+S</span> in such a PDF does what the page around it does with it, as if the PDF were not there, instead of downloading the PDF.</li>
+      </ul>
+      <h3>Tab groups <span class="badge plat">Chrome</span></h3>
+      <ul>
+        <li>When a tab group made only of PDFs is reopened after an update, the viewer offers once to keep tab groups' names and colors from then on ("Keep tab group names" in Settings).</li>
+      </ul>
+      <h3>Bug fixes <span class="badge plat">Chrome</span> <span class="badge plat">Firefox</span> <span class="badge plat">Mac app</span></h3>
+      <ul>
+        <li>When the window was too narrow for a comment beside the page, its card opened over its own marker, under the pointer, and hid the markers next to it.</li>
+        <li>A comment shown on hover slid back toward where it had been as it faded out during a pinch zoom.</li>
+        <li><span class="badge plat">Chrome</span> <span class="badge plat">Firefox</span> A click on a link to a figure went to the start of the figure's caption and left the figure itself out of sight above.</li>
+        <li><span class="badge plat">Chrome</span> <span class="badge plat">Firefox</span> Searching for * did not find a star printed on the page, such as a footnote's mark.</li>
+        <li><span class="badge plat">Chrome</span> With the PDF's site zoomed in or out, a text box was saved smaller or larger than it looked: at 125%, its 10 pt text as 8.6 pt.</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="rel" id="v1.5.6" aria-labelledby="h1.5.6">
     <header class="rel-head">
-      <h2 id="h1.5.6"><a href="#v1.5.6">Version 1.5.6</a> <span class="badge">Latest for Mac</span></h2>
+      <h2 id="h1.5.6"><a href="#v1.5.6">Version 1.5.6</a></h2>
       <p class="date"><time datetime="2026-12-17">December 17, 2026</time></p>
     </header>
     <div class="rel-body">
@@ -313,7 +353,7 @@ html.get-chrome [data-get]:not([data-get~=chrome]), html.get-firefox [data-get]:
 
   <section class="rel" id="v1.5.5" aria-labelledby="h1.5.5">
     <header class="rel-head">
-      <h2 id="h1.5.5"><a href="#v1.5.5">Version 1.5.5</a> <span class="badge">Latest for Chrome and Firefox</span></h2>
+      <h2 id="h1.5.5"><a href="#v1.5.5">Version 1.5.5</a></h2>
       <p class="date"><time datetime="2026-12-02">December 2, 2026</time></p>
     </header>
     <div class="rel-body">
