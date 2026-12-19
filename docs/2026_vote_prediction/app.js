@@ -62,7 +62,7 @@ function segmented(container, label, options, value, onChange, disabled = () => 
 }
 const darkMode = () => document.documentElement.dataset.theme === "dark" || (document.documentElement.dataset.theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
 const traitLabel = id => core.traits[id]?.label ?? id;
-const catLabel = (trait, i) => core.traits[trait]?.cats?.[i]?.label ?? String(i);
+const catLabel = (trait, i) => core.traits[trait]?.cats?.[i]?.label ?? String(i);   // Hebrew number ranges: i18n.js isoRanges
 /* the answers a survey trait takes, under its name in the ranking (area traits are deciles, so none) */
 const traitSub = id => {
   const T = core.traits[id]; if (!T?.cats || id.startsWith("a_")) return "";
@@ -389,6 +389,7 @@ function renderBreak(reveal = false) {
   const counts = new Array(cats.length).fill(0);
   if (!byBox) for (const i of idx) if (D.cols[t][i] >= 0) counts[D.cols[t][i]]++;
   box.innerHTML = `<div class="brk-head"><h3>${esc(`How the ${core.outcomes[o].noun} splits by ${traitLabel(t).toLowerCase()} in this group`)}</h3><button type="button" class="brk-x" aria-label="Close">×</button></div>` +
+    (byBox && core.traits[t]?.note ? `<p class="small muted brk-note">${esc(I18N.pick("By neighbourhood: ", "לפי השכונה: ") + core.traits[t].note)}.</p>` : "") +
     `<div class="legend">${used.map(v => `<span><i style="--c:${VS.get(v).c}"></i>${esc(VS.get(v).short)}</span>`).join("")}</div><div class="stack">` +
     cats.map((c, a) => {
       let s = 0; for (let b = 0; b < C; b++) s += cell(a, b);
@@ -1563,8 +1564,26 @@ async function localizeGlossary() {
     body.replaceChildren(toc, tpl.content);
   } catch (e) { console.warn("Glossary translation not loaded", e); }
 }
-const buildGlossaryToc = () => { $("#glToc").innerHTML = [...dlg.querySelectorAll(".gl-body section")].map(s => `<a href="#${s.id}">${esc(s.querySelector("h3").textContent)}</a>`).join(""); };
-$("#glToc").addEventListener("click", e => { const a = e.target.closest("a"); if (!a) return; e.preventDefault(); dlg.querySelector(a.getAttribute("href")).scrollIntoView({ behavior: "smooth", block: "start" }); });
+/* contents: each section's term (its heading up to a colon or bracket), numbered; open on wide screens, folded on phones */
+const glNarrow = matchMedia("(max-width: 560px), (max-height: 560px)");
+const buildGlossaryToc = () => {
+  const secs = [...dlg.querySelectorAll(".gl-body section")], n = secs.length;
+  const term = s => s.querySelector("h3").textContent.split(/:\s|\s\(/)[0].trim();
+  $("#glToc").innerHTML = `<details${glNarrow.matches ? "" : " open"}><summary><span class="gl-toc-h" id="glTocH">${I18N.pick("Contents", "תוכן")}</span>`
+    + `<span class="gl-toc-n">${I18N.pick(`${n} terms`, `${n} מונחים`)}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>`
+    + `<ol>${secs.map((s, i) => `<li><a href="#${s.id}"><span class="gl-toc-i">${i + 1}</span><span class="gl-toc-t">${esc(term(s))}</span></a></li>`).join("")}</ol></details>`;
+};
+glNarrow.addEventListener("change", e => { const d = $("#glToc details"); if (d) d.open = !e.matches; });
+$("#glToc").addEventListener("click", e => {
+  const a = e.target.closest("a"); if (!a) return;
+  e.preventDefault();
+  const sec = dlg.querySelector(a.getAttribute("href")); if (!sec) return;
+  if (glNarrow.matches) a.closest("details").open = false;   // fold first, so the scroll lands where the section now is
+  sec.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  const h = sec.querySelector("h3"); h.tabIndex = -1; h.focus({ preventScroll: true });
+});
+/* sections scroll to just under the sticky header, however many lines its title takes */
+new ResizeObserver(() => { const h = dlg.querySelector(".gl-head").offsetHeight; if (h) dlg.style.setProperty("--gl-head", h + "px"); }).observe(dlg.querySelector(".gl-head"));
 function renderTex() {
   if (!window.katex) return;
   for (const el of document.querySelectorAll("[data-tex]")) {
@@ -1792,5 +1811,9 @@ let mapTimer = 0, roWidth = 0;
 const ro = new ResizeObserver(() => { clearTimeout(mapTimer); mapTimer = setTimeout(() => { const w = document.body.clientWidth; if (w === roWidth) return; roWidth = w; redrawTab(curTab); }, 150); });
 ro.observe(document.body);
 /* an anchor in the first address is scrolled to once the data and the web fonts are in, so the layout above it has settled */
-boot().then(() => document.fonts?.ready).then(() => { if (firstRoute.el && curTab === firstRoute.tab) firstRoute.el.scrollIntoView({ block: "start" }); });
+boot().then(() => document.fonts?.ready).then(() => {
+  if (firstRoute.el && curTab === firstRoute.tab) firstRoute.el.scrollIntoView({ block: "start" });
+  /* a help-window section: since the first scroll the glossary has been translated, given its contents and typeset, so find it again by id */
+  if (firstRoute.dlgEl && dlg.open) document.getElementById(firstRoute.dlgEl.id)?.scrollIntoView({ block: "start" });
+});
 }

@@ -57,17 +57,17 @@
 "Partly Haredi": "חרדי בחלקו",
 "Mixed, secular-leaning": "מעורב, נוטה לחילוני",
 "Very secular": "חילוני מאוד",
-"Mizrahi share among Jewish residents of diaspora origin (Asia/Africa vs Europe/America)": "שיעור המזרחים בקרב התושבים היהודים ממוצא תפוצות (אסיה ואפריקה לעומת אירופה ואמריקה)",
-"Mizrahi 3%–21%": "מזרחים 3%–21%",
-"Mizrahi 21%–27%": "מזרחים 21%–27%",
-"Mizrahi 27%–31%": "מזרחים 27%–31%",
-"Mizrahi 31%–34%": "מזרחים 31%–34%",
-"Mizrahi 34%–38%": "מזרחים 34%–38%",
-"Mizrahi 38%–42%": "מזרחים 38%–42%",
-"Mizrahi 42%–46%": "מזרחים 42%–46%",
-"Mizrahi 46%–53%": "מזרחים 46%–53%",
-"Mizrahi 53%–62%": "מזרחים 53%–62%",
-"Mizrahi 62%–97%": "מזרחים 62%–97%",
+"share of Mizrahim among residents whose family came from abroad: Asia or Africa vs. Europe or America (census 2022; third-generation Israelis are not counted)": "שיעור המזרחים בקרב התושבים שמשפחתם הגיעה מחו״ל: אסיה או אפריקה לעומת אירופה או אמריקה (מפקד 2022; ישראלים בני הדור השלישי אינם נספרים)",
+"3–21% Mizrahi": "מזרחים 3–21%",
+"21–27% Mizrahi": "מזרחים 21–27%",
+"27–31% Mizrahi": "מזרחים 27–31%",
+"31–34% Mizrahi": "מזרחים 31–34%",
+"34–38% Mizrahi": "מזרחים 34–38%",
+"38–42% Mizrahi": "מזרחים 38–42%",
+"42–46% Mizrahi": "מזרחים 42–46%",
+"46–53% Mizrahi": "מזרחים 46–53%",
+"53–62% Mizrahi": "מזרחים 53–62%",
+"62–97% Mizrahi": "מזרחים 62–97%",
 "Arab area": "אזור ערבי",
 "Immigrants (1990s)": "עולי שנות ה־90",
 "share of residents who immigrated in 1990–2001": "שיעור התושבים שעלו בשנים 1990–2001",
@@ -961,11 +961,11 @@
 "דת: תוספת של {p}"
 ],
 [
-"religiosity adds {p}",
+"Religiosity adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
-"Religiosity adds {p}",
+"religiosity adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
@@ -973,7 +973,7 @@
 "רמת דתיות: תוספת של {p}"
 ],
 [
-"ethnic origin adds {p}",
+"Ethnic origin adds {p}",
 "מוצא: תוספת של {p}"
 ],
 [
@@ -981,15 +981,15 @@
 "מוצא: תוספת של {p}"
 ],
 [
-"Ethnic origin adds {p}",
+"ethnic origin adds {p}",
 "מוצא: תוספת של {p}"
 ],
 [
-"gender adds {p}",
+"מגדר adds {p}",
 "מגדר: תוספת של {p}"
 ],
 [
-"מגדר adds {p}",
+"gender adds {p}",
 "מגדר: תוספת של {p}"
 ],
 [
@@ -997,11 +997,11 @@
 "מגדר: תוספת של {p}"
 ],
 [
-"age adds {p}",
+"Age adds {p}",
 "גיל: תוספת של {p}"
 ],
 [
-"Age adds {p}",
+"age adds {p}",
 "גיל: תוספת של {p}"
 ],
 [
@@ -1033,16 +1033,20 @@
 "הכנסה: תוספת של {p}"
 ],
 [
-"region adds {p}",
+"Region adds {p}",
 "אזור: תוספת של {p}"
 ],
 [
-"Region adds {p}",
+"region adds {p}",
 "אזור: תוספת של {p}"
 ],
 [
 "אזור adds {p}",
 "אזור: תוספת של {p}"
+],
+[
+"עולי שנות ה־90 adds {p}",
+"עולי שנות ה־90: תוספת של {p}"
 ],
 [
 "Immigrants (1990s) adds {p}",
@@ -1053,15 +1057,7 @@
 "עולי שנות ה־90: תוספת של {p}"
 ],
 [
-"עולי שנות ה־90 adds {p}",
-"עולי שנות ה־90: תוספת של {p}"
-],
-[
 "Locality type adds {p}",
-"סוג יישוב: תוספת של {p}"
-],
-[
-"locality type adds {p}",
 "סוג יישוב: תוספת של {p}"
 ],
 [
@@ -1069,7 +1065,11 @@
 "סוג יישוב: תוספת של {p}"
 ],
 [
-"מחוז adds {p}",
+"locality type adds {p}",
+"סוג יישוב: תוספת של {p}"
+],
+[
+"district adds {p}",
 "מחוז: תוספת של {p}"
 ],
 [
@@ -1077,7 +1077,7 @@
 "מחוז: תוספת של {p}"
 ],
 [
-"district adds {p}",
+"מחוז adds {p}",
 "מחוז: תוספת של {p}"
 ],
 [

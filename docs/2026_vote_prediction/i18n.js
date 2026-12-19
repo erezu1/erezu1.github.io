@@ -97,7 +97,20 @@
   // Only text that is still mostly English counts as missing.
   const englishLeft = v => { const lat = (v.match(/[A-Za-z]/g) || []).length, heb = (v.match(/[\u05D0-\u05EA]/g) || []).length;
     return lat > heb * 0.5; };
+  // In right-to-left text an en dash splits a number range, so "3–21%" would show as "21%–3" (and "1990–2001" as
+  // "2001–1990"). Wrapping each range in a left-to-right isolate keeps it in reading order.
+  const RANGE = /(?<![\d.,₪\u2066])₪?\d[\d.,]*%?\s?[–—]\s?₪?\d[\d.,]*%?/g;
+  function isoRanges(node) {
+    const v = node.nodeValue;
+    if (!v || !/\d%?\s?[–—]\s?₪?\d/.test(v)) return;
+    const nv = v.replace(RANGE, r => "\u2066" + r + "\u2069");
+    if (nv !== v) { node.nodeValue = nv; seen.set(node, nv); }
+  }
   function doText(node) {
+    translateText(node);
+    if (LANGS[lang] === "rtl") isoRanges(node);
+  }
+  function translateText(node) {
     const v = node.nodeValue;
     if (!v || !LATIN.test(v) || seen.get(node) === v) return;
     const m = /^(\s*)([\s\S]*?)(\s*)$/.exec(v);
