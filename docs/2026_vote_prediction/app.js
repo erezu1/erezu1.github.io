@@ -2,7 +2,7 @@
 {
 /* the deploy's version (scripts/stamp_site.py). Data and glossary requests carry it, so a browser never mixes files of two
    deploys; a page whose index.html is older than this script (a cached copy) reloads itself once to get the new one */
-const SITE_V = "f479f55a4f";
+const SITE_V = "7b29b2cb2b";
 { const m = document.querySelector('meta[name="site-version"]')?.content;
   if (SITE_V && m && m !== SITE_V) { try { if (sessionStorage.getItem("siteReload") !== SITE_V) { sessionStorage.setItem("siteReload", SITE_V); location.reload(); } } catch (e) { /* no storage: carry on */ } } }
 const withV = path => (SITE_V ? path + (path.includes("?") ? "&" : "?") + "v=" + SITE_V : path);
@@ -719,14 +719,7 @@ function renderQuestions() {
   const sp = R.traits.filter(t => t.split).slice().sort((a, b) => b.split.U - a.split.U);
   $("#qDek").textContent = sp.length ? questionsIntro(sp[0], qs.pop === "all" ? "" : gName) : "";
   rankChart($("#splits"), sp.map(t => ({ label: t.split.label, sub: traitLabel(t.id), v: t.split.U, kind: "trait", tipHtml: `<b>${pct(t.split.U, 1)}</b> of the information about the bloc, from one yes/no question<br>${esc(t.split.label)}<br>The whole trait (${esc(traitLabel(t.id).toLowerCase())}): ${pct(t.alone.U, 1)}` })));
-  /* Among all voters, ethnic origin's best question is "Arab or not", the same cut as religion's: say so, and give the
-     question it asks among Jews (Ashkenazi or not), which is what people usually mean by ethnic origin */
-  const note = $("#splitsNote"), eth = sp.find(t => t.id === "ethnicity"), ethJ = core.rankings[`${lens}|${outcome}|jewish`]?.traits.find(t => t.id === "ethnicity");
-  const same = qs.pop === "all" && eth && sp.some(t => t.id === "religion") && [eth.split.A, eth.split.B].some(g => g?.length === 1 && g[0] === 4) && ethJ?.split;   // 4: "Arab" among ethnic origin's categories
-  if (note) {
-    note.hidden = !same;
-    note.textContent = same ? `Ethnic origin's best question here is Arab or not, the same cut as religion's. Among Jews its best question is "${ethJ.split.label}", which gives ${pct(ethJ.split.U, 1)} of the information.` : "";
-  }
+  const note = $("#splitsNote"); if (note) { note.hidden = true; note.textContent = ""; }
 }
 
 /* ---------- who votes for whom ---------- */
