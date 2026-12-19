@@ -1747,6 +1747,7 @@ function resolveHash(h) {
 }
 /* charts that measure their container are drawn again once their tab is visible */
 function redrawTab(id) {
+  if (swipedIn === id) { swipedIn = null; return; }
   if (id === "answer" && core) renderHero();   // its axis leaves room, in pixels, for the value after the longest bar
   else if (id === "map" && boxes) drawMap();
   else if (id === "turnout" && deciles && core) renderTurnout();
@@ -1783,10 +1784,12 @@ function updatePager() {
   $("#pager").classList.toggle("alt", document.getElementById(curTab).classList.contains("alt"));
 }
 /* showTab is the one place a tab becomes visible; it also fires a "tabchange" event on document */
+let swipedIn = null;   // the tab a swipe has just pulled in: already on screen, charts drawn, so no fade-in or redraw
 function showTab(id) {
   if (!TABS.includes(id)) id = TABS[0];
   const changed = id !== curTab;
   curTab = id;
+  root.classList.toggle("swiped", swipedIn === id);
   root.dataset.tab = id;
   tabEls.forEach((a, i) => { const on = TABS[i] === id; a.setAttribute("aria-selected", String(on)); a.tabIndex = on ? 0 : -1; });
   updatePager(); setTitle();
@@ -1871,16 +1874,40 @@ const swipeOK = t => {
 };
 const swipeCurve = "cubic-bezier(.22,.7,.25,1)", motionOK = () => !matchMedia("(prefers-reduced-motion: reduce)").matches;
 let sw = null, swipeBusy = false;
+/* While a swipe drags, main always carries a transform, which makes it the containing block of the neighbouring tab laid
+   beside it (.peek): the finger pulls the real next page in, and at the end that page is exactly where the new tab will be */
 function swipeShift(x, ms = 0) {
-  swipeEl.style.transition = ms ? `transform ${ms}ms ${swipeCurve}, opacity ${ms}ms ${swipeCurve}` : "none";
-  swipeEl.style.transform = x ? `translate3d(${x}px,0,0)` : "";
-  swipeEl.style.opacity = x ? String(1 - Math.min(0.5, Math.abs(x) / innerWidth * 0.6)) : "";
+  swipeEl.style.transition = ms ? `transform ${ms}ms ${swipeCurve}` : "none";
+  swipeEl.style.transform = `translate3d(${x}px,0,0)`;
 }
-function swipeClear() { swipeEl.style.transition = swipeEl.style.transform = swipeEl.style.opacity = swipeEl.style.willChange = ""; }
 /* the tab a swipe of dx pixels pulls in, or -1 at the ends */
 function swipeTarget(dx, rtl) {
   const j = TABS.indexOf(curTab) + ((dx < 0) !== rtl ? 1 : -1);
   return j >= 0 && j < TABS.length ? j : -1;
+}
+let peekEl = null;
+function dropPeek() {
+  if (!peekEl) return;
+  peekEl.classList.remove("peek");
+  for (const k of ["left", "top", "width"]) peekEl.style.removeProperty(k);
+  peekEl = null;
+}
+function swipeClear() { dropPeek(); swipeEl.style.transition = swipeEl.style.transform = swipeEl.style.willChange = ""; }
+/* lay tab j beside the current one, on the side the finger uncovers, with its top where the tab's top sits when the page
+   is scrolled to the top (where go() will leave it); its charts are drawn now, at this width */
+function setPeek(j, dx) {
+  const el = j >= 0 ? document.getElementById(TABS[j]) : null;
+  if (el === peekEl) return;
+  dropPeek();
+  if (!el) return;
+  const cur = document.getElementById(curTab), cr = cur.getBoundingClientRect(), mr = swipeEl.getBoundingClientRect();
+  const side = dx < 0 ? 1 : -1;   // dragging left uncovers the right
+  el.classList.add("peek");
+  el.style.left = cr.left - mr.left + side * swipeEl.clientWidth + "px";
+  el.style.top = cr.top + scrollY - mr.top + "px";
+  el.style.width = cr.width + "px";
+  peekEl = el;
+  redrawTab(TABS[j]);
 }
 swipeEl.addEventListener("pointerdown", e => {
   if (e.pointerType !== "touch") return;
@@ -1895,10 +1922,15 @@ swipeEl.addEventListener("pointermove", e => {
     if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
     if (Math.abs(dx) <= 1.5 * Math.abs(dy)) { sw = null; return; }   // a vertical gesture: the page scrolls as usual
     sw.on = true; swipeEl.style.willChange = "transform"; tip.style.opacity = 0;
+    sw.x0 += Math.sign(dx) * 10;   // start following from here, so the page does not jump by the 10px it took to decide
   }
+  const d = e.clientX - sw.x0;
   sw.pts.push([e.timeStamp, e.clientX]); if (sw.pts.length > 6) sw.pts.shift();
-  /* towards a tab the content follows the finger; past either end it gives a little and stops */
-  swipeShift(swipeTarget(dx, sw.rtl) >= 0 ? dx : Math.sign(dx) * 56 * (1 - Math.exp(-Math.abs(dx) / 140)));
+  const j = swipeTarget(d, sw.rtl);
+  swipeShift(0);   // the transform first: it makes main the frame the neighbour is placed in
+  setPeek(d ? j : -1, d);
+  /* towards a tab the page follows the finger with the next one beside it; past either end it gives a little and stops */
+  swipeShift(j >= 0 ? d : Math.sign(d) * 56 * (1 - Math.exp(-Math.abs(d) / 140)));
 });
 function swipeEnd(e) {
   if (!sw || e.pointerId !== sw.id) return;
@@ -1907,19 +1939,21 @@ function swipeEnd(e) {
   const dx = e.clientX - g.x0, W = swipeEl.clientWidth, j = e.type === "pointerup" ? swipeTarget(dx, g.rtl) : -1;
   const [t0, x0] = g.pts[0], v = (e.clientX - x0) / Math.max(1, e.timeStamp - t0);   // px per ms over the last few moves
   const flick = Math.abs(v) > 0.45 && Math.sign(v) === Math.sign(dx) && Math.abs(dx) > 30;
-  if (j < 0 || !(Math.abs(dx) > W * 0.25 || flick)) { swipeShift(0, 220); setTimeout(swipeClear, 240); return; }
-  if (!motionOK()) { swipeClear(); go("#" + TABS[j]); return; }
-  /* out with the old tab, then in with the new one from the other side; charts measure the untransformed layout */
+  const motion = motionOK();
+  if (j < 0 || !peekEl || !(Math.abs(dx) > W * 0.25 || flick)) {   // not far enough: spring back
+    swipeShift(0, motion ? 220 : 0); setTimeout(swipeClear, motion ? 240 : 0); return;
+  }
+  /* carry on until the neighbour fills the screen, then make it the tab: it is already drawn and in place */
   swipeBusy = true;
-  const out = Math.sign(dx) * W;
-  swipeShift(out, 170);
+  const ms = motion ? Math.round(Math.max(120, Math.min(260, (W - Math.abs(dx)) / W * 300))) : 0;
+  swipeShift(Math.sign(dx) * W, ms);
   setTimeout(() => {
+    swipedIn = TABS[j];
     go("#" + TABS[j]);
-    swipeShift(-out * 0.6);
-    void swipeEl.offsetWidth;   // start the slide in from there
-    swipeShift(0, 240);
-    setTimeout(() => { swipeClear(); swipeBusy = false; }, 260);
-  }, 180);
+    swipeClear();
+    swipedIn = null;
+    swipeBusy = false;
+  }, ms + 20);
 }
 swipeEl.addEventListener("pointerup", swipeEnd);
 swipeEl.addEventListener("pointercancel", swipeEnd);

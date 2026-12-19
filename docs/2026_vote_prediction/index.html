@@ -104,7 +104,13 @@ html[data-tab=map] #map,html[data-tab=past] #past,html[data-tab=method] #method{
 @keyframes tabin{from{opacity:0}}
 main>section:focus{outline:none}
 /* touch: the page keeps vertical scrolling and pinch-zoom; a sideways swipe changes tabs (app.js) */
+/* the body clips sideways overflow itself (a value on html stops the body's from passing to the window, where it would
+   only hide the overflow and still let the page scroll sideways while a swipe shifts main) */
+html{overflow-x:clip}
 main{touch-action:pan-y pinch-zoom}
+/* during a swipe: the neighbouring tab laid beside the current one (app.js setPeek), and no fade-in for the tab it brings */
+main>section.peek{display:block!important;position:absolute;margin:0;animation:none!important;pointer-events:none}
+html.swiped main>section{animation:none!important}
 .help{flex:none;display:grid;place-items:center;width:34px;height:34px;padding:0;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font:700 18px/1 var(--display);cursor:pointer;transition:background-color .15s,color .15s}
 .help:hover{background:var(--ink);color:var(--bg)}
 
