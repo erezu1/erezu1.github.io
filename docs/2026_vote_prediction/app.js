@@ -1150,7 +1150,7 @@ function mapFrame(now) {
   mapDraw();
 }
 function mapDraw() {
-  if (!boxes || !core || lazyHold("map")) return;   // on phones the map waits until it scrolls near (see the tabs code)
+  if (!boxes || !core) return;
   if (!MB) MB = boxes;
   if (!MAP.P) mapPrep();
   if (!MAP.col) mapColors();
@@ -1782,8 +1782,7 @@ function updatePager() {
   set($("#pgNext"), last ? 0 : i + 1, last ? "Back to the start" : "Next");
   $("#pager").classList.toggle("alt", document.getElementById(curTab).classList.contains("alt"));
 }
-/* showTab is the one place a tab becomes visible (on phones: the one place the section in view becomes current);
-   it also fires a "tabchange" event on document */
+/* showTab is the one place a tab becomes visible; it also fires a "tabchange" event on document */
 function showTab(id) {
   if (!TABS.includes(id)) id = TABS[0];
   const changed = id !== curTab;
@@ -1792,24 +1791,22 @@ function showTab(id) {
   tabEls.forEach((a, i) => { const on = TABS[i] === id; a.setAttribute("aria-selected", String(on)); a.tabIndex = on ? 0 : -1; });
   updatePager(); setTitle();
   tip.style.opacity = 0;
-  if (changed) { if (!streamOn) redrawTab(id); document.dispatchEvent(new CustomEvent("tabchange", { detail: { tab: id } })); }
+  if (changed) { redrawTab(id); document.dispatchEvent(new CustomEvent("tabchange", { detail: { tab: id } })); }
   centerTab(true);
 }
-/* history entries remember the scroll position (y) and whether it was measured on the phones' long page (s) */
 function go(hash, { push = true, focus = false } = {}) {
   const { tab, el, dlgEl } = resolveHash(hash);
   if (dlgEl) { if (!dlg.open) dlg.showModal(); dlgEl.scrollIntoView({ block: "start" }); return; }
   const same = tab === curTab;
   const url = "#" + (el ? el.id : tab);
   if (push && location.hash !== url) {
-    history.replaceState({ ...(history.state || {}), y: scrollY, s: streamOn ? 1 : 0 }, "");
-    history.pushState(streamOn ? { s: 1 } : { y: 0 }, "", url);
+    history.replaceState({ ...(history.state || {}), y: scrollY }, "");
+    history.pushState({ y: 0 }, "", url);
   }
   showTab(tab);
   hdr.classList.remove("tuck");
   if (el?.id === "explore") openAdvanced();
-  if (streamOn) { holdSpy(); (el || document.getElementById(tab)).scrollIntoView({ block: "start", behavior: motionOK() ? "smooth" : "instant" }); }
-  else if (el) el.scrollIntoView({ block: "start" });
+  if (el) el.scrollIntoView({ block: "start" });
   else scrollTo({ top: 0, behavior: same ? "smooth" : "instant" });
   if (focus) { const s = document.getElementById(tab); s.tabIndex = -1; s.focus({ preventScroll: true }); }
 }
@@ -1819,13 +1816,8 @@ function onRoute(e) {
   const changed = tab !== curTab;
   showTab(tab);
   if (el?.id === "explore") openAdvanced();
-  const y = !e.state?.s === !streamOn ? e.state?.y : undefined;   // a position from the other layout means nothing here
-  if (streamOn) {
-    holdSpy();
-    if (Number.isFinite(y)) scrollTo({ top: y, behavior: "instant" });
-    else (el || document.getElementById(tab)).scrollIntoView({ block: "start", behavior: "instant" });
-  }
-  else if (Number.isFinite(y)) scrollTo({ top: y, behavior: "instant" });
+  const y = e.state?.y;
+  if (Number.isFinite(y)) scrollTo({ top: y, behavior: "instant" });
   else if (el) el.scrollIntoView({ block: "start" });
   else if (changed) scrollTo({ top: 0, behavior: "instant" });
 }
@@ -1858,79 +1850,79 @@ const narrow = matchMedia("(max-width: 760px)");
 let lastY = scrollY;
 addEventListener("scroll", () => {
   const y = scrollY, dy = y - lastY;
-  if (spyHold || pinEl) { lastY = y; return; }   // a scroll we started lands under the whole header
   if (Math.abs(dy) < 8) return;
   lastY = y;
   hdr.classList.toggle("tuck", narrow.matches && dy > 0 && y > hdr.offsetHeight + 60 && !hdr.contains(document.activeElement));
 }, { passive: true });
-/* ---------- phones: the tabs as one long page ----------
-   Up to 760px wide every section shows, one after another (index.html). The tab bar follows the section in view: it is
-   highlighted and centred, and the #hash and the title follow without adding history entries; a tab scrolls to its
-   section. Charts that measure their width are drawn as their section comes within a screen of the viewport, and again
-   after the width changes. Wider, the tabs work as before; switching between the two keeps the reader's place. */
-let streamOn = narrow.matches;
-const motionOK = () => !matchMedia("(prefers-reduced-motion: reduce)").matches;
-const WIDE = ["answer", "map", "turnout", "past"];   // the sections whose charts redrawTab draws again
-const near = new Set(), stale = new Set();
-/* asked by a chart before it draws: on phones, away from the viewport, it waits and is drawn when its section comes near */
-function lazyHold(id) { if (!streamOn || near.has(id)) return false; stale.add(id); return true; }
-function drawNear() { for (const id of near) if (stale.delete(id)) redrawTab(id); }
-const lazyIO = new IntersectionObserver(es => {
-  for (const e of es) { if (e.isIntersecting) near.add(e.target.id); else near.delete(e.target.id); }
-  if (streamOn) drawNear();
-}, { rootMargin: "100% 0px" });
-for (const id of TABS) lazyIO.observe(document.getElementById(id));
-/* the section in view: the last whose top has passed a line a third of the way down the screen; at the very end of the
-   page, the last section */
-function sectionInView() {
-  const line = Math.max(0, hdr.getBoundingClientRect().bottom) + Math.min(innerHeight * 0.3, 240), end = TABS[TABS.length - 1];
-  let id = TABS[0];
-  for (const t of TABS) { if (document.getElementById(t).getBoundingClientRect().top <= line) id = t; else break; }
-  if (scrollY + innerHeight >= root.scrollHeight - 2 && document.getElementById(end).getBoundingClientRect().top < innerHeight) id = end;
-  return id;
+/* ---------- touch: a sideways swipe on a tab's content opens the next or previous tab ----------
+   Touch only; a mouse or trackpad drag does nothing. The browser keeps vertical scrolling and pinch-zoom (main has
+   touch-action: pan-y pinch-zoom); a gesture becomes a swipe once it has moved 10px clearly sideways. The content follows
+   the finger; past a quarter of the width, or flicked, it slides out and the new tab slides in from the side it comes
+   from (through go(), like a tab tap); otherwise it springs back. In reading order the next tab lies after the current
+   one: to the right in English, to the left in Hebrew, so a swipe pulls it in. At either end the content only gives a
+   little. Swipes never start on things that move sideways themselves: the map, option rows, tables, fields, scrollers. */
+const swipeEl = $("main");
+const NO_SWIPE = ".mapframe, .mapfind, .controls .seg, .scroll, input, select, textarea, [contenteditable], [role=slider], [role=listbox]";
+const swipeOK = t => {
+  if (!(t instanceof Element) || t.closest(NO_SWIPE)) return false;
+  for (let el = t; el && el !== swipeEl; el = el.parentElement)
+    if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return false;
+  return true;
+};
+const swipeCurve = "cubic-bezier(.22,.7,.25,1)", motionOK = () => !matchMedia("(prefers-reduced-motion: reduce)").matches;
+let sw = null, swipeBusy = false;
+function swipeShift(x, ms = 0) {
+  swipeEl.style.transition = ms ? `transform ${ms}ms ${swipeCurve}, opacity ${ms}ms ${swipeCurve}` : "none";
+  swipeEl.style.transform = x ? `translate3d(${x}px,0,0)` : "";
+  swipeEl.style.opacity = x ? String(1 - Math.min(0.5, Math.abs(x) / innerWidth * 0.6)) : "";
 }
-let spyHold = false, holdTimer = 0, pinEl = null;
-function spy() {
-  if (!streamOn || spyHold || pinEl) return;
-  const id = sectionInView();
-  if (id === curTab) return;
-  showTab(id);
-  if (resolveHash(location.hash).tab !== id) history.replaceState(history.state, "", "#" + id);
+function swipeClear() { swipeEl.style.transition = swipeEl.style.transform = swipeEl.style.opacity = swipeEl.style.willChange = ""; }
+/* the tab a swipe of dx pixels pulls in, or -1 at the ends */
+function swipeTarget(dx, rtl) {
+  const j = TABS.indexOf(curTab) + ((dx < 0) !== rtl ? 1 : -1);
+  return j >= 0 && j < TABS.length ? j : -1;
 }
-/* while a scroll we started (a tab, back or forward) is under way, the spy waits for it to end: "scrollend", or, where
-   that event is missing, a pause in the scrolling */
-function holdSpy() { spyHold = true; clearTimeout(holdTimer); holdTimer = setTimeout(releaseSpy, 800); }
-function releaseSpy() { if (!spyHold) return; spyHold = false; clearTimeout(holdTimer); lastY = scrollY; spy(); }
-addEventListener("scrollend", e => { if (e.target === document) releaseSpy(); });
-/* the reader's place: the current section and how far into it the top of the screen is, kept for a change of layout */
-let place = { tab: null, f: 0 }, scrollRaf = 0;
-function notePlace() {
-  const r = document.getElementById(curTab).getBoundingClientRect(), px = Math.max(0, hdr.getBoundingClientRect().bottom) - r.top;
-  place = { tab: curTab, f: px > 60 && r.height > 0 ? Math.min(1, px / r.height) : 0 };   // at the headline counts as the start
+swipeEl.addEventListener("pointerdown", e => {
+  if (e.pointerType !== "touch") return;
+  if (!e.isPrimary) { if (sw?.on) { swipeShift(0, 200); setTimeout(swipeClear, 220); } sw = null; return; }   // a second finger: a pinch
+  if (swipeBusy || e.clientX < 16 || e.clientX > innerWidth - 16 || !swipeOK(e.target)) { sw = null; return; }   // the edges belong to the system's back gesture
+  sw = { id: e.pointerId, x0: e.clientX, y0: e.clientY, on: false, rtl: getComputedStyle(swipeEl).direction === "rtl", pts: [[e.timeStamp, e.clientX]] };
+});
+swipeEl.addEventListener("pointermove", e => {
+  if (!sw || e.pointerId !== sw.id) return;
+  const dx = e.clientX - sw.x0, dy = e.clientY - sw.y0;
+  if (!sw.on) {
+    if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+    if (Math.abs(dx) <= 1.5 * Math.abs(dy)) { sw = null; return; }   // a vertical gesture: the page scrolls as usual
+    sw.on = true; swipeEl.style.willChange = "transform"; tip.style.opacity = 0;
+  }
+  sw.pts.push([e.timeStamp, e.clientX]); if (sw.pts.length > 6) sw.pts.shift();
+  /* towards a tab the content follows the finger; past either end it gives a little and stops */
+  swipeShift(swipeTarget(dx, sw.rtl) >= 0 ? dx : Math.sign(dx) * 56 * (1 - Math.exp(-Math.abs(dx) / 140)));
+});
+function swipeEnd(e) {
+  if (!sw || e.pointerId !== sw.id) return;
+  const g = sw; sw = null;
+  if (!g.on) return;
+  const dx = e.clientX - g.x0, W = swipeEl.clientWidth, j = e.type === "pointerup" ? swipeTarget(dx, g.rtl) : -1;
+  const [t0, x0] = g.pts[0], v = (e.clientX - x0) / Math.max(1, e.timeStamp - t0);   // px per ms over the last few moves
+  const flick = Math.abs(v) > 0.45 && Math.sign(v) === Math.sign(dx) && Math.abs(dx) > 30;
+  if (j < 0 || !(Math.abs(dx) > W * 0.25 || flick)) { swipeShift(0, 220); setTimeout(swipeClear, 240); return; }
+  if (!motionOK()) { swipeClear(); go("#" + TABS[j]); return; }
+  /* out with the old tab, then in with the new one from the other side; charts measure the untransformed layout */
+  swipeBusy = true;
+  const out = Math.sign(dx) * W;
+  swipeShift(out, 170);
+  setTimeout(() => {
+    go("#" + TABS[j]);
+    swipeShift(-out * 0.6);
+    void swipeEl.offsetWidth;   // start the slide in from there
+    swipeShift(0, 240);
+    setTimeout(() => { swipeClear(); swipeBusy = false; }, 260);
+  }, 180);
 }
-addEventListener("scroll", () => {
-  if (spyHold) { clearTimeout(holdTimer); holdTimer = setTimeout(releaseSpy, 400); }
-  if (!scrollRaf) scrollRaf = requestAnimationFrame(() => { scrollRaf = 0; spy(); notePlace(); });
-}, { passive: true });
-/* a deep link on a phone: its section is kept in place while the data and the fonts above it load; a touch lets go */
-function pinScroll() { pinEl?.scrollIntoView({ block: "start", behavior: "instant" }); }
-function unpin() { if (!pinEl) return; pinEl = null; lastY = scrollY; spy(); }
-for (const t of ["pointerdown", "touchstart", "wheel", "keydown"]) addEventListener(t, unpin, { capture: true, passive: true });
-new ResizeObserver(pinScroll).observe($("main"));
-/* rotating or resizing across 760px switches layouts in place: wider, only the section that was in view shows */
-function setStream(on) {
-  if (on === streamOn) return;
-  const f = place.tab === curTab ? place.f : 0;
-  streamOn = on; pinEl = null;
-  hdr.classList.remove("tuck");
-  roWidth = document.body.clientWidth;   // the redraws below are the ones this change of width asks for
-  if (on) { holdSpy(); for (const id of WIDE) stale.add(id); drawNear(); } else redrawTab(curTab);
-  const s = document.getElementById(curTab), r = s.getBoundingClientRect();
-  if (on && f === 0) s.scrollIntoView({ block: "start", behavior: "instant" });
-  else scrollTo({ top: scrollY + r.top - hdr.offsetHeight + f * r.height, behavior: "instant" });
-  centerTab(false);
-}
-narrow.addEventListener("change", e => setStream(e.matches));
+swipeEl.addEventListener("pointerup", swipeEnd);
+swipeEl.addEventListener("pointercancel", swipeEnd);
 /* language switch */
 for (const b of document.querySelectorAll(".langs [data-lang]")) {
   b.setAttribute("aria-pressed", String(b.dataset.lang === (window.I18N?.lang || "en")));
@@ -1943,24 +1935,13 @@ showTab(firstRoute.tab);
 if (firstRoute.el?.id === "explore") openAdvanced();
 centerTab(false); updateFades();
 if (firstRoute.dlgEl) { dlg.showModal(); firstRoute.dlgEl.scrollIntoView({ block: "start" }); }
-if (streamOn && (firstRoute.el || firstRoute.tab !== TABS[0])) {
-  pinEl = firstRoute.el || document.getElementById(firstRoute.tab);
-  root.style.setProperty("--hdr", hdr.offsetHeight + "px");
-  pinScroll();
-}
 
-/* a new width: wider, the current tab's charts are drawn again; on phones, every section's, each as it comes near */
 let mapTimer = 0, roWidth = 0;
-const ro = new ResizeObserver(() => { clearTimeout(mapTimer); mapTimer = setTimeout(() => {
-  const w = document.body.clientWidth; if (w === roWidth) return;
-  const first = !roWidth; roWidth = w;
-  if (!streamOn) redrawTab(curTab); else if (!first) { for (const id of WIDE) stale.add(id); drawNear(); }
-}, 150); });
+const ro = new ResizeObserver(() => { clearTimeout(mapTimer); mapTimer = setTimeout(() => { const w = document.body.clientWidth; if (w === roWidth) return; roWidth = w; redrawTab(curTab); }, 150); });
 ro.observe(document.body);
 /* an anchor in the first address is scrolled to once the data and the web fonts are in, so the layout above it has settled */
 boot().then(() => document.fonts?.ready).then(() => {
-  if (pinEl) { pinScroll(); unpin(); }
-  else if (!streamOn && firstRoute.el && curTab === firstRoute.tab) firstRoute.el.scrollIntoView({ block: "start" });
+  if (firstRoute.el && curTab === firstRoute.tab) firstRoute.el.scrollIntoView({ block: "start" });
   /* a help-window section: since the first scroll the glossary has been translated, given its contents and typeset, so find it again by id */
   if (firstRoute.dlgEl && dlg.open) document.getElementById(firstRoute.dlgEl.id)?.scrollIntoView({ block: "start" });
 });
