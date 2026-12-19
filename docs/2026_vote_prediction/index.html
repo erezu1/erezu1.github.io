@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="i18n.js"></script>
+<script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
+(function () { var t = ["answer", "questions", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
+<title>What predicts the Israeli vote</title>
+<meta name="claude:search" content="An interactive data story on Israel's 2026 Knesset election that measures how much each demographic trait (religion, religiosity, ethnic origin, age, gender, education, income, place) tells you about a voter's bloc, party and turnout. Readers switch between survey and ballot-box views, browse who-votes-for-whom bars, neighbourhood histograms, a ballot-box map and 2022-to-2026 vote flows, and, in the main chart's Advanced mode, rank traits inside any subgroup, on top of traits already known or step by step. A ? button opens the statistical definitions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Libre+Franklin:wght@400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* Editorial theme: white page, near-black type, grey secondary text, hairline rules instead of boxes.
+   Type: headlines, titles, the interface and the charts in one sans (Libre Franklin in English, bold and tightly set for
+   headlines; IBM Plex Sans Hebrew in Hebrew); English prose in Source Serif 4, Hebrew prose in the Hebrew sans. Prose keeps
+   one measure; graphics run wider; both start on the same edge. */
+:root{color-scheme:light dark;
+  --display:"Libre Franklin","IBM Plex Sans Hebrew",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --serif:"Source Serif 4","IBM Plex Sans Hebrew",Georgia,serif;
+  --sans:"Libre Franklin","IBM Plex Sans Hebrew",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --hl-wt:700;--hl-track:-.02em;
+  --measure:40rem;--page:1080px;--gutter:max(16px,4vw);
+  --bg:light-dark(#ffffff,#121212);--ink:light-dark(#121212,#ebebeb);--ink2:light-dark(#646464,#a8a8a8);--dek:light-dark(#363636,#d0d0d0);
+  --line:light-dark(#e2e2e2,#2e2e2e);--line2:light-dark(#bdbdbd,#575757);--axis:light-dark(#c4c4c4,#4a4a4a);--paper:light-dark(#f6f6f4,#1c1c1c);
+  --link:light-dark(#1f5c99,#8cb8ef);
+  --accent:light-dark(#d10f5a,#ff5c95);--focus:light-dark(#0038b8,#8fb0ff);
+  --b-netanyahu:light-dark(#257de0,#338ced);--b-change:light-dark(#f47230,#e76624);--b-arab:light-dark(#00b894,#00a888);
+  --b-middle:light-dark(#f2a600,#d28e05);--b-other:light-dark(#a6adba,#5d6678);--b-abstain:light-dark(#dfe3ea,#2c3445);
+  --bar:light-dark(#1d4fa3,#6f9bff);--bar2:light-dark(#9fb6de,#38507f);--surface:light-dark(#ffffff,#121212);
+  --b-voted:light-dark(#6a4ce2,#9887ef);--seq-lo:light-dark(#d3ccf8,#33287d);--seq-hi:light-dark(#2e2089,#dcd5fc)}
+/* Hebrew: one Hebrew sans for everything; it leads the stack so digits and punctuation match the letters around them */
+:root[lang=he]{--display:"IBM Plex Sans Hebrew","Libre Franklin",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--serif:var(--display);--sans:var(--display);--hl-wt:700;--hl-track:0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--hdr,96px);scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3{margin:0}
+h1,h2{font-family:var(--display);font-weight:var(--hl-wt);line-height:1.08;letter-spacing:var(--hl-track);text-wrap:balance;max-width:var(--measure)}
+h1{font-size:clamp(32px,4vw,46px)}h2{font-size:clamp(26px,2.9vw,36px)}
+/* a second part within a tab: smaller than the tab's headline, set well apart from the charts above */
+h2.subhead{font-size:clamp(22px,2.3vw,28px);margin-block-start:clamp(48px,6vw,72px)}
+h3{font:700 16.5px/1.3 var(--sans);letter-spacing:-.005em}
+:root[lang=he] :is(h1,h2){line-height:1.15}
+:root[lang=he] h3{letter-spacing:0}
+p{margin:.6em 0;max-width:var(--measure);text-wrap:pretty}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+b,strong{font-weight:700}
+button,select,input{font:inherit;color:inherit}
+::selection{background:color-mix(in srgb,var(--focus) 22%,transparent)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:2px}
+.wrap{max-width:calc(var(--page) + 2 * var(--gutter));margin:0 auto;padding:0 var(--gutter)}
+.band{padding-block:clamp(32px,4.5vw,56px)}
+.band.alt{background:none}
+.muted{color:var(--ink2)}.small{font-size:14px}.tiny{font-size:12.5px}
+.num{font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+
+/* header: the brand, the languages and the glossary button over a row of text tabs, on the page colour with a hairline below */
+header.top{--bar-h:52px;position:sticky;top:0;z-index:20;background:var(--bg);color:var(--ink);border-block-end:1px solid var(--line);transition:transform .25s ease}
+header.top.tuck{transform:translateY(calc(-1 * var(--bar-h)))}
+header.top .bar{display:flex;align-items:center;gap:14px;height:var(--bar-h)}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px/1 var(--display);letter-spacing:-.01em;white-space:nowrap;color:var(--ink);text-decoration:none}
+:root[lang=he] .brand{letter-spacing:0}
+.bar .brand{margin-inline-end:auto}
+.slipicon{flex:none;width:18px;height:23px;border:1.5px solid currentColor;border-block-end-width:4px;border-radius:1px;display:grid;place-items:center;font:700 12px/1 var(--display);letter-spacing:0}
+/* language switch: each language named in itself, the current one in bold */
+.langs{flex:none;display:flex;align-items:center}
+.langs button{position:relative;min-height:32px;padding-inline:9px;border:0;border-radius:2px;background:transparent;color:var(--ink2);font:500 14px/1 var(--sans);cursor:pointer}
+.langs button:first-child::after{content:"";position:absolute;inset-inline-end:0;inset-block:9px;width:1px;background:var(--line2)}
+.langs button:hover{color:var(--ink)}
+.langs button[aria-pressed=true]{color:var(--ink);font-weight:700;cursor:default}
+.langs .ln-short{display:none}
+/* tab bar: one section at a time */
+.tabbar{border:0}
+.tabs{--to:to right;--fs:0px;--fe:0px;display:flex;gap:0;margin-inline:-12px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(var(--to),transparent,#000 var(--fs),#000 calc(100% - var(--fe)),transparent);
+  mask-image:linear-gradient(var(--to),transparent,#000 var(--fs),#000 calc(100% - var(--fe)),transparent)}
+:root[dir=rtl] .tabs{--to:to left}
+.tabs.fade-s{--fs:40px}.tabs.fade-e{--fe:40px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs [role=tab]{position:relative;flex:none;display:flex;align-items:center;height:42px;padding-inline:12px;color:var(--ink2);text-decoration:none;font:600 14px/1 var(--sans);white-space:nowrap;transition:color .15s}
+.tabs [role=tab]:hover{color:var(--ink)}
+.tabs [role=tab][aria-selected=true]{color:var(--ink)}
+.tabs [role=tab]::after{content:"";position:absolute;inset-inline:12px;inset-block-end:0;height:3px;background:var(--ink);transform:scaleX(0);transition:transform .2s ease}
+.tabs [role=tab][aria-selected=true]::after{transform:scaleX(1)}
+.tabs [role=tab]:focus-visible{outline-offset:-4px}
+html[data-tab] main>section{display:none}
+html[data-tab=answer] #answer,html[data-tab=questions] #questions,html[data-tab=groups] #groups,html[data-tab=turnout] #turnout,
+html[data-tab=map] #map,html[data-tab=past] #past,html[data-tab=method] #method{display:block;animation:tabin .22s ease-out}
+@keyframes tabin{from{opacity:0}}
+main>section:focus{outline:none}
+.help{flex:none;display:grid;place-items:center;width:34px;height:34px;padding:0;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font:700 18px/1 var(--display);cursor:pointer;transition:background-color .15s,color .15s}
+.help:hover{background:var(--ink);color:var(--bg)}
+
+/* hero: the first tab's headline, a short summary, then the chart */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+.band.hero-band{padding-block-start:clamp(28px,4vw,48px)}
+.hero .dek{margin-block:14px 0}
+/* the summary under every headline: serif, larger than the interface text, in the prose measure */
+.dek{font:400 clamp(18px,1.55vw,20px)/1.5 var(--serif);color:var(--dek);margin-block:12px 24px;max-width:var(--measure)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.tile{border-top:2px solid var(--ink);padding-top:8px}
+.tile .v{font:700 clamp(28px,3.2vw,40px)/1 var(--display)}
+.tile .l{font-size:13.5px;color:var(--ink2);margin-top:6px}
+.tile.hl{border-color:var(--accent)}
+
+/* controls: small square toggles in rows, each led by a grey label; the selected one is filled with ink */
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-block:10px 18px}
+.seg{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.seg>span{font:600 11.5px/1 var(--sans);color:var(--ink2);margin-inline-end:6px;text-transform:uppercase;letter-spacing:.07em}
+:root[lang=he] .seg>span{font-size:13px;text-transform:none;letter-spacing:0}
+.seg button,.chip{min-height:30px;padding:5px 10px;border:1px solid var(--line2);border-radius:3px;background:var(--bg);color:var(--ink);cursor:pointer;font:500 13.5px/1.2 var(--sans);transition:border-color .12s,background-color .12s,color .12s}
+.seg button:hover,.chip:hover{border-color:var(--ink)}
+.seg button[aria-pressed=true],.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+select{min-height:36px;border-radius:3px;border:1px solid var(--line2);background:var(--bg);padding:5px 8px;font-size:16px}
+@media (pointer:coarse){.seg button,.chip,.advbtn{min-height:36px}.brk-x{width:36px;height:36px}}
+
+/* charts: each sits under a thin rule with a sans title, the graphic, then a small grey source line; no boxes or shadows */
+.card{border-block-start:1px solid var(--ink);padding-block-start:12px}
+.card>h3,.charthead{margin-block-end:8px}
+.charthead{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.source{font-size:12.5px;line-height:1.45;color:var(--ink2);margin-block:12px 0}
+.rank{display:grid;grid-template-columns:minmax(110px,200px) minmax(0,1fr) 52px;align-items:center;row-gap:0;column-gap:14px;margin-top:4px}
+.rank .lab{font-size:14.5px;line-height:1.2;padding:7px 0}
+.rank .lab small{display:block;font-size:12px;color:var(--ink2);margin-top:2px}
+.rank .track{position:relative;height:28px}
+.rank .bar{position:absolute;inset-inline-start:0;top:8px;height:12px;background:var(--bar);transition:width .35s ease}
+.rank .bar.bench{background:transparent;border:1.5px solid var(--ink2);border-inline-start:0}
+.rank .bar.total{background:var(--bar2)}
+.rank .ci{position:absolute;top:13.25px;height:1.5px;background:var(--ink)}
+.rank .ci::before,.rank .ci::after{content:"";position:absolute;top:-3.25px;width:1.5px;height:8px;background:var(--ink)}
+.rank .ci::before{inset-inline-start:0}.rank .ci::after{inset-inline-end:0}
+.rank .val{font-weight:600;font-variant-numeric:tabular-nums;text-align:end}
+.rank .row{display:contents}
+.rank .row.top .bar{background:var(--accent)}
+.rank .sep{grid-column:1/-1;border-top:1px solid var(--line);margin:10px 0 2px;padding-top:8px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+:root:not([lang=he]) .rank .sep{font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+.rank>.sep:first-child{border-top:0;margin-top:0;padding-top:2px}
+.axisx{position:relative;height:22px;font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+/* tick labels centre on their tick without a transform (a zero-width box), so their gridlines can sit behind the bars */
+.axisx span{position:absolute;top:5px;width:0;display:flex;justify-content:center;white-space:nowrap}
+.gridwrap{position:relative}
+/* light gridlines: each tick under a ranking draws a hairline up through the bars, clipped at the top of its chart */
+:where(#rankChart,#tRank,#pastRank,#splits,#geoCeiling,div:has(>.gridwrap)){position:relative;isolation:isolate;overflow:hidden}
+.gridwrap+.rank .axisx span::before{content:"";position:absolute;z-index:-1;inset-inline-start:0;bottom:calc(100% + 5px);width:1px;height:2400px;background:var(--line)}
+.gridwrap+.rank .axisx span:first-child::before{background:var(--axis)}
+
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin:2px 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:1px;background:var(--c);display:inline-block}
+.stack{display:grid;grid-template-columns:minmax(90px,170px) minmax(0,1fr);gap:8px 14px;align-items:center}
+.stack .lab{font-size:14px;line-height:1.2}
+.stack .lab small{display:block;color:var(--ink2);font-size:12px;margin-top:1px}
+.sbar{display:flex;gap:1px;height:24px}
+.sbar div{height:100%;background:var(--c);position:relative;display:flex;align-items:center;justify-content:flex-start;padding-inline-start:5px;font-size:12px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
+.sbar div.dk{color:#121212}
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+@media (max-width:900px){.twocol{grid-template-columns:minmax(0,1fr)}}
+
+.hist{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:8px 14px;align-items:end}
+.hist .cols{display:flex;align-items:flex-end;gap:1px;height:46px;border-bottom:1px solid var(--ink2)}
+.hist .cols div{flex:1;background:var(--c);min-height:1px}
+.hist .lab{font-size:14px;line-height:1.15;padding-bottom:2px}
+.hist .lab small{display:block;color:var(--ink2);font-size:12px}
+.hist .k{font-size:12px;color:var(--ink2);text-align:end;padding-bottom:2px}
+
+.steps{display:grid;gap:12px;margin-top:12px}
+.step{display:grid;grid-template-columns:28px minmax(0,1fr) 56px;gap:10px;align-items:center}
+.step .n{font:700 24px/1 var(--display);color:var(--ink);text-align:center}
+.step .t{font-size:14.5px}
+.step .meter{height:8px;background:var(--line);margin-top:6px}
+.step .meter div{height:100%;background:var(--bar)}
+.step .v{font-weight:700;font-size:16px;text-align:end;font-variant-numeric:tabular-nums}
+
+/* method: one column of prose in the reading measure, a sans subhead over each part */
+#methodText{display:block;max-width:var(--measure)}
+#methodText>div+div{margin-block-start:30px}
+#methodText h3{font-size:19px;margin-block-end:4px}
+#methodText p{font:400 17px/1.6 var(--serif);color:var(--ink)}
+
+/* zoomable ballot-box map */
+.mapbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:4px 0 12px}
+.mapbar .controls{margin:0}
+.mapfind{position:relative;flex:1 1 200px;max-width:300px}
+.mapfind input{width:100%;min-height:36px;border-radius:3px;border:1px solid var(--line2);background:var(--bg);padding-block:5px;padding-inline:34px 36px;font-size:16px}
+.mapfind input::placeholder{color:var(--ink2);opacity:1}
+.mapfind input:hover{border-color:var(--ink2)}
+.mapfind input:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.mapfind .ic{position:absolute;inset-inline-start:11px;top:10px;width:16px;height:16px;stroke:var(--ink2);fill:none;stroke-width:2;pointer-events:none}
+.mapfind-x{position:absolute;inset-inline-end:3px;top:3px;width:30px;height:30px;border:0;border-radius:2px;background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--ink2)}
+.mapfind-x:hover{background:var(--paper);color:var(--ink)}
+.mapfind-x[hidden]{display:none}
+.mapfind-x svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.mapfind ul{position:absolute;z-index:30;inset-inline:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--bg);border:1px solid var(--line2);border-radius:3px;box-shadow:0 8px 24px #00000024;max-height:330px;overflow:auto}
+.mapfind li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:7px 10px;border-radius:2px;cursor:pointer;font-size:14.5px}
+.mapfind li small{color:var(--ink2);font-size:12px;white-space:nowrap}
+.mapfind li[aria-selected=true]{background:var(--paper)}
+.mapfind li.none{cursor:default;color:var(--ink2)}
+.mapframe{position:relative;width:100%;aspect-ratio:100/197;max-height:max(420px,calc(100vh - 150px));max-height:max(420px,calc(100svh - 150px));border:1px solid var(--line);overflow:hidden;background:var(--bg);user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+@media (max-width:700px){.mapframe{max-height:max(360px,74vh);max-height:max(360px,74svh)}}
+.mapframe canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+canvas.map{touch-action:pan-y}
+canvas.map.zoomed{touch-action:none;cursor:grab}
+canvas.map.dragging{cursor:grabbing}
+canvas.map:focus-visible{outline-offset:-3px}
+canvas.mapover{pointer-events:none}
+/* the map itself never mirrors, so its zoom buttons stay on its left, over the sea, in both directions */
+.mapzoom{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line2);border-radius:3px;overflow:hidden}
+.mapzoom button{width:36px;height:36px;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.mapzoom button+button{border-top:1px solid var(--line)}
+.mapzoom button:hover:not([aria-disabled=true]){background:var(--paper)}
+.mapzoom button[aria-disabled=true]{color:var(--axis);cursor:default}
+.mapzoom button:focus-visible{outline-offset:-3px}
+.mapzoom svg{width:17px;height:17px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.maphint{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .25s}
+.maphint.on{opacity:1}
+.maphint span{max-width:calc(100% - 40px);background:color-mix(in srgb,var(--ink) 90%,transparent);color:var(--bg);padding:9px 14px;border-radius:3px;font-size:14px;font-weight:500;text-align:center}
+.mramp{display:inline-flex;gap:1px;align-items:flex-start}
+.mramp span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11.5px;font-variant-numeric:tabular-nums}
+.mramp i{width:42px;height:8px}
+.map-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.stack button.lab{background:none;border:0;padding:2px 0;margin:0;text-align:start;cursor:pointer;color:inherit;font:inherit;font-size:14px;line-height:1.2;border-radius:2px}
+.stack button.lab .nm{display:inline-flex;align-items:center;gap:5px}
+.stack button.lab svg{width:12px;height:12px;flex:none;stroke:var(--ink2);fill:none;stroke-width:2}
+.stack button.lab:hover .nm{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.stack button.lab:hover svg{stroke:var(--ink)}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media (max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+.big{font:var(--hl-wt) clamp(40px,5vw,64px)/1 var(--display);letter-spacing:var(--hl-track)}
+
+.sentence{font:400 clamp(17.5px,1.5vw,19px)/1.5 var(--serif);color:var(--ink);margin:4px 0 14px;max-width:var(--measure)}
+.sentence b{font-weight:700;background:linear-gradient(transparent 64%,color-mix(in srgb,var(--accent) 18%,transparent) 0)}
+
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:start}
+th{font-weight:600;color:var(--ink2);font-size:12px;border-bottom-color:var(--ink);vertical-align:bottom}
+td.r,th.r{text-align:end;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{padding-inline-start:0}th:last-child,td:last-child{padding-inline-end:0}
+details.tbl{margin-top:8px}details.tbl summary{cursor:pointer;color:var(--ink2);font-size:13px;font-weight:500;padding-block:6px;width:max-content}
+details.tbl summary:hover{color:var(--ink)}
+
+/* tooltips: small annotation boxes with a dark hairline */
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--ink);padding:7px 10px 8px;font:400 13px/1.4 var(--sans);max-width:280px;opacity:0;transition:opacity .12s;box-shadow:0 3px 10px #0000001f}
+#tip b{font-size:14px;font-weight:700}
+#tip .k{display:inline-block;width:9px;height:9px;background:var(--c);vertical-align:-.5px;margin-inline-end:6px}
+
+/* the glossary: one column of prose, formulas centred in it, the same inset as its header */
+dialog#glossary{--gpad:clamp(18px,4vw,32px);scroll-padding-top:76px;width:min(720px,calc(100vw - 24px));max-height:88vh;border:1px solid var(--line2);border-radius:4px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 18px 60px #0000004d}
+dialog#glossary::backdrop{background:#121212a6}
+.gl-head{position:sticky;top:0;background:var(--bg);color:var(--ink);padding:16px var(--gpad) 14px;display:flex;justify-content:space-between;align-items:center;gap:16px;z-index:2;border-block-end:1px solid var(--ink)}
+.gl-head h2{font-size:clamp(22px,2.6vw,27px);max-width:none}
+.gl-head button{flex:none;display:grid;place-items:center;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.gl-head button:hover{border-color:var(--ink)}
+.gl-body{padding:0 var(--gpad) 24px;font:400 17px/1.6 var(--serif)}
+.gl-body p{max-width:none}
+.gl-body section{border-block-end:1px solid var(--line);padding:18px 0 14px}
+.gl-body section:last-child{border-block-end:0}
+.gl-body h3{font-size:18px;margin-bottom:4px}
+.gl-body .eq{overflow-x:auto;overflow-y:hidden;padding:2px 0;font-size:16px}
+.gl-toc{display:flex;flex-wrap:wrap;gap:4px 18px;padding:14px 0;border-block-end:1px solid var(--line);font-family:var(--sans)}
+.gl-toc a{font-size:13px;font-weight:500;line-height:1.35;color:var(--ink2);text-decoration:none}
+.gl-toc a:hover{color:var(--ink);text-decoration:underline}
+.plain{background:var(--paper);padding:10px 14px;margin-top:12px;font:400 15.5px/1.5 var(--sans)}
+footer{color:var(--ink2);font-size:13px;border-block-start:1px solid var(--line)}
+footer.band{padding-block:24px 40px}
+footer a{color:var(--ink)}
+.pill{display:inline-block;font-size:11.5px;line-height:1.35;border-radius:2px;padding:0 5px;border:1px solid var(--line2);color:var(--ink2);font-weight:500;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--ink2);margin-top:8px}
+/* right-to-left: formulas stay left-to-right; SVG charts inherit the page direction and mirror their x in code */
+[dir=rtl] .katex,[dir=rtl] .katex-display{direction:ltr;unicode-bidi:isolate}
+.rank .row.sel .lab{font-weight:700}.rank .row.sel .lab small{font-weight:400}
+.rank .row.sel .track{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.pg svg,.cta svg{width:16px;height:16px;flex:none;transition:transform .15s ease}
+:root[dir=rtl] .arr{transform:scaleX(-1)}
+/* previous / next at the end of each tab: a rule, small grey labels and the tab names, no boxes */
+.pager{padding-block-end:clamp(40px,5vw,64px)}
+.pager.alt{background:none}
+.pg-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-block-start:16px;border-block-start:1px solid var(--line)}
+.pg{display:grid;gap:5px;padding:4px 0;color:var(--ink);text-decoration:none}
+.pg:hover .pg-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.pg[hidden]{display:none}
+.pg.next{grid-column:2;text-align:end;justify-items:end}
+.pg-k{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+:root:not([lang=he]) .pg-k{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em}
+.pg-t{font:var(--hl-wt) 21px/1.2 var(--display);letter-spacing:var(--hl-track)}
+/* empty state for a group the data cannot rank */
+.empty{background:var(--paper);padding:18px clamp(16px,2.4vw,24px) 20px;margin-block-start:4px}
+.empty-figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block-end:16px}
+.empty-figs .tile .v{font-size:clamp(28px,3vw,36px)}
+.empty-h{font-size:17px;font-weight:700;margin:0 0 4px;color:var(--ink)}
+.empty p{font-size:14.5px;color:var(--ink2);margin:.45em 0}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:38px;margin-block-start:12px;padding:7px 14px;border:0;border-radius:3px;background:var(--ink);color:var(--bg);font-weight:600;font-size:14.5px;cursor:pointer}
+.cta:hover svg{transform:translateX(3px)}
+:root[dir=rtl] .cta:hover svg{transform:scaleX(-1) translateX(3px)}
+/* the main chart's Advanced mode: any group, traits already known, step by step, a breakdown under the bars */
+/* the toggle is one more square hairline button, like the options beside it; open, its border thickens and the chevron turns */
+.advbtn{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:5px 10px;margin-inline-start:auto;border:1px solid var(--line2);border-radius:3px;background:var(--bg);color:var(--ink);cursor:pointer;font:600 13.5px/1.2 var(--sans);transition:border-color .12s,box-shadow .12s}
+.advbtn:hover{border-color:var(--ink)}.advbtn[aria-expanded=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.advbtn svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.advbtn .chev{transition:transform .15s}.advbtn[aria-expanded=true] .chev{transform:rotate(180deg)}
+.advn{min-width:18px;height:18px;padding-inline:5px;border-radius:2px;background:var(--accent);color:var(--bg);font:700 11.5px/18px var(--sans);text-align:center;font-variant-numeric:tabular-nums}
+/* the panel is not a box: hairlines above and below, contents on the page's start edge, small capital labels like the option rows */
+.adv{margin-block:6px 18px;padding-block:14px 16px;border-block:1px solid var(--line)}
+.adv-intro{margin:0 0 14px;max-width:var(--measure);font-size:13.5px}
+.adv-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px 40px}
+.adv-h{margin:0 0 6px;font:600 11.5px/1.35 var(--sans);color:var(--ink2);text-transform:uppercase;letter-spacing:.07em}
+.adv-h .tiny{font-weight:400;font-size:12.5px;text-transform:none;letter-spacing:0}
+.adv-trts{display:flex;flex-wrap:wrap;gap:0;margin-inline:-8px}
+.trt{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:4px 8px;border:0;border-radius:0;background:transparent;color:var(--ink2);cursor:pointer;font:600 13.5px/1.2 var(--sans)}
+.trt:hover,.trt.on{color:var(--ink)}.trt[aria-expanded=true]{color:var(--ink)}
+.trt[aria-expanded=true]::after{content:"";position:absolute;inset-inline:8px;bottom:0;height:2px;background:var(--ink)}
+.trt .pill{color:var(--ink);border-color:var(--ink2)}
+.adv .chips{gap:4px}
+.adv-cats{padding:10px 0 2px}
+.adv-quick{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-block-start:12px}
+.adv-quick>span{margin-inline-end:6px;font:600 11.5px/1 var(--sans);color:var(--ink2);text-transform:uppercase;letter-spacing:.07em}
+:root[lang=he] :is(.adv-h,.adv-quick>span){font-size:13px;text-transform:none;letter-spacing:0}
+.adv-foot{margin:10px 0 0}
+/* Reset reads as a text action, greyed until there is something to reset */
+.adv-foot .chip{padding:4px 0;border:0;background:none;color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.adv-foot .chip:hover{text-decoration-thickness:2px}
+.adv-foot .chip:disabled{color:var(--ink2);text-decoration:none;cursor:default}
+@media (max-width:760px){.adv-grid{grid-template-columns:minmax(0,1fr)}}
+/* an option that does not apply here: still legible, grey on a dashed hairline; pressing it explains why in the note below */
+.seg button.off{color:var(--ink2);border-style:dashed;cursor:not-allowed}
+.seg button.off:hover{border-color:var(--ink2)}
+.vnote{margin:-8px 0 14px;max-width:var(--measure);font-size:13px;line-height:1.45;color:var(--ink2)}
+.rank button.lab{background:none;border:0;margin:0;text-align:start;cursor:pointer;border-radius:2px}
+.rank button.lab:hover{color:var(--accent)}
+/* step numbers are plain figures before the trait's name */
+.rank .sn{display:inline-block;min-width:18px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
+.rank .lab:has(>.sn)>small{padding-inline-start:18px}
+.rank .bar.base{background:color-mix(in srgb,var(--bar) 22%,transparent);border-radius:0}
+.rank .bar.add{border-start-start-radius:0;border-end-start-radius:0}
+.brk{margin-block-start:24px;padding-block-start:12px;border-block-start:1px solid var(--line2)}
+.brk-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-block-end:6px}
+.brk-x{flex:none;display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid var(--line2);border-radius:3px;background:var(--bg);color:var(--ink);font:400 20px/1 var(--sans);cursor:pointer}
+.brk-x:hover{border-color:var(--ink)}
+/* the main chart prints each value just past its bar or whisker (.vin), so its rows have no value column */
+.rank.inl{grid-template-columns:minmax(110px,200px) minmax(0,1fr);padding-inline-end:16px}
+.rank .vin{position:absolute;top:50%;transform:translateY(-50%);margin-inline-start:6px;font-size:13.5px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 2px var(--bg)}
+@media (max-width:560px){.rank.inl{grid-template-columns:minmax(0,40%) minmax(0,1fr)}}
+/* "#explore" links land on the chart card (the page's scroll-padding already clears the sticky header) */
+#explore{scroll-margin-top:12px}
+@media print{html[data-tab] main>section{display:block}.tabbar,.pager,.langs{display:none}}
+/* phones: these come last so they override the rules above */
+@media (max-width:760px){header.top{--bar-h:48px}.brand{font-size:18px}
+  .tabbar .wrap{padding-inline:0}.tabs{margin-inline:0;padding-inline:4px}.tabs [role=tab]{height:42px;font-size:14px;padding-inline:12px}}
+@media (max-width:560px){.brand{font-size:16.5px;gap:8px}.langs .ln-full{display:none}.langs .ln-short{display:inline}.langs button{padding-inline:8px}
+  .pg-t{font-size:17px}}
+@media (max-width:560px){
+  .dek{font-size:17px}.controls{gap:8px 16px}.seg button{min-height:34px;padding:5px 10px;font-size:13.5px}
+  /* each group of options is one row that scrolls sideways to the screen edge, so the chart stays near the top */
+  .controls .seg{flex:0 0 calc(100% + 2 * var(--gutter));flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin-inline:calc(-1 * var(--gutter));padding-inline:var(--gutter);scroll-padding-inline:var(--gutter)}
+  .controls .seg::-webkit-scrollbar{display:none}
+  .controls .seg>*{flex:none}
+  .advbtn{margin-inline-start:0}
+  .rank{grid-template-columns:minmax(0,40%) minmax(0,1fr) 44px;column-gap:8px}.rank .lab{font-size:13.5px}
+  .axisx span:nth-child(even){display:none}
+  .hist{grid-template-columns:minmax(0,1fr);row-gap:2px}.hist .lab{padding-top:10px}
+  .stack{grid-template-columns:minmax(0,34%) minmax(0,1fr);column-gap:8px}.stack .lab{font-size:13.5px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#answer"><span class="slipicon">?</span><span>What predicts the vote</span></a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true" data-i18n-skip><span class="ln-full">English</span><span class="ln-short">EN</span></button>
+      <button type="button" data-lang="he" lang="he" dir="rtl" aria-label="עברית" aria-pressed="false" data-i18n-skip><span class="ln-full">עברית</span><span class="ln-short">עב</span></button>
+    </div>
+    <button class="help" id="helpBtn" aria-haspopup="dialog" aria-controls="glossary" title="Statistical definitions">?</button>
+  </div>
+  <nav class="tabbar" aria-label="Sections"><div class="wrap"><div class="tabs" id="tabs" role="tablist">
+    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Traits ranked</a><a role="tab" id="tab-questions" href="#questions" aria-controls="questions" aria-selected="false" tabindex="-1">Best questions</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who votes for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
+  </div></div></nav>
+</header>
+
+<main>
+<section id="answer">
+<div class="band hero-band"><div class="wrap hero">
+  <div>
+    <h1 id="headline">Loading the answer…</h1>
+    <p class="dek" id="dek"></p>
+  </div>
+  <div class="card" id="explore">
+    <div class="charthead"><h3 id="rankTitle">How much each trait reveals about the vote</h3></div>
+    <div class="controls" id="rankControls"></div>
+    <p class="vnote" id="viewNote" role="status" hidden></p>
+    <div class="adv" id="advPanel" role="region" aria-label="Advanced settings" hidden></div>
+    <div id="rankLive" hidden></div>
+    <div id="rankChart"></div>
+    <div class="brk" id="rankBreak" hidden></div>
+    <p class="source" id="rankSource"></p>
+    <details class="tbl"><summary>Table view</summary><div class="scroll" id="rankTable"></div></details>
+  </div>
+</div></div>
+</section>
+
+<section class="band alt" id="questions"><div class="wrap">
+  <h2 id="qTitle">If you could ask one question</h2>
+  <p class="dek" id="qDek"></p>
+  <div class="controls" id="qControls"></div>
+  <div class="twocol">
+    <div class="card"><h3>Best order to ask</h3><div class="steps" id="steps"></div><p class="source" id="stepsSource"></p></div>
+    <div class="card"><h3 id="splitsTitle">The best single yes/no question from each trait</h3><div id="splits"></div><p class="source">Each trait's categories split into the two groups that tell the most about the vote.</p><p class="note" id="splitsNote" hidden></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="groups"><div class="wrap">
+  <h2 id="gTitle">Who votes for whom</h2>
+  <p class="dek" id="gDek"></p>
+  <div class="controls" id="gControls"></div>
+  <div class="twocol">
+    <div class="card"><h3 id="g1Title">How each group voted</h3><div class="legend" id="g1Legend"></div><div id="g1"></div><p class="source" id="g1Source"></p></div>
+    <div class="card"><h3 id="g2Title">Who each bloc's voters are</h3><div class="legend" id="g2Legend"></div><div id="g2"></div><p class="source" id="g2Source"></p></div>
+  </div>
+  <!-- a second part of the tab, with its own data (every ballot box) and its own controls -->
+  <h2 class="subhead" id="dTitle">Where each list's votes came from</h2>
+  <p class="dek" id="dDek"></p>
+  <div class="controls" id="dControls"></div>
+  <div class="card">
+    <div id="deciles"></div>
+    <p class="source" id="dSource"></p>
+  </div>
+</div></section>
+
+<section class="band alt" id="turnout"><div class="wrap">
+  <h2 id="tTitle">Who turned out</h2>
+  <p class="dek" id="tDek"></p>
+  <div class="controls" id="tTop"></div>
+  <div class="twocol">
+    <div class="card"><h3>What predicts turnout</h3><div id="tRank"></div><p class="source" id="tRankSource"></p></div>
+    <div class="card"><h3 id="tChartTitle">Turnout across neighbourhoods</h3><div class="controls" id="tControls"></div><div id="tChart"></div><p class="source" id="tSource"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="map"><div class="wrap">
+  <h2 id="mTitle">Where you vote says a lot</h2>
+  <p class="dek" id="mDek"></p>
+  <div class="mapgrid">
+    <div class="card">
+      <div class="mapbar"><div class="controls" id="mControls"></div>
+        <div class="mapfind"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg><input id="mSearch" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mResults" aria-label="Find a place on the map" placeholder="Find a town or city" autocomplete="off" spellcheck="false"><button type="button" class="mapfind-x" id="mClear" aria-label="Clear the highlighted place" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button><ul id="mResults" role="listbox" aria-label="Places" hidden></ul></div></div>
+      <div class="mapframe" id="mapFrame"><canvas class="map" id="mapCanvas" tabindex="0" aria-label="Map of ballot boxes" aria-describedby="mKeys"></canvas><canvas class="mapover" id="mapOver" aria-hidden="true"></canvas>
+        <div class="mapzoom" role="group" aria-label="Zoom"><button type="button" id="mIn" aria-label="Zoom in"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button><button type="button" id="mOut" aria-label="Zoom out"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button><button type="button" id="mHome" aria-label="Show the whole country"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5V3h4.5M12.5 3H17v4.5M17 12.5V17h-4.5M7.5 17H3v-4.5"/></svg></button></div>
+        <div class="maphint" id="mHint" aria-hidden="true"><span data-h="pc" hidden>Hold Ctrl and scroll to zoom</span><span data-h="mac" hidden>Hold ⌘ and scroll to zoom</span><span data-h="touch" hidden>Pinch or double-tap to zoom</span><span data-h="keys" hidden>Use + and − to zoom, the arrow keys to move and 0 to reset</span></div></div>
+      <p class="map-sr" id="mKeys">Use plus and minus to zoom, the arrow keys to move and zero to show the whole country.</p>
+      <div class="legend" id="mLegend"></div><p class="source" id="mSource"></p></div>
+    <div style="display:grid;gap:24px"><div class="card"><h3>How much your address tells</h3><div id="geoCeiling"></div><p class="source" id="geoSource"></p></div>
+      <div class="card"><h3>How the twelve biggest places voted</h3><div class="legend" id="citiesLegend"></div><div id="cities"></div><p class="source">Central Elections Committee 2026, votes cast at home ballot boxes.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="past"><div class="wrap">
+  <h2 id="pTitle">Nothing predicts a vote like the last one</h2>
+  <p class="dek" id="pDek"></p>
+  <div class="twocol">
+    <div class="card"><h3 id="flowTitle">How votes moved, 2022 → 2026</h3><div class="controls" id="fControls"></div><div id="flows"></div><p class="source" id="flowSource"></p></div>
+    <div class="card"><h3>Last vote against demographics</h3><div id="pastRank"></div><p class="source" id="pastSource"></p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="method"><div class="wrap">
+  <h2>Data and method</h2>
+  <div class="twocol" id="methodText" style="margin-top:22px"></div>
+</div></section>
+<nav class="pager" id="pager" aria-label="Previous and next tab"><div class="wrap"><div class="pg-row">
+  <a class="pg prev" id="pgPrev" href="#answer" hidden><span class="pg-k"><svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Previous</span></span><span class="pg-t"></span></a>
+  <a class="pg next" id="pgNext" href="#questions"><span class="pg-k"><span class="pg-kt">Next</span><svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="pg-t"></span></a>
+</div></div></nav>
+</main>
+
+<footer class="band"><div class="wrap" id="footer"></div></footer>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<dialog id="glossary" aria-labelledby="glTitle">
+  <div class="gl-head"><h2 id="glTitle">The statistics, defined</h2><button id="glClose" aria-label="Close">×</button></div>
+  <div class="gl-body">
+    <div class="gl-toc" id="glToc"></div>
+
+    <section id="g-setup"><h3>The setup</h3>
+      <p>Pick an eligible Israeli at random. Their vote <span data-tex="V"></span> is uncertain; a trait <span data-tex="X"></span> (religiosity, age, …) is a clue. Every number on this site answers one question: how much information does the clue give about the vote? Probabilities are weighted so that each voter counts once — survey respondents by their survey weight, ballot boxes by their votes.</p>
+    </section>
+
+    <section id="g-entropy"><h3>Entropy: how uncertain the vote is</h3>
+      <div class="eq" data-tex="H(V) = -\sum_{v} p(v)\,\log_2 p(v)" data-display></div>
+      <p>Measured in bits. One bit is the uncertainty of a fair coin; a choice among four equally likely blocs is two bits. The real vote is less uncertain than that because the blocs are unequal.</p>
+      <p class="plain">Plainly: the average number of yes/no questions you'd need to pin down a random voter's choice.</p>
+    </section>
+
+    <section id="g-mi"><h3>Mutual information: what the trait reveals</h3>
+      <div class="eq" data-tex="I(V;X) = H(V) - H(V\mid X) = \sum_{x,v} p(x,v)\,\log_2\frac{p(x,v)}{p(x)\,p(v)}" data-display></div>
+      <p>The uncertainty left after learning the trait, <span data-tex="H(V\mid X)=\sum_x p(x)\,H(V\mid X=x)"></span>, subtracted from the uncertainty before. It is zero exactly when trait and vote are unrelated, never negative, and symmetric in <span data-tex="V"></span> and <span data-tex="X"></span>.</p>
+    </section>
+
+    <section id="g-u"><h3>Information gained (the headline number)</h3>
+      <div class="eq" data-tex="U(V\mid X) = \frac{I(V;X)}{H(V)} \in [0,1]" data-display></div>
+      <p>The information the trait gives, as a share of the information it would take to know the vote for sure; equivalently, the share of the uncertainty it removes. This is Theil's uncertainty coefficient. It equals McFadden's pseudo-<span data-tex="R^2"></span> of a logistic model that predicts the vote from the trait alone, and equals the proportional reduction in log-loss — the penalty of the best probabilistic forecast. Because it is a share of each outcome's own entropy, it can be compared between "party" and "bloc".</p>
+      <p class="plain">Plainly: 30% means the trait tells you 30% of what there is to know about the vote.</p>
+    </section>
+
+    <section id="g-acc"><h3>Guessing accuracy</h3>
+      <div class="eq" data-tex="\text{Acc}(X) = \sum_x p(x)\,\max_v p(v\mid x), \qquad \text{Acc}_0 = \max_v p(v)" data-display></div>
+      <p>How often you'd be right if you always guessed the most common vote in the person's group, against guessing the overall favourite. The gain relative to what was possible is Goodman–Kruskal's <span data-tex="\lambda = (\text{Acc}-\text{Acc}_0)/(1-\text{Acc}_0)"></span>. Intuitive but coarse: if the same bloc leads in every group, <span data-tex="\lambda=0"></span> even when the trait matters, which is why the ranking uses information instead.</p>
+    </section>
+
+    <section id="g-tau"><h3>Variance explained</h3>
+      <div class="eq" data-tex="\tau = \frac{G(V) - \sum_x p(x)\,G(V\mid x)}{G(V)}, \qquad G(V) = 1-\sum_v p(v)^2" data-display></div>
+      <p>Goodman–Kruskal's <span data-tex="\tau"></span>: the same idea as <span data-tex="U"></span> with Gini impurity in place of entropy. For a yes/no vote it is the <span data-tex="R^2"></span> of a linear model, the "share of variance explained by social structure" of the classic cleavage literature. Shown in tooltips for comparison.</p>
+    </section>
+
+    <section id="g-views"><h3>Alone, on top of the others, fair share</h3>
+      <p>Traits overlap — Haredim are poorer, Arab citizens younger — so "how important is X" has three honest answers:</p>
+      <div class="eq" data-tex="\text{alone: } I(V;X_j) \qquad \text{unique: } I(V;X_j\mid X_{-j}) = I(V;X_{\text{all}}) - I(V;X_{-j})" data-display></div>
+      <div class="eq" data-tex="\text{fair share: } \phi_j = \sum_{S\subseteq \text{rest}} \frac{|S|!\,(k-|S|-1)!}{k!}\,\big[I(V;X_{S\cup j}) - I(V;X_S)\big]" data-display></div>
+      <p>The fair share (Shapley value; in regression called general dominance or LMG) averages the extra information <span data-tex="X_j"></span> adds over every order in which the <span data-tex="k"></span> traits could be learned. The shares add up exactly to what all traits tell together. Information about several traits at once comes from a multinomial logistic model on those traits (each trait's categories enter additively); "all traits together" is the best such model.</p>
+      <p class="plain">Plainly: "alone" is what one question tells a stranger; "unique" is what it adds when you know everything else; "fair share" splits the credit for the total.</p>
+    </section>
+
+    <section id="g-greedy"><h3>The best order of questions, and "already known"</h3>
+      <div class="eq" data-tex="I(V;X\mid K) = \sum_k p(k)\,I(V;X\mid K=k), \qquad \text{next question} = \arg\max_j I(V;X_j\mid K)" data-display></div>
+      <p>The information a trait adds once you know <span data-tex="K"></span>, averaged over the groups that <span data-tex="K"></span> defines. The main chart's Advanced mode reports it as a share of the information still missing, <span data-tex="I(V;X\mid K)/H(V\mid K)"></span>. Asking the most informative remaining question each time gives the "best order to ask".</p>
+    </section>
+
+    <section id="g-small"><h3>Small samples and fair comparisons</h3>
+      <div class="eq" data-tex="\mathbb{E}\big[\hat I\,\big] \approx I + \frac{(R-1)(C-1)}{2\,n_{\text{eff}}\ln 2}, \qquad n_{\text{eff}} = \frac{(\sum_i w_i)^2}{\sum_i w_i^2}" data-display></div>
+      <p>Information computed from a sample is biased upward, more so for traits with many categories <span data-tex="R"></span> and outcomes with many categories <span data-tex="C"></span>. Single-trait numbers subtract this Miller–Madow correction, using the Kish effective sample size of the weights. Multi-trait numbers subtract the same kind of penalty for every fitted parameter, <span data-tex="k/(2\,n_{\text{eff}}\ln 2)"></span> (Akaike's correction, which for a single trait is exactly Miller–Madow), so one trait and several are measured on the same footing: both estimate how well the pattern would predict new voters. Codings were fixed before looking at results, and each trait's best yes/no question is shown as a check that more categories aren't doing the work. Full-count ballot-box numbers need no correction beyond the per-box one below.</p>
+    </section>
+
+    <section id="g-boot"><h3>Error bars</h3>
+      <p>Bootstrap: resample the respondents with replacement a few hundred times and recompute. Bars show the 90% interval (5th to 95th percentile); "chance it ranks first" is the share of resamples in which the trait comes out on top. A resample repeats some respondents, which makes every trait look a little more telling than it is, so each trait's resampled values are shifted to centre on its estimate before the interval is read off.</p>
+    </section>
+
+    <section id="g-weights"><h3>Weights and the 2026 stand-in</h3>
+      <p>Survey weights make the sample resemble the electorate (sector, age, sex, region). No person-level 2026 survey has been released yet, so the "2026 · survey" view uses the 2025 Israel National Election Study, with vote intention mapped onto the 2026 lists and the weights raked — iterative proportional fitting — so the blocs match the actual 2026 result in each sector. It is a model of 2026 voters, labelled as such.</p>
+    </section>
+
+    <section id="g-geo"><h3>Ballot boxes and the geography of the vote</h3>
+      <div class="eq" data-tex="I(V;B) = H(V) - \sum_b \frac{n_b}{N}\,H(V\mid b) \;\ge\; I\big(V; f(B)\big)" data-display></div>
+      <p>With official results, a voter's "trait" can be their ballot box <span data-tex="B"></span>. Any neighbourhood property <span data-tex="f(B)"></span> — share of Haredi households, average wage — carries at most this much (the data-processing inequality), so it is the ceiling for anything geographic. Small boxes overstate it slightly; we subtract <span data-tex="\sum_b \tfrac{n_b}{N}\tfrac{k_b-1}{2n_b\ln 2}"></span>. Histograms "by decile" sort ballot boxes by a neighbourhood trait into ten groups with equal numbers of voters, so a flat histogram means a list draws evenly from all kinds of places.</p>
+    </section>
+
+    <section id="g-eco"><h3>Ecological inference and its fallacy</h3>
+      <p>A pattern across neighbourhoods is not automatically a pattern across people (Robinson 1950): a party can do well in poorer areas without poorer people preferring it. Neighbourhood numbers are therefore shown as their own lens, "where you vote", never mixed into the person-level ranking. They are close to person-level only for groups that live apart — Arab and Druze localities, Haredi neighbourhoods, kibbutzim — and they cannot see gender at all, since every area is about half women.</p>
+    </section>
+
+    <section id="g-turnout"><h3>Turnout</h3>
+      <div class="eq" data-tex="I(V^{+};X) = I(T;X) + P(T{=}1)\,I(V;X\mid T{=}1)" data-display></div>
+      <p><span data-tex="T"></span> is voted / did not vote among eligible citizens; <span data-tex="V^{+}"></span> adds "did not vote" to the blocs, and its information splits exactly into turnout plus vote choice. Official turnout divides by everyone on the roll, which includes roughly half a million Israelis living abroad, and counts soldiers who voted by double envelope at another box; we correct the second and show the first as a caveat. Surveys are not used for turnout: 92% of respondents say they voted against 70.6% in reality.</p>
+    </section>
+
+    <section id="g-party"><h3>Party versus bloc</h3>
+      <div class="eq" data-tex="I(\text{party};X) = I(\text{bloc};X) + I(\text{party};X\mid \text{bloc})" data-display></div>
+      <p>Because the bloc is determined by the party, what a trait tells about the party splits exactly into what it tells about the bloc and what it tells about the choice within the bloc.</p>
+    </section>
+
+    <section id="g-past"><h3>The last vote as a benchmark</h3>
+      <p><span data-tex="I(V_t;V_{t-1})/H(V_t)"></span>, from respondents' recall of their previous vote (which overstates loyalty a little, since people tend to remember voting as they do now) and from transition matrices estimated from matched ballot boxes (constant transfer rates within Jewish, Arab and mixed areas — an assumption that also tends to overstate loyalty). "Previous vote + traits" is the best model using both; what the traits add on top is <span data-tex="I(V_t;X\mid V_{t-1})"></span>.</p>
+    </section>
+  </div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="stats.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

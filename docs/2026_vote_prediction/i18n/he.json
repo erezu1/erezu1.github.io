@@ -1,0 +1,1711 @@
+{
+"text": {
+"Religion": "דת",
+"Jewish": "יהודים",
+"Muslim": "מוסלמים",
+"Christian, Druze, other": "נוצרים, דרוזים ואחרים",
+"Religiosity": "רמת דתיות",
+"Haredi (ultra-Orthodox)": "חרדים",
+"Religious": "דתיים",
+"Traditional-religious": "מסורתיים־דתיים",
+"Traditional": "מסורתיים",
+"Secular": "חילונים",
+"Ethnic origin": "מוצא",
+"Mizrahi": "מזרחים",
+"Ashkenazi": "אשכנזים",
+"Former USSR": "יוצאי בריה״מ לשעבר",
+"Israeli-born father": "בני אב יליד ישראל",
+"Arab": "ערבים",
+"Gender": "מגדר",
+"Women": "נשים",
+"Men": "גברים",
+"Age": "גיל",
+"18–29": "18–29",
+"30–39": "30–39",
+"40–49": "40–49",
+"50–59": "50–59",
+"60–69": "60–69",
+"70+": "70 ומעלה",
+"Education": "השכלה",
+"No matriculation": "בלי בגרות",
+"Matriculation": "בגרות",
+"Post-secondary": "על־תיכונית",
+"Academic degree": "תואר אקדמי",
+"Income": "הכנסה",
+"Much below average": "הרבה מתחת לממוצע",
+"Below average": "מתחת לממוצע",
+"Average": "כמו הממוצע",
+"Above average": "מעל הממוצע",
+"Much above average": "הרבה מעל הממוצע",
+"Region": "אזור",
+"Jerusalem": "ירושלים",
+"North": "הצפון",
+"Haifa": "חיפה",
+"Center": "המרכז",
+"Tel Aviv": "תל אביב",
+"South": "הדרום",
+"West Bank": "יהודה ושומרון",
+"main religion of the area and its share": "הדת העיקרית באזור ושיעורה",
+"Jewish 95%+": "יהודי, 95% ומעלה",
+"Jewish 80–95%": "יהודי, 80–95%",
+"Mixed": "מעורב",
+"Bedouin": "בדואי",
+"Christian": "נוצרי",
+"Druze": "דרוזי",
+"the most common household lifestyle (census 2022) and its share": "אורח החיים הנפוץ ביותר במשקי הבית (מפקד 2022) ושיעורו",
+"Mostly Haredi": "חרדי ברובו",
+"Partly Haredi": "חרדי בחלקו",
+"Mixed, secular-leaning": "מעורב, נוטה לחילוני",
+"Very secular": "חילוני מאוד",
+"Mizrahi share among Jewish residents of diaspora origin (Asia/Africa vs Europe/America)": "שיעור המזרחים בקרב התושבים היהודים ממוצא תפוצות (אסיה ואפריקה לעומת אירופה ואמריקה)",
+"Mizrahi 3%–21%": "מזרחים 3%–21%",
+"Mizrahi 21%–27%": "מזרחים 21%–27%",
+"Mizrahi 27%–31%": "מזרחים 27%–31%",
+"Mizrahi 31%–34%": "מזרחים 31%–34%",
+"Mizrahi 34%–38%": "מזרחים 34%–38%",
+"Mizrahi 38%–42%": "מזרחים 38%–42%",
+"Mizrahi 42%–46%": "מזרחים 42%–46%",
+"Mizrahi 46%–53%": "מזרחים 46%–53%",
+"Mizrahi 53%–62%": "מזרחים 53%–62%",
+"Mizrahi 62%–97%": "מזרחים 62%–97%",
+"Arab area": "אזור ערבי",
+"Immigrants (1990s)": "עולי שנות ה־90",
+"share of residents who immigrated in 1990–2001": "שיעור התושבים שעלו בשנים 1990–2001",
+"0%–0%": "0%–0%",
+"0%–1%": "0%–1%",
+"1%–3%": "1%–3%",
+"3%–4%": "3%–4%",
+"4%–5%": "4%–5%",
+"5%–7%": "5%–7%",
+"7%–10%": "7%–10%",
+"10%–13%": "10%–13%",
+"13%–20%": "13%–20%",
+"20%–57%": "20%–57%",
+"share of adults (15+) with an academic degree": "שיעור בני 15 ומעלה בעלי תואר אקדמי",
+"1%–10%": "1%–10%",
+"13%–17%": "13%–17%",
+"17%–21%": "17%–21%",
+"21%–25%": "21%–25%",
+"25%–29%": "25%–29%",
+"29%–35%": "29%–35%",
+"35%–40%": "35%–40%",
+"40%–48%": "40%–48%",
+"48%–84%": "48%–84%",
+"median annual wage of employees": "השכר השנתי החציוני של שכירים",
+"₪28k–₪70k": "28–70 אלף ₪",
+"₪70k–₪80k": "70–80 אלף ₪",
+"₪80k–₪88k": "80–88 אלף ₪",
+"₪88k–₪97k": "88–97 אלף ₪",
+"₪97k–₪107k": "97–107 אלף ₪",
+"₪107k–₪115k": "107–115 אלף ₪",
+"₪115k–₪127k": "115–127 אלף ₪",
+"₪127k–₪145k": "127–145 אלף ₪",
+"₪145k–₪170k": "145–170 אלף ₪",
+"₪170k–₪292k": "170–292 אלף ₪",
+"median age of residents": "הגיל החציוני של התושבים",
+"8–20": "8–20",
+"20–25": "20–25",
+"25–28": "25–28",
+"28–31": "28–31",
+"31–33": "31–33",
+"33–35": "33–35",
+"35–37": "35–37",
+"37–39": "37–39",
+"39–42": "39–42",
+"42–75": "42–75",
+"Locality type": "סוג יישוב",
+"CBS locality type": "סוג היישוב לפי הלמ״ס",
+"Big city (200k+)": "עיר גדולה (200 אלף ומעלה)",
+"City (50–200k)": "עיר (50–200 אלף)",
+"Jewish town": "יישוב עירוני יהודי",
+"Arab town": "יישוב ערבי",
+"Moshav": "מושב",
+"Kibbutz": "קיבוץ",
+"Community settlement": "יישוב קהילתי",
+"Other rural": "יישוב כפרי אחר",
+"District": "מחוז",
+"administrative district": "מחוז מנהלי",
+"Likud": "הליכוד",
+"Likud (Netanyahu)": "הליכוד (נתניהו)",
+"Otzma Yehudit": "עוצמה יהודית",
+"Otzma Yehudit (Ben Gvir)": "עוצמה יהודית (בן גביר)",
+"UTJ": "יהדות התורה",
+"United Torah Judaism": "יהדות התורה",
+"Shas": "ש״ס",
+"Shas (Deri)": "ש״ס (דרעי)",
+"Rel. Zionism": "הציונות הדתית",
+"Religious Zionism (Smotrich) + Zehut": "הציונות הדתית (סמוטריץ׳) + זהות",
+"Yashar!": "ישר!",
+"Yashar! (Eisenkot)": "ישר! (איזנקוט)",
+"B'Yachad": "ביחד",
+"B'Yachad (Bennett, Lapid)": "ביחד (בנט, לפיד)",
+"Democrats": "הדמוקרטים",
+"The Democrats (Golan)": "הדמוקרטים (גולן)",
+"Yisrael Beiteinu": "ישראל ביתנו",
+"Yisrael Beiteinu (Lieberman)": "ישראל ביתנו (ליברמן)",
+"Joint List": "הרשימה המשותפת",
+"Joint List (Hadash-Ta'al-Balad)": "הרשימה המשותפת (חד״ש־תע״ל־בל״ד)",
+"Ra'am": "רע״ם",
+"Ra'am (United Arab List)": "רע״ם (הרשימה הערבית המאוחדת)",
+"Reservists": "המילואימניקים",
+"The Reservists + Economic (Hendel)": "המילואימניקים + הכלכלית (הנדל)",
+"Amcha Yisrael": "עמך ישראל",
+"Amcha Yisrael (Winter)": "עמך ישראל (וינטר)",
+"Other": "אחרות",
+"Other lists": "רשימות אחרות",
+"Religious Zionism-Otzma-Noam (joint list)": "הציונות הדתית–עוצמה יהודית–נעם (רשימה משותפת)",
+"Yesh Atid": "יש עתיד",
+"Yesh Atid (Lapid)": "יש עתיד (לפיד)",
+"National Unity": "המחנה הממלכתי",
+"National Unity (Gantz)": "המחנה הממלכתי (גנץ)",
+"Labor": "העבודה",
+"Labor (Michaeli)": "העבודה (מיכאלי)",
+"Meretz": "מרצ",
+"Meretz (Galon)": "מרצ (גלאון)",
+"Hadash-Ta'al": "חד״ש־תע״ל",
+"Hadash-Ta'al (Odeh, Tibi)": "חד״ש־תע״ל (עודה, טיבי)",
+"Balad": "בל״ד",
+"Other lists (incl. Jewish Home)": "רשימות אחרות (כולל הבית היהודי)",
+"Other lists (23)": "רשימות אחרות (23)",
+"Netanyahu bloc": "גוש נתניהו",
+"Change bloc": "גוש השינוי",
+"Arab parties": "המפלגות הערביות",
+"Middle": "הגוש השלישי",
+"Did not vote": "לא הצביעו",
+"Everyone else": "כל השאר",
+"Voted": "הצביעו",
+"Bloc": "גוש",
+"bloc vote": "בחירת הגוש",
+"Party": "מפלגה",
+"party vote": "בחירת המפלגה",
+"Netanyahu or not": "נתניהו או לא",
+"for-or-against-Netanyahu vote": "ההצבעה בעד נתניהו או נגדו",
+"Voting at all": "הצביעו או לא",
+"decision to vote": "ההחלטה אם להצביע",
+"Bloc or no vote": "גוש או אי־הצבעה",
+"vote, counting abstention": "ההצבעה, כולל הימנעות",
+"2026 · survey": "2026 · סקר",
+"INES 2025 survey, 2026 intentions reweighted to the result": "סקר INES 2025, כוונות ההצבעה ל־2026 משוקללות מחדש לפי התוצאות",
+"2022 · survey": "2022 · סקר",
+"INES 2022 post-election survey, actual 2022 vote": "סקר INES שאחרי בחירות 2022, ההצבעה בפועל",
+"2026 · neighbourhoods": "2026 · שכונות",
+"Central Elections Committee 2026 results with census-2022 neighbourhood traits": "תוצאות ועדת הבחירות המרכזית 2026 עם מאפייני השכונות ממפקד 2022",
+"All voters": "כל המצביעים",
+"Jews": "יהודים",
+"Non-Haredi Jews": "יהודים לא־חרדים",
+"Arab voters": "מצביעים ערבים",
+"All areas": "כל האזורים",
+"Jewish areas": "אזורים יהודיים",
+"Non-Haredi Jewish areas": "אזורים יהודיים לא־חרדיים",
+"Arab areas": "אזורים ערביים",
+"Everyone": "כולם",
+"Secular Jews": "יהודים חילונים",
+"Arabs": "ערבים",
+"Under 30": "מתחת לגיל 30",
+"Big cities": "ערים גדולות",
+"2022 vote": "ההצבעה ב־2022",
+"Ballot box": "קלפי",
+"Locality": "יישוב",
+"Previous vote (recalled)": "ההצבעה הקודמת (לפי המשיבים)",
+"estimated from ballot boxes": "אומדן מהקלפיות",
+"12,018 home boxes": "12,018 קלפיות רגילות",
+"2021 vote": "ההצבעה ב־2021",
+"2022 vote (recalled)": "ההצבעה ב־2022 (לפי המשיבים)",
+"town or village": "עיר או יישוב",
+"Ecological estimate: constant 2022→2026 transfer rates within Jewish, Arab and mixed areas": "אומדן אקולוגי: שיעורי מעבר קבועים 2022←2026 בתוך אזורים יהודיים, ערביים ומעורבים",
+"Knowing only the voter's town or village": "רק היישוב של המצביע ידוע",
+"Knowing which ballot box a voter uses (predicting them from the other voters there)": "ידוע באיזו קלפי המצביע מצביע (ניבוי לפי שאר המצביעים באותה קלפי)",
+"What respondents said they voted last time": "מה שהמשיבים אמרו שהצביעו בפעם הקודמת",
+"All neighbourhood traits": "כל מאפייני השכונה",
+"nine census traits": "תשעה מאפיינים מהמפקד",
+"seven districts": "שבעה מחוזות",
+"the best single trait": "המאפיין היחיד הטוב ביותר",
+"12,018 boxes": "12,018 קלפיות",
+"Predicting a voter from the other voters at the same box": "ניבוי מצביע לפי שאר המצביעים באותה קלפי",
+"The best additive model of the nine area traits": "המודל החיבורי הטוב ביותר של תשעת מאפייני האזור",
+"Previous vote + traits": "ההצבעה הקודמת + המאפיינים",
+"All traits together": "כל המאפיינים יחד",
+"2022 vote (estimated)": "ההצבעה ב־2022 (אומדן)",
+"How they voted in 2022 (recalled)": "איך הצביעו ב־2022 (לפי המשיבים)",
+"How they voted in 2021 (recalled)": "איך הצביעו ב־2021 (לפי המשיבים)",
+"Ecological estimate from boxes matched across elections; likely overstates loyalty": "אומדן אקולוגי מקלפיות שהותאמו בין מערכות הבחירות; כנראה מגזים בנאמנות",
+"2026 · survey (reweighted)": "2026 · סקר (משוקלל מחדש)",
+"2026 · ballot boxes": "2026 · קלפיות",
+"average religiosity of households (0 = all secular, 100 = all Haredi)": "רמת הדתיות הממוצעת של משקי הבית (0 = כולם חילונים, 100 = כולם חרדים)",
+"lowest average religiosity of households": "רמת הדתיות הממוצעת הנמוכה ביותר",
+"highest average religiosity of households": "רמת הדתיות הממוצעת הגבוהה ביותר",
+"census 2022 household lifestyle": "מפקד 2022, אורח החיים של משקי הבית",
+"Degrees": "תארים",
+"share of adults with an academic degree": "שיעור המבוגרים בעלי תואר אקדמי",
+"lowest share of adults with an academic degree": "השיעור הנמוך ביותר של בעלי תואר אקדמי",
+"highest share of adults with an academic degree": "השיעור הגבוה ביותר של בעלי תואר אקדמי",
+"census 2022 education": "מפקד 2022, השכלה",
+"Wage": "שכר",
+"median wage": "השכר החציוני",
+"lowest median wage": "השכר החציוני הנמוך ביותר",
+"highest median wage": "השכר החציוני הגבוה ביותר",
+"census 2022 annual median wage": "מפקד 2022, שכר שנתי חציוני",
+"Socio-economic": "חברתי־כלכלי",
+"socio-economic index": "המדד החברתי־כלכלי",
+"lowest socio-economic index": "המדד החברתי־כלכלי הנמוך ביותר",
+"highest socio-economic index": "המדד החברתי־כלכלי הגבוה ביותר",
+"socio-economic index 2021": "המדד החברתי־כלכלי 2021",
+"median age": "הגיל החציוני",
+"lowest median age": "הגיל החציוני הנמוך ביותר",
+"highest median age": "הגיל החציוני הגבוה ביותר",
+"census 2022 median age": "מפקד 2022, גיל חציוני",
+"decile 1": "עשירון 1",
+"decile 2": "עשירון 2",
+"decile 3": "עשירון 3",
+"decile 4": "עשירון 4",
+"decile 5": "עשירון 5",
+"decile 6": "עשירון 6",
+"decile 7": "עשירון 7",
+"decile 8": "עשירון 8",
+"decile 9": "עשירון 9",
+"decile 10": "עשירון 10",
+"0 to 8": "0 עד 8",
+"8 to 11": "8 עד 11",
+"11 to 15": "11 עד 15",
+"15 to 19": "15 עד 19",
+"19 to 24": "19 עד 24",
+"24 to 30": "24 עד 30",
+"30 to 37": "30 עד 37",
+"37 to 45": "37 עד 45",
+"45 to 64": "45 עד 64",
+"64 to 100": "64 עד 100",
+"1% to 10%": "1% עד 10%",
+"10% to 13%": "10% עד 13%",
+"13% to 17%": "13% עד 17%",
+"17% to 21%": "17% עד 21%",
+"21% to 25%": "21% עד 25%",
+"25% to 29%": "25% עד 29%",
+"29% to 35%": "29% עד 35%",
+"35% to 40%": "35% עד 40%",
+"40% to 48%": "40% עד 48%",
+"48% to 84%": "48% עד 84%",
+"₪28k to ₪70k": "28 עד 70 אלף ₪",
+"₪70k to ₪80k": "70 עד 80 אלף ₪",
+"₪80k to ₪88k": "80 עד 88 אלף ₪",
+"₪88k to ₪97k": "88 עד 97 אלף ₪",
+"₪97k to ₪107k": "97 עד 107 אלף ₪",
+"₪107k to ₪115k": "107 עד 115 אלף ₪",
+"₪115k to ₪127k": "115 עד 127 אלף ₪",
+"₪127k to ₪145k": "127 עד 145 אלף ₪",
+"₪145k to ₪170k": "145 עד 170 אלף ₪",
+"₪170k to ₪292k": "170 עד 292 אלף ₪",
+"-3.5 to -1.4": "⁦-3.5⁩ עד ⁦-1.4⁩",
+"-1.4 to -0.8": "⁦-1.4⁩ עד ⁦-0.8⁩",
+"-0.8 to -0.5": "⁦-0.8⁩ עד ⁦-0.5⁩",
+"-0.5 to -0.1": "⁦-0.5⁩ עד ⁦-0.1⁩",
+"-0.1 to +0.2": "⁦-0.1⁩ עד ⁦+0.2⁩",
+"+0.2 to +0.5": "⁦+0.2⁩ עד ⁦+0.5⁩",
+"+0.5 to +0.9": "⁦+0.5⁩ עד ⁦+0.9⁩",
+"+0.9 to +1.2": "⁦+0.9⁩ עד ⁦+1.2⁩",
+"+1.2 to +1.6": "⁦+1.2⁩ עד ⁦+1.6⁩",
+"+1.6 to +3.6": "⁦+1.6⁩ עד ⁦+3.6⁩",
+"8 to 20": "8 עד 20",
+"20 to 25": "20 עד 25",
+"25 to 28": "25 עד 28",
+"28 to 31": "28 עד 31",
+"31 to 33": "31 עד 33",
+"33 to 35": "33 עד 35",
+"35 to 37": "35 עד 37",
+"37 to 39": "37 עד 39",
+"39 to 42": "39 עד 42",
+"42 to 75": "42 עד 75",
+"Religion of the area": "דת באזור",
+"Arab citizens": "אזרחים ערבים",
+"2022 → 2026 · blocs": "2022 ← 2026 · גושים",
+"2022 → 2026 · lists": "2022 ← 2026 · רשימות",
+"What predicts the Israeli vote": "מה מנבא את ההצבעה בישראל",
+"What predicts the vote": "מה מנבא את ההצבעה",
+"Language": "שפה",
+"Sections": "פרקים",
+"Traits ranked": "דירוג המאפיינים",
+"The answer": "התשובה",
+"Answer": "התשובה",
+"Best questions": "השאלות הטובות ביותר",
+"Twenty questions": "השאלות הטובות ביותר",
+"Who votes for whom": "מי הצביע למי",
+"Map": "מפה",
+"Vote flows": "תנועת הקולות",
+"Past vote": "ההצבעה הקודמת",
+"Explorer": "הסייר",
+"Method": "שיטה",
+"Data": "נתונים",
+"Previous and next tab": "הלשונית הקודמת והבאה",
+"Previous": "הקודם",
+"Next": "הבא",
+"Back to the start": "חזרה להתחלה",
+"Statistical definitions": "הגדרות סטטיסטיות",
+"2026 Knesset result by list": "תוצאות הבחירות לכנסת 2026 לפי רשימה",
+"Knesset election · 27 October 2026": "הבחירות לכנסת · 27 באוקטובר 2026",
+"Loading the answer…": "התשובה נטענת…",
+"What's inside": "מה יש כאן",
+"Each tab looks at the same election from a different angle. Start anywhere.": "כל לשונית מסתכלת על אותן בחירות מזווית אחרת. התחילו מאיפה שתרצו.",
+"The best order of questions for guessing a vote, and the most telling yes/no question in each trait.": "סדר השאלות הטוב ביותר לניחוש הצבעה, ושאלת הכן/לא המנבאת ביותר בכל מאפיין.",
+"How each group voted, who each bloc's voters are, and where each list drew its votes.": "איך הצביעה כל קבוצה, מי המצביעים של כל גוש, ומאין קיבלה כל רשימה את קולותיה.",
+"Which neighbourhoods turned out to vote, and which of their traits predict it.": "באילו שכונות הצביעו יותר, ואילו מהמאפיינים שלהן מנבאים זאת.",
+"Every ballot box in the country, coloured by the leading bloc, the Netanyahu bloc's share or turnout.": "כל קלפי בארץ, צבועה לפי הגוש המוביל, לפי שיעור גוש נתניהו או לפי שיעור ההצבעה.",
+"How votes moved from one election to the next, and why the last vote predicts the next one best.": "איך עברו הקולות מבחירות לבחירות, ולמה ההצבעה הקודמת מנבאת הכי טוב את הבאה.",
+"Pick any group of voters and rank what matters inside it, recomputed in your browser.": "בחרו כל קבוצת מצביעים ודרגו מה חשוב בתוכה; החישוב נעשה בדפדפן שלכם.",
+"Where the data comes from, how each number is computed, and what it cannot tell you.": "מאין הנתונים, איך מחושב כל מספר, ומה הוא לא יכול לומר.",
+"Every measure on the site, in plain words and in formulas.": "כל מדד באתר, במילים פשוטות ובנוסחאות.",
+"Share of the uncertainty about a vote removed by each trait": "שיעור אי־הוודאות לגבי ההצבעה שכל מאפיין מסיר",
+"Table view": "תצוגת טבלה",
+"Predict": "מה לנבא",
+"Among": "בקרב",
+"View": "תצוגה",
+"Election": "בחירות",
+"Elections": "בחירות",
+"Alone": "לבד",
+"On top of the rest": "מעבר לכל השאר",
+"Fair share": "חלק הוגן",
+"Trait": "מאפיין",
+"Guess right": "ניחוש נכון",
+"For comparison": "להשוואה",
+"of the uncertainty removed": "מאי־הוודאות הוסרו",
+"of the remaining uncertainty removed": "מאי־הוודאות שנותרה הוסרו",
+"The best model built from these traits": "המודל הטוב ביותר שנבנה מהמאפיינים האלה",
+"Not available for this combination.": "לא זמין לשילוב הזה.",
+"If you could ask one question": "אילו יכולתם לשאול שאלה אחת",
+"Best order to ask": "סדר השאלות הטוב ביותר",
+"The best single yes/no question from each trait": "שאלת הכן/לא הטובה ביותר מכל מאפיין",
+"Each trait's categories split into the two groups that tell the most about the vote.": "הקטגוריות של כל מאפיין מחולקות לשתי הקבוצות שמגלות הכי הרבה על ההצבעה.",
+"known after 1 question": "מאי־הוודאות הוסרו אחרי שאלה אחת",
+"Ask": "שאלו על",
+"then": "ואז על",
+"of the uncertainty removed by one yes/no question": "מאי־הוודאות הוסרו בשאלת כן/לא אחת",
+"How each group voted": "איך הצביעה כל קבוצה",
+"Who each bloc's voters are": "מי הם המצביעים של כל גוש",
+"Who each list's voters are": "מי הם המצביעים של כל רשימה",
+"Vote": "הצבעה",
+"of the votes here went to": "מהקולות כאן הלכו ל:",
+"of this group voted": "מהקבוצה הזאת הצביעו ל:",
+"of these votes came from": "מהקולות האלה הגיעו מ:",
+"of these voters": "מהמצביעים האלה:",
+"of this group": "מהקבוצה הזאת:",
+"Where each list's 2026 votes came from": "מאין הגיעו הקולות של כל רשימה ב־2026",
+"Neighbourhood trait": "מאפיין שכונה",
+"Show": "הצגה",
+"Lists": "רשימות",
+"Blocs": "גושים",
+"Who turned out": "מי הצביע",
+"What predicts turnout": "מה מנבא את שיעור ההצבעה",
+"Turnout across neighbourhoods": "שיעור ההצבעה בשכונות השונות",
+"turnout": "הצביעו",
+"By": "לפי",
+"of the uncertainty about turning out": "מאי־הוודאות לגבי ההגעה לקלפי",
+"Turnout by decile": "שיעור ההצבעה לפי עשירון",
+"Where you vote says a lot": "המקום שבו מצביעים אומר הרבה",
+"Map of ballot boxes": "מפת הקלפיות",
+"How much your address tells": "כמה הכתובת מגלה",
+"How the twelve biggest places voted": "איך הצביעו שנים־עשר היישובים הגדולים",
+"Central Elections Committee 2026, votes cast at home ballot boxes.": "ועדת הבחירות המרכזית 2026, קולות שהוטלו בקלפיות רגילות.",
+"Central Elections Committee 2022; every home ballot box is placed at its polling station.": "ועדת הבחירות המרכזית 2022; כל קלפי רגילה ממוקמת במקום הקלפי שלה.",
+"Colour by": "צביעה לפי",
+"Leading bloc": "הגוש המוביל",
+"Netanyahu bloc share": "שיעור גוש נתניהו",
+"Winning list": "הרשימה המנצחת",
+"Outside the selected areas": "מחוץ לאזורים שנבחרו",
+"This breakdown exists only for the 2026 ballot boxes.": "הפילוח הזה קיים רק לקלפיות של 2026.",
+"· paler = narrower lead": "· חיוור יותר = יתרון קטן יותר",
+"of the uncertainty about the bloc removed": "מאי־הוודאות לגבי הגוש הוסרו",
+"Eilat & Arava": "אילת והערבה",
+"Hold Ctrl and scroll to zoom": "החזיקו Ctrl וגללו כדי להגדיל",
+"Hold ⌘ and scroll to zoom": "החזיקו ⌘ וגללו כדי להגדיל",
+"Pinch or double-tap to zoom": "צבטו או הקישו פעמיים כדי להגדיל",
+"Use + and − to zoom, the arrow keys to move and 0 to reset": "+ ו־− להגדלה ולהקטנה, החצים להזזה, 0 לאיפוס",
+"Use plus and minus to zoom, the arrow keys to move and zero to show the whole country.": "השתמשו בפלוס ובמינוס כדי להגדיל ולהקטין, בחצים כדי לזוז ובאפס כדי להציג את כל הארץ.",
+"No place by that name": "אין מקום בשם הזה",
+"Find a town or city": "חפשו עיר או יישוב",
+"Find a place on the map": "חיפוש מקום במפה",
+"Clear the highlighted place": "ניקוי המקום המסומן",
+"Zoom in": "הגדלה",
+"Zoom out": "הקטנה",
+"Zoom": "זום",
+"Show the whole country": "הצגת כל הארץ",
+"Show on the map": "הצגה במפה",
+"Places": "מקומות",
+"Nothing predicts a vote like the last one": "שום דבר לא מנבא הצבעה כמו ההצבעה הקודמת",
+"How votes moved, 2022 → 2026": "איך עברו הקולות, 2022 ← 2026",
+"Last vote against demographics": "ההצבעה הקודמת מול הדמוגרפיה",
+"Explorer: pick any group, find what matters inside it": "הסייר: בחרו כל קבוצה וגלו מה חשוב בתוכה",
+"Choose who to look at, what to predict and what you already know. The ranking, intervals and histograms are recomputed in your browser.": "בחרו במי להתמקד, מה לנבא ומה כבר ידוע. הדירוג, הרווחים וההיסטוגרמות מחושבים מחדש בדפדפן שלכם.",
+"Quick picks": "בחירה מהירה",
+"Who to include": "את מי לכלול",
+"(tap to leave a group out)": "(הקישו כדי להוציא קבוצה)",
+"Already known": "ידוע כבר",
+"(rank what each trait adds on top)": "(דירוג של מה שכל מאפיין מוסיף מעבר לזה)",
+"Reset": "איפוס",
+"Loading…": "בטעינה…",
+"Too few cases for this selection: widen it.": "מעט מדי מקרים בבחירה הזאת: הרחיבו אותה.",
+"Click to see the split": "לחצו כדי לראות את הפילוח",
+"all voters": "כל המצביעים",
+"all neighbourhoods": "כל השכונות",
+"voters": "מצביעים",
+"women": "נשים",
+"men": "גברים",
+"neighbourhoods": "שכונות",
+", the most telling trait is": ", המאפיין המנבא ביותר הוא",
+", the most telling neighbourhood trait is": ", מאפיין השכונה המנבא ביותר הוא",
+": it removes": ": הוא מסיר",
+"Data and method": "נתונים ושיטה",
+"Some data could not be loaded.": "חלק מהנתונים לא נטענו.",
+"Close": "סגירה",
+"The statistics, defined": "המדדים הסטטיסטיים: הגדרות",
+"The setup": "נקודת המוצא",
+"Entropy: how uncertain the vote is": "אנטרופיה: כמה אי־ודאות יש בהצבעה",
+"Mutual information: what the trait reveals": "מידע הדדי: מה המאפיין מגלה",
+"Share of uncertainty removed (the headline number)": "שיעור אי־הוודאות שהמאפיין מסיר (המספר המרכזי)",
+"Guessing accuracy": "דיוק הניחוש",
+"Variance explained": "השונות המוסברת",
+"Alone, on top of the others, fair share": "לבד, מעבר לכל השאר, חלק הוגן",
+"Twenty questions and \"already known\"": "סדר השאלות הטוב ביותר ו\"ידוע כבר\"",
+"The best order of questions, and \"already known\"": "סדר השאלות הטוב ביותר ו\"ידוע כבר\"",
+"Small samples and fair comparisons": "מדגמים קטנים והשוואות הוגנות",
+"Error bars": "קווי שגיאה",
+"Weights and the 2026 stand-in": "משקלות והתחליף לסקר 2026",
+"Ballot boxes and the geography of the vote": "קלפיות והגאוגרפיה של ההצבעה",
+"Ecological inference and its fallacy": "הסקה אקולוגית והכשל האקולוגי",
+"Turnout": "שיעור ההצבעה",
+"Party versus bloc": "מפלגה לעומת גוש",
+"The last vote as a benchmark": "ההצבעה הקודמת כנקודת השוואה",
+"1 of 2": "1 מתוך 2",
+"2 of 2": "2 מתוך 2",
+"1 of 3": "1 מתוך 3",
+"2 of 3": "2 מתוך 3",
+"3 of 3": "3 מתוך 3",
+"1 of 4": "1 מתוך 4",
+"2 of 4": "2 מתוך 4",
+"3 of 4": "3 מתוך 4",
+"4 of 4": "4 מתוך 4",
+"1 of 5": "1 מתוך 5",
+"2 of 5": "2 מתוך 5",
+"3 of 5": "3 מתוך 5",
+"4 of 5": "4 מתוך 5",
+"5 of 5": "5 מתוך 5",
+"1 of 6": "1 מתוך 6",
+"2 of 6": "2 מתוך 6",
+"3 of 6": "3 מתוך 6",
+"4 of 6": "4 מתוך 6",
+"5 of 6": "5 מתוך 6",
+"6 of 6": "6 מתוך 6",
+"1 of 7": "1 מתוך 7",
+"2 of 7": "2 מתוך 7",
+"3 of 7": "3 מתוך 7",
+"4 of 7": "4 מתוך 7",
+"5 of 7": "5 מתוך 7",
+"6 of 7": "6 מתוך 7",
+"7 of 7": "7 מתוך 7",
+"1 of 8": "1 מתוך 8",
+"2 of 8": "2 מתוך 8",
+"3 of 8": "3 מתוך 8",
+"4 of 8": "4 מתוך 8",
+"5 of 8": "5 מתוך 8",
+"6 of 8": "6 מתוך 8",
+"7 of 8": "7 מתוך 8",
+"8 of 8": "8 מתוך 8",
+"1 of 9": "1 מתוך 9",
+"2 of 9": "2 מתוך 9",
+"3 of 9": "3 מתוך 9",
+"4 of 9": "4 מתוך 9",
+"5 of 9": "5 מתוך 9",
+"6 of 9": "6 מתוך 9",
+"7 of 9": "7 מתוך 9",
+"8 of 9": "8 מתוך 9",
+"9 of 9": "9 מתוך 9",
+"1 of 10": "1 מתוך 10",
+"2 of 10": "2 מתוך 10",
+"3 of 10": "3 מתוך 10",
+"4 of 10": "4 מתוך 10",
+"5 of 10": "5 מתוך 10",
+"6 of 10": "6 מתוך 10",
+"7 of 10": "7 מתוך 10",
+"8 of 10": "8 מתוך 10",
+"9 of 10": "9 מתוך 10",
+"10 of 10": "10 מתוך 10",
+"1 of 11": "1 מתוך 11",
+"2 of 11": "2 מתוך 11",
+"3 of 11": "3 מתוך 11",
+"4 of 11": "4 מתוך 11",
+"5 of 11": "5 מתוך 11",
+"6 of 11": "6 מתוך 11",
+"7 of 11": "7 מתוך 11",
+"8 of 11": "8 מתוך 11",
+"9 of 11": "9 מתוך 11",
+"10 of 11": "10 מתוך 11",
+"11 of 11": "11 מתוך 11",
+"1 of 12": "1 מתוך 12",
+"2 of 12": "2 מתוך 12",
+"3 of 12": "3 מתוך 12",
+"4 of 12": "4 מתוך 12",
+"5 of 12": "5 מתוך 12",
+"6 of 12": "6 מתוך 12",
+"7 of 12": "7 מתוך 12",
+"8 of 12": "8 מתוך 12",
+"9 of 12": "9 מתוך 12",
+"10 of 12": "10 מתוך 12",
+"11 of 12": "11 מתוך 12",
+"12 of 12": "12 מתוך 12",
+"Arab respondents in this survey": "משיבים ערבים בסקר הזה",
+"respondents in this group": "משיבים בקבוצה הזאת",
+"effective sample after weighting": "מדגם אפקטיבי אחרי שקלול",
+"Too few Arab respondents to rank the traits": "יש מעט מדי משיבים ערבים כדי לדרג את המאפיינים",
+"Too few respondents to rank the traits": "יש מעט מדי משיבים כדי לדרג את המאפיינים",
+"With so few, each trait's estimate would be mostly noise.": "עם מעט כל כך, האומדן לכל מאפיין יהיה בעיקר רעש.",
+"The ballot-box data counts every vote in this group.": "נתוני הקלפיות סופרים כל קול בקבוצה הזאת.",
+"Show Arab areas in the ballot-box data": "הצגת האזורים הערביים בנתוני הקלפיות",
+"Switch to the ballot-box data": "מעבר לנתוני הקלפיות",
+"The bars beside it show how much knowing where someone votes tells you about their vote.": "העמודות לצדה מראות כמה הידיעה איפה מישהו מצביע מגלה על ההצבעה שלו.",
+"religiosity": "רמת דתיות",
+"average religiosity of households (0 = all secular, 100 = all haredi)": "רמת הדתיות הממוצעת של משקי הבית (0 = כולם חילונים, 100 = כולם חרדים)",
+"degrees": "תארים",
+"wage": "שכר",
+"socio-economic": "חברתי־כלכלי",
+"age": "גיל",
+"The 2026 result": "תוצאות 2026",
+"Eligible voters include Israelis living abroad, who lower measured turnout.": "בין בעלי זכות הבחירה נמנים גם ישראלים שגרים בחו״ל, ולכן שיעור ההצבעה הנמדד נמוך מהאמיתי.",
+"Advanced settings": "הגדרות מתקדמות",
+"Step by step": "שלב אחר שלב",
+"Advanced": "מתקדם",
+"This view needs models fitted in advance, so it is off while Advanced settings are in use.": "התצוגה הזאת מבוססת על מודלים שהותאמו מראש, ולכן היא כבויה כל עוד ההגדרות המתקדמות בשימוש.",
+"Pick any group of respondents, or mark traits as already known, and the chart is recomputed in your browser from the survey answers.": "בחרו כל קבוצת משיבים, או סמנו מאפיינים שכבר ידועים, והתרשים יחושב מחדש בדפדפן מתוך תשובות הסקר.",
+"Pick any set of areas, or mark traits as already known, and the chart is recomputed in your browser from the ballot-box counts.": "בחרו כל קבוצת אזורים, או סמנו מאפיינים שכבר ידועים, והתרשים יחושב מחדש בדפדפן מתוך ספירת הקולות בקלפיות.",
+"Select a trait to see the split.": "בחרו מאפיין כדי לראות את הפילוח.",
+"Whiskers: 90% intervals from resampling.": "קווי השגיאה: רווחים של 90% מדגימה חוזרת.",
+"Computed live in your browser, so the numbers can differ slightly from the preset groups, which were computed in advance.": "החישוב נעשה בזמן אמת בדפדפן, ולכן המספרים עשויים להיות שונים מעט מאלה של הקבוצות המוכנות, שחושבו מראש.",
+"Share removed": "אי־ודאות שהוסרה",
+"90% interval": "רווח 90%",
+"Ranks first": "במקום הראשון",
+"Adds": "מוסיף",
+"Together": "יחד",
+"Each step adds the trait that tells the most once those above it are known.": "בכל שלב נוסף המאפיין שמגלה הכי הרבה כשאלה שמעליו כבר ידועים.",
+"A trait measured within groups that known traits or earlier steps set also loses what it would show by chance, because small groups make any trait look telling.": "כשמאפיין נמדד בתוך קבוצות שנקבעו לפי מאפיינים ידועים או לפי שלבים קודמים, מופחת ממנו גם מה שהיה מראה במקרה, כי בקבוצות קטנות כל מאפיין נראה מנבא.",
+"The list stops when the next gain could be chance.": "הרשימה נעצרת כשהתוספת הבאה עשויה להיות מקרית.",
+"What a trait adds to the known ones is measured within each combination of them.": "מה שמאפיין מוסיף על המאפיינים הידועים נמדד בתוך כל צירוף שלהם.",
+"The first step is the trait alone; the later steps come from models fitted to several traits at once.": "השלב הראשון הוא המאפיין לבדו; השלבים הבאים מבוססים על מודלים שהותאמו לכמה מאפיינים יחד.",
+"of respondents in the 2022 study said they had voted": "מהמשיבים במחקר של 2022 אמרו שהצביעו",
+"actually voted in 2022": "הצביעו בפועל ב־2022",
+"Surveys cannot measure turnout": "סקרים לא יכולים למדוד שיעור הצבעה",
+"People who skip elections also tend to skip surveys, and some who answer say they voted when they did not.": "מי שלא מצביע נוטה גם לא לענות לסקרים, וחלק מהמשיבים אומרים שהצביעו גם כשלא הצביעו.",
+"The ballot-box data counts who actually voted in every neighbourhood.": "נתוני הקלפיות סופרים מי הצביע בפועל בכל שכונה.",
+"Every vote is counted, so there is no sampling error; traits describe neighbourhoods, not people.": "כל קול נספר, ולכן אין טעות דגימה; המאפיינים מתארים שכונות, לא אנשים.",
+"Too few areas in this group to rank the traits": "יש מעט מדי אזורים בקבוצה הזאת כדי לדרג את המאפיינים",
+"Widen the group to see a ranking.": "הרחיבו את הקבוצה כדי לראות דירוג.",
+"on top of the traits above": "מעבר למאפיינים שמעליו",
+"areas": "אזורים",
+"Custom group": "קבוצה מותאמת",
+"How much each trait reveals about the vote": "כמה כל מאפיין מגלה על ההצבעה",
+"Information gained (the headline number)": "המידע שהמאפיין נותן (המספר המרכזי)",
+"Information": "מידע",
+": it gives": ": הוא נותן",
+"of the information about turning out": "מהמידע על ההגעה לקלפי",
+"of the information about the bloc": "מהמידע על הגוש",
+"of the information about the bloc, from one yes/no question": "מהמידע על הגוש, משאלת כן/לא אחת",
+"Open Advanced to rank the traits inside any group, or on top of traits you already know.": "פתחו את \"מתקדם\" כדי לדרג את המאפיינים בתוך כל קבוצה, או מעבר למאפיינים שכבר ידועים לכם.",
+"Where each list's votes came from": "מאין הגיעו הקולות של כל רשימה",
+"Where each bloc's votes came from": "מאין הגיעו הקולות של כל גוש",
+"average religiosity of households": "רמת הדתיות הממוצעת של משקי הבית"
+},
+"html": {},
+"patterns": [
+[
+"{p} of valid votes · {s} seats",
+"{p} מהקולות הכשרים · {s} מנדטים"
+],
+[
+"{b} · {s} seats",
+"{b} · {s} מנדטים"
+],
+[
+"{n} seats",
+"{n} מנדטים"
+],
+[
+"{t} · alone",
+"{t} · לבד"
+],
+[
+"{t} · on top of the rest",
+"{t} · מעבר לכל השאר"
+],
+[
+"{t} · fair share",
+"{t} · חלק הוגן"
+],
+[
+"90% interval {a}–{b}",
+"רווח 90%: {a}–{b}"
+],
+[
+"Ranks first in {p} of resamples",
+"במקום הראשון ב־{p} מהדגימות החוזרות"
+],
+[
+"First in {p} of resamples",
+"ראשון ב־{p} מהדגימות החוזרות"
+],
+[
+"Guess right {a} of the time (vs {b} without it)",
+"ניחוש נכון ב־{a} מהמקרים (לעומת {b} בלעדיו)"
+],
+[
+"Variance explained τ = {t}",
+"שונות מוסברת: τ = {t}"
+],
+[
+"{a} bits of {b}",
+"{a} ביטים מתוך {b}"
+],
+[
+"The best model built from these traits ({x})",
+"המודל הטוב ביותר שנבנה מהמאפיינים האלה ({x})"
+],
+[
+"{a} and {b}",
+"{a} ו{b}"
+],
+[
+"{a} or {b}",
+"{a} או {b}"
+],
+[
+"{src} · {pop} · {n} · uncertainty of the {noun}: {h} bits.",
+"{src} · {pop} · {n} · אי־הוודאות לגבי {noun}: {h} ביטים."
+],
+[
+"{src} · {pop} · {n} · uncertainty of the {noun}: {h} bits. Whiskers: 90% intervals from resampling.",
+"{src} · {pop} · {n} · אי־הוודאות לגבי {noun}: {h} ביטים. השפמים: רווחי 90% מדגימה חוזרת."
+],
+[
+"{src} · {pop} · {n} · uncertainty of the {noun}: {h} bits. Every vote is counted, so there is no sampling error; traits describe neighbourhoods, not people.",
+"{src} · {pop} · {n} · אי־הוודאות לגבי {noun}: {h} ביטים. כל קול נספר, ולכן אין טעות דגימה; המאפיינים מתארים שכונות, לא אנשים."
+],
+[
+"{n} respondents (effective {m})",
+"{n} משיבים ({m} אפקטיביים)"
+],
+[
+"{n} million votes",
+"{n} מיליון קולות"
+],
+[
+"known after {n} questions",
+"מאי־הוודאות הוסרו אחרי {n} שאלות"
+],
+[
+"דת adds {p}",
+"דת: תוספת של {p}"
+],
+[
+"religion adds {p}",
+"דת: תוספת של {p}"
+],
+[
+"Religion adds {p}",
+"דת: תוספת של {p}"
+],
+[
+"Religiosity adds {p}",
+"רמת דתיות: תוספת של {p}"
+],
+[
+"religiosity adds {p}",
+"רמת דתיות: תוספת של {p}"
+],
+[
+"רמת דתיות adds {p}",
+"רמת דתיות: תוספת של {p}"
+],
+[
+"Ethnic origin adds {p}",
+"מוצא: תוספת של {p}"
+],
+[
+"מוצא adds {p}",
+"מוצא: תוספת של {p}"
+],
+[
+"ethnic origin adds {p}",
+"מוצא: תוספת של {p}"
+],
+[
+"מגדר adds {p}",
+"מגדר: תוספת של {p}"
+],
+[
+"gender adds {p}",
+"מגדר: תוספת של {p}"
+],
+[
+"Gender adds {p}",
+"מגדר: תוספת של {p}"
+],
+[
+"גיל adds {p}",
+"גיל: תוספת של {p}"
+],
+[
+"age adds {p}",
+"גיל: תוספת של {p}"
+],
+[
+"Age adds {p}",
+"גיל: תוספת של {p}"
+],
+[
+"השכלה adds {p}",
+"השכלה: תוספת של {p}"
+],
+[
+"Education adds {p}",
+"השכלה: תוספת של {p}"
+],
+[
+"education adds {p}",
+"השכלה: תוספת של {p}"
+],
+[
+"הכנסה adds {p}",
+"הכנסה: תוספת של {p}"
+],
+[
+"income adds {p}",
+"הכנסה: תוספת של {p}"
+],
+[
+"Income adds {p}",
+"הכנסה: תוספת של {p}"
+],
+[
+"region adds {p}",
+"אזור: תוספת של {p}"
+],
+[
+"אזור adds {p}",
+"אזור: תוספת של {p}"
+],
+[
+"Region adds {p}",
+"אזור: תוספת של {p}"
+],
+[
+"עולי שנות ה־90 adds {p}",
+"עולי שנות ה־90: תוספת של {p}"
+],
+[
+"immigrants (1990s) adds {p}",
+"עולי שנות ה־90: תוספת של {p}"
+],
+[
+"Immigrants (1990s) adds {p}",
+"עולי שנות ה־90: תוספת של {p}"
+],
+[
+"Locality type adds {p}",
+"סוג יישוב: תוספת של {p}"
+],
+[
+"סוג יישוב adds {p}",
+"סוג יישוב: תוספת של {p}"
+],
+[
+"locality type adds {p}",
+"סוג יישוב: תוספת של {p}"
+],
+[
+"district adds {p}",
+"מחוז: תוספת של {p}"
+],
+[
+"מחוז adds {p}",
+"מחוז: תוספת של {p}"
+],
+[
+"District adds {p}",
+"מחוז: תוספת של {p}"
+],
+[
+"{x} add nothing measurable once these are known.",
+"{x}: אין תוספת מדידה כשאלה כבר ידועים."
+],
+[
+"{x} adds nothing measurable once these are known.",
+"{x}: אין תוספת מדידה כשאלה כבר ידועים."
+],
+[
+"All of {t}: {p}",
+"המאפיין כולו ({t}): {p}"
+],
+[
+"Ask <b>{t}</b> <span class=\"muted small\">+{p}</span>",
+"שאלו על <b>{t}</b> <span class=\"muted small\" dir=\"ltr\">+{p}</span>"
+],
+[
+"then <b>{t}</b> <span class=\"muted small\">+{p}</span>",
+"ואז על <b>{t}</b> <span class=\"muted small\" dir=\"ltr\">+{p}</span>"
+],
+[
+"How each {t} group voted",
+"איך הצביעה כל קבוצה לפי {t}"
+],
+[
+"{n} votes",
+"{n} קולות"
+],
+[
+"n = {n}",
+"{n} משיבים"
+],
+[
+"{src}. Exact counts of valid votes; areas grouped by the trait of the neighbourhood around the polling station.",
+"{src}. ספירה מדויקת של הקולות הכשרים; האזורים מקובצים לפי המאפיין של השכונה סביב מקום הקלפי."
+],
+[
+"{src}. Weighted shares; n = respondents in the group.",
+"{src}. שיעורים משוקללים; לצד כל קבוצה מספר המשיבים בה."
+],
+[
+"{src}. Each bar adds to 100% of that list's votes at home ballot boxes.",
+"{src}. כל עמודה מסתכמת ב־100% מקולות הרשימה בקלפיות רגילות."
+],
+[
+"{src}. Each bar adds to 100% of that bloc's votes at home ballot boxes.",
+"{src}. כל עמודה מסתכמת ב־100% מקולות הגוש בקלפיות רגילות."
+],
+[
+"{src}. Each bar adds to 100% of that list's voters in the survey.",
+"{src}. כל עמודה מסתכמת ב־100% ממצביעי הרשימה בסקר."
+],
+[
+"{src}. Each bar adds to 100% of that bloc's voters in the survey.",
+"{src}. כל עמודה מסתכמת ב־100% ממצביעי הגוש בסקר."
+],
+[
+"Ballot boxes are sorted by {x} of their neighbourhood and cut into ten groups with equal numbers of voters, from lowest (left) to highest (right). Each small histogram shows how one list's 2026 votes spread over those ten groups: a list that drew evenly from everywhere would sit on the dashed 10% line.",
+"הקלפיות ממוינות לפי {x} של השכונה שלהן ומחולקות לעשר קבוצות שוות במספר הבוחרים, מהנמוכה (מימין) עד הגבוהה (משמאל). כל היסטוגרמה קטנה מראה איך התפזרו הקולות של רשימה אחת ב־2026 על פני עשר הקבוצות: רשימה שקיבלה קולות באופן שווה מכל מקום הייתה יושבת על הקו המקווקו של 10%."
+],
+[
+"of {name}'s votes",
+"מקולות {name}"
+],
+[
+"Decile {k} of {x}",
+"עשירון {k} לפי {x}"
+],
+[
+"Decile {k}: {b}",
+"עשירון {k}: {b}"
+],
+[
+"peak {p} · {d}",
+"שיא {p} · {d}"
+],
+[
+"Central Elections Committee, 2026 results for {n} ballot boxes ({v} voters at home ballot boxes), linked to CBS {src}. Each row has its own vertical scale (at least 0–20%), so shapes can be compared; the dashed line marks 10%.",
+"ועדת הבחירות המרכזית, תוצאות 2026 ב־{n} קלפיות ({v} מצביעים בקלפיות רגילות), מקושרות לנתוני הלמ״ס ({src}). לכל שורה סולם אנכי משלה (לפחות 0–20%) כדי שאפשר יהיה להשוות צורות; הקו המקווקו מסמן 10%."
+],
+[
+"{t} of the neighbourhood",
+"{t} של השכונה"
+],
+[
+"all {p}",
+"סה״כ {p}"
+],
+[
+"Turnout by {x}",
+"שיעור ההצבעה לפי {x}"
+],
+[
+"{b} leads",
+"בהובלת {b}"
+],
+[
+"under {p}",
+"מתחת ל־{p}"
+],
+[
+"over {p}",
+"מעל {p}"
+],
+[
+"of the uncertainty about the {x} removed",
+"מאי־הוודאות לגבי {x} הוסרו"
+],
+[
+"· box {b}",
+"· קלפי {b}"
+],
+[
+"Turnout {p} · {n} voters",
+"שיעור ההצבעה {p} · {n} מצביעים"
+],
+[
+"Share of the uncertainty about the {noun} removed by knowing where a voter votes, in {group}.",
+"שיעור אי־הוודאות לגבי {noun} שמוסרת הידיעה איפה המצביע מצביע, בקרב {group}."
+],
+[
+"Share of the uncertainty about the {noun} removed by knowing where a voter votes, across all areas.",
+"שיעור אי־הוודאות לגבי {noun} שמוסרת הידיעה איפה המצביע מצביע, בכל האזורים."
+],
+[
+"of {a} → {b}",
+"מבוחרי {a} ← {b}"
+],
+[
+"of Did not vote → {b}",
+"ממי שלא הצביעו ← {b}"
+],
+[
+"of Other → {b}",
+"מבוחרי רשימות אחרות ← {b}"
+],
+[
+"of לא הצביעו → {b}",
+"ממי שלא הצביעו ← {b}"
+],
+[
+"≈ {n} voters",
+"≈ {n} מצביעים"
+],
+[
+"Ecological estimate from {n} ballot boxes matched between 2022 and 2026 (about {p} of 2026 eligible voters). Transfer rates are assumed constant within Jewish, Arab and mixed areas. 'Did not vote' includes voters registered at the box who voted elsewhere by double envelope, and Israelis abroad.",
+"אומדן אקולוגי מ־{n} קלפיות שהותאמו בין 2022 ל־2026 (כ־{p} מבעלי זכות הבחירה ב־2026). ההנחה היא ששיעורי המעבר קבועים בתוך אזורים יהודיים, ערביים ומעורבים. \"לא הצביעו\" כולל בוחרים הרשומים בקלפי שהצביעו במקום אחר במעטפה כפולה, וישראלים בחו״ל."
+],
+[
+"{n} votes in {k} kinds of neighbourhood",
+"{n} קולות ב־{k} סוגי שכונות"
+],
+[
+"{n} respondents (effective sample {m})",
+"{n} משיבים (מדגם אפקטיבי {m})"
+],
+[
+"{src} · {u} · uncertainty of the {noun} here: {h} bits.",
+"{src} · {u} · אי־הוודאות לגבי {noun} כאן: {h} ביטים."
+],
+[
+"{src} · {u} · uncertainty of the {noun} here: {h} bits. Left out: {d}.",
+"{src} · {u} · אי־הוודאות לגבי {noun} כאן: {h} ביטים. לא נכללו: {d}."
+],
+[
+"{src} · {u} · uncertainty of the {noun} here: {h} bits. Full counts: no sampling error, but these are neighbourhoods, not people.",
+"{src} · {u} · אי־הוודאות לגבי {noun} כאן: {h} ביטים. ספירה מלאה: אין טעות דגימה, אבל אלה שכונות, לא אנשים."
+],
+[
+"{src} · {u} · uncertainty of the {noun} here: {h} bits. Left out: {d}. Full counts: no sampling error, but these are neighbourhoods, not people.",
+"{src} · {u} · אי־הוודאות לגבי {noun} כאן: {h} ביטים. לא נכללו: {d}. ספירה מלאה: אין טעות דגימה, אבל אלה שכונות, לא אנשים."
+],
+[
+"{t} (known for {p} of this group)",
+"{t} (ידוע רק ל־{p} מהקבוצה)"
+],
+[
+"{t} (known for {p} of this group), {rest}",
+"{t} (ידוע רק ל־{p} מהקבוצה), {rest}"
+],
+[
+", once you already know their {k}, the most telling trait is",
+", בהינתן {k}, המאפיין המנבא ביותר הוא"
+],
+[
+", once you already know their {k}, the most telling neighbourhood trait is",
+", בהינתן {k}, מאפיין השכונה המנבא ביותר הוא"
+],
+[
+"of the uncertainty about the {noun}.",
+"מאי־הוודאות לגבי {noun}."
+],
+[
+"of the uncertainty about the {noun}, ahead of {t} ({p}).",
+"מאי־הוודאות לגבי {noun}, לפני {t} ({p})."
+],
+[
+"of the uncertainty about the {noun}, ahead of {t} ({p})",
+"מאי־הוודאות לגבי {noun}, לפני {t} ({p})"
+],
+[
+"of the uncertainty about the {noun}",
+"מאי־הוודאות לגבי {noun}"
+],
+[
+"of the remaining uncertainty about the {noun}.",
+"מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"of the remaining uncertainty about the {noun}, ahead of {t} ({p}).",
+"מאי־הוודאות שנותרה לגבי {noun}, לפני {t} ({p})."
+],
+[
+"of the remaining uncertainty about the {noun}, ahead of {t} ({p})",
+"מאי־הוודאות שנותרה לגבי {noun}, לפני {t} ({p})"
+],
+[
+"of the remaining uncertainty about the {noun}",
+"מאי־הוודאות שנותרה לגבי {noun}"
+],
+[
+"{a}. It comes first in {p} of resampled surveys.",
+"{a}. הוא מגיע ראשון ב־{p} מהסקרים שנדגמו מחדש."
+],
+[
+"{a}. But the sample is small: it comes first in {p} of resampled surveys.",
+"{a}. אבל המדגם קטן: הוא מגיע ראשון רק ב־{p} מהסקרים שנדגמו מחדש."
+],
+[
+"Only about {n} effective respondents here, so the intervals are wide.",
+"כאן יש רק כ־{n} משיבים אפקטיביים, ולכן הרווחים רחבים."
+],
+[
+"How the {noun} splits by {t} in this group",
+"איך מתחלקת {noun} לפי {t} בקבוצה הזאת"
+],
+[
+"{n} people",
+"{n} אנשים"
+],
+[
+"{a} voters",
+"מצביעים {a}"
+],
+[
+"{a} voters {t}",
+"מצביעים {a} {t}"
+],
+[
+"voters {t}",
+"מצביעים {t}"
+],
+[
+"{a} women",
+"נשים מקרב {a}"
+],
+[
+"{a} women {t}",
+"נשים מקרב {a} {t}"
+],
+[
+"women {t}",
+"נשים {t}"
+],
+[
+"{a} men",
+"גברים {a}"
+],
+[
+"{a} men {t}",
+"גברים {a} {t}"
+],
+[
+"men {t}",
+"גברים {t}"
+],
+[
+"neighbourhoods {t}",
+"שכונות {t}"
+],
+[
+"who are not {x}",
+"שאינם {x}"
+],
+[
+"with age {x}",
+"בגיל {x}"
+],
+[
+"with age other than {x}",
+"שאינם בגיל {x}"
+],
+[
+"with גיל {x}",
+"בגיל {x}"
+],
+[
+"with גיל other than {x}",
+"שאינם בגיל {x}"
+],
+[
+"with income {x}",
+"עם הכנסה {x}"
+],
+[
+"with income other than {x}",
+"עם הכנסה שאינה {x}"
+],
+[
+"with הכנסה {x}",
+"עם הכנסה {x}"
+],
+[
+"with הכנסה other than {x}",
+"עם הכנסה שאינה {x}"
+],
+[
+"with education {x}",
+"עם השכלה: {x}"
+],
+[
+"with education other than {x}",
+"עם השכלה שאינה {x}"
+],
+[
+"with השכלה {x}",
+"עם השכלה: {x}"
+],
+[
+"with השכלה other than {x}",
+"עם השכלה שאינה {x}"
+],
+[
+"with region {x}",
+"באזור {x}"
+],
+[
+"with region other than {x}",
+"מחוץ לאזור {x}"
+],
+[
+"with אזור {x}",
+"באזור {x}"
+],
+[
+"with אזור other than {x}",
+"מחוץ לאזור {x}"
+],
+[
+"with religiosity {x}",
+"שהם {x}"
+],
+[
+"with religiosity other than {x}",
+"שאינם {x}"
+],
+[
+"with רמת דתיות {x}",
+"שהם {x}"
+],
+[
+"with רמת דתיות other than {x}",
+"שאינם {x}"
+],
+[
+"with ethnic origin {x}",
+"שהם {x}"
+],
+[
+"with ethnic origin other than {x}",
+"שאינם {x}"
+],
+[
+"with מוצא {x}",
+"שהם {x}"
+],
+[
+"with מוצא other than {x}",
+"שאינם {x}"
+],
+[
+"with religion {x}",
+"מסוג: {x}"
+],
+[
+"with religion other than {x}",
+"שאינם מסוג: {x}"
+],
+[
+"with דת {x}",
+"מסוג: {x}"
+],
+[
+"with דת other than {x}",
+"שאינם מסוג: {x}"
+],
+[
+"with locality type {x}",
+"בסוג יישוב: {x}"
+],
+[
+"with locality type other than {x}",
+"שלא בסוג יישוב: {x}"
+],
+[
+"with סוג יישוב {x}",
+"בסוג יישוב: {x}"
+],
+[
+"with סוג יישוב other than {x}",
+"שלא בסוג יישוב: {x}"
+],
+[
+"with district {x}",
+"במחוז {x}"
+],
+[
+"with district other than {x}",
+"מחוץ למחוז {x}"
+],
+[
+"with מחוז {x}",
+"במחוז {x}"
+],
+[
+"with מחוז other than {x}",
+"מחוץ למחוז {x}"
+],
+[
+"with immigrants (1990s) {x}",
+"עם שיעור עולי שנות ה־90 של {x}"
+],
+[
+"with immigrants (1990s) other than {x}",
+"עם שיעור עולי שנות ה־90 שאינו {x}"
+],
+[
+"with עולי שנות ה־90 {x}",
+"עם שיעור עולי שנות ה־90 של {x}"
+],
+[
+"with עולי שנות ה־90 other than {x}",
+"עם שיעור עולי שנות ה־90 שאינו {x}"
+],
+[
+"with {t} other than {x}",
+"עם {t} שאינו {x}"
+],
+[
+"with {t} {x}",
+"עם {t}: {x}"
+],
+[
+"Built {d}. Numbers are estimates with stated uncertainty; see \"?\" for definitions.",
+"נבנה ב־{d}. המספרים הם אומדנים עם אי־ודאות מוצהרת; ההגדרות מאחורי הכפתור \"?\"."
+],
+[
+"Ecological estimate from {n} ballot boxes matched between 2022 and 2026 (about {p} of 2026 eligible voters).{rest}",
+"אומדן אקולוגי מ־{n} קלפיות שהותאמו בין 2022 ל־2026 (כ־{p} מבעלי זכות הבחירה ב־2026).{rest}"
+],
+[
+"Weighting makes these {n} interviews worth about as much as {m} people picked at random.",
+"בגלל השקלול, {n} הראיונות האלה שווים בערך ל־{m} אנשים שנבחרו באקראי."
+],
+[
+"The ballot-box data counts every vote, including {n} in Arab areas.",
+"נתוני הקלפיות סופרים כל קול, כולל {n} באזורים ערביים."
+],
+[
+"There, the {t} of the area tells the most: it removes {p} of the uncertainty about the {noun}.",
+"שם, המאפיין המנבא ביותר הוא {t} של האזור: הוא מסיר {p} מאי־הוודאות לגבי {noun}."
+],
+[
+"There, the {t} of the area ({k}) tells the most: it removes {p} of the uncertainty about the {noun}.",
+"שם, המאפיין המנבא ביותר הוא {t} של האזור ({k}): הוא מסיר {p} מאי־הוודאות לגבי {noun}."
+],
+[
+"{src} · {pop} · {n}.",
+"{src} · {pop} · {n}."
+],
+[
+"Among {g}, the first question ({t1}) removes {p1} of the uncertainty about the bloc and the second ({t2}) takes it to {p2}. After that, each extra question adds little.",
+"בקרב {g}, השאלה הראשונה ({t1}) מסירה {p1} מאי־הוודאות לגבי הגוש, והשנייה ({t2}) מעלה את השיעור ל־{p2}. אחרי זה כל שאלה נוספת מוסיפה מעט."
+],
+[
+"Among {g}, the first question ({t1}) removes {p1} of the uncertainty about the bloc. After that, each extra question adds little.",
+"בקרב {g}, השאלה הראשונה ({t1}) מסירה {p1} מאי־הוודאות לגבי הגוש. אחרי זה כל שאלה נוספת מוסיפה מעט."
+],
+[
+"Ethnic origin's best question here is Arab or not, the same cut as religion's. Among Jews its best question is \"{q}\", which removes {p}.",
+"שאלת הכן/לא הטובה ביותר של המוצא היא כאן ערבי או לא, אותה חלוקה כמו של הדת. בקרב יהודים השאלה הטובה ביותר שלו היא \"{q}\", והיא מסירה {p}."
+],
+[
+"Each dot is one of the {n} ballot boxes of {y}, coloured by the bloc that won it, paler where the lead was narrow.",
+"כל נקודה היא אחת מ־{n} הקלפיות של {y}, צבועה לפי הגוש שניצח בה, וחיוורת יותר כשהיתרון היה קטן."
+],
+[
+"Each dot is one of the {n} ballot boxes of {y}, shaded by the Netanyahu bloc's share of its vote.",
+"כל נקודה היא אחת מ־{n} הקלפיות של {y}, בגוון לפי שיעור גוש נתניהו מהקולות בה."
+],
+[
+"Each dot is one of the {n} ballot boxes of {y}, coloured by the list that won it, paler where the lead was narrow.",
+"כל נקודה היא אחת מ־{n} הקלפיות של {y}, צבועה לפי הרשימה שניצחה בה, וחיוורת יותר כשהיתרון היה קטן."
+],
+[
+"Each dot is one of the {n} ballot boxes of {y}, shaded by its turnout.",
+"כל נקודה היא אחת מ־{n} הקלפיות של {y}, בגוון לפי שיעור ההצבעה בה."
+],
+[
+"Central Elections Committee 2022; ballot boxes holding {p} of the votes at home ballot boxes are placed at their polling stations.",
+"ועדת הבחירות המרכזית 2022; קלפיות שבהן הוטלו {p} מהקולות בקלפיות הרגילות ממוקמות במקומות הקלפי שלהן."
+],
+[
+"{sel}: even a voter's exact ballot box removes only {p} of the uncertainty about whether they voted; the best neighbourhood trait, {t}, removes {p2}.",
+"{sel}: אפילו הקלפי המדויקת של הבוחר מסירה רק {p} מאי־הוודאות לגבי ההחלטה אם להצביע; המאפיין השכונתי הטוב ביותר, {t}, מסיר {p2}."
+],
+[
+"Central Elections Committee 2022, home ballot boxes; turnout corrected for voters who cast a double envelope elsewhere, estimated box by box (overall {p}).",
+"ועדת הבחירות המרכזית 2022, קלפיות רגילות; שיעור ההצבעה מתוקן לבוחרים שהצביעו במעטפה כפולה בקלפי אחרת, לפי אומדן לכל קלפי (בסך הכול {p})."
+],
+[
+"{t} of the neighbourhood · {v}",
+"{t} של השכונה · {v}"
+],
+[
+"Likud {p}%",
+"הליכוד {p}%"
+],
+[
+"Otzma Yehudit {p}%",
+"עוצמה יהודית {p}%"
+],
+[
+"UTJ {p}%",
+"יהדות התורה {p}%"
+],
+[
+"Shas {p}%",
+"ש״ס {p}%"
+],
+[
+"Rel. Zionism {p}%",
+"הציונות הדתית {p}%"
+],
+[
+"Yashar! {p}%",
+"ישר! {p}%"
+],
+[
+"B'Yachad {p}%",
+"ביחד {p}%"
+],
+[
+"Democrats {p}%",
+"הדמוקרטים {p}%"
+],
+[
+"Yisrael Beiteinu {p}%",
+"ישראל ביתנו {p}%"
+],
+[
+"Joint List {p}%",
+"הרשימה המשותפת {p}%"
+],
+[
+"Ra'am {p}%",
+"רע״ם {p}%"
+],
+[
+"Reservists {p}%",
+"המילואימניקים {p}%"
+],
+[
+"Amcha Yisrael {p}%",
+"עמך ישראל {p}%"
+],
+[
+"Other {p}%",
+"אחרות {p}%"
+],
+[
+"Yesh Atid {p}%",
+"יש עתיד {p}%"
+],
+[
+"National Unity {p}%",
+"המחנה הממלכתי {p}%"
+],
+[
+"Labor {p}%",
+"העבודה {p}%"
+],
+[
+"Meretz {p}%",
+"מרצ {p}%"
+],
+[
+"Hadash-Ta'al {p}%",
+"חד״ש־תע״ל {p}%"
+],
+[
+"Balad {p}%",
+"בל״ד {p}%"
+],
+[
+"It comes first in {p} of resampled surveys.",
+"הוא מגיע ראשון ב־{p} מהסקרים שנדגמו מחדש."
+],
+[
+"But the sample is small: it comes first in {p} of resampled surveys.",
+"אבל המדגם קטן: הוא מגיע ראשון רק ב־{p} מהסקרים שנדגמו מחדש."
+],
+[
+"Only about {n} effective respondents here, so these numbers are rough.",
+"כאן יש רק כ־{n} משיבים אפקטיביים, ולכן המספרים האלה משוערים בלבד."
+],
+[
+"areas {t}",
+"אזורים {t}"
+],
+[
+"{t} · {p} together",
+"{t} · {p} יחד"
+],
+[
+"{n} million eligible voters",
+"{n} מיליון בעלי זכות בחירה"
+],
+[
+"{n} eligible voters",
+"{n} בעלי זכות בחירה"
+],
+[
+"Among {g}, the most telling trait is {t}: it removes {p} of the uncertainty about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, המאפיין המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות לגבי {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, the most telling trait is {t}: it removes {p} of the uncertainty about the {noun}.",
+"בקרב {g}, המאפיין המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות לגבי {noun}."
+],
+[
+"Among {g}, these {n} traits, taken in this order, remove {p} of the uncertainty about the {noun}.",
+"בקרב {g}, {n} המאפיינים האלה, בסדר הזה, מסירים {p} מאי־הוודאות לגבי {noun}."
+],
+[
+"Among {g}, {t} tells the most, and no other trait adds much once it is known.",
+"בקרב {g}, {t} מגלה הכי הרבה, ושום מאפיין אחר לא מוסיף הרבה אחריו."
+],
+[
+"Among {g}, once {k} is known, the most telling trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} is known, the most telling trait is {t}: it removes {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} is known, these {n} traits, taken in this order, remove {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} המאפיינים האלה, בסדר הזה, מסירים {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} is known, {t} tells the most, and no other trait adds much once it is known.",
+"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין אחר לא מוסיף הרבה אחריו."
+],
+[
+"Among {g}, once {k} are known, the most telling trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} are known, the most telling trait is {t}: it removes {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} are known, these {n} traits, taken in this order, remove {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} המאפיינים האלה, בסדר הזה, מסירים {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} are known, {t} tells the most, and no other trait adds much once it is known.",
+"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין אחר לא מוסיף הרבה אחריו."
+],
+[
+"Among {g}, the most telling neighbourhood trait is {t}: it removes {p} of the uncertainty about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות לגבי {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, the most telling neighbourhood trait is {t}: it removes {p} of the uncertainty about the {noun}.",
+"בקרב {g}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות לגבי {noun}."
+],
+[
+"Among {g}, these {n} neighbourhood traits, taken in this order, remove {p} of the uncertainty about the {noun}.",
+"בקרב {g}, {n} מאפייני השכונה האלה, בסדר הזה, מסירים {p} מאי־הוודאות לגבי {noun}."
+],
+[
+"Among {g}, {t} tells the most, and no other neighbourhood trait adds much once it is known.",
+"בקרב {g}, {t} מגלה הכי הרבה, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
+],
+[
+"Among {g}, once {k} is known, the most telling neighbourhood trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} is known, the most telling neighbourhood trait is {t}: it removes {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} is known, these {n} neighbourhood traits, taken in this order, remove {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} מאפייני השכונה האלה, בסדר הזה, מסירים {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} is known, {t} tells the most, and no other neighbourhood trait adds much once it is known.",
+"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
+],
+[
+"Among {g}, once {k} are known, the most telling neighbourhood trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} are known, the most telling neighbourhood trait is {t}: it removes {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מסיר {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} are known, these {n} neighbourhood traits, taken in this order, remove {p} of the remaining uncertainty about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} מאפייני השכונה האלה, בסדר הזה, מסירים {p} מאי־הוודאות שנותרה לגבי {noun}."
+],
+[
+"Among {g}, once {k} are known, {t} tells the most, and no other neighbourhood trait adds much once it is known.",
+"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
+],
+[
+"of the information about the {noun}",
+"מהמידע על {noun}"
+],
+[
+"of the information still missing about the {noun}",
+"מהמידע שעוד חסר על {noun}"
+],
+[
+"{src} · {pop} · {n} · information needed to know the {noun}: {h} bits.",
+"{src} · {pop} · {n} · המידע הדרוש כדי לדעת את {noun}: {h} ביטים."
+],
+[
+"{src} · {pop} · {n} · information needed to know the {noun}: {h} bits. Whiskers: 90% intervals from resampling.",
+"{src} · {pop} · {n} · המידע הדרוש כדי לדעת את {noun}: {h} ביטים. השפמים: רווחי 90% מדגימה חוזרת."
+],
+[
+"Share of the information about the {noun} gained by knowing where a voter votes, in {group}.",
+"שיעור המידע על {noun} שנותנת הידיעה איפה המצביע מצביע, בקרב {group}."
+],
+[
+"Share of the information about the {noun} gained by knowing where a voter votes, across all areas.",
+"שיעור המידע על {noun} שנותנת הידיעה איפה המצביע מצביע, בכל האזורים."
+],
+[
+"There, the {t} of the area tells the most: it gives {p} of the information about the {noun}.",
+"שם, המאפיין המנבא ביותר הוא {t} של האזור: הוא נותן {p} מהמידע על {noun}."
+],
+[
+"There, the {t} of the area ({k}) tells the most: it gives {p} of the information about the {noun}.",
+"שם, המאפיין המנבא ביותר הוא {t} של האזור ({k}): הוא נותן {p} מהמידע על {noun}."
+],
+[
+"Among {g}, the first question ({t1}) gives {p1} of the information about the bloc and the second ({t2}) takes it to {p2}. After that, each extra question adds little.",
+"בקרב {g}, השאלה הראשונה ({t1}) נותנת {p1} מהמידע על הגוש, והשנייה ({t2}) מעלה את השיעור ל־{p2}. אחרי זה כל שאלה נוספת מוסיפה מעט."
+],
+[
+"Among {g}, the first question ({t1}) gives {p1} of the information about the bloc. After that, each extra question adds little.",
+"בקרב {g}, השאלה הראשונה ({t1}) נותנת {p1} מהמידע על הגוש. אחרי זה כל שאלה נוספת מוסיפה מעט."
+],
+[
+"Ethnic origin's best question here is Arab or not, the same cut as religion's. Among Jews its best question is \"{q}\", which gives {p} of the information.",
+"שאלת הכן/לא הטובה ביותר של המוצא היא כאן ערבי או לא, אותה חלוקה כמו של הדת. בקרב יהודים השאלה הטובה ביותר שלו היא \"{q}\", והיא נותנת {p} מהמידע."
+],
+[
+"Left out: {d}.",
+"לא נכללו: {d}."
+],
+[
+"{src} · {pop} · {n} respondents (effective {m}).",
+"{src} · {pop} · {n} משיבים ({m} אפקטיביים)."
+],
+[
+"Among {g}, the most telling trait is {t}: it gives {p} of the information about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, המאפיין המנבא ביותר הוא {t}: הוא נותן {p} מהמידע על {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, the most telling trait is {t}: it gives {p} of the information about the {noun}.",
+"בקרב {g}, המאפיין המנבא ביותר הוא {t}: הוא נותן {p} מהמידע על {noun}."
+],
+[
+"Among {g}, these {n} traits, taken in this order, give {p} of the information about the {noun}.",
+"בקרב {g}, {n} המאפיינים האלה, בסדר הזה, נותנים {p} מהמידע על {noun}."
+],
+[
+"Among {g}, once {k} is known, the most telling trait is {t}: it adds {p} of the information still missing about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} is known, the most telling trait is {t}: it adds {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, once {k} is known, these {n} traits, taken in this order, add {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} המאפיינים האלה, בסדר הזה, מוסיפים {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, once {k} are known, the most telling trait is {t}: it adds {p} of the information still missing about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} are known, the most telling trait is {t}: it adds {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, once {k} are known, these {n} traits, taken in this order, add {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} המאפיינים האלה, בסדר הזה, מוסיפים {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, the most telling neighbourhood trait is {t}: it gives {p} of the information about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, מאפיין השכונה המנבא ביותר הוא {t}: הוא נותן {p} מהמידע על {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, the most telling neighbourhood trait is {t}: it gives {p} of the information about the {noun}.",
+"בקרב {g}, מאפיין השכונה המנבא ביותר הוא {t}: הוא נותן {p} מהמידע על {noun}."
+],
+[
+"Among {g}, these {n} neighbourhood traits, taken in this order, give {p} of the information about the {noun}.",
+"בקרב {g}, {n} מאפייני השכונה האלה, בסדר הזה, נותנים {p} מהמידע על {noun}."
+],
+[
+"Among {g}, once {k} is known, the most telling neighbourhood trait is {t}: it adds {p} of the information still missing about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} is known, the most telling neighbourhood trait is {t}: it adds {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, once {k} is known, these {n} neighbourhood traits, taken in this order, add {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} מאפייני השכונה האלה, בסדר הזה, מוסיפים {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, once {k} are known, the most telling neighbourhood trait is {t}: it adds {p} of the information still missing about the {noun}, ahead of {t2} ({p2}).",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}, לפני {t2} ({p2})."
+],
+[
+"Among {g}, once {k} are known, the most telling neighbourhood trait is {t}: it adds {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, מאפיין השכונה המנבא ביותר הוא {t}: הוא מוסיף {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Among {g}, once {k} are known, these {n} neighbourhood traits, taken in this order, add {p} of the information still missing about the {noun}.",
+"בקרב {g}, בהינתן {k}, {n} מאפייני השכונה האלה, בסדר הזה, מוסיפים {p} מהמידע שעוד חסר על {noun}."
+],
+[
+"Every 2026 ballot box is sorted by the {x} in its neighbourhood and cut into ten groups of equal size.",
+"כל הקלפיות של 2026 ממוינות לפי {x} בשכונה שלהן ומחולקות לעשר קבוצות שוות בגודלן."
+],
+[
+"Each row shows where one list's votes came from: a list that drew evenly from everywhere would sit on the dashed 10% line.",
+"כל שורה מראה מאין הגיעו הקולות של רשימה אחת: רשימה שהייתה מקבלת קולות באופן שווה מכל מקום הייתה יושבת על הקו המקווקו של 10%."
+],
+[
+"Each row shows where one bloc's votes came from: a bloc that drew evenly from everywhere would sit on the dashed 10% line.",
+"כל שורה מראה מאין הגיעו הקולות של גוש אחד: גוש שהיה מקבל קולות באופן שווה מכל מקום היה יושב על הקו המקווקו של 10%."
+],
+[
+"{src} · All voters · {n}.",
+"{src} · כל המצביעים · {n}."
+],
+[
+"{src} · All voters.",
+"{src} · כל המצביעים."
+],
+[
+"{src} · Arab voters · {n}.",
+"{src} · מצביעים ערבים · {n}."
+],
+[
+"{src} · Arab voters.",
+"{src} · מצביעים ערבים."
+]
+]
+}
