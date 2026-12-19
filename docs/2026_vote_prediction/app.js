@@ -312,7 +312,7 @@ function heroPre(view) {
     R.traits.map(t => [traitLabel(t.id), pct(t.alone?.U, 1), pct(t.unique?.U, 1), pct(t.shapley?.U, 1), t.acc != null ? pct(t.acc) : "–"]));
 }
 /* "Step by step" from the rankings computed in advance: their greedy order, cut where a step adds under 0.2 points
-   (the same cut as "Best questions") */
+   (the same cut as the "20 questions" tab) */
 function preSteps(R) {
   const out = []; let prev = 0, cum = 0;
   for (const [i, g] of (R.greedy || []).entries()) {
@@ -681,7 +681,7 @@ function heroLive(view) {
     R.map(r => (G.box ? [traitLabel(r.t), pct(r.v, 1)] : [traitLabel(r.t), pct(r.v, 1), `${pct(Math.max(0, r.lo), 1)}–${pct(r.hi, 1)}`, pct(r.p)])));
 }
 
-/* ---------- best questions (greedy order and best yes/no splits) ---------- */
+/* ---------- 20 questions tab (greedy order and best yes/no splits) ---------- */
 const qs = { pop: "all" };
 /* "Among Jews, the first question (religiosity) removes …": the core text covers all voters, this the other groups */
 function stepsSentence(R, g) {
