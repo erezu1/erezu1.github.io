@@ -7,7 +7,13 @@
 <script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
 (function () { var t = ["answer", "questions", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
 <title>What predicts the Israeli vote</title>
-<meta name="claude:search" content="An interactive data story on Israel's 2026 Knesset election that measures how much each demographic trait (religion, religiosity, ethnic origin, age, gender, education, income, place) tells you about a voter's bloc, party and turnout. Readers switch between survey and ballot-box views, browse who-votes-for-whom bars, neighbourhood histograms, a ballot-box map and 2022-to-2026 vote flows, and, in the main chart's Advanced mode, rank traits inside any subgroup, on top of traits already known or step by step. A ? button opens the statistical definitions.">
+<meta name="description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What predicts the Israeli vote">
+<meta property="og:description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
+<meta property="og:url" content="https://erezu1.github.io/2026_vote_prediction/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://erezu1.github.io/2026_vote_prediction/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Libre+Franklin:wght@400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap">
@@ -67,6 +73,9 @@ header.top .bar{display:flex;align-items:center;gap:14px;height:var(--bar-h)}
 .brand{display:flex;align-items:center;gap:10px;font:700 20px/1 var(--display);letter-spacing:-.01em;white-space:nowrap;color:var(--ink);text-decoration:none}
 :root[lang=he] .brand{letter-spacing:0}
 .bar .brand{margin-inline-end:auto}
+/* on the narrowest phones the title gives way (it shrinks, then ends in …) instead of running into the language switch */
+header.top .brand{min-width:0}header.top .brand>span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:360px){header.top .brand{font-size:15px;gap:6px}}
 .slipicon{flex:none;width:18px;height:23px;border:1.5px solid currentColor;border-block-end-width:4px;border-radius:1px;display:grid;place-items:center;font:700 12px/1 var(--display);letter-spacing:0}
 /* language switch: each language named in itself, the current one in bold */
 .langs{flex:none;display:flex;align-items:center}
@@ -150,6 +159,8 @@ select{min-height:36px;border-radius:3px;border:1px solid var(--line2);backgroun
 :where(#rankChart,#tRank,#pastRank,#splits,#geoCeiling,div:has(>.gridwrap)){position:relative;isolation:isolate;overflow:hidden}
 .gridwrap+.rank .axisx span::before{content:"";position:absolute;z-index:-1;inset-inline-start:0;bottom:calc(100% + 5px);width:1px;height:2400px;background:var(--line)}
 .gridwrap+.rank .axisx span:first-child::before{background:var(--axis)}
+/* the one tick that carries the unit ("30% info"); at the far end it ends at its gridline instead of centring on it */
+.axisx span.unit{color:var(--ink)}.axisx span.end{justify-content:flex-end}
 
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin:2px 0 12px}
 .legend span{display:inline-flex;align-items:center;gap:6px}
@@ -378,7 +389,7 @@ footer a{color:var(--ink)}
     <button class="help" id="helpBtn" aria-haspopup="dialog" aria-controls="glossary" title="Statistical definitions">?</button>
   </div>
   <nav class="tabbar" aria-label="Sections"><div class="wrap"><div class="tabs" id="tabs" role="tablist">
-    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Traits ranked</a><a role="tab" id="tab-questions" href="#questions" aria-controls="questions" aria-selected="false" tabindex="-1">Best questions</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who votes for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
+    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Traits ranked</a><a role="tab" id="tab-questions" href="#questions" aria-controls="questions" aria-selected="false" tabindex="-1">Best questions</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who voted for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
   </div></div></nav>
 </header>
 
@@ -414,7 +425,7 @@ footer a{color:var(--ink)}
 </div></section>
 
 <section class="band" id="groups"><div class="wrap">
-  <h2 id="gTitle">Who votes for whom</h2>
+  <h2 id="gTitle">Who voted for whom</h2>
   <p class="dek" id="gDek"></p>
   <div class="controls" id="gControls"></div>
   <div class="twocol">
@@ -454,7 +465,7 @@ footer a{color:var(--ink)}
       <p class="map-sr" id="mKeys">Use plus and minus to zoom, the arrow keys to move and zero to show the whole country.</p>
       <div class="legend" id="mLegend"></div><p class="source" id="mSource"></p></div>
     <div style="display:grid;gap:24px"><div class="card"><h3>How much your address tells</h3><div id="geoCeiling"></div><p class="source" id="geoSource"></p></div>
-      <div class="card"><h3>How the twelve biggest places voted</h3><div class="legend" id="citiesLegend"></div><div id="cities"></div><p class="source">Central Elections Committee 2026, votes cast at home ballot boxes.</p></div></div>
+      <div class="card"><h3>How the twelve biggest cities voted</h3><div class="legend" id="citiesLegend"></div><div id="cities"></div><p class="source">Central Elections Committee 2026, votes cast at home ballot boxes.</p></div></div>
   </div>
 </div></section>
 

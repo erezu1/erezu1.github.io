@@ -128,9 +128,20 @@ function rankChart(el, rows, { max = null, view = "alone", note = "" } = {}) {
       <div class="val">${pct(r.v, r.v < 0.1 ? 1 : 0)}</div></div>`;
   }
   html += `</div></div>`;
-  html += `<div class="rank" style="margin-top:0"><div></div><div class="axisx">${ticks.map(t => `<span style="inset-inline-start:${scale(t)}%">${pct(t)}</span>`).join("")}</div><div></div></div>`;
+  html += `<div class="rank" style="margin-top:0"><div></div><div class="axisx">${axisLabels(ticks, scale)}</div><div></div></div>`;
   if (note) html += `<p class="tiny muted" style="margin:4px 0 0">${note}</p>`;
   el.innerHTML = html;
+}
+/* The x-axis labels of the information charts, NYT style: plain numbers, with the unit on the last labelled tick only
+   ("0  10  20  30% info"). Phones label every other tick (index.html), so the unit goes on the last one shown there.
+   A label at the far end of the axis is anchored to end at its gridline, so it never runs past the chart. */
+function axisLabels(ticks, sc) {
+  const n = ticks.length, last = matchMedia("(max-width:560px)").matches ? (n - 1) - ((n - 1) % 2) : n - 1;
+  return ticks.map((t, i) => {
+    const num = (t * 100).toFixed(0), at = sc(t);
+    if (i !== last) return `<span style="inset-inline-start:${at}%">${num}</span>`;
+    return `<span class="unit${at > 88 ? " end" : ""}" style="inset-inline-start:${at}%"><bdi>${num}%\u00a0${I18N.pick("info", "מידע")}</bdi></span>`;   // one item, so the flex label never splits; dir=auto puts the % before "מידע" in Hebrew
+  }).join("");
 }
 function niceTicks(vmax) {
   const steps = [0.01, 0.02, 0.05, 0.1, 0.2, 0.25];
@@ -283,7 +294,7 @@ function heroPre(view) {
   const steps = view === "steps" ? preSteps(R) : null;
   const rows = steps ? stepRows(steps) : R.traits.filter(t => t[view]).slice().sort((a, b) => b[view].U - a[view].U).map(t => ({
     t: t.id, label: traitLabel(t.id), sub: traitSub(t.id), v: Math.max(0, t[view].U), lo: t[view].lo, hi: t[view].hi, kind: "trait",
-    tipHtml: `<b>${pct(t[view].U, 1)}</b> of the information about the ${esc(core.outcomes[st.outcome].noun)}<br>${esc(traitLabel(t.id))} · ${esc(VIEWS.find(x => x.id === view).label.toLowerCase())}` +
+    tipHtml: `<b><bdi dir="ltr">${pct(t[view].U, 1)}</bdi></b> of the information about the ${esc(core.outcomes[st.outcome].noun)}<br>${esc(traitLabel(t.id))} · ${esc(VIEWS.find(x => x.id === view).label.toLowerCase())}` +
       (Number.isFinite(t[view].lo) ? `<br>90% interval ${pct(t[view].lo, 1)}–${pct(t[view].hi, 1)}` : "") +
       (t.pFirst != null && view === "alone" ? `<br>Ranks first in ${pct(t.pFirst)} of resamples` : "") +
       (t.acc != null ? `<br>Guess right ${pct(t.acc)} of the time (vs ${pct(t.acc0)} without it)` : "") +
@@ -315,7 +326,7 @@ function preSteps(R) {
   return out;
 }
 const stepRows = steps => steps.map((s, i) => ({ t: s.t, n: i + 1, label: traitLabel(s.t), sub: traitSub(s.t), v: Math.max(0, s.gain), base: Math.max(0, s.cum - s.gain), plus: i > 0, kind: "trait",
-  tipHtml: i ? `<b>+${pct(s.gain, 1)}</b> on top of the traits above<br>${esc(traitLabel(s.t))} · ${pct(s.cum, 1)} together`
+  tipHtml: i ? `<b><bdi dir="ltr">+${pct(s.gain, 1)}</bdi></b> on top of the traits above<br>${esc(traitLabel(s.t))} · ${pct(s.cum, 1)} together`
     : `<b>${pct(s.gain, 1)}</b> of the information about the ${esc(core.outcomes[st.outcome].noun)}<br>${esc(traitLabel(s.t))}` }));
 const stepTable = steps => tableHtml(["Trait", "Adds", "Together"], steps.map((s, i) => [`${i + 1}. ${traitLabel(s.t)}`, (i ? "\u2066+" : "") + pct(s.gain, 1) + (i ? "\u2069" : ""), pct(s.cum, 1)]));   // U+2066/2069 keep "+3.7%" whole in Hebrew
 /* the hero's bars: rankChart's layout, plus trait names that open a breakdown and step bars that start where the last one ended */
@@ -342,7 +353,7 @@ function heroBars(el, rows) {
       `<div class="track">${b0 ? `<div class="bar base" style="width:${sc(b0)}%"></div>` : ""}<div class="bar${r.kind === "bench" ? " bench" : r.kind === "total" ? " total" : ""}${b0 ? " add" : ""}" style="${b0 ? `inset-inline-start:${sc(b0)}%;` : ""}width:${sc(b0 + v) - sc(b0)}%"></div>${ci}` +
       `<span class="vin" style="inset-inline-start:${sc(ends[ri])}%"><bdi dir="ltr">${r.plus ? "+" : ""}${pct(r.v, r.v < 0.1 ? 1 : 0)}</bdi></span></div></div>`;   // bdi: "+3.7%" keeps its sign in front in Hebrew too
   }
-  h += `</div></div><div class="rank inl" style="margin-top:0"><div></div><div class="axisx">${niceTicks(vmax).map(t => `<span style="inset-inline-start:${sc(t)}%">${pct(t)}</span>`).join("")}</div></div>`;
+  h += `</div></div><div class="rank inl" style="margin-top:0"><div></div><div class="axisx">${axisLabels(niceTicks(vmax), sc)}</div></div>`;
   if (rows.some(r => r.t && can.has(r.t))) h += `<p class="tiny muted brk-hint" style="margin:6px 0 0"${st.focus ? " hidden" : ""}><span>Select a trait to see the split.</span>` +
     (st.adv ? "" : ` <span>Open Advanced to rank the traits inside any group, or on top of traits you already know.</span>`) + `</p>`;
   el.innerHTML = h;
@@ -654,7 +665,7 @@ function heroLive(view) {
   $("#rankLive").innerHTML = `<p class="sentence">${spans([s1, s2])}</p>` + (s3 ? `<p class="tiny muted" style="margin:-6px 0 10px">${esc(s3)}</p>` : "");
   $("#rankLive").hidden = false;
   const rows = steps ? stepRows(R) : R.map(r => ({ t: r.t, label: traitLabel(r.t), sub: traitSub(r.t), v: Math.max(0, r.v), lo: r.lo, hi: r.hi, kind: "trait",
-    tipHtml: `<b>${pct(r.v, 1)}</b> of the information${miss} about the ${esc(noun)}<br>${esc(traitLabel(r.t))}` +
+    tipHtml: `<b><bdi dir="ltr">${pct(r.v, 1)}</bdi></b> of the information${miss} about the ${esc(noun)}<br>${esc(traitLabel(r.t))}` +
       (Number.isFinite(r.lo) ? `<br>90% interval ${pct(Math.max(0, r.lo), 1)}–${pct(r.hi, 1)}<br>Ranks first in ${pct(r.p)} of resamples` : "") }));
   heroBars($("#rankChart"), rows);
   $("#rankSource").innerHTML = spans([`${L.source} · ${groupName()} · ${unitTxt} · information needed to know the ${noun}: ${G.J0.H.toFixed(2)} bits.`,
@@ -697,16 +708,16 @@ function renderQuestions() {
   $("#steps").innerHTML = shown.map((g, i) => {
     const gain = g.Ucum - prev; prev = g.Ucum;
     const t = tipId(`<b>${pct(g.Ucum, 1)}</b> known after ${i + 1} question${i ? "s" : ""}<br>${esc(traitLabel(g.id))} adds ${pct(gain, 1)}`);
-    return `<div class="step" data-tip="${t}" tabindex="0"><div class="n">${i + 1}</div><div><div class="t">${i ? "then " : "Ask "}<b>${esc(traitLabel(g.id).toLowerCase())}</b> <span class="muted small">+${pct(gain, 1)}</span></div><div class="meter"><div style="width:${(g.Ucum / vmax) * 100}%"></div></div></div><div class="v">${pct(g.Ucum)}</div></div>`;
+    return `<div class="step" data-tip="${t}" tabindex="0"><div class="n">${i + 1}</div><div><div class="t">${i ? "then about " : "Ask about "}<b>${esc(traitLabel(g.id).toLowerCase())}</b> <span class="muted small"><bdi dir="ltr">+${pct(gain, 1)}</bdi></span></div><div class="meter"><div style="width:${(g.Ucum / vmax) * 100}%"></div></div></div><div class="v">${pct(g.Ucum)}</div></div>`;
   }).join("") + (rest.length ? `<p class="small muted" style="margin-block:4px 0;margin-inline-start:38px">${esc(rest.map(g => traitLabel(g.id).toLowerCase()).join(" and ").replace(/^./, c => c.toUpperCase()))} add${rest.length > 1 ? "" : "s"} nothing measurable once these are known.</p>` : "");
   $("#stepsSource").textContent = Q.source;
   if ($("#splitsTitle")) $("#splitsTitle").textContent = Q.splitsTitle;
   const sp = R.traits.filter(t => t.split).slice().sort((a, b) => b.split.U - a.split.U);
-  rankChart($("#splits"), sp.map(t => ({ label: t.split.label, sub: traitLabel(t.id), v: t.split.U, kind: "trait", tipHtml: `<b>${pct(t.split.U, 1)}</b> of the information about the bloc, from one yes/no question<br>${esc(t.split.label)}<br>All of ${esc(traitLabel(t.id).toLowerCase())}: ${pct(t.alone.U, 1)}` })));
+  rankChart($("#splits"), sp.map(t => ({ label: t.split.label, sub: traitLabel(t.id), v: t.split.U, kind: "trait", tipHtml: `<b>${pct(t.split.U, 1)}</b> of the information about the bloc, from one yes/no question<br>${esc(t.split.label)}<br>The whole trait (${esc(traitLabel(t.id).toLowerCase())}): ${pct(t.alone.U, 1)}` })));
   /* Among all voters, ethnic origin's best question is "Arab or not", the same cut as religion's: say so, and give the
      question it asks among Jews (Ashkenazi or not), which is what people usually mean by ethnic origin */
   const note = $("#splitsNote"), eth = sp.find(t => t.id === "ethnicity"), ethJ = core.rankings[`${lens}|${outcome}|jewish`]?.traits.find(t => t.id === "ethnicity");
-  const same = qs.pop === "all" && eth && sp.some(t => t.id === "religion") && /^Arab\b/.test(eth.split.label) && ethJ?.split;
+  const same = qs.pop === "all" && eth && sp.some(t => t.id === "religion") && [eth.split.A, eth.split.B].some(g => g?.length === 1 && g[0] === 4) && ethJ?.split;   // 4: "Arab" among ethnic origin's categories
   if (note) {
     note.hidden = !same;
     note.textContent = same ? `Ethnic origin's best question here is Arab or not, the same cut as religion's. Among Jews its best question is "${ethJ.split.label}", which gives ${pct(ethJ.split.U, 1)} of the information.` : "";
@@ -788,7 +799,7 @@ function renderDeciles() {
     }).join("");
     return `<div class="lab">${esc(s.name)}<small>peak ${pct(mx)} · ${esc(T.binShort[peak])}</small></div><div style="position:relative"><div class="cols" style="height:${HH}px">${cols}</div><div style="position:absolute;left:0;right:0;top:${refTop}px;border-top:1.5px dashed var(--ink2);opacity:.75;pointer-events:none"></div></div>`;
   }).join("") + `<div></div><div style="display:flex;justify-content:space-between;gap:12px" class="tiny muted">${endLabels(T.lowLabel, T.highLabel)}</div></div>`;
-  $("#dSource").textContent = `Central Elections Committee, 2026 results for ${fmtInt(D.nBoxes)} ballot boxes (${fmtInt(D.nVoters)} voters at home ballot boxes), linked to CBS ${T.source}. Each row has its own vertical scale (at least 0–20%), so shapes can be compared; the dashed line marks 10%.`;
+  $("#dSource").textContent = `Central Elections Committee, 2026 results for ${fmtInt(D.nBoxes)} ballot boxes (${fmtInt(D.nVoters)} voters at home ballot boxes), linked to the CBS ${T.source}. Each row has its own vertical scale (at least 0–20%), so shapes can be compared; the dashed line marks 10%.`;
 }
 
 /* ---------- turnout ---------- */
@@ -814,13 +825,12 @@ function renderTurnout() {
   if (ts.view === "steps") ts.view = "alone";   // turnout has no step-by-step data
   segmented(top, "View", VIEWS.filter(x => x.id !== "steps"), ts.view, v => turnPick({ view: v }));
   /* The intro: two short sentences that hold for every choice (the chart gives the numbers), one element each */
-  const grp = PL[ts.among] || ts.among, sel = `${grp}, ${ts.year}`;
   $("#tDek").innerHTML = String(T.dek).split(/(?<=\.)\s+/).map(s => `<span>${esc(s)}</span>`).join(" ");
   const bench26 = core.rankings[`boxes|turnout|${ts.among}`]?.bench || [];   // localized labels and notes (same in both years)
   const v = ts.view, vName = VIEWS.find(x => x.id === v)?.label || v;
   const rows = R.traits.filter(t => t[v]).slice().sort((a, b) => b[v].U - a[v].U).map(t => ({
     label: traitLabel(t.id), sub: traitSub(t.id), v: Math.max(0, t[v].U), kind: "trait",
-    tipHtml: `<b>${pct(t[v].U, 1)}</b> of the information about turning out<br>${esc(traitLabel(t.id))} of the neighbourhood` + (v !== "alone" ? `<br>${esc(vName)}` : "") +
+    tipHtml: `<b><bdi dir="ltr">${pct(t[v].U, 1)}</bdi></b> of the information about turning out<br>${esc(traitLabel(t.id))} of the neighbourhood` + (v !== "alone" ? `<br>${esc(vName)}` : "") +
       (t.acc != null ? `<br>Guess right ${pct(t.acc)} of the time (vs ${pct(t.acc0)} without it)` : "") +
       (t.alone?.I != null ? `<br>${t.alone.I.toFixed(3)} bits of ${R.H.toFixed(2)}` : "")
   }));
@@ -833,7 +843,7 @@ function renderTurnout() {
   rankChart($("#tRank"), rows, { view: v });
   /* 2022: the 2026 source (in the page's language) with the year and overall turnout swapped, plus a note on the estimate */
   const src22 = [String(T.rankSource).replace("2026", "2022").replace(/\d+(?:\.\d+)?%/, pct(turnData?.deciles?.["2022"]?.all?.all ?? 0.706, 1)), "In 2022 the votes cast elsewhere are estimated for each ballot box."];
-  $("#tRankSource").innerHTML = [...(ts.year === 2026 ? [T.rankSource] : src22), `${sel}.`].map(s => `<span>${esc(s)}</span>`).join(" ");
+  $("#tRankSource").innerHTML = [...(ts.year === 2026 ? [T.rankSource] : src22)].map(s => `<span>${esc(s)}</span>`).join(" ");
   if (!ts.trait) ts.trait = deciles.traits[0].id;
   const c = $("#tControls"); c.innerHTML = "";
   segmented(c, "By", deciles.traits.map(t => ({ id: t.id, label: t.short })), ts.trait, v => { ts.trait = v; renderTurnout(); });
@@ -857,7 +867,7 @@ function renderTurnout() {
   el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Turnout by decile">${g}</svg>` +
     `<div style="display:flex;justify-content:space-between;gap:12px;margin-block:2px 0;margin-inline:${pl}px ${pr}px" class="tiny muted">${endLabels(D.lowLabel, D.highLabel)}</div>`;
   $("#tChartTitle").textContent = `Turnout by ${D.label.charAt(0).toLowerCase() + D.label.slice(1)}`;   // keeps "Haredi"
-  $("#tSource").innerHTML = [T.chartSource, `${sel}.`].map(s => `<span>${esc(s)}</span>`).join(" ");
+  $("#tSource").innerHTML = [T.chartSource].map(s => `<span>${esc(s)}</span>`).join(" ");
 }
 
 /* ---------- map ---------- */
@@ -894,7 +904,7 @@ function mapPartyCss(B) {
 }
 function mapLegend() {
   const B = MB, out = ms.among !== "all" ? `<span><i style="--c:var(--axis)"></i>Outside the selected areas</span>` : "", paler = `<span class="muted">· paler = narrower lead</span>`;
-  if (ms.mode === "bloc") return ["netanyahu", "change", "arab"].map(b => `<span><i style="--c:${BLOC[b].c}"></i>${esc(core.blocNames[b])} leads</span>`).join("") + paler + out;
+  if (ms.mode === "bloc") return ["netanyahu", "change", "arab"].map(b => `<span><i style="--c:${BLOC[b].c}"></i>${esc(core.blocNames[b])} ${b === "arab" ? "lead" : "leads"}</span>`).join("") + paler + out;
   if (ms.mode === "party") {
     const css = mapPartyCss(B), won = new Map(), bit = { jewish: 1, jewish_nonharedi: 2, arab: 4 }[ms.among] || 0;
     for (let i = 0; i < B.n; i++) if (!bit || B.pop[i] & bit) won.set(B.win[i], (won.get(B.win[i]) || 0) + 1);
@@ -942,7 +952,8 @@ function renderMap() {
   segmented(c, "Among", ["all", "jewish", "jewish_nonharedi", "arab"].map(id => ({ id, label: PL[id] || id })), ms.among, v => { ms.among = v; redo(); });
   drawMap();
   $("#mLegend").innerHTML = mapLegend();
-  $("#mSource").textContent = ms.year === 2022 ? (MB.placedShare >= 0.999 ? "Central Elections Committee 2022; every home ballot box is placed at its polling station." : `Central Elections Committee 2022; ballot boxes holding ${pct(MB.placedShare)} of the votes at home ballot boxes are placed at their polling stations.`) : M.source;
+  const src = ms.year === 2022 ? (MB.placedShare >= 0.999 ? "Central Elections Committee 2022; every home ballot box is placed at its polling station." : `Central Elections Committee 2022; ballot boxes holding ${pct(MB.placedShare)} of the votes at home ballot boxes are placed at their polling stations.`) : M.source;
+  $("#mSource").innerHTML = [src, "Base map: CBS and Natural Earth."].map(s => `<span>${esc(s)}</span>`).join(" ");
   renderCeiling();
   renderCities();
 }
@@ -1016,7 +1027,54 @@ function mapColors() {
       fi[i] = k; al[i] = 0.85;
     }
   }
-  MAP.col = { pal, fi, al, inG, css, bg: cssColor("--bg"), ink: cssColor("--ink"), ink2: cssColor("--ink2"), axis: cssColor("--axis"), accent: cssColor("--accent") };
+  MAP.col = { pal, fi, al, inG, css, bg: cssColor("--bg"), ink: cssColor("--ink"), ink2: cssColor("--ink2"), axis: cssColor("--axis"), accent: cssColor("--accent"),
+    base: { thin: cssColor("--line2"), edge: cssResolve("color-mix(in srgb, var(--line2), var(--ink2) 35%)") } };
+}
+/* Base map: pale lines under the dots, as in a newspaper map (data/basemap.json, built by scripts/build_basemap.py from
+   CBS statistical areas and Natural Earth). Loaded with the map; one Path2D per kind of line, in units of the map's world
+   (x = degrees of longitude × cos 31.4° from the file's origin, y = degrees of latitude south of it), stroked with the camera. */
+const MBASE = { st: 0, paths: null, lon0: 0, lat0: 0 };   // st: 0 not asked, 1 loading, 2 ready, 3 failed
+/* kind of line, colour, width (px), dashed, opacity at the full view and when zoomed in, zoom range over which it fades in */
+const MBASE_STYLE = [["locality", "thin", 0.5, false, 0.32, 0.7, [2.2, 4.5]], ["council", "thin", 0.55, false, 0.38, 0.75],
+  ["district", "thin", 0.7, false, 0.9, 1], ["golan", "thin", 0.8, true, 0.95, 1], ["green", "thin", 0.8, true, 0.95, 1],
+  ["edge", "edge", 0.8, false, 0.9, 1]];
+function mapBaseLoad() {
+  if (MBASE.st) return;
+  MBASE.st = 1;
+  getJSON("data/basemap.json").then(d => {
+    const q = d.q, paths = {};
+    for (const [kind, arcs] of Object.entries(d.lines)) {
+      const p = new Path2D();
+      for (const a of arcs) {
+        let x = 0, y = 0;
+        for (let i = 0; i < a.length; i += 2) {
+          x += a[i]; y += a[i + 1];
+          if (i) p.lineTo(x / q * MKX, -y / q); else p.moveTo(x / q * MKX, -y / q);
+        }
+      }
+      paths[kind] = p;
+    }
+    Object.assign(MBASE, { paths, lon0: d.lon0, lat0: d.lat0, st: 2 });
+    mapRequest();
+  }).catch(e => { MBASE.st = 3; console.warn("base map", e); });
+}
+/* stroke the base map at scale S (px per world unit) with the world point (wx, wy) of the dots at screen (sx, sy) */
+function mapBase(ctx, S, sx, sy, wx, wy, k, fade = 1) {
+  const B = MBASE.paths, P = MAP.P, C = MAP.col.base, d = MAP.dpr;
+  if (!B) return;
+  const tx = sx + ((MBASE.lon0 - P.lon0) * MKX - wx) * S, ty = sy + (P.lat1 - MBASE.lat0 - wy) * S;
+  const z = mclamp(Math.log2(k) / 4, 0, 1);   // 0 at the full view, 1 from k = 16: lines grow a touch darker and wider
+  ctx.save();
+  ctx.setTransform(d * S, 0, 0, d * S, d * tx, d * ty);
+  ctx.lineJoin = "round"; ctx.lineCap = "round";
+  for (const [kind, col, w, dash, a0, a1, fin] of MBASE_STYLE) {
+    const a = fade * (a0 + (a1 - a0) * z) * (fin ? mclamp((k - fin[0]) / (fin[1] - fin[0]), 0, 1) : 1);
+    if (a < 0.01 || !B[kind]) continue;
+    ctx.globalAlpha = a; ctx.strokeStyle = C[col]; ctx.lineWidth = w * (1 + 0.35 * z) / S;
+    ctx.setLineDash(dash ? [4 / S, 3 / S] : []);
+    ctx.stroke(B[kind]);
+  }
+  ctx.restore();
 }
 /* keep the view inside the country; at k = 1 it is the main frame (north of 30.5°N), and the far south opens up by k ≈ 1.6 */
 function mapClampView(v) {
@@ -1063,6 +1121,8 @@ function mapRender() {
   const ctx = MAP.cv.getContext("2d");
   ctx.setTransform(MAP.dpr, 0, 0, MAP.dpr, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
   const ox = W / 2 - MAP.x * S, oy = H / 2 - MAP.y * S, rs = MAP.s0 / 340 * Math.min(3, Math.pow(k, 0.4));
+  if (!MBASE.st) mapBaseLoad();
+  mapBase(ctx, S, ox, oy, 0, 0, k);
   const sel = MAP.sel, dim = sel >= 0;
   let hn = 0;
   const dot = (i, x, y, r, a) => {
@@ -1092,6 +1152,9 @@ function mapRender() {
     const ix = offx + P.Wd * s - iw - 4, iy = offy + P.Hm * s - ih - 4, ix0 = (34.86 - P.lon0) * MKX, r1 = s / 340;
     const ins = MAP.inset = { x: ix - 6, y: iy - 6, w: iw + 12, h: ih + 12, a: ia, px: wx => ix + (wx - ix0) * s, py: wy => iy + (wy - P.Hm) * s };
     ctx.globalAlpha = ia; ctx.fillStyle = C.bg; ctx.fillRect(ins.x, ins.y, ins.w, ins.h);
+    ctx.save(); ctx.beginPath(); ctx.rect(ins.x, ins.y, ins.w, ins.h); ctx.clip();
+    mapBase(ctx, s, ix, iy, ix0, P.Hm, 1, ia);
+    ctx.restore();
     ctx.strokeStyle = C.axis; ctx.lineWidth = 1; ctx.setLineDash([4, 3]); ctx.strokeRect(ins.x, ins.y, ins.w, ins.h); ctx.setLineDash([]);
     ctx.fillStyle = C.ink2; ctx.font = "12px " + uiFont(); ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
     ctx.direction = I18N.rtl ? "rtl" : "ltr"; ctx.fillText(I18N.t("Eilat & Arava"), ix - 4, iy - 11);
