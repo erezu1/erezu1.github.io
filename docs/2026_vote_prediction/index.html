@@ -376,6 +376,8 @@ footer a{color:var(--ink)}
   .axisx span:nth-child(even){display:none}
   .hist{grid-template-columns:minmax(0,1fr);row-gap:2px}.hist .lab{padding-top:10px}
   .stack{grid-template-columns:minmax(0,34%) minmax(0,1fr);column-gap:8px}.stack .lab{font-size:13.5px}}
+/* a chart's one-line subtitle: what each bar measures */
+.chartsub{margin:0 0 10px;color:var(--ink2);font:400 14.5px/1.45 var(--sans)}
 </style>
 </head>
 <body>
@@ -474,7 +476,7 @@ footer a{color:var(--ink)}
   <p class="dek" id="pDek"></p>
   <div class="twocol">
     <div class="card"><h3 id="flowTitle">How votes moved, 2022 → 2026</h3><div class="controls" id="fControls"></div><div id="flows"></div><p class="source" id="flowSource"></p></div>
-    <div class="card"><h3>Last vote against demographics</h3><div id="pastRank"></div><p class="source" id="pastSource"></p></div>
+    <div class="card"><h3>The last vote vs. demographics</h3><p class="chartsub">Share of the information about a voter's bloc that each clue gives: their previous vote, their demographic traits, or both.</p><div id="pastRank"></div><p class="source" id="pastSource"></p></div>
   </div>
 </div></section>
 
