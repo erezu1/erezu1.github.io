@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="i18n.js"></script>
 <script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
-(function () { var t = ["answer", "questions", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
+(function () { var t = ["answer", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
 <title>Mutual information</title>
 <meta name="description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
 <meta property="og:type" content="website">
@@ -99,9 +99,12 @@ header.top .brand{min-width:0}header.top .brand>span:last-child{min-width:0;over
 .tabs [role=tab][aria-selected=true]::after{transform:scaleX(1)}
 .tabs [role=tab]:focus-visible{outline-offset:-4px}
 html[data-tab] main>section{display:none}
-html[data-tab=answer] #answer,html[data-tab=questions] #questions,html[data-tab=groups] #groups,html[data-tab=turnout] #turnout,
+html[data-tab=answer] #answer,html[data-tab=groups] #groups,html[data-tab=turnout] #turnout,
 html[data-tab=map] #map,html[data-tab=past] #past,html[data-tab=method] #method{display:block;animation:tabin .22s ease-out}
 @keyframes tabin{from{opacity:0}}
+/* "20 questions": the second part of the first tab, under a hairline */
+#questions.subsec{padding-block-start:0}
+#questions.subsec>.wrap{border-block-start:1px solid var(--line2);padding-block-start:clamp(28px,4vw,44px)}
 main>section:focus{outline:none}
 /* touch: the page keeps vertical scrolling and pinch-zoom; a sideways swipe changes tabs (app.js) */
 /* the body clips sideways overflow itself (a value on html stops the body's from passing to the window, where it would
@@ -436,7 +439,7 @@ footer a{color:var(--ink)}
     <button class="help" id="helpBtn" aria-haspopup="dialog" aria-controls="glossary" title="Statistical definitions">?</button>
   </div>
   <nav class="tabbar" aria-label="Sections"><div class="wrap"><div class="tabs" id="tabs" role="tablist">
-    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Traits ranked</a><a role="tab" id="tab-questions" href="#questions" aria-controls="questions" aria-selected="false" tabindex="-1">20 questions</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who voted for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
+    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Traits ranked</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who voted for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
   </div></div></nav>
 </header>
 
@@ -459,9 +462,7 @@ footer a{color:var(--ink)}
     <details class="tbl"><summary>Table view</summary><div class="scroll" id="rankTable"></div></details>
   </div>
 </div></div>
-</section>
-
-<section class="band alt" id="questions"><div class="wrap">
+<div class="band alt subsec" id="questions"><div class="wrap">
   <h2 id="qTitle">If you could ask one question</h2>
   <p class="dek" id="qDek"></p>
   <div class="controls" id="qControls"></div>
@@ -469,7 +470,9 @@ footer a{color:var(--ink)}
     <div class="card"><h3>Best order to ask</h3><div class="steps" id="steps"></div><p class="source" id="stepsSource"></p></div>
     <div class="card"><h3 id="splitsTitle">The best single yes/no question from each trait</h3><div id="splits"></div><p class="source">Each trait's categories split into the two groups that tell the most about the vote.</p><p class="note" id="splitsNote" hidden></p></div>
   </div>
-</div></section>
+</div></div>
+</section>
+
 
 <section class="band" id="groups"><div class="wrap">
   <h2 id="gTitle">Who voted for whom</h2>
@@ -494,8 +497,8 @@ footer a{color:var(--ink)}
   <p class="dek" id="tDek"></p>
   <div class="controls" id="tTop"></div>
   <div class="twocol">
-    <div class="card"><h3>What predicts turnout</h3><div id="tRank"></div><div class="brk" id="tBreak" hidden></div><p class="source" id="tRankSource"></p></div>
-    <div class="card"><h3 id="tChartTitle">Turnout across neighbourhoods</h3><div class="controls" id="tControls"></div><div id="tChart"></div><p class="source" id="tSource"></p></div>
+    <div class="card"><h3>What predicts turnout</h3><div id="tRank"></div><p class="source" id="tRankSource"></p></div>
+    <div class="card"><h3 id="tChartTitle">Turnout across neighbourhoods</h3><p class="small muted" id="tChartNote" style="margin:0 0 10px"></p><div id="tChart"></div><p class="source" id="tSource"></p></div>
   </div>
 </div></section>
 
@@ -531,7 +534,7 @@ footer a{color:var(--ink)}
 </div></section>
 <nav class="pager" id="pager" aria-label="Previous and next tab"><div class="wrap"><div class="pg-row">
   <a class="pg prev" id="pgPrev" href="#answer" hidden><span class="pg-k"><svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Previous</span></span><span class="pg-t"></span></a>
-  <a class="pg next" id="pgNext" href="#questions"><span class="pg-k"><span class="pg-kt">Next</span><svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="pg-t"></span></a>
+  <a class="pg next" id="pgNext" href="#groups"><span class="pg-k"><span class="pg-kt">Next</span><svg class="arr" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="pg-t"></span></a>
 </div></div></nav>
 </main>
 

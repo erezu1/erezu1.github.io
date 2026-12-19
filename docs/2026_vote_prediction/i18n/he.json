@@ -808,6 +808,7 @@
 "Pick any group of respondents, or mark traits as already known, and the chart is recomputed in your browser from the survey answers.": "בחרו כל קבוצת משיבים, או סמנו מאפיינים שכבר ידועים, והתרשים יחושב מחדש בדפדפן מתוך תשובות הסקר.",
 "Pick any set of areas, or mark traits as already known, and the chart is recomputed in your browser from the ballot-box counts.": "בחרו כל קבוצת אזורים, או סמנו מאפיינים שכבר ידועים, והתרשים יחושב מחדש בדפדפן מתוך ספירת הקולות בקלפיות.",
 "Select a trait to see the split.": "בחרו מאפיין כדי לראות את הפילוח.",
+"Click a trait to chart its turnout.": "לחצו על מאפיין כדי לראות את שיעור ההצבעה לפיו.",
 "Whiskers: 90% intervals from resampling.": "קווי השגיאה: רווחים של 90% מדגימה חוזרת.",
 "Computed live in your browser, so the numbers can differ slightly from the preset groups, which were computed in advance.": "החישוב נעשה בזמן אמת בדפדפן, ולכן המספרים עשויים להיות שונים מעט מאלה של הקבוצות המוכנות, שחושבו מראש.",
 "Share removed": "אי־ודאות שהוסרה",
@@ -949,6 +950,10 @@
 "מהמידע מתגלה אחרי {n} שאלות"
 ],
 [
+"דת adds {p}",
+"דת: תוספת של {p}"
+],
+[
 "religion adds {p}",
 "דת: תוספת של {p}"
 ],
@@ -957,19 +962,15 @@
 "דת: תוספת של {p}"
 ],
 [
-"דת adds {p}",
-"דת: תוספת של {p}"
-],
-[
 "רמת דתיות adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
-"religiosity adds {p}",
+"Religiosity adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
-"Religiosity adds {p}",
+"religiosity adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
@@ -989,19 +990,19 @@
 "מגדר: תוספת של {p}"
 ],
 [
-"מגדר adds {p}",
-"מגדר: תוספת של {p}"
-],
-[
 "gender adds {p}",
 "מגדר: תוספת של {p}"
 ],
 [
-"גיל adds {p}",
-"גיל: תוספת של {p}"
+"מגדר adds {p}",
+"מגדר: תוספת של {p}"
 ],
 [
 "age adds {p}",
+"גיל: תוספת של {p}"
+],
+[
+"גיל adds {p}",
 "גיל: תוספת של {p}"
 ],
 [
@@ -1021,6 +1022,10 @@
 "השכלה: תוספת של {p}"
 ],
 [
+"income adds {p}",
+"הכנסה: תוספת של {p}"
+],
+[
 "הכנסה adds {p}",
 "הכנסה: תוספת של {p}"
 ],
@@ -1029,15 +1034,7 @@
 "הכנסה: תוספת של {p}"
 ],
 [
-"income adds {p}",
-"הכנסה: תוספת של {p}"
-],
-[
 "אזור adds {p}",
-"אזור: תוספת של {p}"
-],
-[
-"Region adds {p}",
 "אזור: תוספת של {p}"
 ],
 [
@@ -1045,15 +1042,19 @@
 "אזור: תוספת של {p}"
 ],
 [
+"Region adds {p}",
+"אזור: תוספת של {p}"
+],
+[
+"immigrants (1990s) adds {p}",
+"עולי שנות ה־90: תוספת של {p}"
+],
+[
 "Immigrants (1990s) adds {p}",
 "עולי שנות ה־90: תוספת של {p}"
 ],
 [
 "עולי שנות ה־90 adds {p}",
-"עולי שנות ה־90: תוספת של {p}"
-],
-[
-"immigrants (1990s) adds {p}",
 "עולי שנות ה־90: תוספת של {p}"
 ],
 [
@@ -1069,15 +1070,15 @@
 "סוג יישוב: תוספת של {p}"
 ],
 [
-"מחוז adds {p}",
-"מחוז: תוספת של {p}"
-],
-[
 "District adds {p}",
 "מחוז: תוספת של {p}"
 ],
 [
 "district adds {p}",
+"מחוז: תוספת של {p}"
+],
+[
+"מחוז adds {p}",
 "מחוז: תוספת של {p}"
 ],
 [

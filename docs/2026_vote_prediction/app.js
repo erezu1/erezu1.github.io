@@ -315,7 +315,7 @@ function heroPre(view) {
     R.traits.map(t => [traitLabel(t.id), pct(t.alone?.U, 1), pct(t.unique?.U, 1), pct(t.shapley?.U, 1), t.acc != null ? pct(t.acc) : "–"]));
 }
 /* "Step by step" from the rankings computed in advance: their greedy order, cut where a step adds under 0.2 points
-   (the same cut as the "20 questions" tab) */
+   (the same cut as in "20 questions", under the main chart) */
 function preSteps(R) {
   const out = []; let prev = 0, cum = 0;
   for (const [i, g] of (R.greedy || []).entries()) {
@@ -685,7 +685,7 @@ function heroLive(view) {
     R.map(r => (G.box ? [traitLabel(r.t), pct(r.v, 1)] : [traitLabel(r.t), pct(r.v, 1), `${pct(Math.max(0, r.lo), 1)}–${pct(r.hi, 1)}`, pct(r.p)])));
 }
 
-/* ---------- 20 questions tab (greedy order and best yes/no splits) ---------- */
+/* ---------- 20 questions, under the main chart (greedy order and best yes/no splits) ---------- */
 const qs = { pop: "all" };
 /* "Among Jews, the first question (religiosity) removes …": the core text covers all voters, this the other groups */
 function stepsSentence(R, g) {
@@ -809,16 +809,17 @@ function renderDeciles() {
 /* ---------- turnout ---------- */
 /* Turnout tab: the same Election / Among / View choices as the main chart. 2026 "all areas" comes with the page;
    2022 and the other groups of areas come from data/turnout.json, loaded on first use. */
-const ts = { trait: null, year: 2026, among: "all", view: "alone", focus: null };   // focus: the trait whose split is open
-let turnData = null;
+const ts = { year: 2026, among: "all", view: "alone", focus: null };   // focus: the trait charted beside the ranking
+let turnData = null, turnLoading = null;
+function turnLoad() {
+  return turnLoading ||= getJSON("data/turnout.json").then(d => { turnData = d; }, e => { console.error(e); turnLoading = null; });
+}
 async function turnPick(patch) {
   Object.assign(ts, patch);
-  if ((ts.year !== 2026 || ts.among !== "all") && !turnData) {
-    try { turnData = await getJSON("data/turnout.json"); } catch (e) { console.error(e); Object.assign(ts, { year: 2026, among: "all" }); }
-  }
+  if ((ts.year !== 2026 || ts.among !== "all") && !turnData) { await turnLoad(); if (!turnData) Object.assign(ts, { year: 2026, among: "all" }); }
   renderTurnout();
 }
-function renderTurnout() {
+function renderTurnout(reveal = false) {
   const T = core.turnout, PL = core.popLabels?.boxes || {};
   const key = `${ts.year === 2026 ? "boxes" : "boxes22"}|turnout|${ts.among}`;
   const R = core.rankings[key] || turnData?.rankings?.[key] || core.rankings[T.key];
@@ -844,80 +845,77 @@ function renderTurnout() {
     const b = b26 ? { ...b0, label: b26.label, note: b26.note, sub: num && /\d/.test(b26.sub) ? b26.sub.replace(/\d[\d,]*/, num) : b26.sub } : b0;
     rows.push({ label: b.label, sub: b.sub, v: b.U, kind: "bench", sepLabel: "For comparison", tipHtml: `<b>${pct(b.U, 1)}</b><br>${esc(b.label)}${b.note ? "<br>" + esc(b.note) : ""}` });
   }
-  if (ts.focus && !R.traits.some(t => t.id === ts.focus)) ts.focus = null;   // e.g. a trait the Arab areas lack
-  rankChart($("#tRank"), rows, { view: v, pick: new Set(R.traits.map(t => t.id)), sel: ts.focus, ctl: "tBreak",
-    note: ts.focus ? "" : `<span>${esc("Select a trait to see the split.")}</span>` });
-  renderTurnBreak();
+  if (!R.traits.some(t => t.id === ts.focus)) ts.focus = rows.find(r => r.t)?.t || null;   // at first, or a trait the Arab areas lack: the top one
+  rankChart($("#tRank"), rows, { view: v, pick: new Set(R.traits.map(t => t.id)), sel: ts.focus, ctl: "tChart",
+    note: `<span>${esc("Click a trait to chart its turnout.")}</span>` });
   /* 2022: the 2026 source (in the page's language) with the year and overall turnout swapped, plus a note on the estimate */
   const src22 = [String(T.rankSource).replace("2026", "2022").replace(/\d+(?:\.\d+)?%/, pct(turnData?.deciles?.["2022"]?.all?.all ?? 0.706, 1)), "In 2022 the votes cast elsewhere are estimated for each ballot box."];
   $("#tRankSource").innerHTML = [...(ts.year === 2026 ? [T.rankSource] : src22)].map(s => `<span>${esc(s)}</span>`).join(" ");
-  if (!ts.trait) ts.trait = deciles.traits[0].id;
-  const c = $("#tControls"); c.innerHTML = "";
-  segmented(c, "By", deciles.traits.map(t => ({ id: t.id, label: t.short })), ts.trait, v => { ts.trait = v; renderTurnout(); });
-  const D = deciles.traits.find(t => t.id === ts.trait);
-  const TD = ts.year === 2026 && ts.among === "all" ? null : turnData?.deciles?.[ts.year]?.[ts.among];
-  const tv = TD ? TD.traits[ts.trait].turnout : D.turnout, overall = TD ? TD.all : deciles.turnoutAll, BL = TD ? TD.traits[ts.trait].binLabels : D.binLabels;
-  const el = $("#tChart"), W = el.clientWidth || 480, H = 230, pl = 38, pr = 64, pt = 14, pb = 10;
-  const mx = x => (I18N.rtl ? W - x : x);
-  const lo = Math.floor((Math.min(...tv, overall) - 0.015) / 0.05) * 0.05, hi = Math.max(lo + 0.2, Math.ceil((Math.max(...tv, overall) + 0.015) / 0.05) * 0.05);
-  const X = k => mx(pl + (k + 0.5) * (W - pl - pr) / 10), Y = f => pt + (1 - (f - lo) / (hi - lo)) * (H - pt - pb);
-  let g = "";
-  for (let v = lo; v <= hi + 1e-9; v += 0.05) g += `<line x1="${mx(pl)}" x2="${mx(W - pr)}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="${mx(pl - 6)}" y="${Y(v) + 4}" text-anchor="end" style="font-size:12px;fill:var(--ink2)">${Math.round(v * 100)}%</text>`;
-  g += `<line x1="${mx(pl)}" x2="${mx(W - pr)}" y1="${Y(overall)}" y2="${Y(overall)}" style="stroke:var(--ink2);stroke-dasharray:5 4;stroke-width:1.5"/><text x="${mx(W - pr + 6)}" y="${Y(overall) + 4}" style="font-size:12.5px;fill:var(--ink2)">all ${pct(overall, 0)}</text>`;
-  g += `<polyline points="${tv.map((f, k) => `${X(k)},${Y(f)}`).join(" ")}" style="fill:none;stroke:var(--bar);stroke-width:2.5;stroke-linejoin:round"/>`;
-  const mxI = tv.indexOf(Math.max(...tv)), mnI = tv.indexOf(Math.min(...tv));
-  tv.forEach((f, k) => {
-    const t = tipId(`<b>${pct(f, 1)}</b> turnout<br>Decile ${k + 1}: ${esc(BL[k])}`);
-    g += `<circle cx="${X(k)}" cy="${Y(f)}" r="5.5" style="fill:var(--bar);stroke:var(--bg);stroke-width:2"/><circle cx="${X(k)}" cy="${Y(f)}" r="16" style="fill:transparent" data-tip="${t}" tabindex="0"/>`;
-    if (k === 0 || k === 9 || k === mxI || k === mnI) g += `<text x="${X(k)}" y="${k === mnI ? Y(f) + 21 : Y(f) - 11}" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:var(--ink)">${pct(f)}</text>`;
-  });
-  el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Turnout by decile">${g}</svg>` +
-    `<div style="display:flex;justify-content:space-between;gap:12px;margin-block:2px 0;margin-inline:${pl}px ${pr}px" class="tiny muted">${endLabels(D.lowLabel, D.highLabel)}</div>`;
-  $("#tChartTitle").textContent = `Turnout by ${D.label.charAt(0).toLowerCase() + D.label.slice(1)}`;   // keeps "Haredi"
-  $("#tSource").innerHTML = [T.chartSource].map(s => `<span>${esc(s)}</span>`).join(" ");
+  renderTurnChart(reveal);
 }
 
-/* The Turnout tab's split, as on the main chart: clicking a trait shows turnout in each of its groups of areas, for the
-   chosen election and group of areas (data/turnout.json, loaded on first use); clicking it again, or ×, closes it */
-function renderTurnBreak(reveal = false) {
-  const box = $("#tBreak"), t = ts.focus;
-  if (!t) { box.hidden = true; box.innerHTML = ""; return; }
-  box.hidden = false;
+/* The chart beside the ranking: turnout across the groups of the trait picked there, for the chosen election and group of
+   areas (data/turnout.json, loaded on first use). A scale (income, age, religiosity …) is a line through its groups in
+   order; a list (religion, district, type of place …) is a bar per group. */
+function renderTurnChart(reveal = false) {
+  const el = $("#tChart"), t = ts.focus;
+  if (!t) return;
   if (!turnData) {
-    box.innerHTML = `<p class="small muted">Loading…</p>`;
-    getJSON("data/turnout.json").then(d => { turnData = d; renderTurnBreak(reveal); }, e => { console.error(e); box.hidden = true; });
+    el.innerHTML = `<p class="small muted">${esc(I18N.pick("Loading…", "טוען…"))}</p>`;
+    turnLoad().then(() => { if (turnData) renderTurnChart(reveal); });
     return;
   }
   const S = turnData.split?.[ts.year]?.[ts.among], rows = S?.traits?.[t];
-  if (!rows?.length) { box.hidden = true; box.innerHTML = ""; return; }
-  const VS = voteStyle("turnout", ["voted", "abstain"], "boxes"), he = I18N.lang === "he";
-  const name = traitLabel(t), PL = core.popLabels?.boxes || {}, where = ts.among === "all" ? "" : ` · ${PL[ts.among] || ts.among}`;
-  const head = I18N.pick(`Turnout by ${name.charAt(0).toLowerCase() + name.slice(1)}, ${ts.year}${where}`, `שיעור ההצבעה לפי ${name}, ${ts.year}${where}`);
-  const note = (core.traits[t]?.note ? I18N.pick("By neighbourhood: ", "לפי השכונה: ") + core.traits[t].note + ". " : "") +
+  if (!rows?.length) { el.innerHTML = ""; return; }
+  const he = I18N.lang === "he", name = traitLabel(t), PL = core.popLabels?.boxes || {}, where = ts.among === "all" ? "" : ` · ${PL[ts.among] || ts.among}`;
+  $("#tChartTitle").textContent = I18N.pick(`Turnout by ${name.charAt(0).toLowerCase() + name.slice(1)}, ${ts.year}${where}`, `שיעור ההצבעה לפי ${name}, ${ts.year}${where}`);
+  $("#tChartNote").textContent = (core.traits[t]?.note ? I18N.pick("By neighbourhood: ", "לפי השכונה: ") + core.traits[t].note + ". " : "") +
     I18N.pick(`Overall turnout: ${pct(S.all, 1)}.`, `שיעור ההצבעה הכולל: ${pct(S.all, 1)}.`);
-  const phrase = I18N.pick("of eligible voters", "מבעלי זכות הבחירה");
-  box.innerHTML = `<div class="brk-head"><h3>${esc(head)}</h3><button type="button" class="brk-x" aria-label="Close">×</button></div>` +
-    `<p class="small muted brk-note">${esc(note)}</p>` +
-    `<div class="legend">${["voted", "abstain"].map(v => `<span><i style="--c:${VS.get(v).c}"></i>${esc(VS.get(v).short)}</span>`).join("")}</div><div class="stack">` +
-    rows.map(r => {
-      const grp = he ? r.labelHe : r.label;
-      return `<div class="lab">${esc(grp)}<small>${esc(I18N.pick(`${fmtInt(r.eligible)} eligible voters`, `${fmtInt(r.eligible)} בעלי זכות בחירה`))}</small></div>` +
-        sbar(["voted", "abstain"].map(v => ({ id: v, f: v === "voted" ? r.turnout : 1 - r.turnout, c: VS.get(v).c, dk: VS.get(v).dk, name: VS.get(v).name, grp })), phrase);
-    }).join("") + `</div>`;
-  if (reveal && box.getBoundingClientRect().top > innerHeight - 120) box.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  const lab = r => (he ? r.labelHe : r.label), tip = r => tipId(`<b>${pct(r.turnout, 1)}</b> ${esc(I18N.pick("turnout", "שיעור הצבעה"))}<br>${esc(lab(r))}<br>` +
+    `<span style="opacity:.75">${esc(I18N.pick(`${fmtInt(r.eligible)} eligible voters`, `${fmtInt(r.eligible)} בעלי זכות בחירה`))}</span>`);
+  if (core.traits[t]?.ordered) turnLine(el, rows, S.all, lab, tip); else turnBars(el, rows, S.all, lab, tip);
+  $("#tSource").innerHTML = [core.turnout.chartSource].map(x => `<span>${esc(x)}</span>`).join(" ");
+  const card = el.closest(".card");
+  if (reveal && card.getBoundingClientRect().top > innerHeight - 160) card.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+/* a scale: one point per group, in order, on an axis zoomed to the data, with the overall turnout dashed */
+function turnLine(el, rows, overall, lab, tip) {
+  const tv = rows.map(r => r.turnout), n = tv.length;
+  const W = el.clientWidth || 480, H = 230, pl = 38, pr = 64, pt = 14, pb = 10;
+  const mx = x => (I18N.rtl ? W - x : x);
+  const lo = Math.floor((Math.min(...tv, overall) - 0.015) / 0.05) * 0.05, hi = Math.max(lo + 0.2, Math.ceil((Math.max(...tv, overall) + 0.015) / 0.05) * 0.05);
+  const X = k => mx(pl + (k + 0.5) * (W - pl - pr) / n), Y = f => pt + (1 - (f - lo) / (hi - lo)) * (H - pt - pb);
+  let g = "";
+  for (let v = lo; v <= hi + 1e-9; v += 0.05) g += `<line x1="${mx(pl)}" x2="${mx(W - pr)}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)"/><text x="${mx(pl - 6)}" y="${Y(v) + 4}" text-anchor="end" style="font-size:12px;fill:var(--ink2)">${Math.round(v * 100)}%</text>`;
+  g += `<line x1="${mx(pl)}" x2="${mx(W - pr)}" y1="${Y(overall)}" y2="${Y(overall)}" style="stroke:var(--ink2);stroke-dasharray:5 4;stroke-width:1.5"/><text x="${mx(W - pr + 6)}" y="${Y(overall) + 4}" style="font-size:12.5px;fill:var(--ink2)">${esc(I18N.pick(`all ${pct(overall, 0)}`, `סה״כ ${pct(overall, 0)}`))}</text>`;
+  g += `<polyline points="${tv.map((f, k) => `${X(k)},${Y(f)}`).join(" ")}" style="fill:none;stroke:var(--bar);stroke-width:2.5;stroke-linejoin:round"/>`;
+  const mxI = tv.indexOf(Math.max(...tv)), mnI = tv.indexOf(Math.min(...tv));
+  rows.forEach((r, k) => {
+    const f = r.turnout;
+    g += `<circle cx="${X(k)}" cy="${Y(f)}" r="5.5" style="fill:var(--bar);stroke:var(--bg);stroke-width:2"/><circle cx="${X(k)}" cy="${Y(f)}" r="16" style="fill:transparent" data-tip="${tip(r)}" tabindex="0"/>`;
+    if (k === 0 || k === n - 1 || k === mxI || k === mnI) g += `<text x="${X(k)}" y="${k === mnI ? Y(f) + 21 : Y(f) - 11}" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:var(--ink)">${pct(f)}</text>`;
+  });
+  el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(I18N.pick("Turnout by group", "שיעור ההצבעה לפי קבוצה"))}">${g}</svg>` +
+    `<div style="display:flex;justify-content:space-between;gap:12px;margin-block:2px 0;margin-inline:${pl}px ${pr}px" class="tiny muted">${endLabels(lab(rows[0]), lab(rows[n - 1]))}</div>`;
+}
+/* a list: a bar per group from zero, and the overall turnout for comparison */
+function turnBars(el, rows, overall, lab, tip) {
+  const sc = x => Math.max(0, Math.min(1, x)) * 100, ticks = [0, 0.25, 0.5, 0.75, 1];
+  const row = (label, f, t, cls = "") => `<div class="row" data-tip="${t}" tabindex="0"><div class="lab">${esc(label)}</div>` +
+    `<div class="track"><div class="bar${cls}" style="width:${sc(f)}%"></div></div><div class="val">${pct(f)}</div></div>`;
+  const allT = tipId(`<b>${pct(overall, 1)}</b> ${esc(I18N.pick("turnout", "שיעור הצבעה"))}<br>${esc(I18N.pick("Overall", "בסך הכול"))}`);
+  el.innerHTML = `<div class="gridwrap"><div class="rank">` + rows.map(r => row(lab(r), r.turnout, tip(r))).join("") +
+    `<div class="sep">${esc(I18N.pick("For comparison", "להשוואה"))}</div>` + row(I18N.pick("Overall", "בסך הכול"), overall, allT, " total") +
+    `</div></div><div class="rank" style="margin-top:0"><div></div><div class="axisx">` +
+    ticks.map((x, i) => `<span style="inset-inline-start:${sc(x)}%">${i === ticks.length - 1 ? "<bdi>100%</bdi>" : Math.round(x * 100)}</span>`).join("") + `</div><div></div></div>`;
 }
 $("#tRank").addEventListener("click", e => {
   const b = e.target.closest("button.lab[data-t]") || e.target.closest(".row")?.querySelector("button.lab[data-t]");
   if (!b || !core) return;
   const id = b.dataset.t;
-  ts.focus = ts.focus === id ? null : id;
-  renderTurnout(); renderTurnBreak(true);
+  ts.focus = id;
+  renderTurnout(true);
   $("#tRank").querySelector(`button.lab[data-t="${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
-});
-$("#tBreak").addEventListener("click", e => {
-  if (!e.target.closest(".brk-x")) return;
-  const id = ts.focus; ts.focus = null; renderTurnout();
-  $("#tRank").querySelector(`button.lab[data-t="${CSS.escape(id || "")}"]`)?.focus();
 });
 
 /* ---------- map ---------- */
