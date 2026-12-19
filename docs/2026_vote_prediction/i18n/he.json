@@ -550,8 +550,8 @@
 "33 to 40": "33 עד 40",
 "What predicts the Israeli vote": "מה מנבא את ההצבעה בישראל",
 "What predicts the vote": "מה מנבא את ההצבעה",
-"What gives it away": "מה מסגיר",
-"What gives it away: what predicts the Israeli vote": "מה מסגיר: מה מנבא את ההצבעה בישראל",
+"Mutual information": "מידע הדדי",
+"Mutual information: what predicts the Israeli vote": "מידע הדדי: מה מנבא את ההצבעה בישראל",
 "Language": "שפה",
 "Sections": "פרקים",
 "Traits ranked": "דירוג המאפיינים",
@@ -604,7 +604,7 @@
 "If you could ask one question": "אילו יכולתם לשאול שאלה אחת",
 "Best order to ask": "סדר השאלות הטוב ביותר",
 "The best single yes/no question from each trait": "שאלת הכן/לא הטובה ביותר מכל מאפיין",
-"Each trait's categories split into the two groups that tell the most about the vote.": "הקטגוריות של כל מאפיין מחולקות לשתי הקבוצות שמגלות הכי הרבה על ההצבעה.",
+"Each trait's categories split into the two groups that tell the most about the vote.": "הקטגוריות של כל מאפיין מחולקות לשתי הקבוצות שמנבאות הכי טוב את ההצבעה.",
 "known after 1 question": "מהמידע מתגלה אחרי שאלה אחת",
 "Ask": "שאלו על",
 "then": "ואז על",
@@ -632,7 +632,7 @@
 "Turnout by decile": "שיעור ההצבעה לפי עשירון",
 "Where you vote says a lot": "המקום שבו מצביעים אומר הרבה",
 "Map of ballot boxes": "מפת הקלפיות",
-"How much your address tells": "כמה הכתובת מגלה",
+"How much your address tells": "כמה הכתובת מנבאת",
 "How the twelve biggest cities voted": "איך הצביעו שתים־עשרה הערים הגדולות",
 "Central Elections Committee 2026, votes cast at home ballot boxes.": "ועדת הבחירות המרכזית 2026, קולות שהוטלו בקלפיות רגילות.",
 "Central Elections Committee 2022; every home ballot box is placed at its polling station.": "ועדת הבחירות המרכזית 2022; כל קלפי רגילה ממוקמת במקום הקלפי שלה.",
@@ -691,7 +691,7 @@
 "The statistics, defined": "המדדים הסטטיסטיים: הגדרות",
 "The setup": "נקודת המוצא",
 "Entropy: how uncertain the vote is": "אנטרופיה: כמה אי־ודאות יש בהצבעה",
-"Mutual information: what the trait reveals": "מידע הדדי: מה המאפיין מגלה",
+"Mutual information: what the trait reveals": "מידע הדדי: כמה המאפיין מנבא",
 "Share of uncertainty removed (the headline number)": "שיעור אי־הוודאות שהמאפיין מסיר (המספר המרכזי)",
 "Guessing accuracy": "דיוק הניחוש",
 "Variance explained": "השונות המוסברת",
@@ -792,7 +792,7 @@
 "The ballot-box data counts every vote in this group.": "נתוני הקלפיות סופרים כל קול בקבוצה הזאת.",
 "Show Arab areas in the ballot-box data": "הצגת האזורים הערביים בנתוני הקלפיות",
 "Switch to the ballot-box data": "מעבר לנתוני הקלפיות",
-"The bars beside it show how much knowing where someone votes tells you about their vote.": "העמודות לצדה מראות כמה הידיעה איפה מישהו מצביע מגלה על ההצבעה שלו.",
+"The bars beside it show how much knowing where someone votes tells you about their vote.": "העמודות לצדה מראות כמה הידיעה איפה מישהו מצביע מנבאת את ההצבעה שלו.",
 "religiosity": "רמת דתיות",
 "average religiosity (0 = all secular, 100 = all haredi)": "רמת הדתיות הממוצעת (0 = כולם חילונים, 100 = כולם חרדים)",
 "degrees": "תארים",
@@ -815,7 +815,7 @@
 "Ranks first": "במקום הראשון",
 "Adds": "מוסיף",
 "Together": "יחד",
-"Each step adds the trait that tells the most once those above it are known.": "בכל שלב נוסף המאפיין שמגלה הכי הרבה כשאלה שמעליו כבר ידועים.",
+"Each step adds the trait that tells the most once those above it are known.": "בכל שלב נוסף המאפיין שמנבא הכי טוב כשאלה שמעליו כבר ידועים.",
 "A trait measured within groups that known traits or earlier steps set also loses what it would show by chance, because small groups make any trait look telling.": "כשמאפיין נמדד בתוך קבוצות שנקבעו לפי מאפיינים ידועים או לפי שלבים קודמים, מופחת ממנו גם מה שהיה מראה במקרה, כי בקבוצות קטנות כל מאפיין נראה מנבא.",
 "The list stops when the next gain could be chance.": "הרשימה נעצרת כשהתוספת הבאה עשויה להיות מקרית.",
 "What a trait adds to the known ones is measured within each combination of them.": "מה שמאפיין מוסיף על המאפיינים הידועים נמדד בתוך כל צירוף שלהם.",
@@ -831,7 +831,7 @@
 "on top of the traits above": "מעבר למאפיינים שמעליו",
 "areas": "אזורים",
 "Custom group": "קבוצה מותאמת",
-"How much each trait reveals about the vote": "כמה כל מאפיין מגלה על ההצבעה",
+"How much each trait reveals about the vote": "כמה כל מאפיין מנבא את ההצבעה",
 "Information gained (the headline number)": "המידע שהמאפיין נותן (המספר המרכזי)",
 "Information": "מידע",
 ": it gives": ": הוא נותן",
@@ -953,15 +953,15 @@
 "דת: תוספת של {p}"
 ],
 [
-"דת adds {p}",
-"דת: תוספת של {p}"
-],
-[
 "Religion adds {p}",
 "דת: תוספת של {p}"
 ],
 [
-"Religiosity adds {p}",
+"דת adds {p}",
+"דת: תוספת של {p}"
+],
+[
+"רמת דתיות adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
@@ -969,11 +969,11 @@
 "רמת דתיות: תוספת של {p}"
 ],
 [
-"רמת דתיות adds {p}",
+"Religiosity adds {p}",
 "רמת דתיות: תוספת של {p}"
 ],
 [
-"Ethnic origin adds {p}",
+"ethnic origin adds {p}",
 "מוצא: תוספת של {p}"
 ],
 [
@@ -981,8 +981,12 @@
 "מוצא: תוספת של {p}"
 ],
 [
-"ethnic origin adds {p}",
+"Ethnic origin adds {p}",
 "מוצא: תוספת של {p}"
+],
+[
+"Gender adds {p}",
+"מגדר: תוספת של {p}"
 ],
 [
 "מגדר adds {p}",
@@ -993,11 +997,7 @@
 "מגדר: תוספת של {p}"
 ],
 [
-"Gender adds {p}",
-"מגדר: תוספת של {p}"
-],
-[
-"Age adds {p}",
+"גיל adds {p}",
 "גיל: תוספת של {p}"
 ],
 [
@@ -1005,8 +1005,12 @@
 "גיל: תוספת של {p}"
 ],
 [
-"גיל adds {p}",
+"Age adds {p}",
 "גיל: תוספת של {p}"
+],
+[
+"Education adds {p}",
+"השכלה: תוספת של {p}"
 ],
 [
 "education adds {p}",
@@ -1017,20 +1021,20 @@
 "השכלה: תוספת של {p}"
 ],
 [
-"Education adds {p}",
-"השכלה: תוספת של {p}"
-],
-[
-"income adds {p}",
-"הכנסה: תוספת של {p}"
-],
-[
 "הכנסה adds {p}",
 "הכנסה: תוספת של {p}"
 ],
 [
 "Income adds {p}",
 "הכנסה: תוספת של {p}"
+],
+[
+"income adds {p}",
+"הכנסה: תוספת של {p}"
+],
+[
+"אזור adds {p}",
+"אזור: תוספת של {p}"
 ],
 [
 "Region adds {p}",
@@ -1041,15 +1045,11 @@
 "אזור: תוספת של {p}"
 ],
 [
-"אזור adds {p}",
-"אזור: תוספת של {p}"
-],
-[
-"עולי שנות ה־90 adds {p}",
+"Immigrants (1990s) adds {p}",
 "עולי שנות ה־90: תוספת של {p}"
 ],
 [
-"Immigrants (1990s) adds {p}",
+"עולי שנות ה־90 adds {p}",
 "עולי שנות ה־90: תוספת של {p}"
 ],
 [
@@ -1057,11 +1057,11 @@
 "עולי שנות ה־90: תוספת של {p}"
 ],
 [
-"Locality type adds {p}",
+"סוג יישוב adds {p}",
 "סוג יישוב: תוספת של {p}"
 ],
 [
-"סוג יישוב adds {p}",
+"Locality type adds {p}",
 "סוג יישוב: תוספת של {p}"
 ],
 [
@@ -1069,7 +1069,7 @@
 "סוג יישוב: תוספת של {p}"
 ],
 [
-"district adds {p}",
+"מחוז adds {p}",
 "מחוז: תוספת של {p}"
 ],
 [
@@ -1077,7 +1077,7 @@
 "מחוז: תוספת של {p}"
 ],
 [
-"מחוז adds {p}",
+"district adds {p}",
 "מחוז: תוספת של {p}"
 ],
 [
@@ -1730,7 +1730,7 @@
 ],
 [
 "Among {g}, {t} tells the most, and no other trait adds much once it is known.",
-"בקרב {g}, {t} מגלה הכי הרבה, ושום מאפיין אחר לא מוסיף הרבה אחריו."
+"בקרב {g}, המאפיין המנבא ביותר הוא {t}, ושום מאפיין אחר לא מוסיף הרבה אחריו."
 ],
 [
 "Among {g}, once {k} is known, the most telling trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
@@ -1746,7 +1746,7 @@
 ],
 [
 "Among {g}, once {k} is known, {t} tells the most, and no other trait adds much once it is known.",
-"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין אחר לא מוסיף הרבה אחריו."
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}, ושום מאפיין אחר לא מוסיף הרבה אחריו."
 ],
 [
 "Among {g}, once {k} are known, the most telling trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
@@ -1762,7 +1762,7 @@
 ],
 [
 "Among {g}, once {k} are known, {t} tells the most, and no other trait adds much once it is known.",
-"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין אחר לא מוסיף הרבה אחריו."
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}, ושום מאפיין אחר לא מוסיף הרבה אחריו."
 ],
 [
 "Among {g}, the most telling neighbourhood trait is {t}: it removes {p} of the uncertainty about the {noun}, ahead of {t2} ({p2}).",
@@ -1778,7 +1778,7 @@
 ],
 [
 "Among {g}, {t} tells the most, and no other neighbourhood trait adds much once it is known.",
-"בקרב {g}, {t} מגלה הכי הרבה, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
+"בקרב {g}, המאפיין המנבא ביותר הוא {t}, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
 ],
 [
 "Among {g}, once {k} is known, the most telling neighbourhood trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
@@ -1794,7 +1794,7 @@
 ],
 [
 "Among {g}, once {k} is known, {t} tells the most, and no other neighbourhood trait adds much once it is known.",
-"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
 ],
 [
 "Among {g}, once {k} are known, the most telling neighbourhood trait is {t}: it removes {p} of the remaining uncertainty about the {noun}, ahead of {t2} ({p2}).",
@@ -1810,7 +1810,7 @@
 ],
 [
 "Among {g}, once {k} are known, {t} tells the most, and no other neighbourhood trait adds much once it is known.",
-"בקרב {g}, בהינתן {k}, {t} מגלה הכי הרבה, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
+"בקרב {g}, בהינתן {k}, המאפיין המנבא ביותר הוא {t}, ושום מאפיין שכונה אחר לא מוסיף הרבה אחריו."
 ],
 [
 "of the information about the {noun}",

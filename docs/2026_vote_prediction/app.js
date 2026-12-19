@@ -1,4 +1,4 @@
-/* What gives it away (what predicts the Israeli vote) — page logic. Data files in data/ are produced by scripts/build_site_data.py */
+/* Mutual information (what predicts the Israeli vote) — page logic. Data files in data/ are produced by scripts/build_site_data.py */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -107,8 +107,9 @@ function voteStyle(outcome, ids, lens) {
 }
 
 /* ---------- ranking chart (used by turnout and past vote; the hero draws its own bars with heroBars) ---------- */
-function rankChart(el, rows, { max = null, view = "alone", note = "" } = {}) {
-  /* rows: [{label, sub, v, lo, hi, kind: 'trait'|'bench'|'total', tipHtml}] */
+function rankChart(el, rows, { max = null, view = "alone", note = "", pick = null, sel = null, ctl = "" } = {}) {
+  /* rows: [{label, sub, v, lo, hi, kind: 'trait'|'bench'|'total', tipHtml, t}]; a row whose trait t is in pick gets a button
+     that opens its split (in the element ctl), and sel marks the one open */
   const vmax = max ?? Math.max(0.05, ...rows.map(r => Math.max(r.v ?? 0, r.hi ?? 0)));
   const scale = x => Math.max(0, Math.min(1, x / vmax)) * 100;
   const ticks = niceTicks(vmax);
@@ -120,10 +121,12 @@ function rankChart(el, rows, { max = null, view = "alone", note = "" } = {}) {
     } else if (r.kind !== "trait" && !sepDone) { html += `<div class="sep">${esc(r.sepLabel || "For comparison")}</div>`; sepDone = true; }
     const isTop = r.highlight === true || (r.group === undefined && r.kind === "trait" && !topDone && r.highlight !== false);
     if (isTop) topDone = true;
-    const t = tipId(r.tipHtml || `<b>${pct(r.v, 1)}</b><br>${esc(r.label)}`);
+    const can = !!(r.t && pick?.has(r.t)), on = can && r.t === sel;
+    const t = tipId((r.tipHtml || `<b>${pct(r.v, 1)}</b><br>${esc(r.label)}`) + (can ? `<br><i>Click to see the split</i>` : ""));
     const ci = Number.isFinite(r.lo) && Number.isFinite(r.hi) ? `<div class="ci" style="inset-inline-start:${scale(Math.max(0, r.lo))}%;width:${Math.max(0.5, scale(r.hi) - scale(Math.max(0, r.lo)))}%"></div>` : "";
-    html += `<div class="row ${isTop ? "top" : ""}" data-tip="${t}" tabindex="0">
-      <div class="lab">${esc(r.label)}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</div>
+    const lab = `${esc(r.label)}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}`;
+    html += `<div class="row ${isTop ? "top" : ""}${on ? " sel" : ""}" data-tip="${t}"${can ? "" : ' tabindex="0"'}>
+      ${can ? `<button type="button" class="lab" data-t="${esc(r.t)}" data-tip="${t}" aria-expanded="${on}" aria-controls="${ctl}">${lab}</button>` : `<div class="lab">${lab}</div>`}
       <div class="track"><div class="bar ${r.kind === "bench" ? "bench" : r.kind === "total" ? "total" : ""}" style="width:${scale(Math.max(0, r.v))}%"></div>${ci}</div>
       <div class="val">${pct(r.v, r.v < 0.1 ? 1 : 0)}</div></div>`;
   }
@@ -806,7 +809,7 @@ function renderDeciles() {
 /* ---------- turnout ---------- */
 /* Turnout tab: the same Election / Among / View choices as the main chart. 2026 "all areas" comes with the page;
    2022 and the other groups of areas come from data/turnout.json, loaded on first use. */
-const ts = { trait: null, year: 2026, among: "all", view: "alone" };
+const ts = { trait: null, year: 2026, among: "all", view: "alone", focus: null };   // focus: the trait whose split is open
 let turnData = null;
 async function turnPick(patch) {
   Object.assign(ts, patch);
@@ -830,7 +833,7 @@ function renderTurnout() {
   const bench26 = core.rankings[`boxes|turnout|${ts.among}`]?.bench || [];   // localized labels and notes (same in both years)
   const v = ts.view, vName = VIEWS.find(x => x.id === v)?.label || v;
   const rows = R.traits.filter(t => t[v]).slice().sort((a, b) => b[v].U - a[v].U).map(t => ({
-    label: traitLabel(t.id), sub: traitSub(t.id), v: Math.max(0, t[v].U), kind: "trait",
+    label: traitLabel(t.id), sub: traitSub(t.id), v: Math.max(0, t[v].U), kind: "trait", t: t.id,
     tipHtml: `<b><bdi dir="ltr">${pct(t[v].U, 1)}</bdi></b> of the information about turning out<br>${esc(traitLabel(t.id))} of the neighbourhood` + (v !== "alone" ? `<br>${esc(vName)}` : "") +
       (t.acc != null ? `<br>Guess right ${pct(t.acc)} of the time (vs ${pct(t.acc0)} without it)` : "") +
       (t.alone?.I != null ? `<br>${t.alone.I.toFixed(3)} bits of ${R.H.toFixed(2)}` : "")
@@ -841,7 +844,10 @@ function renderTurnout() {
     const b = b26 ? { ...b0, label: b26.label, note: b26.note, sub: num && /\d/.test(b26.sub) ? b26.sub.replace(/\d[\d,]*/, num) : b26.sub } : b0;
     rows.push({ label: b.label, sub: b.sub, v: b.U, kind: "bench", sepLabel: "For comparison", tipHtml: `<b>${pct(b.U, 1)}</b><br>${esc(b.label)}${b.note ? "<br>" + esc(b.note) : ""}` });
   }
-  rankChart($("#tRank"), rows, { view: v });
+  if (ts.focus && !R.traits.some(t => t.id === ts.focus)) ts.focus = null;   // e.g. a trait the Arab areas lack
+  rankChart($("#tRank"), rows, { view: v, pick: new Set(R.traits.map(t => t.id)), sel: ts.focus, ctl: "tBreak",
+    note: ts.focus ? "" : `<span>${esc("Select a trait to see the split.")}</span>` });
+  renderTurnBreak();
   /* 2022: the 2026 source (in the page's language) with the year and overall turnout swapped, plus a note on the estimate */
   const src22 = [String(T.rankSource).replace("2026", "2022").replace(/\d+(?:\.\d+)?%/, pct(turnData?.deciles?.["2022"]?.all?.all ?? 0.706, 1)), "In 2022 the votes cast elsewhere are estimated for each ballot box."];
   $("#tRankSource").innerHTML = [...(ts.year === 2026 ? [T.rankSource] : src22)].map(s => `<span>${esc(s)}</span>`).join(" ");
@@ -870,6 +876,49 @@ function renderTurnout() {
   $("#tChartTitle").textContent = `Turnout by ${D.label.charAt(0).toLowerCase() + D.label.slice(1)}`;   // keeps "Haredi"
   $("#tSource").innerHTML = [T.chartSource].map(s => `<span>${esc(s)}</span>`).join(" ");
 }
+
+/* The Turnout tab's split, as on the main chart: clicking a trait shows turnout in each of its groups of areas, for the
+   chosen election and group of areas (data/turnout.json, loaded on first use); clicking it again, or ×, closes it */
+function renderTurnBreak(reveal = false) {
+  const box = $("#tBreak"), t = ts.focus;
+  if (!t) { box.hidden = true; box.innerHTML = ""; return; }
+  box.hidden = false;
+  if (!turnData) {
+    box.innerHTML = `<p class="small muted">Loading…</p>`;
+    getJSON("data/turnout.json").then(d => { turnData = d; renderTurnBreak(reveal); }, e => { console.error(e); box.hidden = true; });
+    return;
+  }
+  const S = turnData.split?.[ts.year]?.[ts.among], rows = S?.traits?.[t];
+  if (!rows?.length) { box.hidden = true; box.innerHTML = ""; return; }
+  const VS = voteStyle("turnout", ["voted", "abstain"], "boxes"), he = I18N.lang === "he";
+  const name = traitLabel(t), PL = core.popLabels?.boxes || {}, where = ts.among === "all" ? "" : ` · ${PL[ts.among] || ts.among}`;
+  const head = I18N.pick(`Turnout by ${name.charAt(0).toLowerCase() + name.slice(1)}, ${ts.year}${where}`, `שיעור ההצבעה לפי ${name}, ${ts.year}${where}`);
+  const note = (core.traits[t]?.note ? I18N.pick("By neighbourhood: ", "לפי השכונה: ") + core.traits[t].note + ". " : "") +
+    I18N.pick(`Overall turnout: ${pct(S.all, 1)}.`, `שיעור ההצבעה הכולל: ${pct(S.all, 1)}.`);
+  const phrase = I18N.pick("of eligible voters", "מבעלי זכות הבחירה");
+  box.innerHTML = `<div class="brk-head"><h3>${esc(head)}</h3><button type="button" class="brk-x" aria-label="Close">×</button></div>` +
+    `<p class="small muted brk-note">${esc(note)}</p>` +
+    `<div class="legend">${["voted", "abstain"].map(v => `<span><i style="--c:${VS.get(v).c}"></i>${esc(VS.get(v).short)}</span>`).join("")}</div><div class="stack">` +
+    rows.map(r => {
+      const grp = he ? r.labelHe : r.label;
+      return `<div class="lab">${esc(grp)}<small>${esc(I18N.pick(`${fmtInt(r.eligible)} eligible voters`, `${fmtInt(r.eligible)} בעלי זכות בחירה`))}</small></div>` +
+        sbar(["voted", "abstain"].map(v => ({ id: v, f: v === "voted" ? r.turnout : 1 - r.turnout, c: VS.get(v).c, dk: VS.get(v).dk, name: VS.get(v).name, grp })), phrase);
+    }).join("") + `</div>`;
+  if (reveal && box.getBoundingClientRect().top > innerHeight - 120) box.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+$("#tRank").addEventListener("click", e => {
+  const b = e.target.closest("button.lab[data-t]") || e.target.closest(".row")?.querySelector("button.lab[data-t]");
+  if (!b || !core) return;
+  const id = b.dataset.t;
+  ts.focus = ts.focus === id ? null : id;
+  renderTurnout(); renderTurnBreak(true);
+  $("#tRank").querySelector(`button.lab[data-t="${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
+});
+$("#tBreak").addEventListener("click", e => {
+  if (!e.target.closest(".brk-x")) return;
+  const id = ts.focus; ts.focus = null; renderTurnout();
+  $("#tRank").querySelector(`button.lab[data-t="${CSS.escape(id || "")}"]`)?.focus();
+});
 
 /* ---------- map ---------- */
 /* canvas needs concrete colours: resolve a CSS custom property (which may use light-dark()) */
@@ -1101,7 +1150,7 @@ function mapFrame(now) {
   mapDraw();
 }
 function mapDraw() {
-  if (!boxes || !core) return;
+  if (!boxes || !core || lazyHold("map")) return;   // on phones the map waits until it scrolls near (see the tabs code)
   if (!MB) MB = boxes;
   if (!MAP.P) mapPrep();
   if (!MAP.col) mapColors();
@@ -1623,9 +1672,20 @@ async function loadMicro(id) {
 }
 /* ---------- sideways-scroll cues: fade the edge that still has content (formulas in the help window, option rows on phones) ---------- */
 const CUE_SEL = ".gl-body .eq, .gl-body :not(.katex-display)>.katex, .controls .seg";
+/* a help-window formula a little too wide for the column is set slightly smaller; one much too wide scrolls sideways.
+   KaTeX boxes stick out a pixel or two, so small overhangs count as fitting. */
+function fitFormula(el) {
+  if (!el.clientWidth) return;                          // help window closed
+  if (el.classList.contains("eq")) {
+    el.style.fontSize = "";
+    const r = el.scrollWidth / el.clientWidth;
+    if (r > 1.004 && r < 1.15) el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) / r * 0.985).toFixed(2) + "px";
+  }
+  el.classList.toggle("scrolls", el.scrollWidth - el.clientWidth > 3);
+}
 function scrollCue(el) {
   const max = el.scrollWidth - el.clientWidth;
-  if (max <= 1) { el.classList.remove("fadeL", "fadeR"); return; }
+  if (max <= 3) { el.classList.remove("fadeL", "fadeR"); return; }
   const x = Math.abs(el.scrollLeft), rtl = getComputedStyle(el).direction === "rtl";
   const atStart = x > 1, atEnd = x < max - 1;           // "more before" / "more after"
   el.classList.toggle(rtl ? "fadeR" : "fadeL", atStart);
@@ -1634,7 +1694,7 @@ function scrollCue(el) {
 let cueRaf = 0;
 function scrollCues() {
   cancelAnimationFrame(cueRaf);
-  cueRaf = requestAnimationFrame(() => document.querySelectorAll(CUE_SEL).forEach(scrollCue));
+  cueRaf = requestAnimationFrame(() => document.querySelectorAll(CUE_SEL).forEach(el => { if (el.closest(".gl-body")) fitFormula(el); scrollCue(el); }));
 }
 document.addEventListener("scroll", e => { if (e.target.matches?.(CUE_SEL)) scrollCue(e.target); }, true);
 addEventListener("resize", scrollCues);
@@ -1722,7 +1782,8 @@ function updatePager() {
   set($("#pgNext"), last ? 0 : i + 1, last ? "Back to the start" : "Next");
   $("#pager").classList.toggle("alt", document.getElementById(curTab).classList.contains("alt"));
 }
-/* showTab is the one place a tab becomes visible; it also fires a "tabchange" event on document */
+/* showTab is the one place a tab becomes visible (on phones: the one place the section in view becomes current);
+   it also fires a "tabchange" event on document */
 function showTab(id) {
   if (!TABS.includes(id)) id = TABS[0];
   const changed = id !== curTab;
@@ -1731,22 +1792,24 @@ function showTab(id) {
   tabEls.forEach((a, i) => { const on = TABS[i] === id; a.setAttribute("aria-selected", String(on)); a.tabIndex = on ? 0 : -1; });
   updatePager(); setTitle();
   tip.style.opacity = 0;
-  if (changed) { redrawTab(id); document.dispatchEvent(new CustomEvent("tabchange", { detail: { tab: id } })); }
+  if (changed) { if (!streamOn) redrawTab(id); document.dispatchEvent(new CustomEvent("tabchange", { detail: { tab: id } })); }
   centerTab(true);
 }
+/* history entries remember the scroll position (y) and whether it was measured on the phones' long page (s) */
 function go(hash, { push = true, focus = false } = {}) {
   const { tab, el, dlgEl } = resolveHash(hash);
   if (dlgEl) { if (!dlg.open) dlg.showModal(); dlgEl.scrollIntoView({ block: "start" }); return; }
   const same = tab === curTab;
   const url = "#" + (el ? el.id : tab);
   if (push && location.hash !== url) {
-    history.replaceState({ ...(history.state || {}), y: scrollY }, "");
-    history.pushState({ y: 0 }, "", url);
+    history.replaceState({ ...(history.state || {}), y: scrollY, s: streamOn ? 1 : 0 }, "");
+    history.pushState(streamOn ? { s: 1 } : { y: 0 }, "", url);
   }
   showTab(tab);
   hdr.classList.remove("tuck");
   if (el?.id === "explore") openAdvanced();
-  if (el) el.scrollIntoView({ block: "start" });
+  if (streamOn) { holdSpy(); (el || document.getElementById(tab)).scrollIntoView({ block: "start", behavior: motionOK() ? "smooth" : "instant" }); }
+  else if (el) el.scrollIntoView({ block: "start" });
   else scrollTo({ top: 0, behavior: same ? "smooth" : "instant" });
   if (focus) { const s = document.getElementById(tab); s.tabIndex = -1; s.focus({ preventScroll: true }); }
 }
@@ -1756,8 +1819,13 @@ function onRoute(e) {
   const changed = tab !== curTab;
   showTab(tab);
   if (el?.id === "explore") openAdvanced();
-  const y = e.state?.y;
-  if (Number.isFinite(y)) scrollTo({ top: y, behavior: "instant" });
+  const y = !e.state?.s === !streamOn ? e.state?.y : undefined;   // a position from the other layout means nothing here
+  if (streamOn) {
+    holdSpy();
+    if (Number.isFinite(y)) scrollTo({ top: y, behavior: "instant" });
+    else (el || document.getElementById(tab)).scrollIntoView({ block: "start", behavior: "instant" });
+  }
+  else if (Number.isFinite(y)) scrollTo({ top: y, behavior: "instant" });
   else if (el) el.scrollIntoView({ block: "start" });
   else if (changed) scrollTo({ top: 0, behavior: "instant" });
 }
@@ -1790,10 +1858,79 @@ const narrow = matchMedia("(max-width: 760px)");
 let lastY = scrollY;
 addEventListener("scroll", () => {
   const y = scrollY, dy = y - lastY;
+  if (spyHold || pinEl) { lastY = y; return; }   // a scroll we started lands under the whole header
   if (Math.abs(dy) < 8) return;
   lastY = y;
   hdr.classList.toggle("tuck", narrow.matches && dy > 0 && y > hdr.offsetHeight + 60 && !hdr.contains(document.activeElement));
 }, { passive: true });
+/* ---------- phones: the tabs as one long page ----------
+   Up to 760px wide every section shows, one after another (index.html). The tab bar follows the section in view: it is
+   highlighted and centred, and the #hash and the title follow without adding history entries; a tab scrolls to its
+   section. Charts that measure their width are drawn as their section comes within a screen of the viewport, and again
+   after the width changes. Wider, the tabs work as before; switching between the two keeps the reader's place. */
+let streamOn = narrow.matches;
+const motionOK = () => !matchMedia("(prefers-reduced-motion: reduce)").matches;
+const WIDE = ["answer", "map", "turnout", "past"];   // the sections whose charts redrawTab draws again
+const near = new Set(), stale = new Set();
+/* asked by a chart before it draws: on phones, away from the viewport, it waits and is drawn when its section comes near */
+function lazyHold(id) { if (!streamOn || near.has(id)) return false; stale.add(id); return true; }
+function drawNear() { for (const id of near) if (stale.delete(id)) redrawTab(id); }
+const lazyIO = new IntersectionObserver(es => {
+  for (const e of es) { if (e.isIntersecting) near.add(e.target.id); else near.delete(e.target.id); }
+  if (streamOn) drawNear();
+}, { rootMargin: "100% 0px" });
+for (const id of TABS) lazyIO.observe(document.getElementById(id));
+/* the section in view: the last whose top has passed a line a third of the way down the screen; at the very end of the
+   page, the last section */
+function sectionInView() {
+  const line = Math.max(0, hdr.getBoundingClientRect().bottom) + Math.min(innerHeight * 0.3, 240), end = TABS[TABS.length - 1];
+  let id = TABS[0];
+  for (const t of TABS) { if (document.getElementById(t).getBoundingClientRect().top <= line) id = t; else break; }
+  if (scrollY + innerHeight >= root.scrollHeight - 2 && document.getElementById(end).getBoundingClientRect().top < innerHeight) id = end;
+  return id;
+}
+let spyHold = false, holdTimer = 0, pinEl = null;
+function spy() {
+  if (!streamOn || spyHold || pinEl) return;
+  const id = sectionInView();
+  if (id === curTab) return;
+  showTab(id);
+  if (resolveHash(location.hash).tab !== id) history.replaceState(history.state, "", "#" + id);
+}
+/* while a scroll we started (a tab, back or forward) is under way, the spy waits for it to end: "scrollend", or, where
+   that event is missing, a pause in the scrolling */
+function holdSpy() { spyHold = true; clearTimeout(holdTimer); holdTimer = setTimeout(releaseSpy, 800); }
+function releaseSpy() { if (!spyHold) return; spyHold = false; clearTimeout(holdTimer); lastY = scrollY; spy(); }
+addEventListener("scrollend", e => { if (e.target === document) releaseSpy(); });
+/* the reader's place: the current section and how far into it the top of the screen is, kept for a change of layout */
+let place = { tab: null, f: 0 }, scrollRaf = 0;
+function notePlace() {
+  const r = document.getElementById(curTab).getBoundingClientRect(), px = Math.max(0, hdr.getBoundingClientRect().bottom) - r.top;
+  place = { tab: curTab, f: px > 60 && r.height > 0 ? Math.min(1, px / r.height) : 0 };   // at the headline counts as the start
+}
+addEventListener("scroll", () => {
+  if (spyHold) { clearTimeout(holdTimer); holdTimer = setTimeout(releaseSpy, 400); }
+  if (!scrollRaf) scrollRaf = requestAnimationFrame(() => { scrollRaf = 0; spy(); notePlace(); });
+}, { passive: true });
+/* a deep link on a phone: its section is kept in place while the data and the fonts above it load; a touch lets go */
+function pinScroll() { pinEl?.scrollIntoView({ block: "start", behavior: "instant" }); }
+function unpin() { if (!pinEl) return; pinEl = null; lastY = scrollY; spy(); }
+for (const t of ["pointerdown", "touchstart", "wheel", "keydown"]) addEventListener(t, unpin, { capture: true, passive: true });
+new ResizeObserver(pinScroll).observe($("main"));
+/* rotating or resizing across 760px switches layouts in place: wider, only the section that was in view shows */
+function setStream(on) {
+  if (on === streamOn) return;
+  const f = place.tab === curTab ? place.f : 0;
+  streamOn = on; pinEl = null;
+  hdr.classList.remove("tuck");
+  roWidth = document.body.clientWidth;   // the redraws below are the ones this change of width asks for
+  if (on) { holdSpy(); for (const id of WIDE) stale.add(id); drawNear(); } else redrawTab(curTab);
+  const s = document.getElementById(curTab), r = s.getBoundingClientRect();
+  if (on && f === 0) s.scrollIntoView({ block: "start", behavior: "instant" });
+  else scrollTo({ top: scrollY + r.top - hdr.offsetHeight + f * r.height, behavior: "instant" });
+  centerTab(false);
+}
+narrow.addEventListener("change", e => setStream(e.matches));
 /* language switch */
 for (const b of document.querySelectorAll(".langs [data-lang]")) {
   b.setAttribute("aria-pressed", String(b.dataset.lang === (window.I18N?.lang || "en")));
@@ -1806,13 +1943,24 @@ showTab(firstRoute.tab);
 if (firstRoute.el?.id === "explore") openAdvanced();
 centerTab(false); updateFades();
 if (firstRoute.dlgEl) { dlg.showModal(); firstRoute.dlgEl.scrollIntoView({ block: "start" }); }
+if (streamOn && (firstRoute.el || firstRoute.tab !== TABS[0])) {
+  pinEl = firstRoute.el || document.getElementById(firstRoute.tab);
+  root.style.setProperty("--hdr", hdr.offsetHeight + "px");
+  pinScroll();
+}
 
+/* a new width: wider, the current tab's charts are drawn again; on phones, every section's, each as it comes near */
 let mapTimer = 0, roWidth = 0;
-const ro = new ResizeObserver(() => { clearTimeout(mapTimer); mapTimer = setTimeout(() => { const w = document.body.clientWidth; if (w === roWidth) return; roWidth = w; redrawTab(curTab); }, 150); });
+const ro = new ResizeObserver(() => { clearTimeout(mapTimer); mapTimer = setTimeout(() => {
+  const w = document.body.clientWidth; if (w === roWidth) return;
+  const first = !roWidth; roWidth = w;
+  if (!streamOn) redrawTab(curTab); else if (!first) { for (const id of WIDE) stale.add(id); drawNear(); }
+}, 150); });
 ro.observe(document.body);
 /* an anchor in the first address is scrolled to once the data and the web fonts are in, so the layout above it has settled */
 boot().then(() => document.fonts?.ready).then(() => {
-  if (firstRoute.el && curTab === firstRoute.tab) firstRoute.el.scrollIntoView({ block: "start" });
+  if (pinEl) { pinScroll(); unpin(); }
+  else if (!streamOn && firstRoute.el && curTab === firstRoute.tab) firstRoute.el.scrollIntoView({ block: "start" });
   /* a help-window section: since the first scroll the glossary has been translated, given its contents and typeset, so find it again by id */
   if (firstRoute.dlgEl && dlg.open) document.getElementById(firstRoute.dlgEl.id)?.scrollIntoView({ block: "start" });
 });

@@ -6,10 +6,10 @@
 <script src="i18n.js"></script>
 <script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
 (function () { var t = ["answer", "questions", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
-<title>What gives it away</title>
+<title>Mutual information</title>
 <meta name="description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="What gives it away: what predicts the Israeli vote">
+<meta property="og:title" content="Mutual information: what predicts the Israeli vote">
 <meta property="og:description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
 <meta property="og:url" content="https://erezu1.github.io/2026_vote_prediction/">
 <meta name="twitter:card" content="summary">
@@ -273,10 +273,17 @@ dialog#glossary::backdrop{background:#121212a6}
 .gl-body section{border-block-end:1px solid var(--line);padding:18px 0 14px}
 .gl-body section:last-child{border-block-end:0}
 .gl-body h3{font-size:18px;margin-bottom:4px}
-.gl-body .eq{overflow-x:auto;overflow-y:hidden;padding:2px 0;font-size:16px;direction:ltr;overscroll-behavior-x:contain}
+.gl-body .eq{padding:2px 0;font-size:16px;direction:ltr}
 /* long inline formulas scroll on their own instead of breaking the line */
 .gl-body :not(.katex-display)>.katex .katex-html{white-space:nowrap}
-.gl-body :not(.katex-display)>.katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding-block:2px;overscroll-behavior-x:contain}
+.gl-body :not(.katex-display)>.katex{display:inline-block;max-width:100%;vertical-align:middle;padding-block:2px}
+/* a formula scrolls sideways only when it is really wider than the column (app.js adds .scrolls); the edge fade is the cue,
+   and the bar itself stays out of sight until the pointer is over the formula */
+.gl-body .scrolls{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:transparent transparent}
+.gl-body .scrolls:hover{scrollbar-color:var(--line2) transparent}
+.gl-body .scrolls::-webkit-scrollbar{height:6px}
+.gl-body .scrolls::-webkit-scrollbar-thumb{background:transparent;border-radius:3px}
+.gl-body .scrolls:hover::-webkit-scrollbar-thumb{background:var(--line2)}
 /* a fade at whichever edge has more to scroll (classes set by scrollCues() in app.js) */
 .fadeR{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
 .fadeL{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 28px),transparent)}
@@ -393,6 +400,13 @@ footer a{color:var(--ink)}
 /* phones: these come last so they override the rules above */
 @media (max-width:760px){header.top{--bar-h:48px}.brand{font-size:18px}
   .tabbar .wrap{padding-inline:0}.tabs{margin-inline:0;padding-inline:4px}.tabs [role=tab]{height:42px;font-size:14px;padding-inline:12px}}
+/* phones read the tabs as one long page: every section in tab order, each after a hairline and generous space; the tab bar
+   follows the section in view (app.js, "stream"). A tab lands on its section's headline, the rule tucked under the header. */
+@media (max-width:760px){
+  html[data-tab] main>section:is(#answer,#questions,#groups,#turnout,#map,#past,#method){display:block;animation:none}
+  main>section+section.band{position:relative;margin-block-start:24px;padding-block-start:48px;scroll-margin-top:-28px}
+  main>section+section.band::before{content:"";position:absolute;inset-block-start:0;inset-inline:var(--gutter);border-block-start:1px solid var(--line2)}
+  .pager{display:none}}
 @media (max-width:560px){.brand{font-size:16.5px;gap:8px}.langs .ln-full{display:none}.langs .ln-short{display:inline}.langs button{padding-inline:8px}
   .pg-t{font-size:17px}}
 @media (max-width:560px){
@@ -413,7 +427,7 @@ footer a{color:var(--ink)}
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#answer"><span class="slipicon">?</span><span>What gives it away</span></a>
+    <a class="brand" href="#answer"><span class="slipicon">?</span><span>Mutual information</span></a>
     <div class="langs" role="group" aria-label="Language">
       <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true" data-i18n-skip><span class="ln-full">English</span><span class="ln-short">EN</span></button>
       <button type="button" data-lang="he" lang="he" dir="rtl" aria-label="עברית" aria-pressed="false" data-i18n-skip><span class="ln-full">עברית</span><span class="ln-short">עב</span></button>
@@ -479,7 +493,7 @@ footer a{color:var(--ink)}
   <p class="dek" id="tDek"></p>
   <div class="controls" id="tTop"></div>
   <div class="twocol">
-    <div class="card"><h3>What predicts turnout</h3><div id="tRank"></div><p class="source" id="tRankSource"></p></div>
+    <div class="card"><h3>What predicts turnout</h3><div id="tRank"></div><div class="brk" id="tBreak" hidden></div><p class="source" id="tRankSource"></p></div>
     <div class="card"><h3 id="tChartTitle">Turnout across neighbourhoods</h3><div class="controls" id="tControls"></div><div id="tChart"></div><p class="source" id="tSource"></p></div>
   </div>
 </div></section>
