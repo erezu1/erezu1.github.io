@@ -2,7 +2,7 @@
 {
 /* the deploy's version (scripts/stamp_site.py). Data and glossary requests carry it, so a browser never mixes files of two
    deploys; a page whose index.html is older than this script (a cached copy) reloads itself once to get the new one */
-const SITE_V = "edbc6d2001";
+const SITE_V = "6b329a22e6";
 { const m = document.querySelector('meta[name="site-version"]')?.content;
   if (SITE_V && m && m !== SITE_V) { try { if (sessionStorage.getItem("siteReload") !== SITE_V) { sessionStorage.setItem("siteReload", SITE_V); location.reload(); } } catch (e) { /* no storage: carry on */ } } }
 const withV = path => (SITE_V ? path + (path.includes("?") ? "&" : "?") + "v=" + SITE_V : path);
@@ -693,13 +693,18 @@ function heroLive(view) {
 
 /* ---------- 20 questions, under the main chart (greedy order and best yes/no splits) ---------- */
 const qs = { pop: "all" };
-/* "Among Jews, the first question (religiosity) removes …": the core text covers all voters, this the other groups */
+/* The intro: the goal of the game (to know how someone voted), then how far the first one or two questions get there,
+   for the chosen group (g: "" for all voters) */
 function stepsSentence(R, g) {
-  const [a, b] = R.greedy;
-  const t1 = traitLabel(a.id).toLowerCase(), p1 = pct(a.Ucum);
-  return b && b.Ucum - a.Ucum >= 0.002
-    ? `Among ${g}, the first question (${t1}) gives ${p1} of the information about the bloc and the second (${traitLabel(b.id).toLowerCase()}) takes it to ${pct(b.Ucum)}. After that, each extra question adds little.`
-    : `Among ${g}, the first question (${t1}) gives ${p1} of the information about the bloc. After that, each extra question adds little.`;
+  const [a, b] = R.greedy, two = b && b.Ucum - a.Ucum >= 0.002;
+  const t1 = traitLabel(a.id), t2 = two ? traitLabel(b.id) : "", p1 = pct(a.Ucum), p2 = two ? pct(b.Ucum) : "", lc = s => s.toLowerCase();
+  return I18N.pick(
+    "The goal: to know how someone voted, asking about them one trait at a time and always choosing the question that tells you most about their vote. " +
+      `${g ? `Among ${g}, ask` : "Ask"} first about their ${lc(t1)} and you know ${p1} of what there is to know about their bloc` +
+      (two ? `; ask next about their ${lc(t2)} and you know ${p2}` : "") + ". After that, each extra question adds little.",
+    "המטרה: לדעת איך מישהו הצביע, כששואלים עליו מאפיין אחד בכל פעם ובוחרים תמיד את השאלה שמלמדת הכי הרבה על ההצבעה שלו. " +
+      `${g ? `בקרב ${g}, ` : ""}שואלים קודם על ${t1}, וכבר יודעים ${p1} ממה שיש לדעת על הגוש שבחר` +
+      (two ? `; אחר כך על ${t2}, ויודעים ${p2}` : "") + ". מעבר לזה כל שאלה נוספת מוסיפה מעט.");
 }
 function renderQuestions() {
   const Q = core.questions;
@@ -710,7 +715,7 @@ function renderQuestions() {
   if (qc) { qc.innerHTML = ""; segmented(qc, "Among", pops.map(p => ({ id: p, label: popLabel(lens, p) })), qs.pop, v => { qs.pop = v; renderQuestions(); }); }
   const R = core.rankings[`${lens}|${outcome}|${qs.pop}`];
   const gName = popLabel(lens, qs.pop).replace(/^(All|Non)/, m => m.toLowerCase());
-  $("#qTitle").textContent = Q.title; $("#qDek").textContent = qs.pop === "all" ? Q.dek : stepsSentence(R, gName);
+  $("#qTitle").textContent = Q.title; $("#qDek").textContent = stepsSentence(R, qs.pop === "all" ? "" : gName);
   const vmax = Math.max(...R.greedy.map(g => g.Ucum), R.total?.U ?? 0);
   let prev = 0, cut = R.greedy.length;
   R.greedy.forEach((g, i) => { if (cut === R.greedy.length && i > 0 && g.Ucum - (i ? R.greedy[i - 1].Ucum : 0) < 0.002) cut = i; });
