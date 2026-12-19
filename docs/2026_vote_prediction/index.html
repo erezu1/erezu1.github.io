@@ -6,10 +6,10 @@
 <script src="i18n.js"></script>
 <script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
 (function () { var t = ["answer", "questions", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
-<title>What predicts the Israeli vote</title>
+<title>What gives it away</title>
 <meta name="description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="What predicts the Israeli vote">
+<meta property="og:title" content="What gives it away: what predicts the Israeli vote">
 <meta property="og:description" content="Which demographic trait tells you most about how an Israeli voted in 2026? An interactive look at religion, religiosity, ethnic origin, age, education, income and place, built from every ballot box and the national election surveys.">
 <meta property="og:url" content="https://erezu1.github.io/2026_vote_prediction/">
 <meta name="twitter:card" content="summary">
@@ -160,7 +160,7 @@ select{min-height:36px;border-radius:3px;border:1px solid var(--line2);backgroun
 .gridwrap+.rank .axisx span::before{content:"";position:absolute;z-index:-1;inset-inline-start:0;bottom:calc(100% + 5px);width:1px;height:2400px;background:var(--line)}
 .gridwrap+.rank .axisx span:first-child::before{background:var(--axis)}
 /* the one tick that carries the unit ("30% info"); at the far end it ends at its gridline instead of centring on it */
-.axisx span.unit{color:var(--ink)}.axisx span.end{justify-content:flex-end}
+.axisx span.unit{color:var(--ink)}.axisx span.end{inset-inline-start:auto!important;inset-inline-end:0;width:auto;justify-content:flex-end}
 
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink2);margin:2px 0 12px}
 .legend span{display:inline-flex;align-items:center;gap:6px}
@@ -273,7 +273,14 @@ dialog#glossary::backdrop{background:#121212a6}
 .gl-body section{border-block-end:1px solid var(--line);padding:18px 0 14px}
 .gl-body section:last-child{border-block-end:0}
 .gl-body h3{font-size:18px;margin-bottom:4px}
-.gl-body .eq{overflow-x:auto;overflow-y:hidden;padding:2px 0;font-size:16px}
+.gl-body .eq{overflow-x:auto;overflow-y:hidden;padding:2px 0;font-size:16px;direction:ltr;overscroll-behavior-x:contain}
+/* long inline formulas scroll on their own instead of breaking the line */
+.gl-body :not(.katex-display)>.katex .katex-html{white-space:nowrap}
+.gl-body :not(.katex-display)>.katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding-block:2px;overscroll-behavior-x:contain}
+/* a fade at whichever edge has more to scroll (classes set by scrollCues() in app.js) */
+.fadeR{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+.fadeL{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 28px),transparent)}
+.fadeL.fadeR{-webkit-mask-image:linear-gradient(to right,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
 .gl-toc{display:flex;flex-wrap:wrap;gap:4px 18px;padding:14px 0;border-block-end:1px solid var(--line);font-family:var(--sans)}
 .gl-toc a{font-size:13px;font-weight:500;line-height:1.35;color:var(--ink2);text-decoration:none}
 .gl-toc a:hover{color:var(--ink);text-decoration:underline}
@@ -383,7 +390,7 @@ footer a{color:var(--ink)}
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#answer"><span class="slipicon">?</span><span>What predicts the vote</span></a>
+    <a class="brand" href="#answer"><span class="slipicon">?</span><span>What gives it away</span></a>
     <div class="langs" role="group" aria-label="Language">
       <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true" data-i18n-skip><span class="ln-full">English</span><span class="ln-short">EN</span></button>
       <button type="button" data-lang="he" lang="he" dir="rtl" aria-label="עברית" aria-pressed="false" data-i18n-skip><span class="ln-full">עברית</span><span class="ln-short">עב</span></button>

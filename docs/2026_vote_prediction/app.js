@@ -1,4 +1,4 @@
-/* What predicts the Israeli vote — page logic. Data files in data/ are produced by scripts/build_site_data.py */
+/* What gives it away (what predicts the Israeli vote) — page logic. Data files in data/ are produced by scripts/build_site_data.py */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -1602,6 +1602,27 @@ async function loadMicro(id) {
   }
   return (micro[id] = D);
 }
+/* ---------- sideways-scroll cues: fade the edge that still has content (formulas in the help window, option rows on phones) ---------- */
+const CUE_SEL = ".gl-body .eq, .gl-body :not(.katex-display)>.katex, .controls .seg";
+function scrollCue(el) {
+  const max = el.scrollWidth - el.clientWidth;
+  if (max <= 1) { el.classList.remove("fadeL", "fadeR"); return; }
+  const x = Math.abs(el.scrollLeft), rtl = getComputedStyle(el).direction === "rtl";
+  const atStart = x > 1, atEnd = x < max - 1;           // "more before" / "more after"
+  el.classList.toggle(rtl ? "fadeR" : "fadeL", atStart);
+  el.classList.toggle(rtl ? "fadeL" : "fadeR", atEnd);
+}
+let cueRaf = 0;
+function scrollCues() {
+  cancelAnimationFrame(cueRaf);
+  cueRaf = requestAnimationFrame(() => document.querySelectorAll(CUE_SEL).forEach(scrollCue));
+}
+document.addEventListener("scroll", e => { if (e.target.matches?.(CUE_SEL)) scrollCue(e.target); }, true);
+addEventListener("resize", scrollCues);
+new MutationObserver(scrollCues).observe(document.body, { childList: true, subtree: true });
+new MutationObserver(scrollCues).observe(document.getElementById("glossary"), { attributes: true, attributeFilter: ["open"] });
+document.fonts?.ready.then(scrollCues);
+
 async function boot() {
   await I18N.ready;
   if (I18N.lang !== "en") await localizeGlossary();
