@@ -2,7 +2,7 @@
 {
 /* the deploy's version (scripts/stamp_site.py). Data and glossary requests carry it, so a browser never mixes files of two
    deploys; a page whose index.html is older than this script (a cached copy) reloads itself once to get the new one */
-const SITE_V = "7b29b2cb2b";
+const SITE_V = "97393bb5b9";
 { const m = document.querySelector('meta[name="site-version"]')?.content;
   if (SITE_V && m && m !== SITE_V) { try { if (sessionStorage.getItem("siteReload") !== SITE_V) { sessionStorage.setItem("siteReload", SITE_V); location.reload(); } } catch (e) { /* no storage: carry on */ } } }
 const withV = path => (SITE_V ? path + (path.includes("?") ? "&" : "?") + "v=" + SITE_V : path);

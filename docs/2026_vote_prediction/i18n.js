@@ -22,7 +22,7 @@
   let stored = null;
   try { stored = localStorage.getItem("lang"); } catch (e) { /* storage blocked */ }
   const asked = new URLSearchParams(location.search).get("lang");
-  const lang = LANGS[asked] ? asked : LANGS[stored] ? stored : "en";
+  const lang = LANGS[asked] ? asked : LANGS[stored] ? stored : "he";   // Hebrew unless asked or remembered
   const root = document.documentElement;
   root.lang = lang;
   root.dir = LANGS[lang];
@@ -179,7 +179,7 @@
       if (!LANGS[l] || l === lang) return;
       try { localStorage.setItem("lang", l); } catch (e) { /* storage blocked */ }
       const u = new URL(location.href);
-      if (l === "en") u.searchParams.delete("lang"); else u.searchParams.set("lang", l);
+      if (l === "he") u.searchParams.delete("lang"); else u.searchParams.set("lang", l);
       // the address may not change (Hebrew remembered from a past visit, no ?lang in it): then reload
       if (u.toString().split("#")[0] === location.href.split("#")[0]) location.reload(); else location.href = u.toString();
     },
