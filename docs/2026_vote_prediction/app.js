@@ -2,7 +2,7 @@
 {
 /* the deploy's version (scripts/stamp_site.py). Data and glossary requests carry it, so a browser never mixes files of two
    deploys; a page whose index.html is older than this script (a cached copy) reloads itself once to get the new one */
-const SITE_V = "2f8a18433b";
+const SITE_V = "f479f55a4f";
 { const m = document.querySelector('meta[name="site-version"]')?.content;
   if (SITE_V && m && m !== SITE_V) { try { if (sessionStorage.getItem("siteReload") !== SITE_V) { sessionStorage.setItem("siteReload", SITE_V); location.reload(); } } catch (e) { /* no storage: carry on */ } } }
 const withV = path => (SITE_V ? path + (path.includes("?") ? "&" : "?") + "v=" + SITE_V : path);
@@ -693,18 +693,17 @@ function heroLive(view) {
 
 /* ---------- 20 questions, under the main chart (greedy order and best yes/no splits) ---------- */
 const qs = { pop: "all" };
-/* The intro: the goal of the game (to know how someone voted), then how far the first one or two questions get there,
-   for the chosen group (g: "" for all voters) */
-function stepsSentence(R, g) {
-  const [a, b] = R.greedy, two = b && b.Ucum - a.Ucum >= 0.002;
-  const t1 = traitLabel(a.id), t2 = two ? traitLabel(b.id) : "", p1 = pct(a.Ucum), p2 = two ? pct(b.Ucum) : "", lc = s => s.toLowerCase();
+/* The intro: the goal of the game (to know how someone voted, by yes/no questions), the best single question for the
+   chosen group, and where the best order of whole-trait questions lives (the main chart's Step by step) */
+function questionsIntro(best, g) {
+  const t = traitLabel(best.id), p = pct(best.split.U);
   return I18N.pick(
-    "The goal: to know how someone voted, asking about them one trait at a time and always choosing the question that tells you most about their vote. " +
-      `${g ? `Among ${g}, ask` : "Ask"} first about their ${lc(t1)} and you know ${p1} of what there is to know about their bloc` +
-      (two ? `; ask next about their ${lc(t2)} and you know ${p2}` : "") + ". After that, each extra question adds little.",
-    "המטרה: לדעת איך מישהו הצביע, כששואלים עליו מאפיין אחד בכל פעם ובוחרים תמיד את השאלה שמלמדת הכי הרבה על ההצבעה שלו. " +
-      `${g ? `בקרב ${g}, ` : ""}שואלים קודם על ${t1}, וכבר יודעים ${p1} ממה שיש לדעת על הגוש שבחר` +
-      (two ? `; אחר כך על ${t2}, ויודעים ${p2}` : "") + ". מעבר לזה כל שאלה נוספת מוסיפה מעט.");
+    "The goal: to know how someone voted by asking yes/no questions about them. The chart shows the most telling yes/no question about each trait. " +
+      `${g ? `Among ${g}, the` : "The"} best is about ${t.toLowerCase()}: its answer alone gives ${p} of what there is to know about their bloc. ` +
+      "For the best order of questions about whole traits, choose \u201cStep by step\u201d in the chart above.",
+    "המטרה: לדעת איך מישהו הצביע, כששואלים עליו שאלות של כן או לא. בתרשים מופיעה שאלת הכן/לא שמלמדת הכי הרבה על כל מאפיין. " +
+      `${g ? `בקרב ${g}, ` : ""}הטובה ביותר היא על ${t}: התשובה עליה לבדה נותנת ${p} ממה שיש לדעת על הגוש שבחר. ` +
+      "לסדר הטוב ביותר של שאלות על מאפיינים שלמים, בחרו \u201cשלב אחר שלב\u201d בתרשים שלמעלה.");
 }
 function renderQuestions() {
   const Q = core.questions;
@@ -715,19 +714,10 @@ function renderQuestions() {
   if (qc) { qc.innerHTML = ""; segmented(qc, "Among", pops.map(p => ({ id: p, label: popLabel(lens, p) })), qs.pop, v => { qs.pop = v; renderQuestions(); }); }
   const R = core.rankings[`${lens}|${outcome}|${qs.pop}`];
   const gName = popLabel(lens, qs.pop).replace(/^(All|Non)/, m => m.toLowerCase());
-  $("#qTitle").textContent = Q.title; $("#qDek").textContent = stepsSentence(R, qs.pop === "all" ? "" : gName);
-  const vmax = Math.max(...R.greedy.map(g => g.Ucum), R.total?.U ?? 0);
-  let prev = 0, cut = R.greedy.length;
-  R.greedy.forEach((g, i) => { if (cut === R.greedy.length && i > 0 && g.Ucum - (i ? R.greedy[i - 1].Ucum : 0) < 0.002) cut = i; });
-  const shown = R.greedy.slice(0, cut), rest = R.greedy.slice(cut);
-  $("#steps").innerHTML = shown.map((g, i) => {
-    const gain = g.Ucum - prev; prev = g.Ucum;
-    const t = tipId(`<b>${pct(g.Ucum, 1)}</b> known after ${i + 1} question${i ? "s" : ""}<br>${esc(traitLabel(g.id))} adds ${pct(gain, 1)}`);
-    return `<div class="step" data-tip="${t}" tabindex="0"><div class="n">${i + 1}</div><div><div class="t">${i ? "then about " : "Ask about "}<b>${esc(traitLabel(g.id).toLowerCase())}</b> <span class="muted small"><bdi dir="ltr">+${pct(gain, 1)}</bdi></span></div><div class="meter"><div style="width:${(g.Ucum / vmax) * 100}%"></div></div></div><div class="v">${pct(g.Ucum)}</div></div>`;
-  }).join("") + (rest.length ? `<p class="small muted" style="margin-block:4px 0;margin-inline-start:38px">${esc(rest.map(g => traitLabel(g.id).toLowerCase()).join(" and ").replace(/^./, c => c.toUpperCase()))} add${rest.length > 1 ? "" : "s"} nothing measurable once these are known.</p>` : "");
-  $("#stepsSource").textContent = Q.source;
+  $("#qTitle").textContent = Q.title; $("#stepsSource").textContent = Q.source;
   if ($("#splitsTitle")) $("#splitsTitle").textContent = Q.splitsTitle;
   const sp = R.traits.filter(t => t.split).slice().sort((a, b) => b.split.U - a.split.U);
+  $("#qDek").textContent = sp.length ? questionsIntro(sp[0], qs.pop === "all" ? "" : gName) : "";
   rankChart($("#splits"), sp.map(t => ({ label: t.split.label, sub: traitLabel(t.id), v: t.split.U, kind: "trait", tipHtml: `<b>${pct(t.split.U, 1)}</b> of the information about the bloc, from one yes/no question<br>${esc(t.split.label)}<br>The whole trait (${esc(traitLabel(t.id).toLowerCase())}): ${pct(t.alone.U, 1)}` })));
   /* Among all voters, ethnic origin's best question is "Arab or not", the same cut as religion's: say so, and give the
      question it asks among Jews (Ashkenazi or not), which is what people usually mean by ethnic origin */
@@ -788,13 +778,13 @@ function sbar(parts, phrase) {
 }
 
 /* ---------- deciles: exact histograms from the ballot boxes ---------- */
-const ds = { trait: null, level: "party" };
+const ds = { trait: null, level: "bloc" };
 function renderDeciles() {
   const D = deciles;
   if (!ds.trait) ds.trait = D.traits[0].id;
   const c = $("#dControls"); c.innerHTML = "";
   segmented(c, "Neighbourhood trait", D.traits.map(t => ({ id: t.id, label: t.short })), ds.trait, v => { ds.trait = v; renderDeciles(); });
-  segmented(c, "Show", [{ id: "party", label: "Lists" }, { id: "bloc", label: "Blocs" }], ds.level, v => { ds.level = v; renderDeciles(); });
+  segmented(c, "Show", [{ id: "bloc", label: "Blocs" }, { id: "party", label: "Lists" }], ds.level, v => { ds.level = v; renderDeciles(); });
   const T = D.traits.find(t => t.id === ds.trait);
   const unit = ds.level === "party" ? "list" : "bloc";
   $("#dTitle").textContent = `Where each ${unit}'s votes came from`;

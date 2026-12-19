@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="site-version" content="2f8a18433b">
+<meta name="site-version" content="f479f55a4f">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="i18n.js?v=2f8a18433b"></script>
+<script src="i18n.js?v=f479f55a4f"></script>
 <script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
 (function () { var t = ["answer", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
 <title>Mutual information</title>
@@ -103,6 +103,7 @@ html[data-tab] main>section{display:none}
 html[data-tab=answer] #answer,html[data-tab=groups] #groups,html[data-tab=turnout] #turnout,
 html[data-tab=map] #map,html[data-tab=past] #past,html[data-tab=method] #method{display:block;animation:tabin .22s ease-out}
 @keyframes tabin{from{opacity:0}}
+#questions .qsolo{max-width:760px}
 /* "20 questions": the second part of the first tab, under a hairline */
 #questions.subsec{padding-block-start:0}
 #questions.subsec>.wrap{border-block-start:1px solid var(--line2);padding-block-start:clamp(28px,4vw,44px)}
@@ -467,9 +468,8 @@ footer a{color:var(--ink)}
   <h2 id="qTitle">If you could ask one question</h2>
   <p class="dek" id="qDek"></p>
   <div class="controls" id="qControls"></div>
-  <div class="twocol">
-    <div class="card"><h3>Best order to ask</h3><div class="steps" id="steps"></div><p class="source" id="stepsSource"></p></div>
-    <div class="card"><h3 id="splitsTitle">The best single yes/no question from each trait</h3><div id="splits"></div><p class="source">Each trait's categories split into the two groups that tell the most about the vote.</p><p class="note" id="splitsNote" hidden></p></div>
+  <div class="qsolo">
+    <div class="card"><h3 id="splitsTitle">The best single yes/no question from each trait</h3><div id="splits"></div><p class="source">Each trait's categories split into the two groups that tell the most about the vote.</p><p class="note" id="splitsNote" hidden></p><p class="source" id="stepsSource"></p></div>
   </div>
 </div></div>
 </section>
@@ -631,7 +631,7 @@ footer a{color:var(--ink)}
 </dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="stats.js?v=2f8a18433b"></script>
-<script src="app.js?v=2f8a18433b"></script>
+<script src="stats.js?v=f479f55a4f"></script>
+<script src="app.js?v=f479f55a4f"></script>
 </body>
 </html>
