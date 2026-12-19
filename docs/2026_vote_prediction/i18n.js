@@ -220,7 +220,8 @@
   const fallback = setTimeout(show, 3000);
 
   const domReady = new Promise(r => (document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", r, { once: true }) : r()));
-  Promise.all([fetch("i18n/" + lang + ".json").then(r => (r.ok ? r.json() : Promise.reject(r.status))), domReady])
+  const ver = document.querySelector('meta[name="site-version"]')?.content;   // scripts/stamp_site.py: no mixing of two deploys
+  Promise.all([fetch("i18n/" + lang + ".json" + (ver ? "?v=" + ver : "")).then(r => (r.ok ? r.json() : Promise.reject(r.status))), domReady])
     .then(([dict]) => {
       for (const [k, v] of Object.entries(dict.text || {})) text.set(norm(k), v);
       for (const [k, v] of Object.entries(dict.html || {})) html.set(norm(k), v);

@@ -1,5 +1,11 @@
 /* Mutual information (what predicts the Israeli vote) — page logic. Data files in data/ are produced by scripts/build_site_data.py */
 {
+/* the deploy's version (scripts/stamp_site.py). Data and glossary requests carry it, so a browser never mixes files of two
+   deploys; a page whose index.html is older than this script (a cached copy) reloads itself once to get the new one */
+const SITE_V = "edbc6d2001";
+{ const m = document.querySelector('meta[name="site-version"]')?.content;
+  if (SITE_V && m && m !== SITE_V) { try { if (sessionStorage.getItem("siteReload") !== SITE_V) { sessionStorage.setItem("siteReload", SITE_V); location.reload(); } } catch (e) { /* no storage: carry on */ } } }
+const withV = path => (SITE_V ? path + (path.includes("?") ? "&" : "?") + "v=" + SITE_V : path);
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const pct = (x, d = 0) => (Number.isFinite(x) ? (x * 100).toFixed(d) + "%" : "–");
@@ -1601,7 +1607,7 @@ dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 /* In Hebrew the glossary body comes from i18n/glossary.he.html (same section ids, same formulas). */
 async function localizeGlossary() {
   try {
-    const r = await fetch(`i18n/glossary.${I18N.lang}.html`);
+    const r = await fetch(withV(`i18n/glossary.${I18N.lang}.html`));
     if (!r.ok) return;
     const tpl = document.createElement("template");
     tpl.innerHTML = await r.text();
@@ -1639,7 +1645,7 @@ function renderTex() {
 }
 
 /* ---------- loading ---------- */
-async function getJSON(path) { const r = await fetch(path); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
+async function getJSON(path) { const r = await fetch(withV(path)); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
 async function loadMicro(id) {
   if (micro[id]) return micro[id];
   const E = core.explorer.datasets.find(d => d.id === id);
