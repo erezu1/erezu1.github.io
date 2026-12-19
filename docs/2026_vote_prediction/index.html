@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="site-version" content="6b329a22e6">
+<meta name="site-version" content="2f8a18433b">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="i18n.js?v=6b329a22e6"></script>
+<script src="i18n.js?v=2f8a18433b"></script>
 <script>/* show the tab named in the #hash before the page paints; app.js takes over the routing */
 (function () { var t = ["answer", "groups", "turnout", "map", "past", "method"], h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch (e) {} document.documentElement.setAttribute("data-tab", t.indexOf(h) < 0 ? "answer" : h); })();</script>
 <title>Mutual information</title>
@@ -440,7 +440,7 @@ footer a{color:var(--ink)}
     <button class="help" id="helpBtn" aria-haspopup="dialog" aria-controls="glossary" title="Statistical definitions">?</button>
   </div>
   <nav class="tabbar" aria-label="Sections"><div class="wrap"><div class="tabs" id="tabs" role="tablist">
-    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Traits ranked</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who voted for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
+    <a role="tab" id="tab-answer" href="#answer" aria-controls="answer" aria-selected="true">Predicting the vote</a><a role="tab" id="tab-groups" href="#groups" aria-controls="groups" aria-selected="false" tabindex="-1">Who voted for whom</a><a role="tab" id="tab-turnout" href="#turnout" aria-controls="turnout" aria-selected="false" tabindex="-1">Turnout</a><a role="tab" id="tab-map" href="#map" aria-controls="map" aria-selected="false" tabindex="-1">Map</a><a role="tab" id="tab-past" href="#past" aria-controls="past" aria-selected="false" tabindex="-1">Vote flows</a><a role="tab" id="tab-method" href="#method" aria-controls="method" aria-selected="false" tabindex="-1">Method</a>
   </div></div></nav>
 </header>
 
@@ -631,7 +631,7 @@ footer a{color:var(--ink)}
 </dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="stats.js?v=6b329a22e6"></script>
-<script src="app.js?v=6b329a22e6"></script>
+<script src="stats.js?v=2f8a18433b"></script>
+<script src="app.js?v=2f8a18433b"></script>
 </body>
 </html>
