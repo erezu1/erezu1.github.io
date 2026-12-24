@@ -2190,13 +2190,287 @@
       e.preventDefault();
       return;
     }
-    if (e.key === 'Escape') closePanel();
+    if (e.key === '/') { e.preventDefault(); focusSearch(); }
+    else if (e.key === 'Escape') closePanel();
     else if (e.key === 'f' || e.key === 'F') doFit();
     else if (e.key === 'r' || e.key === 'R') toggleRelatives();
     else if (e.key === 'v' || e.key === 'V') setMode(state.mode === 'fan' ? 'pedigree' : 'fan');
     else if (e.key === 'l' || e.key === 'L') $('log-toggle').click();
     else if (e.key === '+' || e.key === '=') zoomBtn(1.25)();
     else if (e.key === '-' || e.key === '_') zoomBtn(0.8)();
+  });
+
+  // ------------------------------------------------------------------ search
+
+  // Case- and accent-insensitive search over names, Hebrew names, other names and places.
+  const FOLD = { 'ł': 'l', 'Ł': 'l', 'ø': 'o', 'Ø': 'o', 'ß': 'ss', 'đ': 'd', 'Đ': 'd', 'æ': 'ae', 'œ': 'oe', 'ı': 'i' };
+  const foldCache = new Map();
+  function foldChar(c) {
+    let f = foldCache.get(c);
+    if (f == null) {
+      f = FOLD[c] || c.normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05c7]/g, '').toLowerCase();
+      if (/['’‘"“”`]/.test(f)) f = '';
+      foldCache.set(c, f);
+    }
+    return f;
+  }
+  // Folded text plus, for each folded char, the index of the original char it came from.
+  function foldMap(s) {
+    let out = '';
+    const map = [];
+    let i = 0;
+    for (const c of String(s)) {
+      const f = foldChar(c);
+      for (let j = 0; j < f.length; j++) map.push(i);
+      out += f;
+      i += c.length;
+    }
+    map.push(i);
+    return { s: out, map };
+  }
+  const fold = (s) => foldMap(s).s;
+
+  const KIND_W = { name: 10, hebrew: 8, aka: 8, place: 3 };
+  let searchIdx = null, searchIdxModel = null;
+  function searchIndex() {
+    const m = state.model;
+    if (!m) return [];
+    if (searchIdxModel === m) return searchIdx;
+    searchIdxModel = m;
+    searchIdx = [];
+    for (const [id, p] of m.byId) {
+      const fields = [];
+      const add = (kind, text, label) => { const t = str(text).trim(); if (t) fields.push({ kind, text: t, f: fold(t), label }); };
+      add('name', displayName(p));
+      add('hebrew', p.hebrew);
+      for (const o of Array.isArray(p.other_names) ? p.other_names : []) add('aka', o);
+      const seen = new Set();
+      const addPlace = (pl, label) => { const t = str(pl).trim(); if (!t || seen.has(label + t)) return; seen.add(label + t); add('place', t, label); };
+      addPlace(lifeObj(p.birth).place, 'Born');
+      if (p.death != null) addPlace(lifeObj(p.death).place, 'Died');
+      for (const e of Array.isArray(p.events) ? p.events : []) if (e && typeof e === 'object') addPlace(e.place, cap(str(e.type) || 'Event'));
+      searchIdx.push({ id, p, fields });
+    }
+    return searchIdx;
+  }
+
+  function scoreField(fd, tok) {
+    const at = fd.f.indexOf(tok);
+    if (at < 0) return 0;
+    const w = KIND_W[fd.kind];
+    if (at === 0) return w * 3;
+    if (/[^\p{L}\p{N}]/u.test(fd.f[at - 1])) return w * 2;
+    return w;
+  }
+
+  function runSearch(q) {
+    const toks = fold(q).split(/[\s,]+/).filter(Boolean);
+    if (!toks.length) return [];
+    const ch = state.chart;
+    const out = [];
+    for (const e of searchIndex()) {
+      let score = 0, place = null, nameHit = false;
+      let ok = true;
+      for (const t of toks) {
+        let best = 0, bestF = null;
+        for (const fd of e.fields) { const s = scoreField(fd, t); if (s > best) { best = s; bestF = fd; } }
+        if (!best) { ok = false; break; }
+        score += best;
+        if (bestF.kind === 'place') { if (!place) place = bestF; } else nameHit = true;
+      }
+      if (!ok) continue;
+      const key = ch ? ch.firstKey.get(e.id) : null;
+      if (key) score += 2;
+      out.push({ id: e.id, p: e.p, score, key, place: nameHit && !place ? null : place, toks });
+    }
+    out.sort((a, b) => b.score - a.score
+      || (a.key ? a.key.split('.').length : 99) - (b.key ? b.key.split('.').length : 99)
+      || displayName(a.p).localeCompare(displayName(b.p)));
+    return out.slice(0, 12);
+  }
+
+  // Wrap the folded-matching parts of `text` in <mark>.
+  function highlight(text, toks) {
+    const { s, map } = foldMap(text);
+    const hits = [];
+    for (const t of toks) {
+      let at = s.indexOf(t);
+      while (at >= 0) { hits.push([map[at], map[at + t.length]]); at = s.indexOf(t, at + t.length); }
+    }
+    if (!hits.length) return [text];
+    hits.sort((a, b) => a[0] - b[0]);
+    const merged = [];
+    for (const h of hits) { const L = merged[merged.length - 1]; if (L && h[0] <= L[1]) L[1] = Math.max(L[1], h[1]); else merged.push(h.slice()); }
+    const parts = [];
+    let i = 0;
+    for (const [a, b] of merged) {
+      if (a > i) parts.push(text.slice(i, a));
+      parts.push(H('mark', null, text.slice(a, b)));
+      i = b;
+    }
+    if (i < text.length) parts.push(text.slice(i));
+    return parts;
+  }
+
+  // Relation and line colour for a person: drawn as a card, or a relative of one.
+  function searchRelation(r) {
+    if (r.key) return { rel: relationLabel(r.key).title, line: lineOfKey(r.key) };
+    const ch = state.chart, m = state.model;
+    if (ch) {
+      for (const n of ch.nodes.values()) {
+        if (n.gen < 0 || n.dup) continue;
+        if (spousesOf(m, n.id).includes(r.id) || siblingsOf(m, n.id).some((s) => s.id === r.id)) {
+          return { rel: inChartRelation(r.id), line: lineOfKey(n.key) };
+        }
+      }
+    }
+    return { rel: 'Relative', line: null };
+  }
+
+  const search = {
+    root: $('search'), input: $('search-input'), list: $('search-list'), status: $('search-status'),
+    openBtn: $('search-open'), results: [], active: -1, timer: 0, q: '',
+  };
+
+  function searchExpanded() { return document.body.classList.contains('search-open'); }
+  function expandSearch() {
+    document.body.classList.add('search-open');
+    search.openBtn.setAttribute('aria-expanded', 'true');
+    closeRailOnPhone();
+    hideTip();
+  }
+  function collapseSearch() {
+    document.body.classList.remove('search-open');
+    search.openBtn.setAttribute('aria-expanded', 'false');
+  }
+  function focusSearch() {
+    expandSearch();
+    search.input.focus();
+    search.input.select();
+    if (search.input.value.trim()) updateSearch(true);
+  }
+
+  function setActive(i) {
+    const opts = search.list.children;
+    if (!opts.length) { search.active = -1; search.input.removeAttribute('aria-activedescendant'); return; }
+    search.active = (i + opts.length) % opts.length;
+    for (let j = 0; j < opts.length; j++) opts[j].setAttribute('aria-selected', String(j === search.active));
+    const el = opts[search.active];
+    search.input.setAttribute('aria-activedescendant', el.id);
+    el.scrollIntoView({ block: 'nearest' });
+  }
+
+  function showList(show) {
+    search.list.hidden = !show;
+    search.input.setAttribute('aria-expanded', String(show));
+    if (!show) { search.input.removeAttribute('aria-activedescendant'); search.active = -1; }
+    else fitList();
+  }
+  // Keep the list above an on-screen keyboard.
+  function fitList() {
+    if (search.list.hidden) return;
+    const vv = window.visualViewport;
+    const h = vv ? vv.height + vv.offsetTop : window.innerHeight;
+    const top = search.list.getBoundingClientRect().top;
+    search.list.style.maxHeight = Math.max(140, Math.min(h - top - 10, isPhone() ? 9999 : 520)) + 'px';
+  }
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitList);
+
+  function renderResults() {
+    const list = search.list;
+    list.textContent = '';
+    const q = search.input.value.trim();
+    if (!q) { showList(false); search.status.textContent = ''; return; }
+    if (!search.results.length) {
+      put(list, H('li', { class: 'sr-empty', role: 'presentation' }, state.model ? `No one matches “${q}”` : 'Loading…'));
+      showList(true);
+      search.status.textContent = 'No results';
+      return;
+    }
+    search.results.forEach((r, i) => {
+      const { rel, line } = searchRelation(r);
+      const years = lifespan(r.p);
+      const heb = str(r.p.hebrew);
+      const hebHit = heb && r.toks.some((t) => fold(heb).includes(t)) && !r.toks.some((t) => fold(displayName(r.p)).includes(t));
+      const aka = Array.isArray(r.p.other_names) ? r.p.other_names.find((o) => r.toks.every((t) => fold(o).includes(t))) : null;
+      const akaHit = aka && !r.toks.every((t) => fold(displayName(r.p)).includes(t));
+      put(list, H('li', {
+        class: 'sr-item', role: 'option', id: 'sr-opt-' + i, 'aria-selected': 'false',
+        style: `--lc: ${line ? `var(--l-${line})` : 'var(--ink)'}`,
+        onmousedown: (e) => e.preventDefault(),
+        onclick: () => openResult(i),
+        onmousemove: () => { if (search.active !== i) setActive(i); },
+      },
+        H('i', { class: 'sr-dot', 'aria-hidden': 'true' }),
+        H('span', { class: 'sr-main' },
+          H('span', { class: 'sr-name' }, highlight(displayName(r.p), r.toks)),
+          hebHit ? H('span', { class: 'sr-heb', dir: 'rtl', lang: 'he' }, highlight(heb, r.toks)) : null,
+          H('span', { class: 'sr-meta' }, [rel, years].filter(Boolean).join(' · ')),
+          akaHit ? H('span', { class: 'sr-place' }, 'Also ', highlight(aka, r.toks)) : null,
+          r.place ? H('span', { class: 'sr-place' }, r.place.label + ': ', highlight(r.place.text, r.toks)) : null)));
+    });
+    showList(true);
+    setActive(0);
+    const n = search.results.length;
+    search.status.textContent = `${n} ${n === 1 ? 'result' : 'results'}`;
+  }
+
+  function updateSearch(now) {
+    clearTimeout(search.timer);
+    const go = () => {
+      search.q = search.input.value;
+      search.results = runSearch(search.q);
+      renderResults();
+    };
+    if (now) go(); else search.timer = setTimeout(go, 90);
+  }
+
+  function openResult(i) {
+    const r = search.results[i];
+    if (!r) return;
+    showList(false);
+    search.input.blur();
+    if (isPhone()) collapseSearch();
+    select(r.id, { center: true });
+  }
+
+  search.input.addEventListener('input', () => updateSearch(false));
+  search.input.addEventListener('focus', () => { expandSearch(); if (search.input.value.trim()) updateSearch(true); });
+  search.input.addEventListener('blur', () => {
+    setTimeout(() => {
+      if (document.activeElement === search.input) return;
+      showList(false);
+      if (isPhone() && !search.input.value.trim()) collapseSearch();
+      if (!isPhone()) collapseSearch();
+    }, 120);
+  });
+  search.input.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (search.list.hidden) { updateSearch(true); return; }
+      setActive(search.active + (e.key === 'ArrowDown' ? 1 : -1));
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      clearTimeout(search.timer);
+      if (search.q !== search.input.value) { search.q = search.input.value; search.results = runSearch(search.q); renderResults(); }
+      openResult(search.active < 0 ? 0 : search.active);
+    } else if (e.key === 'Escape') {
+      e.preventDefault();
+      e.stopPropagation();
+      if (!search.list.hidden) showList(false);
+      else if (search.input.value) { search.input.value = ''; updateSearch(true); }
+      else { search.input.blur(); collapseSearch(); }
+    }
+  });
+  search.openBtn.addEventListener('click', focusSearch);
+  $('search-close').addEventListener('click', () => {
+    search.input.value = '';
+    updateSearch(true);
+    search.input.blur();
+    collapseSearch();
+  });
+  document.addEventListener('pointerdown', (e) => {
+    if (!search.root.contains(e.target) && !search.list.hidden) showList(false);
   });
 
   let resizeT = 0;

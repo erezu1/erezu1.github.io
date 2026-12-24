@@ -54,6 +54,18 @@
         </div>
         <div class="line-legend" id="line-legend" aria-label="Family lines"></div>
         <div class="tb-spacer"></div>
+        <div class="search" id="search">
+          <button type="button" class="tb-btn search-btn" id="search-open" aria-label="Search names and places" title="Search names and places (/)" aria-expanded="false" aria-controls="search-box"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.6 3.6"/></svg></button>
+          <div class="search-box" id="search-box">
+            <svg class="search-ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.6 3.6"/></svg>
+            <input type="text" id="search-input" class="search-input" placeholder="Search names, places" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"
+              role="combobox" aria-label="Search names and places" aria-autocomplete="list" aria-expanded="false" aria-controls="search-list" aria-keyshortcuts="/">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <button type="button" class="search-close" id="search-close" aria-label="Close search"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+            <ul class="search-list" id="search-list" role="listbox" aria-label="Search results" hidden></ul>
+          </div>
+          <div class="sr-only" id="search-status" role="status" aria-live="polite"></div>
+        </div>
         <button type="button" id="relatives" class="tb-btn toggle" title="Show siblings and spouses (R)" aria-pressed="true">Relatives</button>
         <div class="zoom" role="group" aria-label="Zoom">
           <button type="button" id="zoom-out" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 16 16"><path d="M3.5 8h9"/></svg></button>
