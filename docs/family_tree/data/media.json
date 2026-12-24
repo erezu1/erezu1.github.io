@@ -1,0 +1,1952 @@
+{
+ "generated_by": "research/build_media.py",
+ "people": {
+  "jacob": {
+   "portrait": {
+    "src": "media/shorashim/portrait_jacob.jpg",
+    "caption": "Jacob Urbach",
+    "credit": "Shorashim p. 14"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p21_jacob_journey_map.jpg",
+     "caption": "Map of Jacob's journey: Bolechów → Novosibirsk → Dzhusaly → Ząbkowice → Venice → Haifa (Shorashim p. 21)",
+     "source": "Shorashim roots project (family document), p. 21",
+     "evidence_source_contains": "Israeli immigrant visa"
+    },
+    {
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
+     "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",
+     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
+     "evidence_source_contains": "National Library of Israel historical press (JPress) – HaDor, no. 502, 6 Jul 1950, p.1"
+    },
+    {
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+     "caption": "Davar, 7 Jul 1950: 'Immigrants from Poland' (Galila arrived in Haifa)",
+     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
+     "evidence_source_contains": "National Library of Israel historical press (JPress) – Davar, 7 Jul 1950"
+    },
+    {
+     "src": "media/shorashim/p50_jacob_polish_id_1950.jpg",
+     "caption": "Jacob's Polish identity card (dowód tożsamości), issued in Warsaw on 19 Apr 1950: Urbach Jakub, b. 12.2.1937 Bolechów, father Salomon, mother Fryda, last residence Ząbkowice (Shorashim p. 50)",
+     "source": "Shorashim roots project (family document), p. 50",
+     "evidence_source_contains": "Polish identity card"
+    },
+    {
+     "src": "media/shorashim/p50_jacob_id_photo.jpg",
+     "caption": "Jacob aged 13: the photograph on his 1950 Polish ID card (Shorashim p. 50)",
+     "source": "Shorashim roots project (family document), p. 50",
+     "evidence_source_contains": "Polish identity card"
+    },
+    {
+     "src": "media/shorashim/p50_jacob_visa_stamps_1950.jpg",
+     "caption": "Reverse of the travel document: Israeli visa (Warsaw, 26 Apr 1950), Italian transit visa, Austrian border stamp (29 Jun 1950) and Venice railway stamps (Shorashim p. 50)",
+     "source": "Shorashim roots project (family document), p. 50",
+     "evidence_source_contains": "Israeli immigrant visa"
+    },
+    {
+     "src": "media/shorashim/p19_jacob_youth.jpg",
+     "caption": "Jacob as a youth (photo beside the account of his schooling; uncaptioned) (Shorashim p. 19)",
+     "source": "Shorashim roots project (family document), p. 19",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p20_jacob_young_man.jpg",
+     "caption": "Jacob as a young man (cut from a stamped document; uncaptioned) (Shorashim p. 20)",
+     "source": "Shorashim roots project (family document), p. 20",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p14_jacob.jpg",
+     "caption": "Jacob Urbach (captioned \"Yaakov Urbach\") (Shorashim p. 14)",
+     "source": "Shorashim roots project (family document), p. 14",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "shlomo_reuven": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:934"
+    },
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1&locality_id=178",
+     "caption": "Gesher Galicia All Galicia Database: Urbach in Bolechów (marriage index 1938-1942). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Bolechów Jewish Marriages index book 1938–1942 (Przemyśl State Archive), record 722:147"
+    },
+    {
+     "src": "media/shorashim/p50_jacob_polish_id_1950.jpg",
+     "caption": "Jacob's Polish identity card (dowód tożsamości), issued in Warsaw on 19 Apr 1950: Urbach Jakub, b. 12.2.1937 Bolechów, father Salomon, mother Fryda, last residence Ząbkowice (Shorashim p. 50)",
+     "source": "Shorashim roots project (family document), p. 50",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "frida": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
+     "caption": "Frida's birth register entry, Szczucin 1904 no. 4: 'Freida', born 29 Feb 1904 at house 145; father Mendel Singer, merchant; mother Dobra, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/archives/szczucin_1904_birth_book_scan7_full.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_book_scan7_full.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
+     "caption": "The full page of the 1904 Szczucin birth register with Frida's entry (no. 4)",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/shorashim/p50_jacob_polish_id_1950.jpg",
+     "caption": "Jacob's Polish identity card (dowód tożsamości), issued in Warsaw on 19 Apr 1950: Urbach Jakub, b. 12.2.1937 Bolechów, father Salomon, mother Fryda, last residence Ząbkowice (Shorashim p. 50)",
+     "source": "Shorashim roots project (family document), p. 50",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p15_frida.jpg",
+     "caption": "Frida Zinger (captioned \"Frida Zinger\") (Shorashim p. 15)",
+     "source": "Shorashim roots project (family document), p. 15",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/92/92519766-8274-4EAA-947D-C040D80DC166.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/92/92519766-8274-4EAA-947D-C040D80DC166.jpg",
+     "link": "https://gravez.me/en/deceased/92519766-8274-4EAA-947D-C040D80DC166",
+     "caption": "Headstone of Frida Oksenfeld, daughter of Menachem Mendel Gavriel, d. 14 Tammuz 5744 (1984), Segula cemetery, Petah Tikva",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ (Israeli Chevra Kadisha Forum grave locator) – Hevra Kadisha Petah Tikva, Segula cemetery"
+    }
+   ],
+   "portrait": {
+    "src": "media/shorashim/portrait_frida.jpg",
+    "caption": "Frida Zinger",
+    "credit": "Shorashim p. 15"
+   }
+  },
+  "yehoshua_oksenfeld": {
+   "portrait": {
+    "src": "media/shorashim/portrait_yehoshua.jpg",
+    "caption": "Yehoshua Oksenfeld",
+    "credit": "Shorashim p. 19"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p19_yehoshua_oksenfeld.jpg",
+     "caption": "Yehoshua Oksenfeld, Jacob's stepfather (captioned) (Shorashim p. 19)",
+     "source": "Shorashim roots project (family document), p. 19",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/14/14B1409B-90C1-47B9-8656-272090D916C7.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/14/14B1409B-90C1-47B9-8656-272090D916C7.jpg",
+     "link": "https://gravez.me/en/deceased/14B1409B-90C1-47B9-8656-272090D916C7",
+     "caption": "Headstone of Yehoshua Oksenfeld, son of Ephraim, d. 18 Adar II 5752 (1992), Segula cemetery, Petah Tikva",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ – Hevra Kadisha Petah Tikva, Segula cemetery"
+    }
+   ]
+  },
+  "nachum": {
+   "images": [
+    {
+     "src": "media/shorashim/p21_jacob_journey_map.jpg",
+     "caption": "Map of Jacob's journey: Bolechów → Novosibirsk → Dzhusaly → Ząbkowice → Venice → Haifa (Shorashim p. 21)",
+     "source": "Shorashim roots project (family document), p. 21",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "rivka_ostroff": {
+   "portrait": {
+    "src": "media/shorashim/p23_rivka.jpg",
+    "caption": "Rivka Katz née Ostroff (captioned \"Rivka\")",
+    "credit": "Shorashim p. 23"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p23_rivka.jpg",
+     "caption": "Rivka Katz née Ostroff (captioned \"Rivka\") (Shorashim p. 23)",
+     "source": "Shorashim roots project (family document), p. 23",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "link": "https://www.nli.org.il/he/newspapers/mar/1978/02/17/01/article/75.4",
+     "caption": "Maariv, 17 Feb 1978, p. 9: notice of the Tzedek Middot Musar association",
+     "source": "National Library of Israel, historical Jewish press",
+     "evidence_source_contains": "National Library of Israel historical press (JPress) – Maariv, 17 Feb 1978, p.9 advertisement"
+    },
+    {
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mar19791210-01.2.55.1",
+     "caption": "Maariv, 10 Dec 1979, p. 6: Tzedek Middot Musar office opening, lecture by Adv. Rivka Katz",
+     "source": "National Library of Israel, historical Jewish press",
+     "evidence_source_contains": "National Library of Israel historical press (JPress) – Maariv, 10 Dec 1979, p.6 advertisement"
+    },
+    {
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mar19840605-01.2.156.4",
+     "caption": "Maariv, 5 Jun 1984, p. 30: Bar-Ilan discussion with Mrs. Rivka Katz, Adv.",
+     "source": "National Library of Israel, historical Jewish press",
+     "evidence_source_contains": "National Library of Israel historical press (JPress) – Maariv, 5 Jun 1984, p.30 advertisement"
+    }
+   ]
+  },
+  "shoshana": {
+   "portrait": {
+    "src": "media/shorashim/portrait_shoshana.jpg",
+    "caption": "Shoshana Katz",
+    "credit": "Shorashim p. 24"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p22_shoshana_chapter_photo.jpg",
+     "caption": "Photograph on the opening page of Shoshana's chapter (uncaptioned; probably Shoshana) (Shorashim p. 22)",
+     "source": "Shorashim roots project (family document), p. 22",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p24_shoshana.jpg",
+     "caption": "Shoshana Katz as a young woman (captioned \"Shoshana\") (Shorashim p. 24)",
+     "source": "Shorashim roots project (family document), p. 24",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "israel_katz": {
+   "images": [
+    {
+     "src": "media/shorashim/p48_israel_katz_trowel.jpg",
+     "caption": "Engraved silver trowel presented to Israel Katz, president of the Sydenham Highlands North Hebrew Congregation, on laying the foundation stone, 26.8.45 (Shorashim p. 48)",
+     "source": "Shorashim roots project (family document), p. 48",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p48_trowel_full.jpg",
+     "caption": "The foundation-stone trowel of Israel Katz (whole object) (Shorashim p. 48)",
+     "source": "Shorashim roots project (family document), p. 48",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "shlomo": {
+   "portrait": {
+    "src": "media/shorashim/p07_shlomo_young_man.jpg",
+    "caption": "Shlomo Reuven Urbach as a young man",
+    "credit": "Shorashim p. 7"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p07_shlomo_child.jpg",
+     "caption": "Shlomo as a child (Shorashim p. 7)",
+     "source": "Shorashim roots project (family document), p. 7",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p07_shlomo_boy.jpg",
+     "caption": "Shlomo as a boy (Shorashim p. 7)",
+     "source": "Shorashim roots project (family document), p. 7",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p07_shlomo_young_man.jpg",
+     "caption": "Shlomo Reuven Urbach as a young man (Shorashim p. 7)",
+     "source": "Shorashim roots project (family document), p. 7",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p07_shlomo_air_force.jpg",
+     "caption": "Shlomo during his Air Force service (Shorashim p. 7)",
+     "source": "Shorashim roots project (family document), p. 7",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p09_shlomo_esti_wedding.jpg",
+     "caption": "Wedding of Shlomo and Esti, 1989 (Shorashim p. 9)",
+     "source": "Shorashim roots project (family document), p. 9",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "esti": {
+   "portrait": {
+    "src": "media/shorashim/p08_esti_soldier.jpg",
+    "caption": "Esti during her IDF service",
+    "credit": "Shorashim p. 8"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p08_esti_baby.jpg",
+     "caption": "Esti as a baby (Munkács) (Shorashim p. 8)",
+     "source": "Shorashim roots project (family document), p. 8",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p44_ephraim_leah_esti.jpg",
+     "caption": "Ephraim, Leah and baby Esti (captioned) (Shorashim p. 44)",
+     "source": "Shorashim roots project (family document), p. 44",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p44_esti_munkacs.jpg",
+     "caption": "Esti as a toddler in Munkács (captioned) (Shorashim p. 44)",
+     "source": "Shorashim roots project (family document), p. 44",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p08_esti_family.jpg",
+     "caption": "Esti as a child with her parents (Shorashim p. 8)",
+     "source": "Shorashim roots project (family document), p. 8",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p08_esti_soldier.jpg",
+     "caption": "Esti during her IDF service (Shorashim p. 8)",
+     "source": "Shorashim roots project (family document), p. 8",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p09_shlomo_esti_wedding.jpg",
+     "caption": "Wedding of Shlomo and Esti, 1989 (Shorashim p. 9)",
+     "source": "Shorashim roots project (family document), p. 9",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "alona": {
+   "images": [
+    {
+     "src": "media/shorashim/p25_alona_israel_wedding.jpg",
+     "caption": "Wedding photo beside the paragraph on Alona and Israel Helman (Shorashim p. 25)",
+     "source": "Shorashim roots project (family document), p. 25",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "israel_helman": {
+   "images": [
+    {
+     "src": "media/shorashim/p25_alona_israel_wedding.jpg",
+     "caption": "Wedding photo beside the paragraph on Alona and Israel Helman (Shorashim p. 25)",
+     "source": "Shorashim roots project (family document), p. 25",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "einat": {
+   "images": [
+    {
+     "src": "media/shorashim/p25_einat_avi_wedding.jpg",
+     "caption": "Wedding photo beside the paragraph on Einat and Avi Yedler (Shorashim p. 25)",
+     "source": "Shorashim roots project (family document), p. 25",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "avi_yedler": {
+   "images": [
+    {
+     "src": "media/shorashim/p25_einat_avi_wedding.jpg",
+     "caption": "Wedding photo beside the paragraph on Einat and Avi Yedler (Shorashim p. 25)",
+     "source": "Shorashim roots project (family document), p. 25",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "noam": {
+   "images": [
+    {
+     "src": "media/shorashim/p25_noam_efrat_wedding.jpg",
+     "caption": "Wedding photo beside the paragraph on Noam and Efrat (Shorashim p. 25)",
+     "source": "Shorashim roots project (family document), p. 25",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "efrat_sharem": {
+   "images": [
+    {
+     "src": "media/shorashim/p25_noam_efrat_wedding.jpg",
+     "caption": "Wedding photo beside the paragraph on Noam and Efrat (Shorashim p. 25)",
+     "source": "Shorashim roots project (family document), p. 25",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "erez": {
+   "portrait": {
+    "src": "media/shorashim/p05_erez.jpg",
+    "caption": "Erez, at the time of the roots project",
+    "credit": "Shorashim p. 5"
+   }
+  },
+  "yael": {
+   "portrait": {
+    "src": "media/shorashim/p05_yael.jpg",
+    "caption": "Yael, at the time of the roots project",
+    "credit": "Shorashim p. 5"
+   }
+  },
+  "roi": {
+   "portrait": {
+    "src": "media/shorashim/p10_roi.jpg",
+    "caption": "Roi",
+    "credit": "Shorashim p. 10"
+   }
+  },
+  "ohad": {
+   "portrait": {
+    "src": "media/shorashim/p10_ohad.jpg",
+    "caption": "Ohad",
+    "credit": "Shorashim p. 10"
+   }
+  },
+  "hillel_k": {
+   "portrait": {
+    "src": "media/shorashim/portrait_hillel.jpg",
+    "caption": "Hillel Kessler",
+    "credit": "Shorashim p. 29"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p29_hillel.jpg",
+     "caption": "Hillel Kessler (captioned \"Hillel\") (Shorashim p. 29)",
+     "source": "Shorashim roots project (family document), p. 29",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p29_hillel_group.jpg",
+     "caption": "Group of men in uniform, Hillel circled in red (captioned \"Hillel in the red circle\") (Shorashim p. 29)",
+     "source": "Shorashim roots project (family document), p. 29",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p32_hillel_leah_yona.jpg",
+     "caption": "Hillel, Leah and Yona Kessler (captioned) (Shorashim p. 32)",
+     "source": "Shorashim roots project (family document), p. 32",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/19051257_338_6430/238.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/19051257_338_6430/238.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1127410",
+     "caption": "Page of Testimony for Rivka Kesler née Shlomonovich (another Hillel Kessler family in Uzhhorod; weak match)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1127410 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1127410 (submitted by Iolana Jolana Miler Miller, niece)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/273.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/273.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480230",
+     "caption": "Page of Testimony for Agnes Keszler, Hillel's daughter by his first wife, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480230 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1480230 (submitted by Lea Friedman, sibling)"
+    }
+   ]
+  },
+  "yona_yuta": {
+   "portrait": {
+    "src": "media/shorashim/portrait_yona.jpg",
+    "caption": "Yona Kessler, cropped from the photo with Hillel and Leah",
+    "credit": "Shorashim p. 32"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p46_yona_old_candlestick.jpg",
+     "caption": "Yona's old candlestick (family heirloom of over 100 years) (Shorashim p. 46)",
+     "source": "Shorashim roots project (family document), p. 46",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p29_yuta_family.jpg",
+     "caption": "Yuta family. Caption: top, from right, Yona and her sister Chani; bottom, from right, Azriel and Leah Yuta (Shorashim p. 29)",
+     "source": "Shorashim roots project (family document), p. 29",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p30_yona_first_family.jpg",
+     "caption": "Yona (circled) with her first husband and their sons Shimon, Miklós, Ochi and Lojos. Caption: all except Yona were killed in the war (Shorashim p. 30)",
+     "source": "Shorashim roots project (family document), p. 30",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_cover.jpg",
+     "caption": "Cheder Hebrew primer that belonged to Yona's sons who were murdered in the Holocaust (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "link": "https://collections.yadvashem.org/en/names/5319851",
+     "caption": "Yad Vashem record: list of Stutthof camp inmates, Antonia Keszler (possible match)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 5319851 (no scanned page online for this record type)",
+     "evidence_source_contains": "Yad Vashem · List of Stutthof camp inmates (Nevek - Jewish women in Stutthof KZ, Klarsfeld Foundation / Yad Vashem 1995) #5319851"
+    },
+    {
+     "src": "media/shorashim/p47_camp_fork.jpg",
+     "caption": "Fork Yona brought back from the labour camp (Shorashim p. 47)",
+     "source": "Shorashim roots project (family document), p. 47",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p47_camp_fork_emblem.jpg",
+     "caption": "Detail of the camp fork: the stamped emblem of the Nazi German police (Shorashim p. 47)",
+     "source": "Shorashim roots project (family document), p. 47",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p46_yona_candlesticks.jpg",
+     "caption": "Yona Kessler's pair of Shabbat candlesticks, returned by a neighbour after the war (Shorashim p. 46)",
+     "source": "Shorashim roots project (family document), p. 46",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p32_hillel_leah_yona.jpg",
+     "caption": "Hillel, Leah and Yona Kessler (captioned) (Shorashim p. 32)",
+     "source": "Shorashim roots project (family document), p. 32",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p46_yona_spice_box.jpg",
+     "caption": "Yona's Havdalah spice box (Shorashim p. 46)",
+     "source": "Shorashim roots project (family document), p. 46",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480229",
+     "caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480229 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1480229 (submitted by Lea Friedman, sibling)"
+    }
+   ]
+  },
+  "azriel_yuta": {
+   "portrait": {
+    "src": "media/shorashim/portrait_azriel_yuta.jpg",
+    "caption": "Azriel Yuta, cropped from the Yuta family photo",
+    "credit": "Shorashim p. 29"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p29_yuta_family.jpg",
+     "caption": "Yuta family. Caption: top, from right, Yona and her sister Chani; bottom, from right, Azriel and Leah Yuta (Shorashim p. 29)",
+     "source": "Shorashim roots project (family document), p. 29",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/210.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/210.jpg",
+     "link": "https://collections.yadvashem.org/en/names/371091",
+     "caption": "Page of Testimony for Dov (Bernard) Juta, filed by his son Moshe Ata (Iuta)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 371091 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #371091 (submitted by Moshe Ata (Iuta), son)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
+     "link": "https://collections.yadvashem.org/en/names/354047",
+     "caption": "Page of Testimony for Vilmos (Wolf) Juta, son of Azriel and Lea, filed by Moshe Iuta",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 354047 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #354047 (submitted by Moshe Iuta, relative (nephew; son of bernard/dov))"
+    }
+   ]
+  },
+  "leah_klein": {
+   "portrait": {
+    "src": "media/shorashim/portrait_leah_klein.jpg",
+    "caption": "Leah Yuta née Klein, cropped from the Yuta family photo",
+    "credit": "Shorashim p. 29"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p29_yuta_family.jpg",
+     "caption": "Yuta family. Caption: top, from right, Yona and her sister Chani; bottom, from right, Azriel and Leah Yuta (Shorashim p. 29)",
+     "source": "Shorashim roots project (family document), p. 29",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
+     "link": "https://collections.yadvashem.org/en/names/354047",
+     "caption": "Page of Testimony for Vilmos (Wolf) Juta, son of Azriel and Lea, filed by Moshe Iuta",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 354047 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #354047 (submitted by Moshe Iuta, relative (nephew; son of bernard/dov))"
+    }
+   ]
+  },
+  "yuta_chana": {
+   "portrait": {
+    "src": "media/shorashim/portrait_chani_yuta.jpg",
+    "caption": "Chani Yuta, cropped from the Yuta family photo",
+    "credit": "Shorashim p. 29"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p29_yuta_family.jpg",
+     "caption": "Yuta family. Caption: top, from right, Yona and her sister Chani; bottom, from right, Azriel and Leah Yuta (Shorashim p. 29)",
+     "source": "Shorashim roots project (family document), p. 29",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "yona_husband1": {
+   "images": [
+    {
+     "src": "media/shorashim/p30_yona_first_family.jpg",
+     "caption": "Yona (circled) with her first husband and their sons Shimon, Miklós, Ochi and Lojos. Caption: all except Yona were killed in the war (Shorashim p. 30)",
+     "source": "Shorashim roots project (family document), p. 30",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "yona_son_shimon": {
+   "images": [
+    {
+     "src": "media/shorashim/p30_yona_first_family.jpg",
+     "caption": "Yona (circled) with her first husband and their sons Shimon, Miklós, Ochi and Lojos. Caption: all except Yona were killed in the war (Shorashim p. 30)",
+     "source": "Shorashim roots project (family document), p. 30",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_cover.jpg",
+     "caption": "Cheder Hebrew primer that belonged to Yona's sons who were murdered in the Holocaust (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_pages.jpg",
+     "caption": "Inside pages of the sons' cheder primer (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480229",
+     "caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480229 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1480229 (submitted by Lea Friedman, sibling)"
+    }
+   ]
+  },
+  "yona_son_miklos": {
+   "images": [
+    {
+     "src": "media/shorashim/p30_yona_first_family.jpg",
+     "caption": "Yona (circled) with her first husband and their sons Shimon, Miklós, Ochi and Lojos. Caption: all except Yona were killed in the war (Shorashim p. 30)",
+     "source": "Shorashim roots project (family document), p. 30",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_cover.jpg",
+     "caption": "Cheder Hebrew primer that belonged to Yona's sons who were murdered in the Holocaust (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_pages.jpg",
+     "caption": "Inside pages of the sons' cheder primer (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/272.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/272.jpg",
+     "link": "https://collections.yadvashem.org/en/names/2040573",
+     "caption": "Page of Testimony for Miklós Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 2040573 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #2040573 (submitted by Lea Friedman, (not stated))"
+    }
+   ]
+  },
+  "yona_son_ochi": {
+   "images": [
+    {
+     "src": "media/shorashim/p30_yona_first_family.jpg",
+     "caption": "Yona (circled) with her first husband and their sons Shimon, Miklós, Ochi and Lojos. Caption: all except Yona were killed in the war (Shorashim p. 30)",
+     "source": "Shorashim roots project (family document), p. 30",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_cover.jpg",
+     "caption": "Cheder Hebrew primer that belonged to Yona's sons who were murdered in the Holocaust (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_pages.jpg",
+     "caption": "Inside pages of the sons' cheder primer (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/270.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/270.jpg",
+     "link": "https://collections.yadvashem.org/en/names/747680",
+     "caption": "Page of Testimony for Ochi Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 747680 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #747680 (submitted by Lea Friedman, sister)"
+    }
+   ]
+  },
+  "yona_son_lojos": {
+   "images": [
+    {
+     "src": "media/shorashim/p30_yona_first_family.jpg",
+     "caption": "Yona (circled) with her first husband and their sons Shimon, Miklós, Ochi and Lojos. Caption: all except Yona were killed in the war (Shorashim p. 30)",
+     "source": "Shorashim roots project (family document), p. 30",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_cover.jpg",
+     "caption": "Cheder Hebrew primer that belonged to Yona's sons who were murdered in the Holocaust (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p51_cheder_primer_pages.jpg",
+     "caption": "Inside pages of the sons' cheder primer (Shorashim p. 51)",
+     "source": "Shorashim roots project (family document), p. 51",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1411803",
+     "caption": "Page of Testimony for Zoltán Keszler (the family document calls the fourth son Lajos), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1411803 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1411803 (submitted by Lea Friedman, sibling)"
+    }
+   ]
+  },
+  "menachem_grinbaum": {
+   "portrait": {
+    "src": "media/shorashim/portrait_menachem_grinbaum.jpg",
+    "caption": "Menachem Grinbaum, cropped from the photo with his sons",
+    "credit": "Shorashim p. 33"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p33_imre_menachem_laszlo.jpg",
+     "caption": "Imre, Menachem (Grinbaum) and Laszlo (captioned, names listed right to left) (Shorashim p. 33)",
+     "source": "Shorashim roots project (family document), p. 33",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "imre_grinbaum": {
+   "images": [
+    {
+     "src": "media/shorashim/p33_imre_menachem_laszlo.jpg",
+     "caption": "Imre, Menachem (Grinbaum) and Laszlo (captioned, names listed right to left) (Shorashim p. 33)",
+     "source": "Shorashim roots project (family document), p. 33",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "laszlo_grinbaum": {
+   "images": [
+    {
+     "src": "media/shorashim/p33_imre_menachem_laszlo.jpg",
+     "caption": "Imre, Menachem (Grinbaum) and Laszlo (captioned, names listed right to left) (Shorashim p. 33)",
+     "source": "Shorashim roots project (family document), p. 33",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "leah_k": {
+   "portrait": {
+    "src": "media/shorashim/portrait_leah.jpg",
+    "caption": "Leah Friedman",
+    "credit": "Shorashim p. 34"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p32_hillel_leah_yona.jpg",
+     "caption": "Hillel, Leah and Yona Kessler (captioned) (Shorashim p. 32)",
+     "source": "Shorashim roots project (family document), p. 32",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p32_leah_child.jpg",
+     "caption": "Leah as a little girl (captioned \"Leah\") (Shorashim p. 32)",
+     "source": "Shorashim roots project (family document), p. 32",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480229",
+     "caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480229 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/270.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/270.jpg",
+     "link": "https://collections.yadvashem.org/en/names/747680",
+     "caption": "Page of Testimony for Ochi Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 747680 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/272.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/272.jpg",
+     "link": "https://collections.yadvashem.org/en/names/2040573",
+     "caption": "Page of Testimony for Miklós Keszler, son of Antonia (Yona), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 2040573 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1411803",
+     "caption": "Page of Testimony for Zoltán Keszler (the family document calls the fourth son Lajos), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1411803 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/273.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/273.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480230",
+     "caption": "Page of Testimony for Agnes Keszler, Hillel's daughter by his first wife, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480230 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "media/shorashim/p33_leah_violin.jpg",
+     "caption": "Leah playing the violin (captioned) (Shorashim p. 33)",
+     "source": "Shorashim roots project (family document), p. 33",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p33_leah_concert_poster.jpg",
+     "caption": "Poster of the graduates' concert of the Uzhhorod State Music School, with A. Kessler (Leah) playing violin (Shorashim p. 33)",
+     "source": "Shorashim roots project (family document), p. 33",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p34_leah_wedding.jpg",
+     "caption": "Leah at her wedding, 1968 (captioned) (Shorashim p. 34)",
+     "source": "Shorashim roots project (family document), p. 34",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p43_ephraim_leah_wedding.jpg",
+     "caption": "Wedding of Ephraim and Leah Friedman, 1968, Ephraim circled (captioned) (Shorashim p. 43)",
+     "source": "Shorashim roots project (family document), p. 43",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p44_ephraim_leah_esti.jpg",
+     "caption": "Ephraim, Leah and baby Esti (captioned) (Shorashim p. 44)",
+     "source": "Shorashim roots project (family document), p. 44",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+     "link": "https://collections.yadvashem.org/en/names/16130650",
+     "caption": "Lea Friedman née Keszler's own record: the scan shown is one of the Pages she filed (the Page for Zoltán Keszler)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 16130650 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony (submitter's own entry, 2 records: 16021433, 16043826) #16130650 (submitted by (herself), )"
+    },
+    {
+     "src": "media/shorashim/p34_grandma_leah.jpg",
+     "caption": "Grandmother Leah (captioned \"Savta Leah\") (Shorashim p. 34)",
+     "source": "Shorashim roots project (family document), p. 34",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "yosef_f": {
+   "portrait": {
+    "src": "media/shorashim/p35_yosef.jpg",
+    "caption": "Yosef (Yoshka) Friedman (captioned \"Yosef\")",
+    "credit": "Shorashim p. 35"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p35_yosef_horse.jpg",
+     "caption": "Yosef on a horse (captioned) (Shorashim p. 35)",
+     "source": "Shorashim roots project (family document), p. 35",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p35_yosef.jpg",
+     "caption": "Yosef (Yoshka) Friedman (captioned \"Yosef\") (Shorashim p. 35)",
+     "source": "Shorashim roots project (family document), p. 35",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p41_yosef_charlotte_civil_wedding.jpg",
+     "caption": "Yosef and Charlotte at their civil wedding, 1945 (captioned) (Shorashim p. 41)",
+     "source": "Shorashim roots project (family document), p. 41",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p42_yosef_charlotte_jewish_wedding.jpg",
+     "caption": "Yosef and Charlotte at their Jewish wedding, 23 Nov 1945 (captioned) (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p36_yosef.jpg",
+     "caption": "Yosef Friedman (captioned) (Shorashim p. 36)",
+     "source": "Shorashim roots project (family document), p. 36",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p42_friedman_family.jpg",
+     "caption": "Friedman family. Caption, from right: Ephraim, Yosef, Alice and Charlotte (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p37_yosef_car.jpg",
+     "caption": "Yosef with a car (captioned) (Shorashim p. 37)",
+     "source": "Shorashim roots project (family document), p. 37",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/C5/C54A63F0-758C-429B-9862-4BC58B5A81E1.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/C5/C54A63F0-758C-429B-9862-4BC58B5A81E1.jpg",
+     "link": "https://gravez.me/en/deceased/C54A63F0-758C-429B-9862-4BC58B5A81E1",
+     "caption": "Headstone of Yosef Leib Friedman, son of Shmuel, d. 11 Sivan 5747 (1987), Har HaMenuhot, Jerusalem (weak match)",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ – Hevra Kadisha Kehilot Jerusalem, Har HaMenuhot"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/96.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/96.jpg",
+     "link": "https://collections.yadvashem.org/en/names/547621",
+     "caption": "Page of Testimony for Malci (Amalia) Fridman née Feierberger, wife of Yosef, filed by her sister Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 547621 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #547621 (submitted by Malka Zaks, sister)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/95.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/95.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13732701",
+     "caption": "Page of Testimony for Sidi Fridman, daughter of Yosef and Malci, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 13732701 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/99.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/99.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14983060",
+     "caption": "Page of Testimony for Yaakov (Yankele) Fridman, son of Yosef and Amalia, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 14983060 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/94.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/94.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13769963",
+     "caption": "Page of Testimony for Mikhael (Miki) Fridman, son of 'Ioska' (Yoshka) and Malci, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 13769963 (scan hotlinked from Yad Vashem)"
+    }
+   ]
+  },
+  "charlotte": {
+   "portrait": {
+    "src": "media/shorashim/portrait_charlotte.jpg",
+    "caption": "Charlotte Friedman",
+    "credit": "Shorashim p. 40"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p39_farkas_family_1923.jpg",
+     "caption": "The Farkas family, 1923. Caption, from right to left: Ephraim (father), Piroska, Lajos, Charlotte, Etta and Ignác (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p40_charlotte.jpg",
+     "caption": "Charlotte Friedman (captioned) (Shorashim p. 40)",
+     "source": "Shorashim roots project (family document), p. 40",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p41_yosef_charlotte_civil_wedding.jpg",
+     "caption": "Yosef and Charlotte at their civil wedding, 1945 (captioned) (Shorashim p. 41)",
+     "source": "Shorashim roots project (family document), p. 41",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p42_yosef_charlotte_jewish_wedding.jpg",
+     "caption": "Yosef and Charlotte at their Jewish wedding, 23 Nov 1945 (captioned) (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p42_charlotte_baby_ephraim.jpg",
+     "caption": "Charlotte with baby Ephraim, 1946 (captioned) (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/165.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/165.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1130616",
+     "caption": "Page of Testimony for Ferenc (Ephraim) Farkas, filed by his daughter Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1130616 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/167.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/167.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1828506",
+     "caption": "Page of Testimony for Lajos Farkas, filed by his sister Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1828506 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/168.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/168.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1796588",
+     "caption": "Page of Testimony for Ignác Farkas, filed by his sister Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1796588 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/166.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/166.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1463228",
+     "caption": "Page of Testimony for Etel (Etta) Farkas, filed by her sister Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1463228 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/07091500_273_7203/102.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/07091500_273_7203/102.jpg",
+     "link": "https://collections.yadvashem.org/en/names/3614042",
+     "caption": "Page of Testimony for Roza Farkas née Markovics, filed by her daughter Sarolta (Charlotte) Friedman; names Roza's parents Laszlo and Piroska Markovics",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 3614042 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "media/shorashim/p42_friedman_family.jpg",
+     "caption": "Friedman family. Caption, from right: Ephraim, Yosef, Alice and Charlotte (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p38_charlotte.jpg",
+     "caption": "Charlotte Friedman in later life (captioned) (Shorashim p. 38)",
+     "source": "Shorashim roots project (family document), p. 38",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "ephraim_farkas": {
+   "portrait": {
+    "src": "media/shorashim/portrait_ephraim_farkas.jpg",
+    "caption": "Ephraim Ferenc Farkas, cropped from the 1923 family photo",
+    "credit": "Shorashim p. 39"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p39_farkas_family_1923.jpg",
+     "caption": "The Farkas family, 1923. Caption, from right to left: Ephraim (father), Piroska, Lajos, Charlotte, Etta and Ignác (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/165.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/165.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1130616",
+     "caption": "Page of Testimony for Ferenc (Ephraim) Farkas, filed by his daughter Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1130616 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1130616 (submitted by Sarolta Farkas Friedman, daughter)"
+    }
+   ]
+  },
+  "farkas_etta": {
+   "portrait": {
+    "src": "media/shorashim/p39_etta.jpg",
+    "caption": "Etta Farkas (captioned)",
+    "credit": "Shorashim p. 39"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p39_farkas_family_1923.jpg",
+     "caption": "The Farkas family, 1923. Caption, from right to left: Ephraim (father), Piroska, Lajos, Charlotte, Etta and Ignác (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p39_etta.jpg",
+     "caption": "Etta Farkas (captioned) (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p49_etta_prague_1937.jpg",
+     "caption": "Charlotte's sister Esther (Etta) in a private hospital in Prague, 1937, after an appendix operation (Shorashim p. 49)",
+     "source": "Shorashim roots project (family document), p. 49",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/166.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/166.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1463228",
+     "caption": "Page of Testimony for Etel (Etta) Farkas, filed by her sister Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1463228 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1463228 (submitted by Sharolta Fridman, sister)"
+    }
+   ]
+  },
+  "farkas_lajos": {
+   "portrait": {
+    "src": "media/shorashim/p39_lajos.jpg",
+    "caption": "Leibe (Lajos) Farkas (captioned)",
+    "credit": "Shorashim p. 39"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p39_farkas_family_1923.jpg",
+     "caption": "The Farkas family, 1923. Caption, from right to left: Ephraim (father), Piroska, Lajos, Charlotte, Etta and Ignác (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p39_lajos.jpg",
+     "caption": "Leibe (Lajos) Farkas (captioned) (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/167.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/167.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1828506",
+     "caption": "Page of Testimony for Lajos Farkas, filed by his sister Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1828506 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1828506 (submitted by Sharolta Fridman, sister)"
+    }
+   ]
+  },
+  "farkas_ignac": {
+   "portrait": {
+    "src": "media/shorashim/p40_ignac.jpg",
+    "caption": "Ignác Farkas (captioned)",
+    "credit": "Shorashim p. 40"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p39_farkas_family_1923.jpg",
+     "caption": "The Farkas family, 1923. Caption, from right to left: Ephraim (father), Piroska, Lajos, Charlotte, Etta and Ignác (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p40_ignac.jpg",
+     "caption": "Ignác Farkas (captioned) (Shorashim p. 40)",
+     "source": "Shorashim roots project (family document), p. 40",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p49_ignac_cut_photo.jpg",
+     "caption": "Ignác in the cut photograph (from Charlotte's photos) (Shorashim p. 49)",
+     "source": "Shorashim roots project (family document), p. 49",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/168.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/168.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1796588",
+     "caption": "Page of Testimony for Ignác Farkas, filed by his sister Sarolta (Charlotte) Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1796588 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1796588 (submitted by Sharolta Fridman, sister)"
+    }
+   ]
+  },
+  "farkas_piroska": {
+   "portrait": {
+    "src": "media/shorashim/p41_piroska.jpg",
+    "caption": "Piroska Farkas (captioned)",
+    "credit": "Shorashim p. 41"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p39_farkas_family_1923.jpg",
+     "caption": "The Farkas family, 1923. Caption, from right to left: Ephraim (father), Piroska, Lajos, Charlotte, Etta and Ignác (Shorashim p. 39)",
+     "source": "Shorashim roots project (family document), p. 39",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p41_piroska.jpg",
+     "caption": "Piroska Farkas (captioned) (Shorashim p. 41)",
+     "source": "Shorashim roots project (family document), p. 41",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "kotonyi": {
+   "portrait": {
+    "src": "media/shorashim/p41_kotonyi.jpg",
+    "caption": "Kotonyi (\"Aunt Koto\"), who took in Piroska after the war (captioned)",
+    "credit": "Shorashim p. 41"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p41_kotonyi.jpg",
+     "caption": "Kotonyi (\"Aunt Koto\"), who took in Piroska after the war (captioned) (Shorashim p. 41)",
+     "source": "Shorashim roots project (family document), p. 41",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "ephraim_f": {
+   "portrait": {
+    "src": "media/shorashim/p43_grandpa_ephraim.jpg",
+    "caption": "Grandfather Ephraim (captioned \"Saba Ephraim\")",
+    "credit": "Shorashim p. 43"
+   },
+   "images": [
+    {
+     "src": "media/shorashim/p42_charlotte_baby_ephraim.jpg",
+     "caption": "Charlotte with baby Ephraim, 1946 (captioned) (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p42_friedman_family.jpg",
+     "caption": "Friedman family. Caption, from right: Ephraim, Yosef, Alice and Charlotte (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p43_ephraim_leah_wedding.jpg",
+     "caption": "Wedding of Ephraim and Leah Friedman, 1968, Ephraim circled (captioned) (Shorashim p. 43)",
+     "source": "Shorashim roots project (family document), p. 43",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p44_ephraim_leah_esti.jpg",
+     "caption": "Ephraim, Leah and baby Esti (captioned) (Shorashim p. 44)",
+     "source": "Shorashim roots project (family document), p. 44",
+     "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/shorashim/p43_grandpa_ephraim.jpg",
+     "caption": "Grandfather Ephraim (captioned \"Saba Ephraim\") (Shorashim p. 43)",
+     "source": "Shorashim roots project (family document), p. 43",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "alice_f": {
+   "images": [
+    {
+     "src": "media/shorashim/p42_friedman_family.jpg",
+     "caption": "Friedman family. Caption, from right: Ephraim, Yosef, Alice and Charlotte (Shorashim p. 42)",
+     "source": "Shorashim roots project (family document), p. 42",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "gil_f": {
+   "images": [
+    {
+     "src": "media/shorashim/p45_gil_noa.jpg",
+     "caption": "Gil and Noa (captioned) (Shorashim p. 45)",
+     "source": "Shorashim roots project (family document), p. 45",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "noa_goldberg": {
+   "images": [
+    {
+     "src": "media/shorashim/p45_gil_noa.jpg",
+     "caption": "Gil and Noa (captioned) (Shorashim p. 45)",
+     "source": "Shorashim roots project (family document), p. 45",
+     "evidence_source_contains": "Shorashim roots project"
+    }
+   ]
+  },
+  "chaim_nachum_flor": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Flur&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Flur (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:931"
+    }
+   ]
+  },
+  "reizel_urbach": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:932"
+    }
+   ]
+  },
+  "menachem_mendel_zinger": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "The full page of the 1902 Szczucin marriage register (entry no. 3)",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
+     "caption": "Frida's birth register entry, Szczucin 1904 no. 4: 'Freida', born 29 Feb 1904 at house 145; father Mendel Singer, merchant; mother Dobra, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "link": "https://collections.yadvashem.org/en/names/835961",
+     "caption": "Page of Testimony for Avraham Zinger of Mielec, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 835961 (scan hotlinked from Yad Vashem)"
+    }
+   ]
+  },
+  "dvora_kamp": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
+     "caption": "Frida's birth register entry, Szczucin 1904 no. 4: 'Freida', born 29 Feb 1904 at house 145; father Mendel Singer, merchant; mother Dobra, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+     "link": "https://collections.yadvashem.org/en/names/330036",
+     "caption": "Page of Testimony for Debora (Dvora) Singer née Kamp, filed by her son Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 330036 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem Central Database of Shoah Victims' Names (Page of Testimony, submitter Shalom Yaakov Zinger)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "link": "https://collections.yadvashem.org/en/names/835961",
+     "caption": "Page of Testimony for Avraham Zinger of Mielec, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 835961 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1994849",
+     "caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1994849 (scan hotlinked from Yad Vashem)"
+    }
+   ]
+  },
+  "shimon_zinger": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    }
+   ]
+  },
+  "eliyahu_kamp": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
+     "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1994849",
+     "caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1994849 (scan hotlinked from Yad Vashem)"
+    }
+   ]
+  },
+  "eli_zinger": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+     "link": "https://collections.yadvashem.org/en/names/671759",
+     "caption": "Page of Testimony for Eliyahu Singer, killed in Szczucin in 1939, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 671759 (scan hotlinked from Yad Vashem)"
+    }
+   ]
+  },
+  "yaakov_zinger": {
+   "images": [
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/CB/CB6AF3DB-3956-47B4-B774-C13452DD237E.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/CB/CB6AF3DB-3956-47B4-B774-C13452DD237E.jpg",
+     "link": "https://gravez.me/en/deceased/CB6AF3DB-3956-47B4-B774-C13452DD237E",
+     "caption": "Photo attached to Shalom Yaakov Zinger's grave record (it shows the adjacent stone of his wife Zelda), Segula cemetery, Petah Tikva",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ – Hevra Kadisha Petah Tikva, Segula cemetery"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+     "link": "https://collections.yadvashem.org/en/names/330036",
+     "caption": "Page of Testimony for Debora (Dvora) Singer née Kamp, filed by her son Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 330036 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+     "link": "https://collections.yadvashem.org/en/names/671759",
+     "caption": "Page of Testimony for Eliyahu Singer, killed in Szczucin in 1939, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 671759 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/245.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/245.jpg",
+     "link": "https://collections.yadvashem.org/en/names/337879",
+     "caption": "Page of Testimony for Ester Singer, filed by her brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 337879 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "link": "https://collections.yadvashem.org/en/names/835961",
+     "caption": "Page of Testimony for Avraham Zinger of Mielec, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 835961 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1994849",
+     "caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1994849 (scan hotlinked from Yad Vashem)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/147.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/147.jpg",
+     "link": "https://collections.yadvashem.org/en/names/734270",
+     "caption": "Page of Testimony for Rifka Kampf, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 734270 (scan hotlinked from Yad Vashem)"
+    }
+   ]
+  },
+  "mira_katz": {},
+  "tehila_katz": {},
+  "ben_zion_katz": {
+   "images": [
+    {
+     "link": "https://collections.yadvashem.org/en/names/12325080",
+     "caption": "Yad Vashem record for Chaim Katz of Riga, from archival lists (residents of Latvia, house registers)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 12325080 (no scanned page online for this record type)",
+     "evidence_source_contains": "Yad Vashem · Multiple sources: List of Jewish residents of Latvia (Univ. of Latvia/LVVA 2002), food-coupon list 1939-40, house registers 1927-1944 #12325080"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4326565",
+     "caption": "Page of Testimony for Chaim Ben Zion Katz, filed by Tehila Abramov Katz; names his parents Shalom and Bluma",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4326565 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #4326565 (submitted by Tehila Abramov Katz, grandson (sic; granddaughter on the wife's page))"
+    }
+   ]
+  },
+  "gelika_katz": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/9000_FOUND_ADD/4462_171.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/9000_FOUND_ADD/4462_171.jpg",
+     "link": "https://collections.yadvashem.org/en/names/5252958",
+     "caption": "Page of Testimony for Rachel Glika Katz, filed by Tehila Abramov; names her parents Shmuel and Golda",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 5252958 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #5252958 (submitted by Tehila Abramov, granddaughter)"
+    }
+   ]
+  },
+  "shalom_ostroff": {},
+  "rachel_yankelovich": {
+   "images": [
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/24/24FBEB8A-94E7-433F-8966-BED0DD145FD2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/24/24FBEB8A-94E7-433F-8966-BED0DD145FD2.jpg",
+     "link": "https://gravez.me/en/deceased/24FBEB8A-94E7-433F-8966-BED0DD145FD2",
+     "caption": "Headstone of Rachel Freida Leiman (Ostroff), daughter of Abba Natan, d. 28 Nisan 5738 (1978), Holon cemetery",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ – Hevra Kadisha Tel Aviv, Holon cemetery"
+    }
+   ]
+  },
+  "ostroff_harry": {},
+  "ostroff_julius": {},
+  "ostroff_simon": {},
+  "ostroff_dubby": {},
+  "ostroff_morris": {
+   "images": [
+    {
+     "link": "https://www.jewishgen.org/SAfrica/newsletter/SA-SIG-NL-v14-04.pdf",
+     "caption": "SA-SIG newsletter vol. 14 no. 4: tribute to Maurice Ostroff (1925-2015), PDF",
+     "source": "JewishGen Southern Africa SIG",
+     "evidence_source_contains": "SA-SIG Southern Africa Jewish Genealogy Newsletter vol.14 no.4 – 'Farewell to a giant – a tribute to Maurice Ostroff (1925–2015)' by David Kaplan"
+    }
+   ]
+  },
+  "shmiel_f": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200106241155_275_7722/56.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200106241155_275_7722/56.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4340476",
+     "caption": "Page of Testimony for Sara Fridman, filed by a Sharolta Fridman Rub (possible relative; weak match)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4340476 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #4340476 (submitted by Sharolta Fridman Rub, niece)"
+    }
+   ]
+  },
+  "shifra_schwimmer": {},
+  "friedman_chani": {},
+  "friedman_malchi": {},
+  "friedman_rozi": {},
+  "roza_markovich": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/07091500_273_7203/102.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/07091500_273_7203/102.jpg",
+     "link": "https://collections.yadvashem.org/en/names/3614042",
+     "caption": "Page of Testimony for Roza Farkas née Markovics, filed by her daughter Sarolta (Charlotte) Friedman; names Roza's parents Laszlo and Piroska Markovics",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 3614042 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #3614042 (submitted by Sarolta Sharolta Fridman Friedman, daughter)"
+    }
+   ]
+  },
+  "yehoshua_kessler": {},
+  "etel_klein": {},
+  "kessler_malka": {},
+  "kessler_elza": {},
+  "kessler_margaret": {},
+  "yuta_regina": {},
+  "yuta_mina": {},
+  "yuta_dov": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24022108_286_1671/265.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24022108_286_1671/265.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1500761",
+     "caption": "Page of Testimony for Bela Dov Jotta, filed by his daughter Yehudit Noiman (weak match)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1500761 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1500761 (submitted by Yehudit Noiman, daughter)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/210.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/210.jpg",
+     "link": "https://collections.yadvashem.org/en/names/371091",
+     "caption": "Page of Testimony for Dov (Bernard) Juta, filed by his son Moshe Ata (Iuta)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 371091 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #371091 (submitted by Moshe Ata (Iuta), son)"
+    }
+   ]
+  },
+  "yuta_vilmos": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24022108_286_1671/266.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24022108_286_1671/266.jpg",
+     "link": "https://collections.yadvashem.org/en/names/431528",
+     "caption": "Second Page of Testimony for Vilmos Juta, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 431528 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #431528 (submitted by Yehudit Noiman, niece)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
+     "link": "https://collections.yadvashem.org/en/names/354047",
+     "caption": "Page of Testimony for Vilmos (Wolf) Juta, son of Azriel and Lea, filed by Moshe Iuta",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 354047 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #354047 (submitted by Moshe Iuta, relative (nephew; son of bernard/dov))"
+    }
+   ]
+  },
+  "zeev_flor": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:938"
+    }
+   ]
+  },
+  "zelda": {
+   "images": [
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/6B/6BA61FB6-83D8-440E-91F2-2CFA6B5B20EC.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/6B/6BA61FB6-83D8-440E-91F2-2CFA6B5B20EC.jpg",
+     "link": "https://gravez.me/en/deceased/6BA61FB6-83D8-440E-91F2-2CFA6B5B20EC",
+     "caption": "Headstone of Zelda Feiga Zinger, daughter of Zeev, d. 10 Shevat 5750 (1990), Segula cemetery, Petah Tikva",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ – Hevra Kadisha Petah Tikva, Segula cemetery"
+    }
+   ]
+  },
+  "esther_zinger": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/245.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/245.jpg",
+     "link": "https://collections.yadvashem.org/en/names/337879",
+     "caption": "Page of Testimony for Ester Singer, filed by her brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 337879 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem Central Database of Shoah Victims' Names (Page of Testimony, submitter Shalom Yaakov Zinger)"
+    }
+   ]
+  },
+  "zinger_brother_murdered": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+     "link": "https://collections.yadvashem.org/en/names/671759",
+     "caption": "Page of Testimony for Eliyahu Singer, killed in Szczucin in 1939, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 671759 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem Central Database of Shoah Victims' Names (Page of Testimony, submitter Shalom Yaakov Zinger)"
+    }
+   ]
+  },
+  "eliezer_katz": {
+   "images": [
+    {
+     "link": "https://collections.yadvashem.org/en/names/12325082",
+     "caption": "Yad Vashem record for Leiser (Eliezer) Katz, from archival lists (residents of Latvia, Riga ghetto)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 12325082 (no scanned page online for this record type)",
+     "evidence_source_contains": "Yad Vashem · Multiple sources (8): List of Jewish residents of Latvia, personal documents, house registers #12325082 (submitted by (archival; also linked to Tehila Abramov), )"
+    }
+   ]
+  },
+  "sara_urbach_1892": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:933"
+    }
+   ]
+  },
+  "markus_feiwel_urbach": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:935"
+    }
+   ]
+  },
+  "gitla_urbach": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:936"
+    }
+   ]
+  },
+  "chaja_estera_urbach": {
+   "images": [
+    {
+     "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+     "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
+     "source": "Gesher Galicia AGD (index free; register scans for members only)",
+     "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:937"
+    }
+   ]
+  },
+  "lea_kamp": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
+     "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+     "link": "https://collections.yadvashem.org/en/names/330036",
+     "caption": "Page of Testimony for Debora (Dvora) Singer née Kamp, filed by her son Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 330036 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #330036 (submitted by Shalom Yaakov Zinger, son)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1994849",
+     "caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1994849 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1994849 (submitted by Shalom Yaakov Zinger, nephew)"
+    }
+   ]
+  },
+  "berish_kampf": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1994849",
+     "caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1994849 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #1994849 (submitted by Shalom Yaakov Zinger, nephew)"
+    }
+   ]
+  },
+  "rivka_kampf": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/147.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/147.jpg",
+     "link": "https://collections.yadvashem.org/en/names/734270",
+     "caption": "Page of Testimony for Rifka Kampf, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 734270 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #734270 (submitted by Shalom Yaakov Zinger, nephew)"
+    }
+   ]
+  },
+  "avraham_zinger": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+     "link": "https://collections.yadvashem.org/en/names/835961",
+     "caption": "Page of Testimony for Avraham Zinger of Mielec, filed by his brother Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 835961 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #835961 (submitted by Shalom Yaakov Zinger, brother)"
+    }
+   ]
+  },
+  "malci_feierberger": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/96.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/96.jpg",
+     "link": "https://collections.yadvashem.org/en/names/547621",
+     "caption": "Page of Testimony for Malci (Amalia) Fridman née Feierberger, wife of Yosef, filed by her sister Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 547621 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #547621 (submitted by Malka Zaks, sister)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/97.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/97.jpg",
+     "link": "https://collections.yadvashem.org/en/names/555241",
+     "caption": "Page of Testimony for Hani Faierwerker, filed by her daughter Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 555241 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #555241 (submitted by Malka Zaks, daughter)"
+    },
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/98.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/98.jpg",
+     "link": "https://collections.yadvashem.org/en/names/549359",
+     "caption": "Page of Testimony for Aharon Adolf Kern, filed by his daughter Malka Faierverker Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 549359 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #549359 (submitted by Malka Faierverker Zaks, daughter)"
+    }
+   ]
+  },
+  "sidi_friedman": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/95.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/95.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13732701",
+     "caption": "Page of Testimony for Sidi Fridman, daughter of Yosef and Malci, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 13732701 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony (2 records: item 548565 and 8642349) #13732701 (submitted by Malka Zaks (rec.1) / Malka Saks (rec.2), niece (i.e. submitter is aunt))"
+    }
+   ]
+  },
+  "yankele_friedman": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/99.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/99.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14983060",
+     "caption": "Page of Testimony for Yaakov (Yankele) Fridman, son of Yosef and Amalia, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 14983060 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony (2 records: item 548533 and 8642350) #14983060 (submitted by Malka Zaks / Malka Saks, aunt)"
+    }
+   ]
+  },
+  "miki_friedman": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/94.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/94.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13769963",
+     "caption": "Page of Testimony for Mikhael (Miki) Fridman, son of 'Ioska' (Yoshka) and Malci, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 13769963 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony (2 records: item 549409 and 8642351) #13769963 (submitted by Malka Zaks / Malka Saks, relative)"
+    }
+   ]
+  },
+  "shalom_katz": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4326565",
+     "caption": "Page of Testimony for Chaim Ben Zion Katz, filed by Tehila Abramov Katz; names his parents Shalom and Bluma",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4326565 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #4326565 (submitted by Tehila Abramov Katz, grandson (sic; granddaughter on the wife's page))"
+    }
+   ]
+  },
+  "bluma_katz": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4326565",
+     "caption": "Page of Testimony for Chaim Ben Zion Katz, filed by Tehila Abramov Katz; names his parents Shalom and Bluma",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4326565 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #4326565 (submitted by Tehila Abramov Katz, grandson (sic; granddaughter on the wife's page))"
+    }
+   ]
+  },
+  "shmuel_breshtz": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/9000_FOUND_ADD/4462_171.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/9000_FOUND_ADD/4462_171.jpg",
+     "link": "https://collections.yadvashem.org/en/names/5252958",
+     "caption": "Page of Testimony for Rachel Glika Katz, filed by Tehila Abramov; names her parents Shmuel and Golda",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 5252958 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #5252958 (submitted by Tehila Abramov, granddaughter)"
+    }
+   ]
+  },
+  "golda_breshtz": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/9000_FOUND_ADD/4462_171.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/NEW_APP/9000_FOUND_ADD/4462_171.jpg",
+     "link": "https://collections.yadvashem.org/en/names/5252958",
+     "caption": "Page of Testimony for Rachel Glika Katz, filed by Tehila Abramov; names her parents Shmuel and Golda",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 5252958 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem · Page of Testimony #5252958 (submitted by Tehila Abramov, granddaughter)"
+    }
+   ]
+  },
+  "abba_natan_yankelovich": {
+   "images": [
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/24/24FBEB8A-94E7-433F-8966-BED0DD145FD2.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/24/24FBEB8A-94E7-433F-8966-BED0DD145FD2.jpg",
+     "link": "https://gravez.me/en/deceased/24FBEB8A-94E7-433F-8966-BED0DD145FD2",
+     "caption": "Headstone of Rachel Freida Leiman (Ostroff), daughter of Abba Natan, d. 28 Nisan 5738 (1978), Holon cemetery",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ – Hevra Kadisha Tel Aviv, Holon cemetery"
+    }
+   ]
+  },
+  "beila_laks": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
+     "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    }
+   ]
+  },
+  "jozef_kampf": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
+     "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    }
+   ]
+  },
+  "beile_kampf": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
+     "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    }
+   ]
+  },
+  "izak_susskind": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
+     "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    }
+   ]
+  },
+  "freida_susskind": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
+     "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Szczucin"
+    }
+   ]
+  }
+ }
+}

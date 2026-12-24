@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Family Tree</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="mh-main">
+      <div class="kicker">A family history <span class="k-sep">·</span> <span class="k-soft">Researched live</span></div>
+      <h1 id="title">Family Tree</h1>
+      <p class="dek" id="dek"></p>
+    </div>
+    <div class="mh-status">
+      <div class="status" id="status">
+        <span class="live-tag" aria-hidden="true"><i class="dot"></i><span class="live-word">Live</span></span>
+        <span class="status-text" id="status-text">Connecting&hellip;</span>
+      </div>
+      <div class="updated" id="updated"></div>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <aside class="rail" id="rail" aria-label="Overview and research log">
+      <button class="rail-toggle" id="log-toggle" type="button" aria-expanded="true" title="Show / hide the overview and research log (L)">
+        <span class="chev" aria-hidden="true"></span><span class="rail-toggle-text">Overview &amp; log</span>
+      </button>
+      <div class="rail-body">
+        <section class="r-sec">
+          <div class="tiles" id="tiles"></div>
+        </section>
+        <section class="r-sec">
+          <h2 class="r-title">How far back each line goes</h2>
+          <p class="r-note">Each square is a generation, from grandparents upward; the darker it is, the more of that generation has been found.</p>
+          <div class="lines" id="lines"></div>
+        </section>
+        <section class="r-sec r-log" id="log">
+          <h2 class="r-title">Research log <span class="log-count" id="log-count"></span></h2>
+          <ol class="log-list" id="log-list"></ol>
+        </section>
+      </div>
+    </aside>
+
+    <div class="canvas" id="canvas">
+      <div class="toolbar" role="toolbar" aria-label="Chart controls">
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" id="view-pedigree" aria-pressed="true" title="Pedigree chart (V)">Pedigree</button>
+          <button type="button" id="view-fan" aria-pressed="false" title="Fan chart of direct ancestors (V)">Fan</button>
+        </div>
+        <div class="line-legend" id="line-legend" aria-label="Family lines"></div>
+        <div class="tb-spacer"></div>
+        <button type="button" id="relatives" class="tb-btn toggle" title="Show siblings and spouses (R)" aria-pressed="true">Relatives</button>
+        <div class="zoom" role="group" aria-label="Zoom">
+          <button type="button" id="zoom-out" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 16 16"><path d="M3.5 8h9"/></svg></button>
+          <button type="button" id="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 16 16"><path d="M3.5 8h9M8 3.5v9"/></svg></button>
+          <button type="button" id="fit" class="fit" title="Fit the whole tree (F)">Fit</button>
+        </div>
+      </div>
+
+      <div class="gen-labels" id="gen-labels" aria-hidden="true"></div>
+
+      <svg id="chart" class="chart" role="img" aria-label="Family tree chart">
+        <defs>
+          <clipPath id="clip-circle" clipPathUnits="objectBoundingBox"><circle cx="0.5" cy="0.5" r="0.5"/></clipPath>
+        </defs>
+        <g id="viewport">
+          <g id="links"></g>
+          <g id="nodes"></g>
+          <g id="fan"></g>
+        </g>
+      </svg>
+
+      <div class="empty" id="empty">Waiting for the first records&hellip;</div>
+
+      <div class="crumbs" id="crumbs" hidden></div>
+
+      <div class="legend" id="legend" aria-label="Legend">
+        <span class="lg-head">Confidence</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-confirmed" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Confirmed</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-probable" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Probable</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-possible" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Possible</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-hypothesis" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Hypothesis</span>
+        <span class="legend-sep"></span>
+        <span class="legend-item"><svg width="12" height="10"><rect class="lg-bar on" x="0" y="6" width="2.5" height="4"/><rect class="lg-bar on" x="4" y="3" width="2.5" height="7"/><rect class="lg-bar on" x="8" y="0" width="2.5" height="10"/></svg>Strength of best record</span>
+        <span class="legend-item"><svg width="10" height="12"><path class="lg-page" d="M0.5 0.5h5.5l3 3v8h-8.5z M6 0.5v3h3"/></svg>Documents &amp; photos</span>
+      </div>
+    </div>
+  </main>
+
+  <aside class="panel" id="panel" aria-hidden="true">
+    <button type="button" class="panel-close" id="panel-close" aria-label="Close">&times;</button>
+    <div class="panel-body" id="panel-body"></div>
+  </aside>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
