@@ -2254,18 +2254,27 @@
     return searchIdx;
   }
 
+  // Short tokens (under 3 letters) count only at the start of a word.
   function scoreField(fd, tok) {
-    const at = fd.f.indexOf(tok);
-    if (at < 0) return 0;
     const w = KIND_W[fd.kind];
-    if (at === 0) return w * 3;
-    if (/[^\p{L}\p{N}]/u.test(fd.f[at - 1])) return w * 2;
-    return w;
+    const short = tok.length < 3;
+    let best = 0;
+    for (let at = fd.f.indexOf(tok); at >= 0; at = fd.f.indexOf(tok, at + 1)) {
+      const s = at === 0 ? w * 3 : /[^\p{L}\p{N}]/u.test(fd.f[at - 1]) ? w * 2 : short ? 0 : w;
+      if (s > best) best = s;
+      if (best === w * 3) break;
+    }
+    return best;
+  }
+  // Start searching from 2 characters (1 is enough for Hebrew).
+  function searchable(q) {
+    const t = fold(q).replace(/[\s,]+/g, '');
+    return t.length >= 2 || /[\u0590-\u05ff]/.test(t);
   }
 
   function runSearch(q) {
     const toks = fold(q).split(/[\s,]+/).filter(Boolean);
-    if (!toks.length) return [];
+    if (!toks.length || !searchable(q)) return [];
     const ch = state.chart;
     const out = [];
     for (const e of searchIndex()) {
@@ -2295,7 +2304,10 @@
     const hits = [];
     for (const t of toks) {
       let at = s.indexOf(t);
-      while (at >= 0) { hits.push([map[at], map[at + t.length]]); at = s.indexOf(t, at + t.length); }
+      while (at >= 0) {
+        if (t.length >= 3 || at === 0 || /[^\p{L}\p{N}]/u.test(s[at - 1])) hits.push([map[at], map[at + t.length]]);
+        at = s.indexOf(t, at + 1);
+      }
     }
     if (!hits.length) return [text];
     hits.sort((a, b) => a[0] - b[0]);
@@ -2371,16 +2383,31 @@
     if (search.list.hidden) return;
     const vv = window.visualViewport;
     const h = vv ? vv.height + vv.offsetTop : window.innerHeight;
-    const top = search.list.getBoundingClientRect().top;
-    search.list.style.maxHeight = Math.max(140, Math.min(h - top - 10, isPhone() ? 9999 : 520)) + 'px';
+    const list = search.list;
+    const top = list.getBoundingClientRect().top;
+    list.style.maxHeight = Math.max(140, Math.min(h - top - 10, isPhone() ? 9999 : 520)) + 'px';
+    if (isPhone()) { list.style.left = list.style.width = ''; return; }
+    // Desktop: anchor to the input's left edge, at least as wide as it, and keep it
+    // inside the window and clear of an open side panel.
+    const box = search.input.getBoundingClientRect();
+    const host = $('search-box').getBoundingClientRect();
+    const panel = document.body.classList.contains('panel-open') ? $('panel').getBoundingClientRect().left : window.innerWidth;
+    const maxR = Math.min(window.innerWidth, panel) - 8;
+    const width = Math.min(Math.max(box.width, 360), Math.max(box.width, maxR - 8));
+    let left = box.left;
+    if (left + width > maxR) left = maxR - width;
+    if (left < 8) left = 8;
+    list.style.width = width + 'px';
+    list.style.left = (left - host.left) + 'px';
   }
+  window.addEventListener('resize', fitList);
   if (window.visualViewport) window.visualViewport.addEventListener('resize', fitList);
 
   function renderResults() {
     const list = search.list;
     list.textContent = '';
     const q = search.input.value.trim();
-    if (!q) { showList(false); search.status.textContent = ''; return; }
+    if (!q || !searchable(q)) { showList(false); search.status.textContent = ''; return; }
     if (!search.results.length) {
       put(list, H('li', { class: 'sr-empty', role: 'presentation' }, state.model ? `No one matches “${q}”` : 'Loading…'));
       showList(true);

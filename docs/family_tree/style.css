@@ -274,9 +274,14 @@ button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
-  transition: padding-right 0.35s cubic-bezier(.2,.7,.2,1);
+  transition: right 0.35s cubic-bezier(.2,.7,.2,1);
 }
-body.panel-open .toolbar { padding-right: calc(var(--panel-w) + 18px); }
+body.panel-open .toolbar { right: var(--panel-w); }
+/* The panel covers the right of the masthead: keep the dek's width, and let the status
+   take what is left beside it, shortening with an ellipsis. */
+body.panel-open .masthead { padding-right: calc(var(--panel-w) + 24px); grid-template-columns: minmax(0, 46rem) minmax(64px, 1fr); }
+body.panel-open .mh-status { overflow: hidden; }
+body.panel-open .updated { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tb-spacer { flex: 1; }
 .seg { display: inline-flex; }
 .seg button, .tb-btn, .zoom button {
@@ -341,8 +346,8 @@ body.panel-open .toolbar { padding-right: calc(var(--panel-w) + 18px); }
 .search-input:focus ~ .search-kbd, .search-input:not(:placeholder-shown) ~ .search-kbd { display: none; }
 .search-close { display: none; }
 .search-list {
-  position: absolute; top: calc(100% + 6px); right: 0;
-  width: max(100%, 360px); max-height: 520px; overflow-y: auto; overscroll-behavior: contain;
+  position: absolute; top: calc(100% + 6px); left: 0;
+  width: max(100%, 360px); max-width: calc(100vw - 16px); max-height: 520px; overflow-y: auto; overscroll-behavior: contain;
   margin: 0; padding: 4px 0; list-style: none;
   background: var(--bg); border: 1px solid var(--line2); border-top: 2px solid var(--ink); border-radius: 0 0 3px 3px;
   box-shadow: 0 14px 34px -16px rgba(0,0,0,.35);
@@ -365,7 +370,6 @@ body.panel-open .toolbar { padding-right: calc(var(--panel-w) + 18px); }
 .sr-item mark { background: var(--hl); color: inherit; padding: 0; border-radius: 1px; }
 .sr-empty { padding: 12px 14px; font: italic 14px var(--serif); color: var(--ink3); }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-body.search-open .toolbar { z-index: 12; }
 
 .chart {
   position: absolute; inset: 0; width: 100%; height: 100%;
@@ -808,8 +812,24 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   body.panel-open .line-legend .ll span { display: none; }
   body.panel-open .line-legend .ll { padding: 3px 6px; }
   body.panel-open .line-legend { flex-shrink: 0; flex-wrap: nowrap; }
-  body.panel-open .search { min-width: 96px; }
   body.panel-open .search-kbd { display: none; }
+}
+/* Panel open on a narrower desktop: the search folds into its icon button and
+   opens over the toolbar row. */
+@media (max-width: 1500px) and (min-width: 641px) {
+  body.panel-open .toolbar { gap: 8px 10px; }
+  body.panel-open .search { position: static; flex: none; min-width: 0; }
+  body.panel-open .search-btn { display: grid; place-items: center; padding: 4px 8px; min-width: 32px; }
+  body.panel-open .search-box { display: none; }
+  body.panel-open.search-open .search-box {
+    display: flex; gap: 6px; position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    padding: 0 18px; background: var(--canvas); z-index: 1;
+  }
+  body.panel-open.search-open .search-ico { left: 27px; }
+  body.panel-open.search-open .search-close {
+    display: grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0;
+    border: 1px solid var(--line2); border-radius: 3px; background: var(--bg); color: var(--ink); cursor: pointer;
+  }
 }
 @container (max-width: 760px) {
   .line-legend .ll span { display: none; }
@@ -845,7 +865,10 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   .canvas { margin-top: 44px; }
 
   .toolbar { padding: 8px 10px; gap: 6px; flex-wrap: nowrap; }
-  body.panel-open .toolbar { padding-right: 10px; }
+  body.panel-open .toolbar { right: 0; padding-right: 10px; }
+  body.panel-open .masthead { padding-right: 16px; grid-template-columns: 1fr; }
+  body.panel-open .mh-status { overflow: visible; }
+  body.search-open .toolbar { z-index: 12; }
   .seg button, .tb-btn, .zoom button { min-height: 44px; min-width: 44px; font-size: 13.5px; }
   .zoom #zoom-out, .zoom #zoom-in { display: none; }
   .zoom .fit { border-radius: 3px; }
@@ -869,7 +892,7 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
     width: 44px; height: 44px; padding: 0;
     border: 1px solid var(--line2); border-radius: 3px; background: var(--bg); color: var(--ink); cursor: pointer;
   }
-  .search-list { top: 100%; left: 0; right: 0; width: auto; max-height: none; border-left: 0; border-right: 0; border-radius: 0; }
+  .search-list { top: 100%; left: 0; right: 0; width: auto; max-width: none; max-height: none; border-left: 0; border-right: 0; border-radius: 0; }
   .sr-item { padding: 10px 16px 10px 14px; min-height: 52px; }
   .legend { display: none !important; }
   .crumbs, body.panel-open .crumbs { left: 8px; right: 8px; bottom: 8px; max-width: none; }

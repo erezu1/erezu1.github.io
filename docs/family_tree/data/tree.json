@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T22:35:43Z",
+    "updated": "2026-12-24T22:56:53Z",
     "status": "Research in progress: 165 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -533,7 +533,8 @@
           "data": "Narrative: most refugees who had fled the Germans to Bolechów, and refused Soviet citizenship, were deported to Siberia by special train (1940).",
           "reason": "The family is not named; the page describes the event the family document reports."
         }
-      ]
+      ],
+      "occupation": "Aircraft maintenance in the Israeli Air Force; Israel Electric Company; then IBM (pupil on his 1950 Polish ID)"
     },
     {
       "id": "nachum",
@@ -617,12 +618,17 @@
       "hebrew": "שלמה ראובן אורבך",
       "other_names": [
         "Salomon Ryven Urbach (1910 census)",
-        "Salomon Riwen Urbach (1939 marriage index)"
+        "Salomon Riwen Urbach (1939 marriage index)",
+        "Salomon Riwen (1895 birth record)",
+        "Salomon Riwen Urbach recte Fluhr (Amsterdam 1916, c. 1930)",
+        "Salamon Urbach (Amsterdam 1914–18)",
+        "Salomon Riwen Urbach recta Fluhr (Antwerp file 156923)",
+        "Salomon Urbach (his signature, 1916)"
       ],
       "sex": "M",
       "birth": {
         "date": "1895-12-30",
-        "place": "Podgórze (Kraków), Galicia"
+        "place": "Podgórze (Kraków), house no. 16"
       },
       "death": {
         "date": "1940-03-21 (13 Nisan 5700, day before Erev Pesach)",
@@ -633,7 +639,7 @@
       "spouse": "frida",
       "relation": "paternal great-grandfather (father's father's father)",
       "confidence": "confirmed",
-      "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910. The Dutch and Belgian officials recorded him as \"Urbach recte Fluhr\", i.e. legally a Fluhr after his father Nuchem, known by his mother's surname Urbach. The Amsterdam index gives his birth as 31 Dec 1895, one day after the Podgórze register (30 Dec). Possible kin in Antwerp: Bernard (b. 1870), Elias (b. 1897) and Feigel (b. 1875) Urbach, all born in Kraków (foreigners' files 106373, 186848, 135885); no link proven. The 1916 Amsterdam register describes him at 20: 1.65 m tall, black hair, brown eyes; his Kraków address was Alte Weichselgasse 36 (Kazimierz), and he signed \"Salomon Urbach\".",
+      "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910. The Dutch and Belgian officials recorded him as \"Urbach recte Fluhr\", i.e. legally a Fluhr after his father Nuchem, known by his mother's surname Urbach. The Amsterdam index gives his birth as 31 Dec 1895, one day after the Podgórze register (30 Dec). Possible kin in Antwerp: Bernard (b. 1870), Elias (b. 1897) and Feigel (b. 1875) Urbach, all born in Kraków (foreigners' files 106373, 186848, 135885); no link proven. The 1916 Amsterdam register describes him at 20: 1.65 m tall, black hair, brown eyes; his Kraków address was Alte Weichselgasse 36 (Kazimierz), and he signed \"Salomon Urbach\". The Amsterdam temporary-residence index (SAA 5007/271) carries the remark 'Overleden: Ja' (deceased), which conflicts with his later life; check it on the scan (possibly a later annotation).",
       "events": [
         {
           "date": "",
@@ -782,7 +788,7 @@
           "reason": "Exact name with the same 'recte Fluhr' formula, birth year 1895 and Krakau. It also fits the Amsterdam 'Adres: Antwerpen' remark."
         }
       ],
-      "occupation": "Talmud student (\"Talmudist\", 1916)"
+      "occupation": "Talmud student (\"Talmudist\", Amsterdam 1916); later editor of a Jewish newspaper in Holland and founder of Yesodei Torah schools in Galicia (family account)"
     },
     {
       "id": "frida",
@@ -791,7 +797,8 @@
       "other_names": [
         "Fryda (Polish ID)",
         "Singer",
-        "Freida Singer"
+        "Freida Singer",
+        "Frida Oksenfeld (headstone, 1984)"
       ],
       "sex": "F",
       "birth": {
@@ -832,6 +839,18 @@
           "place": "",
           "type": "aliyah",
           "text": "With Jacob and Yehoshua"
+        },
+        {
+          "date": "c. 1936",
+          "place": "Bolechów",
+          "type": "residence",
+          "text": "Moved with her husband Shlomo Reuven to Bolechów after their marriage"
+        },
+        {
+          "date": "1904-03-06",
+          "place": "Szczucin",
+          "type": "naming",
+          "text": "Named Freida in Szczucin; witness/sandek Mozes Singer"
         }
       ],
       "sources": [
@@ -972,7 +991,9 @@
       "name": "Chaim Nachum Flor",
       "hebrew": "חיים נחום פלור",
       "other_names": [
-        "Nuchem Flur (1910 census)"
+        "Nuchem Flur (1910 census)",
+        "Nuchem Fluhr (1895 and 1930 acts)",
+        "Nachem Flühr (1900 and 1903 birth acts)"
       ],
       "sex": "M",
       "birth": {
@@ -985,7 +1006,7 @@
       "spouse": "reizel_urbach",
       "relation": "father's father's father's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków.",
+      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'.",
       "events": [
         {
           "date": "1910",
@@ -998,6 +1019,30 @@
           "place": "Kraków",
           "type": "marriage",
           "text": "Civil marriage to Reisel Urbach registered (akt 122)"
+        },
+        {
+          "date": "1895-12",
+          "place": "Podgórze",
+          "type": "occupation",
+          "text": "Lubricant manufacturer (fabrykant smarowideł) in Podgórze, named as father of Salomon Riwen"
+        },
+        {
+          "date": "1900-08-23",
+          "place": "Kraków, Plac Wolnica 6",
+          "type": "document",
+          "text": "Tea dealer in Kraków; signed an acknowledgement of paternity of his daughter Chwula-Gitel"
+        },
+        {
+          "date": "1903-05",
+          "place": "Kraków, Plac Wolnica 6",
+          "type": "document",
+          "text": "Acknowledged paternity of his son Wolf Leib (Zeev); still a tea dealer"
+        },
+        {
+          "date": "1930",
+          "place": "Kraków, ul. Starowiślna 36",
+          "type": "residence",
+          "text": "Living with Reisla Urbach at ul. Starowiślna 36; merchant (kupiec)"
         }
       ],
       "sources": [
@@ -1109,7 +1154,9 @@
       "name": "Reizel (Raizel) Urbach",
       "hebrew": "ריזל אורבך",
       "other_names": [
-        "Rozalia Urbach (1910 census)"
+        "Rozalia Urbach (1910 census)",
+        "Reisel Urbach (1895 birth act)",
+        "Reisla Urbach (1930 marriage act)"
       ],
       "sex": "F",
       "birth": {
@@ -1147,6 +1194,18 @@
           "place": "Kraków",
           "type": "marriage",
           "text": "Civil marriage to Nuchem Fluhr registered (akt 122)"
+        },
+        {
+          "date": "1900–1903",
+          "place": "Kraków, Plac Wolnica 6",
+          "type": "residence",
+          "text": "Her children Chwula-Gitel (1900), Chaja Ester (1901) and Wolf Leib (1903) were born at this address"
+        },
+        {
+          "date": "1930",
+          "place": "Kraków, ul. Starowiślna 36",
+          "type": "residence",
+          "text": "Living with Nuchem Fluhr at the time of their civil marriage"
         }
       ],
       "sources": [
@@ -1250,7 +1309,8 @@
           "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
           "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
-      ]
+      ],
+      "occupation": "Trader (handlarka, 1901; reading uncertain)"
     },
     {
       "id": "zeev_flor",
@@ -1270,13 +1330,19 @@
       "spouse": "chana_flor",
       "relation": "great-grand-uncle (Jacob's paternal uncle)",
       "confidence": "confirmed",
-      "notes": "Great-grand-uncle (jacob's paternal uncle). Described as 'Jacob's uncle on his father's side'; parentage in this file inferred from the Flor surname (he is not in the tree diagram). [Shorashim p. 15]",
+      "notes": "Great-grand-uncle (jacob's paternal uncle). Described as 'Jacob's uncle on his father's side'; he is not in the tree diagram. His parentage is confirmed by his 1903 birth act (father Nachem Flühr, mother Reizel Urbach). The 1910 census gives b. 28 Apr 1903. [Shorashim p. 15]",
       "events": [
         {
           "date": "1939-40",
           "place": "Bolechów",
           "type": "refugee",
           "text": "Arrived in Bolechów as refugee (fleeing German-occupied Poland) with wife and daughter"
+        },
+        {
+          "date": "1910",
+          "place": "Kraków, ul. Berka Joselewicza 9 (Kazimierz)",
+          "type": "census",
+          "text": "Listed as Wolf Leib Urbach in his mother Rozalia Urbach's household"
         }
       ],
       "sources": [
@@ -1383,10 +1449,12 @@
       "id": "menachem_mendel_zinger",
       "name": "Menachem Mendel Gavriel Zinger",
       "hebrew": "מנחם מנדל גבריאל זינגר",
-      "other_names": [],
+      "other_names": [
+        "Mendel Singer (civil records)"
+      ],
       "sex": "M",
       "birth": {
-        "date": "c. 1875",
+        "date": "Apr 1875",
         "place": "Pińczów, Russian Poland"
       },
       "death": {
@@ -1398,13 +1466,19 @@
       "spouse": "dvora_kamp",
       "relation": "father's father's mother's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's mother's father (2nd-great-grandfather). Died in 1938, apparently of a stroke (brain haemorrhage), on the way to the funeral of his father Rabbi Shimon Zinger. [Shorashim p. 12, 14]",
+      "notes": "Father's father's mother's father (2nd-great-grandfather). Died apparently of a stroke (brain haemorrhage) on the way to the funeral of his father Rabbi Shimon Zinger. The family account dates this to 1938; the consecutive Dąbrowa Tarnowska death acts 35 (Szymon) and 36 (Mendel) place both deaths in 1936. [Shorashim p. 12, 14]",
       "events": [
         {
           "date": "1902-09-16",
           "place": "Szczucin",
           "type": "marriage",
           "text": "Civil marriage to Dobra Kampf, registrar Rabbi Isak Horowitz (1902 no. 3)"
+        },
+        {
+          "date": "1902",
+          "place": "Szczucin, house no. 80",
+          "type": "residence",
+          "text": "Living at Szczucin no. 80 at his marriage"
         }
       ],
       "sources": [
@@ -1471,7 +1545,7 @@
       ],
       "sex": "F",
       "birth": {
-        "date": "c. 1877",
+        "date": "Jan 1877",
         "place": "Szczucin"
       },
       "death": {
@@ -1483,8 +1557,21 @@
       "spouse": "menachem_mendel_zinger",
       "relation": "father's father's mother's mother (2nd-great-grandmother)",
       "confidence": "confirmed",
-      "notes": "Father's father's mother's mother (2nd-great-grandmother). Left behind in Szczucin (German side) with daughter Esther when sons Eli and Yaakov fled east (1939/40). Fate not stated (presumably murdered in Holocaust). [Shorashim p. 12, 15] Her own birth record cannot be found: the Szczucin birth books for 1877 and 1882 are missing.",
-      "events": [],
+      "notes": "Father's father's mother's mother (2nd-great-grandmother). Left behind in Szczucin (German side) with daughter Esther when sons Eli and Yaakov fled east (1939/40). Murdered in Tarnów in 1942 (Page of Testimony 330036 by her son Shalom Yaakov). The 1902 marriage index gives her age as 23 (c. 1879) and the Page gives 59 in 1942 (c. 1883). [Shorashim p. 12, 15] Her own birth record cannot be found: the Szczucin birth books for 1877 and 1882 are missing.",
+      "events": [
+        {
+          "date": "1902-09-16",
+          "place": "Szczucin",
+          "type": "marriage",
+          "text": "Civil marriage to Mendel Singer (1902 no. 3), registrar Rabbi Isak Horowitz; both living at Szczucin no. 80"
+        },
+        {
+          "date": "1942",
+          "place": "Tarnów",
+          "type": "holocaust",
+          "text": "Murdered in Tarnów, aged 59 per her Page of Testimony"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem",
@@ -1560,7 +1647,10 @@
       "id": "shimon_zinger",
       "name": "Rabbi Shimon (Szymon) Zinger",
       "hebrew": "הרב שמעון זינגר",
-      "other_names": [],
+      "other_names": [
+        "Szymon Singer (1936 death act)",
+        "Simon Singer (1902 marriage of his son)"
+      ],
       "sex": "M",
       "birth": {
         "date": "c. 1854",
@@ -1575,7 +1665,7 @@
       "spouse": "beila_laks",
       "relation": "3rd-great-grandfather (Jacob's great-grandfather)",
       "confidence": "probable",
-      "notes": "3rd-great-grandfather (jacob's great-grandfather). Rabbi; died 1938. Oldest generation on the paternal line together with Eliyahu Kamp. [Shorashim p. 12, 14] Lived in Pińczów (Russian Poland) when his son Mendel was born, c. 1875; later in Szczucin (son Ezriel Eliasz born there 1892) and Dąbrowa Tarnowska. The registers are civil and do not give him the title rabbi; that comes from the family account. His and Mendel's deaths are consecutive acts (35, 36) of the same 1936 Dąbrowa register, which fits the story that Mendel died on the way to his father's funeral.",
+      "notes": "3rd-great-grandfather (jacob's great-grandfather). Rabbi; died 1936 (death act 35, Dąbrowa Tarnowska; the family account says 1938). Oldest generation on the paternal line together with Eliyahu Kamp. [Shorashim p. 12, 14] Lived in Pińczów (Russian Poland) when his son Mendel was born, c. 1875; later in Szczucin (son Ezriel Eliasz born there 1892) and Dąbrowa Tarnowska. The registers are civil and do not give him the title rabbi; that comes from the family account. His and Mendel's deaths are consecutive acts (35, 36) of the same 1936 Dąbrowa register, which fits the story that Mendel died on the way to his father's funeral.",
       "events": [],
       "sources": [
         "shorashim",
@@ -1611,7 +1701,9 @@
       "id": "eliyahu_kamp",
       "name": "Eliyahu (Eliasz) Kamp",
       "hebrew": "אליהו קמפ",
-      "other_names": [],
+      "other_names": [
+        "Eliasz Kampf (civil records)"
+      ],
       "sex": "M",
       "birth": {
         "date": "c. 1837",
@@ -1715,7 +1807,9 @@
       "name": "Shalom Yaakov Zinger",
       "hebrew": "יעקב זינגר",
       "other_names": [
-        "Yaakov Zinger"
+        "Yaakov Zinger",
+        "Jakób Schulem Singer (1916 birth record)",
+        "שלום יעקב זינגר (headstone)"
       ],
       "sex": "M",
       "birth": {
@@ -1811,7 +1905,14 @@
       "relation": "wife of Yaakov Zinger",
       "confidence": "probable",
       "notes": "Wife of yaakov zinger. Polish refugee met in Kazakhstan; aliyah 1949 with her mother. [Shorashim p. 18] Daughter of Zeev, per her headstone.",
-      "events": [],
+      "events": [
+        {
+          "date": "1949",
+          "place": "",
+          "type": "aliyah",
+          "text": "Immigrated to Israel with her husband Yaakov and her mother"
+        }
+      ],
       "sources": [
         "shorashim",
         "gravez"
@@ -1853,8 +1954,15 @@
       "spouse": null,
       "relation": "great-grand-aunt (Frida's sister)",
       "confidence": "probable",
-      "notes": "Great-grand-aunt (frida's sister). Left with her mother Dvora in Szczucin. Fate not stated. [Shorashim p. 15]",
-      "events": [],
+      "notes": "Great-grand-aunt (frida's sister). Left with her mother Dvora in Szczucin. Murdered in the Tarnów ghetto in 1942 (Page of Testimony 337879 by her brother Shalom Yaakov). The Page gives her age as 28, which does not fit her 1905 birth record (she would have been 37). [Shorashim p. 15]",
+      "events": [
+        {
+          "date": "1942",
+          "place": "Tarnów ghetto",
+          "type": "holocaust",
+          "text": "Murdered in the Tarnów ghetto"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem",
@@ -1898,7 +2006,10 @@
       "id": "zinger_brother_murdered",
       "name": "Eliyahu Zinger",
       "hebrew": "אליהו זינגר",
-      "other_names": [],
+      "other_names": [
+        "Elias Singer (1913 birth record)",
+        "Elijahu / Eliahu Singer (Yad Vashem)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1913",
@@ -1914,7 +2025,14 @@
       "relation": "great-grand-uncle",
       "confidence": "probable",
       "notes": "Great-grand-uncle. One of 40 young men taken by the Nazis from Szczucin for 'construction work'; they were shot at a large pit near the town. [Shorashim p. 15] Yad Vashem: Eliyahu Zinger, son of Menachem Mendel Gavriel and Dvora, brush maker, killed in Szczucin in 1939 aged 26. This fits the family story of the brother shot at the pit. NB: the family document also lists a brother \"Eli\" who died in a Soviet labour camp; the two may have been conflated. Probably one of the ~40 men, mostly Jewish refugees, murdered by the Wehrmacht in the Szczucin school building on 12 Sep 1939 (Pinkas Hakehillot).",
-      "events": [],
+      "events": [
+        {
+          "date": "1939",
+          "place": "Szczucin",
+          "type": "holocaust",
+          "text": "Killed in Szczucin aged 26; probably one of about 40 men murdered by the Wehrmacht in the Szczucin school building on 12 Sep 1939"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem",
@@ -2703,13 +2821,16 @@
           "data": "Several Israel Katz entries; none mentions Riga, Ben Zion or Gelika, or a wife Rebecca/Rivka. · Ref: Candidates only: TAB MHG 6468/71 (Katz, Israel, 1971, surviving spouse Florrie Katz); TAB MHG 6097/63 (Katz, Israel, 1963, unmarried); TAB WLD 771/1939 and TPD 8/931 ref 215/1939 (ex parte applications, Israel Katz, 1939); SAB IND 914 ref E17078 (Israel Katz, 1909)",
           "reason": "The 1963 (unmarried) and 1971 (wife Florrie) estates do not fit a husband of Rebecca Ostroff unless she died first and he remarried. The 1909 Interior file is too early for a man born in 1912. Ex parte applications in 1939 are often linked to marriage or naturalisation, but the description gives nothing that identifies him. NAAIRS is session-based with no permalinks: search database TAB (and RSA), keyword KATZ ISRAEL."
         }
-      ]
+      ],
+      "occupation": "Lawyer (B.A., LL.B.), Johannesburg; president of the Sydenham Highlands North Hebrew Congregation"
     },
     {
       "id": "rivka_ostroff",
       "name": "Rivka (Rebecca) Katz née Ostroff",
       "hebrew": "רבקה קאץ לבית אוסטרוף",
-      "other_names": [],
+      "other_names": [
+        "Adv. Rivka Katz (עו\"ד רבקה כץ, Maariv 1979 and 1984)"
+      ],
       "sex": "F",
       "birth": {
         "date": "1920",
@@ -2761,6 +2882,18 @@
           "place": "Savyon",
           "type": "residence",
           "text": "Lived with her mother Rachel"
+        },
+        {
+          "date": "1979-12-11",
+          "place": "Ganei Barak, 21 Yerushalayim St. (Ziv Centre)",
+          "type": "event",
+          "text": "Keynote lecture by Adv. Rivka Katz at the opening of the office of the Tzedek Middot Musar values-education association (P.O.B. 19, Savyon)"
+        },
+        {
+          "date": "1984-06-10",
+          "place": "Bar-Ilan University, Ramat Gan",
+          "type": "event",
+          "text": "Lectured as 'Mrs. Rivka Katz, Adv.' at a discussion held by the association Tzedek Middot Musar (צמ\"מ)"
         }
       ],
       "sources": [
@@ -2807,7 +2940,8 @@
           "data": "Four ex parte court applications by a Rebecca Katz (1939, 1947, 1960, 1961). · Ref: TAB WLD ref 9/1939; TAB WLD ref 307/1947; TAB TPD ref 1779/1960; TAB TPD ref 145/1961 (all 'EX PARTE APPLICATION. REBECCA KATZ.')",
           "reason": "Name only. The surname is common, and nothing in the descriptions names Ostroff or Israel. NAAIRS is session-based with no permalinks: search database TAB, keywords KATZ REBECCA."
         }
-      ]
+      ],
+      "occupation": "Lawyer (advocate, עו\"ד) in Israel; earlier a ballet teacher in Johannesburg"
     },
     {
       "id": "mira_katz",
@@ -2879,7 +3013,10 @@
       "id": "ben_zion_katz",
       "name": "Chaim Ben Zion Katz",
       "hebrew": "בן ציון קאץ",
-      "other_names": [],
+      "other_names": [
+        "Khaim Bentzion Katz (Yad Vashem)",
+        "Chaim (Haim) Katz (Latvian records)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1868 (Riga archives) / 1890 (Page of Testimony)",
@@ -2894,7 +3031,7 @@
       "spouse": "gelika_katz",
       "relation": "2nd-great-grandfather (Shoshana's paternal grandfather)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (shoshana's paternal grandfather). Lived in Riga; sons tried but failed to bring him to South Africa; murdered in the Holocaust. [Shorashim p. 12, 22, 23] A Shlema son of Sholum Kats (probably his brother) also owned a house in Pasvitinys in 1915. Caution: Mortkhel son of Izrael had a son \"Bentsel\" (a pet form of Ben Zion), born c. 1866; either way Ben Zion is a grandson of Israel Katz of Pasvitinys.",
+      "notes": "2nd-great-grandfather (shoshana's paternal grandfather). Lived in Riga; sons tried but failed to bring him to South Africa; murdered in the Holocaust. [Shorashim p. 12, 22, 23] A Shlema son of Sholum Kats (probably his brother) also owned a house in Pasvitinys in 1915. Caution: Mortkhel son of Izrael had a son \"Bentsel\" (a pet form of Ben Zion), born c. 1866; either way Ben Zion is a grandson of Israel Katz of Pasvitinys. His Page of Testimony gives his death as Riga, 1942.",
       "events": [],
       "sources": [
         "shorashim",
@@ -2949,7 +3086,9 @@
       "name": "Rachel Glika Katz née Breshch",
       "hebrew": "גליקה קאץ",
       "other_names": [
-        "Breshtz (Yad Vashem spelling)"
+        "Breshtz (Yad Vashem spelling)",
+        "Rakhel Glika Katz née Breshtz (Yad Vashem)",
+        "Rocha Glika Katz (Latvian records)"
       ],
       "sex": "F",
       "birth": {
@@ -2965,7 +3104,7 @@
       "spouse": "ben_zion_katz",
       "relation": "2nd-great-grandmother (Shoshana's paternal grandmother)",
       "confidence": "probable",
-      "notes": "2nd-great-grandmother (shoshana's paternal grandmother). Name as written גליקה (Gelika/Glika?). [Shorashim p. 12, 22, 23]",
+      "notes": "2nd-great-grandmother (shoshana's paternal grandmother). Name as written גליקה (Gelika/Glika?). [Shorashim p. 12, 22, 23] Her Page of Testimony gives b. 1895 and death in Riga, 1942; 1895 is doubtful because her sons were born in 1912 and 1913.",
       "events": [],
       "sources": [
         "shorashim",
@@ -3055,7 +3194,9 @@
       "id": "eliezer_katz",
       "name": "Eliezer Katz",
       "hebrew": "אליעזר קאץ",
-      "other_names": [],
+      "other_names": [
+        "Leiser (Leyzer) Katz (Latvian records)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1913-12-05",
@@ -3121,6 +3262,12 @@
           "place": "Russia -> South Africa",
           "type": "emigration",
           "text": "Emigrated; met Rachel in South Africa"
+        },
+        {
+          "date": "1947",
+          "place": "Transvaal",
+          "type": "document",
+          "text": "Estate file 'Ostroff, Solomon' (TAB MHG 1057/47); surviving spouse Rachael Frieda Ostroff, born Jankelowitz"
         }
       ],
       "sources": [
@@ -3182,7 +3329,11 @@
       "id": "rachel_yankelovich",
       "name": "Rachel Freida Ostroff-Leiman née Yankelovich",
       "hebrew": "רחל אוסטרוף-ליימן לבית ינקלוביץ'",
-      "other_names": [],
+      "other_names": [
+        "Rachel Freda Leiman (South African Jewry 1967–68)",
+        "Rachael Frieda Ostroff (estate file 1947)",
+        "רחל פרידה ליימן (אוסטרוף) (headstone)"
+      ],
       "sex": "F",
       "birth": {
         "date": "1892-03-15",
@@ -3190,14 +3341,14 @@
       },
       "death": {
         "date": "1978-05-05",
-        "place": "Israel (buried at Holon cemetery)"
+        "place": "Israel (lived in Savyon); buried Holon cemetery, block 26, area 3, row 4, plot 29"
       },
       "father": "abba_natan_yankelovich",
       "mother": "bessie_jankelowitz",
       "spouse": "shalom_ostroff",
       "relation": "2nd-great-grandmother (Rivka's mother)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandmother (rivka's mother).  [Shorashim p. 12, 23, 24]",
+      "notes": "2nd-great-grandmother (rivka's mother).  [Shorashim p. 12, 23, 24] The family account gives b. 1889, Russia; her headstone gives 5651 (1890/91); South African Jewry 1967–68 gives 15 Mar 1892, Zager.",
       "events": [
         {
           "date": "early 1900s",
@@ -3209,13 +3360,25 @@
           "date": "",
           "place": "",
           "type": "marriage",
-          "text": "After Shalom's death remarried Harry Leiman"
+          "text": "After Shalom's death remarried David Leiman"
         },
         {
           "date": "1970s",
           "place": "",
           "type": "aliyah",
           "text": "Lived with daughter Rivka in Savyon until death"
+        },
+        {
+          "date": "1947",
+          "place": "Transvaal (Johannesburg)",
+          "type": "document",
+          "text": "Named surviving spouse ('Rachael Frieda Ostroff, born Jankelowitz') in Solomon Ostroff's estate file TAB MHG 1057/47"
+        },
+        {
+          "date": "1954–1955",
+          "place": "Johannesburg (Witwatersrand Local Division)",
+          "type": "document",
+          "text": "As Rachel Frieda Leiman, in opposed court applications with Julius Ostroff and six others (WLD 1079/1954, 696/1955), probably over Solomon's estate"
         }
       ],
       "sources": [
@@ -3264,13 +3427,16 @@
           "data": "Estate file 'OSTROFF, SOLOMON.', 1947. Remarks: 'SURVIVING SPOUSE RACHAEL FRIEDA OSTROFF. (BORN JANKELOWITZ).' · Ref: TAB, MHG, vol. 0, ref. 1057/47 (1947)",
           "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman. Search: NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink"
         }
-      ]
+      ],
+      "occupation": "Housewife (South African Jewry 1967–68)"
     },
     {
       "id": "harry_leiman",
       "name": "David Leiman (HaLevi)",
       "hebrew": "הארי ליימן",
-      "other_names": [],
+      "other_names": [
+        "Harry Leiman (family account)"
+      ],
       "sex": "M",
       "birth": {
         "date": "",
@@ -3365,7 +3531,14 @@
       "relation": "great-grand-uncle/aunt (Rivka's sibling)",
       "confidence": "probable",
       "notes": "Great-grand-uncle/aunt (rivka's sibling).  [Shorashim p. 12, 23]",
-      "events": [],
+      "events": [
+        {
+          "date": "1954–1955",
+          "place": "Johannesburg (Witwatersrand Local Division)",
+          "type": "document",
+          "text": "Respondent with six others to Rachel Frieda Leiman's application (1954), then applicant against her (1955), probably over Solomon Ostroff's estate"
+        }
+      ],
       "sources": [
         "shorashim",
         "naairs"
@@ -3466,7 +3639,9 @@
       "id": "ostroff_morris",
       "name": "Maurice (Morris, Moshe) Ostroff",
       "hebrew": "מוריס אוסטרוף",
-      "other_names": [],
+      "other_names": [
+        "מוריס משה אוסטרוף (burial record)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1925-02-22",
@@ -3474,7 +3649,7 @@
       },
       "death": {
         "date": "2015",
-        "place": "Israel (buried Ra'anana)"
+        "place": "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana"
       },
       "father": "shalom_ostroff",
       "mother": "rachel_yankelovich",
@@ -3512,7 +3687,7 @@
           "data": "great-grand-uncle/aunt (Rivka's sibling)"
         }
       ],
-      "occupation": "Engineer; radar officer in Machal, 1948"
+      "occupation": "Engineer and company director (General Plumbing Supplies, 1967–68); radar officer in Machal, 1948"
     },
     {
       "id": "ephraim_f",
@@ -3591,7 +3766,9 @@
       "other_names": [
         "Agnes",
         "Agi (Hungarian)",
-        "'Sanai Katan' (nickname from step-brothers)"
+        "'Sanai Katan' (nickname from step-brothers)",
+        "Lea Friedman née Keszler (Yad Vashem)",
+        "A. Kesler (graduation poster)"
       ],
       "sex": "F",
       "birth": {
@@ -3759,7 +3936,8 @@
       "name": "Yosef (Yoshka) Friedman",
       "hebrew": "יוסף [יושקה] פרידמן",
       "other_names": [
-        "Yoshka"
+        "Yoshka",
+        "Josef Schwarcz (1913 birth index, under his mother's surname)"
       ],
       "sex": "M",
       "birth": {
@@ -3806,6 +3984,12 @@
           "place": "Munkács",
           "type": "marriage",
           "text": "Civil marriage to Charlotte Farkas; religious wedding 23 Nov 1945 (18 Kislev 5706)"
+        },
+        {
+          "date": "1937-01-05",
+          "place": "Munkács",
+          "type": "marriage",
+          "text": "First (civil) marriage to Amalie (Malci) Feuerwerker, b. 14 Dec 1915 Aknaszlatina; witnesses Herman Berkovic and Lenke Kopolovic"
         }
       ],
       "sources": [
@@ -3852,7 +4036,8 @@
           "data": "Hani | 24-Feb-1905 / F | FRIEDMAN Samuel / SCHVARCZ Sifre, Lemberg, Lviv | Munkacs | Delo 69 / 43;  Mali | 24-Apr-1910 / F | FRIEDMAN Samuel / SCHVARCZ Sarolta | Munkacs | Delo 72 / 96-250;  Josef | 1913 | SCHWARCZ Samuel | Munkacs | Father's surname is FRIEDMAN. Index only | Delo 156 / 255;  Rezsi | 23-Jun-1920 / F | FRIEDMAN Samuel / SCHWARCZ Sarolta | Munkacs | Delo 75 / 259-355",
           "reason": "Parents Samuel Friedman + Sifra/Sarolta Schwarcz in Munkács; given names and the 1920 year match the family document. (JewishGen record lists have no permalinks: run a Global Search for surname FRIEDMAN + surname SCHWARTZ, region Hungary, and open the named database.)"
         }
-      ]
+      ],
+      "occupation": "Tailor"
     },
     {
       "id": "charlotte",
@@ -3860,7 +4045,9 @@
       "hebrew": "שרלוטה [שרה] פרידמן לבית פרקש",
       "other_names": [
         "Sarah",
-        "Farkas/Farkash"
+        "Farkas/Farkash",
+        "Sarolta Farkas (1919 birth record)",
+        "Sarolta (Sharolta) Friedman (Yad Vashem submitter)"
       ],
       "sex": "F",
       "birth": {
@@ -3932,7 +4119,10 @@
       "id": "shmiel_f",
       "name": "Shmiel (Samuel Wolf) Friedman",
       "hebrew": "שמיל פרידמן",
-      "other_names": [],
+      "other_names": [
+        "Samuel Wolf Fridman (1916 marriage)",
+        "Smil Friedman (1916 late birth registration)"
+      ],
       "sex": "M",
       "birth": {
         "date": "Jul 1875 (or Feb 1876)",
@@ -3947,7 +4137,7 @@
       "spouse": "shifra_schwimmer",
       "relation": "2nd-great-grandfather (Yosef's father)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandfather (yosef's father).  [Shorashim p. 27, 35] No Munkács civil marriage for him and Shifra in 1895–1905 (they registered it only in 1916).",
+      "notes": "2nd-great-grandfather (yosef's father).  [Shorashim p. 27, 35] No Munkács civil marriage for him and Shifra in 1895–1905 (they registered it only in 1916). The family account gives b. 1874.",
       "events": [
         {
           "date": "1916-10-08",
@@ -4002,7 +4192,9 @@
       "other_names": [
         "Schwimmer (maiden name in the family account)",
         "Sifre Schvarcz",
-        "Sarolta Schwarcz"
+        "Sarolta Schwarcz",
+        "Sifra Schwartz (1916 marriage)",
+        "Sifra Swarc (son's 1937 marriage)"
       ],
       "sex": "F",
       "birth": {
@@ -4018,7 +4210,7 @@
       "spouse": "shmiel_f",
       "relation": "2nd-great-grandmother (Yosef's mother)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandmother (yosef's mother).  [Shorashim p. 27, 35] CORRECTION: every civil record (1905–1944) gives her maiden name as Schwartz, not Schwimmer. \"Schwimmer\" was the maiden name of her daughter Rezsi's mother-in-law, Roza Schwimmer, and may have been confused with it.",
+      "notes": "2nd-great-grandmother (yosef's mother).  [Shorashim p. 27, 35] CORRECTION: every civil record (1905–1944) gives her maiden name as Schwartz, not Schwimmer. \"Schwimmer\" was the maiden name of her daughter Rezsi's mother-in-law, Roza Schwimmer, and may have been confused with it. The family account gives b. 1874; her 1916 civil marriage gives 10 Mar 1880.",
       "events": [],
       "sources": [
         "shorashim",
@@ -4062,7 +4254,9 @@
       "id": "friedman_chani",
       "name": "Chani Friedman",
       "hebrew": "חני פרידמן",
-      "other_names": [],
+      "other_names": [
+        "Hani Friedman (civil records)"
+      ],
       "sex": "F",
       "birth": {
         "date": "1905-02-24",
@@ -4077,8 +4271,15 @@
       "spouse": null,
       "relation": "great-grand-aunt (Yosef's sister)",
       "confidence": "confirmed",
-      "notes": "Great-grand-aunt (yosef's sister).  [Shorashim p. 27, 35] Married Farkas (Vlk) Moskovics of Danilovo in Munkács on 5 Feb 1931.",
-      "events": [],
+      "notes": "Great-grand-aunt (yosef's sister).  [Shorashim p. 27, 35] Married Farkas (Vlk) Moskovics of Danilovo in Munkács on 5 Feb 1931. The family account gives b. 1910 (her sister Mali's birth year); her civil birth and marriage records give 24 Feb 1905.",
+      "events": [
+        {
+          "date": "1931-02-05",
+          "place": "Munkács",
+          "type": "marriage",
+          "text": "Civil marriage to Farkas (Vlk) Moskovics of Danilovo, b. 29 Nov 1902, son of Jankel Moskovics and Zali Ilyas"
+        }
+      ],
       "sources": [
         "shorashim",
         "jg_hungary"
@@ -4113,7 +4314,9 @@
       "id": "friedman_malchi",
       "name": "Malchi Friedman",
       "hebrew": "מלכי פרידמן",
-      "other_names": [],
+      "other_names": [
+        "Mali Friedman (1910 birth record)"
+      ],
       "sex": "F",
       "birth": {
         "date": "1910-04-24",
@@ -4128,7 +4331,7 @@
       "spouse": null,
       "relation": "great-grand-aunt (Yosef's sister)",
       "confidence": "confirmed",
-      "notes": "Great-grand-aunt (yosef's sister).  [Shorashim p. 27, 35] Not the same woman as Yosef's first wife Malci Feuerwerker.",
+      "notes": "Great-grand-aunt (yosef's sister).  [Shorashim p. 27, 35] Not the same woman as Yosef's first wife Malci Feuerwerker. The family account gives b. 1915; her civil birth record gives 24 Apr 1910.",
       "events": [],
       "sources": [
         "shorashim",
@@ -4156,7 +4359,9 @@
       "id": "friedman_rozi",
       "name": "Rozi Friedman",
       "hebrew": "רוזי פרידמן",
-      "other_names": [],
+      "other_names": [
+        "Rezsi Friedman (civil records)"
+      ],
       "sex": "F",
       "birth": {
         "date": "1920-06-23",
@@ -4172,7 +4377,14 @@
       "relation": "great-grand-aunt (Yosef's sister)",
       "confidence": "confirmed",
       "notes": "Great-grand-aunt (yosef's sister).  [Shorashim p. 27, 35] Married Jenő Wirtheim of Oroszvég in Munkács on 5 Jan 1944.",
-      "events": [],
+      "events": [
+        {
+          "date": "1944-01-05",
+          "place": "Munkács",
+          "type": "marriage",
+          "text": "Civil marriage to Jenő Wirtheim of Oroszvég, b. 11 Mar 1918, son of Ignác Wirtheim and Róza Schwimmer"
+        }
+      ],
       "sources": [
         "shorashim",
         "jg_hungary"
@@ -4208,7 +4420,9 @@
       "name": "Ephraim Ferenc Farkas",
       "hebrew": "אפרים פרנץ פרקש",
       "other_names": [
-        "Ferenc"
+        "Ferenc",
+        "Ferencz Farkas (1890 birth, 1915 marriage)",
+        "Ferentz Farkas (Yad Vashem)"
       ],
       "sex": "M",
       "birth": {
@@ -4224,25 +4438,19 @@
       "spouse": "roza_markovich",
       "relation": "2nd-great-grandfather (Charlotte's father)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandfather (charlotte's father).  [Shorashim p. 27, 38, 39, 40] His birth record names only his mother, Julianna Farkas of Botrágy (no father entered). He was probably named after Ferencz Farkas, a farmer of Botrágy (c. 1836–1886), possibly Julianna's father (unproven).",
+      "notes": "2nd-great-grandfather (charlotte's father).  [Shorashim p. 27, 38, 39, 40] His birth record names only his mother, Julianna Farkas of Botrágy (no father entered). He was probably named after Ferencz Farkas, a farmer of Botrágy (c. 1836–1886), possibly Julianna's father (unproven). His birth record and both civil marriages give 14 Sep 1890; the family account and his Page of Testimony give 1889. The family account dates his first marriage to 1907; the civil registration was on 18 Jun 1915 (children born from 1911).",
       "events": [
         {
           "date": "1907",
           "place": "",
           "type": "marriage",
-          "text": "Married Reizel/Roza Markovich"
+          "text": "Religious marriage to Reizel/Roza Markovich (year from the family account; civil marriage registered 18 Jun 1915)"
         },
         {
           "date": "1916-1918",
           "place": "",
           "type": "military",
           "text": "Austro-Hungarian army in WWI"
-        },
-        {
-          "date": "1924",
-          "place": "",
-          "type": "marriage",
-          "text": "Remarried Regina Weiss"
         },
         {
           "date": "1944-05",
@@ -4325,7 +4533,7 @@
           "reason": "Exact names, both Jewish (izr.), in Munkács, at the right age, and the bride's Yiddish name Reizel is a standard form of Róza. But the written birth years (1890 for him; about 1892/93 for her) differ from the family's 1889/1890, the Hebrew name Ephraim is not shown, and Farkas Ferenc is a common name. The handwriting should be checked against the full image. The link opens the register page (spr.143, image 62); the alphabetical index entry is spr.163, image 49: https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20163.%201895-1925%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82%20%D0%BA%20%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%D0%BC%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=49 I read the scan (page 62 of the register on Wikimedia Commons): entry no. 38, Munkács, 18 Jun 1915; Farkas Ferenc, shoemaker's assistant, b. 14 Sep 1890, mother the late Farkas Juliánna; Markovics Róza (Reizel), b. 4 May 1889 Beregszilvás, mother the late Markovics Eszter; witnesses Juttrider Osias and Kaufman Vilmos."
         }
       ],
-      "occupation": "Shoemaker"
+      "occupation": "Shoemaker (shoemaker's assistant, 1915)"
     },
     {
       "id": "roza_markovich",
@@ -4333,7 +4541,9 @@
       "hebrew": "רוזה (רייזל) מרקוביץ'",
       "other_names": [
         "Reizel",
-        "Roza Szachin / Sachen"
+        "Roza Szachin / Sachen",
+        "Róza (Reizel) Markovics (1915 marriage)",
+        "Roza Farkas née Markovics (Yad Vashem)"
       ],
       "sex": "F",
       "birth": {
@@ -4350,7 +4560,14 @@
       "relation": "2nd-great-grandmother (Charlotte's mother)",
       "confidence": "confirmed",
       "notes": "2nd-great-grandmother (Charlotte's mother). [Shorashim p. 27, 38] Her birth was registered as \"illegitimate\", meaning her parents had only a religious marriage, so she carried her mother's surname Markovics; her father was Izrael Leib (Leba) Szachin. Her 1915 marriage and 1923 death records also name her mother (Eszter / Etel Markovics). The civil records confirm the family account that she died in 1923. The Page of Testimony Charlotte filed gives her parents as László and Piroska Markovics, born 1895, and a death in Germany; the civil records contradict all of these, and that Page may mix her up with her stepmother Regina Weisz.",
-      "events": [],
+      "events": [
+        {
+          "date": "1915-06-18",
+          "place": "Munkács",
+          "type": "marriage",
+          "text": "Civil marriage to Ferenc Farkas (Munkács 1915 no. 38); witnesses Osias Juttrider and Vilmos Kaufman"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem",
@@ -4410,7 +4627,9 @@
       "id": "regina_weiss",
       "name": "Regina (Rezsi, Rachel) Farkas née Weisz",
       "hebrew": "רגינה וייס",
-      "other_names": [],
+      "other_names": [
+        "Rezsi (Rechel) Weisz (1924 marriage)"
+      ],
       "sex": "F",
       "birth": {
         "date": "1889-10-02",
@@ -4423,7 +4642,14 @@
       "relation": "Charlotte's stepmother",
       "confidence": "confirmed",
       "notes": "Charlotte's stepmother. Married Ephraim Farkas 1924; very religious, strict, intelligent; her family fled a German-speaking area in WWII. Fate presumably Auschwitz 1944 (not explicit). [Shorashim p. 39] Daughter of Adolf (Izrael) Weisz and Beile Goldberger. Married Ferenc Farkas on 26 Feb 1924, three months after Roza died.",
-      "events": [],
+      "events": [
+        {
+          "date": "1924-02-26",
+          "place": "Munkács",
+          "type": "marriage",
+          "text": "Civil marriage to the widower Ferenc Farkas; witnesses Ignác Karp and Mór Klein"
+        }
+      ],
       "sources": [
         "shorashim",
         "jg_hungary"
@@ -4451,12 +4677,13 @@
       "name": "Lajos Farkas",
       "hebrew": "ליואש פרקאש",
       "other_names": [
-        "Leibe (לייבה)"
+        "Leibe (לייבה)",
+        "Laiosh Farkash (Yad Vashem)"
       ],
       "sex": "M",
       "birth": {
         "date": "1911",
-        "place": ""
+        "place": "Munkács"
       },
       "death": {
         "date": "1944",
@@ -4468,7 +4695,14 @@
       "relation": "great-grand-uncle/aunt (Charlotte's sibling)",
       "confidence": "probable",
       "notes": "Great-grand-uncle/aunt (charlotte's sibling).  [Shorashim p. 27, 38, 39, 41, 49]",
-      "events": [],
+      "events": [
+        {
+          "date": "1944",
+          "place": "Ukraine",
+          "type": "holocaust",
+          "text": "Died in a Hungarian forced-labour battalion (MUSZ) in Ukraine"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
@@ -4499,7 +4733,7 @@
       "sex": "M",
       "birth": {
         "date": "1914",
-        "place": ""
+        "place": "Munkács"
       },
       "death": {
         "date": "1944",
@@ -4511,7 +4745,14 @@
       "relation": "great-grand-uncle/aunt (Charlotte's sibling)",
       "confidence": "probable",
       "notes": "Great-grand-uncle/aunt (charlotte's sibling). Cut-photo anecdote p49 [Shorashim p. 27, 38, 39, 41, 49]",
-      "events": [],
+      "events": [
+        {
+          "date": "1944",
+          "place": "Ukraine",
+          "type": "holocaust",
+          "text": "Died in a Hungarian forced-labour battalion (MUSZ) in Ukraine"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
@@ -4539,7 +4780,9 @@
       "name": "Etta (Esther) Farkas",
       "hebrew": "אטה פרקאש",
       "other_names": [
-        "Esther (אסתר)"
+        "Esther (אסתר)",
+        "Etelka Farkas (1917 birth record)",
+        "Etel Farkas (Yad Vashem)"
       ],
       "sex": "F",
       "birth": {
@@ -4556,7 +4799,14 @@
       "relation": "great-grand-uncle/aunt (Charlotte's sibling)",
       "confidence": "probable",
       "notes": "Great-grand-uncle/aunt (charlotte's sibling). Hospitalised 1937 in private hospital in Prague (appendectomy), p49 [Shorashim p. 27, 38, 39, 41, 49]",
-      "events": [],
+      "events": [
+        {
+          "date": "1944",
+          "place": "Auschwitz",
+          "type": "holocaust",
+          "text": "Murdered in Auschwitz, aged 27"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem",
@@ -4629,7 +4879,8 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-uncle/aunt (Charlotte's sibling) · b. 1922 · d. 1995, Budapest"
         }
-      ]
+      ],
+      "occupation": "Accountant at the central bank, Budapest"
     },
     {
       "id": "hillel_k",
@@ -4698,7 +4949,8 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "mother's mother's father (great-grandfather) · b. 1903-11-30, Ungvár (Uzhhorod) · d. 1966, (Munkács/Ungvár; complications of pneumonia)"
         }
-      ]
+      ],
+      "occupation": "Academic; graduate of a higher school of economics and international trade"
     },
     {
       "id": "yona_yuta",
@@ -4706,7 +4958,8 @@
       "hebrew": "יונה (אנטוניה) קסלר לבית יוטה",
       "other_names": [
         "Antonia",
-        "Antonia Jotta (civil spelling)"
+        "Antonia Jotta (civil spelling)",
+        "Antonia Keszler (married name)"
       ],
       "sex": "F",
       "birth": {
@@ -4734,7 +4987,7 @@
           "date": "",
           "place": "",
           "type": "marriage",
-          "text": "First marriage (husband unnamed); four sons Shimon, Miklós, Ochi, Lojos - all perished"
+          "text": "First marriage, to Jakab Keszler (d. 1939); four sons Shimon, Miklós, Ochi and Lajos/Zoltán, all murdered"
         },
         {
           "date": "1944",
@@ -4838,7 +5091,7 @@
       "spouse": "yona_yuta",
       "relation": "Yona's first husband",
       "confidence": "probable",
-      "notes": "Yona's first husband and the father of her four sons murdered in 1944. His 1939 death record names his wife as Antonia Jotta (Yona) and his home as Ungvár. The Pages of Testimony that name the sons' father \"Dezső/Hillel\" probably merge Yona's two husbands.",
+      "notes": "Yona's first husband and the father of her four sons murdered in 1944. His 1939 death record names his wife as Antonia Jotta (Yona) and his home as Ungvár. The Pages of Testimony that name the sons' father \"Dezső/Hillel\" probably merge Yona's two husbands. The family account says he died in the Holocaust in 1944; his civil death record gives 13 Nov 1939, Munkács.",
       "events": [],
       "sources": [
         "shorashim",
@@ -4881,8 +5134,15 @@
       "spouse": null,
       "relation": "half-great-grand-uncle (Yona's son from first marriage)",
       "confidence": "probable",
-      "notes": "Half-great-grand-uncle (yona's son from first marriage). Eldest; in Auschwitz exchanged notes with his mother; died after the war's end believing her dead (told by a friend). [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\", so Yona's first husband was a Keszler too (possibly a relative of Hillel, or Hillel himself). Not yet resolved.",
-      "events": [],
+      "notes": "Half-great-grand-uncle (yona's son from first marriage). Eldest; in Auschwitz exchanged notes with his mother; died after the war's end believing her dead (told by a friend). [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\". The 1939 death record of Jakab Keszler of Ungvár, husband of Antonia Jotta, shows that Yona's first husband and the boys' father was Jakab Keszler; the Pages probably merge her two husbands.",
+      "events": [
+        {
+          "date": "1943",
+          "place": "",
+          "type": "holocaust",
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
@@ -4924,8 +5184,15 @@
       "spouse": null,
       "relation": "half-great-grand-uncle (Yona's son from first marriage)",
       "confidence": "probable",
-      "notes": "Half-great-grand-uncle (yona's son from first marriage).  [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\", so Yona's first husband was a Keszler too (possibly a relative of Hillel, or Hillel himself). Not yet resolved.",
-      "events": [],
+      "notes": "Half-great-grand-uncle (yona's son from first marriage).  [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\". The 1939 death record of Jakab Keszler of Ungvár, husband of Antonia Jotta, shows that Yona's first husband and the boys' father was Jakab Keszler; the Pages probably merge her two husbands.",
+      "events": [
+        {
+          "date": "1943",
+          "place": "",
+          "type": "holocaust",
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
@@ -4952,7 +5219,9 @@
       "id": "yona_son_ochi",
       "name": "Ochi Keszler",
       "hebrew": "אוצ'י",
-      "other_names": [],
+      "other_names": [
+        "Ocsi Keszler (Yad Vashem)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1932",
@@ -4967,8 +5236,15 @@
       "spouse": null,
       "relation": "half-great-grand-uncle (Yona's son from first marriage)",
       "confidence": "probable",
-      "notes": "Half-great-grand-uncle (yona's son from first marriage).  [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\", so Yona's first husband was a Keszler too (possibly a relative of Hillel, or Hillel himself). Not yet resolved.",
-      "events": [],
+      "notes": "Half-great-grand-uncle (yona's son from first marriage).  [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\". The 1939 death record of Jakab Keszler of Ungvár, husband of Antonia Jotta, shows that Yona's first husband and the boys' father was Jakab Keszler; the Pages probably merge her two husbands.",
+      "events": [
+        {
+          "date": "1943",
+          "place": "",
+          "type": "holocaust",
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
@@ -4995,7 +5271,9 @@
       "id": "yona_son_lojos",
       "name": "Zoltán Keszler (family: \"Lojos\")",
       "hebrew": "לויוש",
-      "other_names": [],
+      "other_names": [
+        "Lojos (family account)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1936",
@@ -5010,8 +5288,15 @@
       "spouse": null,
       "relation": "half-great-grand-uncle (Yona's son from first marriage)",
       "confidence": "probable",
-      "notes": "Half-great-grand-uncle (yona's son from first marriage).  [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\", so Yona's first husband was a Keszler too (possibly a relative of Hillel, or Hillel himself). Not yet resolved.",
-      "events": [],
+      "notes": "Half-great-grand-uncle (yona's son from first marriage).  [Shorashim p. 30, 31, 32, 51] Yad Vashem gives the surname Keszler and the father \"Dezső / Hillel Keszler\". The 1939 death record of Jakab Keszler of Ungvár, husband of Antonia Jotta, shows that Yona's first husband and the boys' father was Jakab Keszler; the Pages probably merge her two husbands.",
+      "events": [
+        {
+          "date": "1943",
+          "place": "",
+          "type": "holocaust",
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
@@ -5329,7 +5614,9 @@
       "id": "azriel_yuta",
       "name": "Azriel Yuta",
       "hebrew": "עזריאל יוטה",
-      "other_names": [],
+      "other_names": [
+        "Izráel Jotta (1906 birth notice)"
+      ],
       "sex": "M",
       "birth": {
         "date": "",
@@ -5405,7 +5692,10 @@
       "id": "leah_klein",
       "name": "Leah Yuta née Klein",
       "hebrew": "לאה יוטה לבית קליין",
-      "other_names": [],
+      "other_names": [
+        "Leni Klein (1906 birth notice)",
+        "Lea Juta (Yad Vashem)"
+      ],
       "sex": "F",
       "birth": {
         "date": "",
@@ -5521,7 +5811,9 @@
       "id": "yuta_dov",
       "name": "Dov Yuta",
       "hebrew": "דוב יוטה",
-      "other_names": [],
+      "other_names": [
+        "Bernard Juta (Yad Vashem)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1902",
@@ -5529,7 +5821,7 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Auschwitz"
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
@@ -5573,7 +5865,10 @@
       "id": "yuta_vilmos",
       "name": "Vilmos Yuta",
       "hebrew": "ווילמוש יוטה",
-      "other_names": [],
+      "other_names": [
+        "Vilmos Jotta (1893 birth index)",
+        "Wolf (Volf) Juta (Yad Vashem)"
+      ],
       "sex": "M",
       "birth": {
         "date": "1893",
@@ -5581,14 +5876,14 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Uzhhorod (Ungvár) (Page 354047; Page 431528 says Auschwitz)"
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
       "spouse": null,
       "relation": "great-grand-uncle/aunt (Yona's sibling)",
       "confidence": "probable",
-      "notes": "Great-grand-uncle/aunt (yona's sibling).  [Shorashim p. 28, 29, 30, 32]",
+      "notes": "Great-grand-uncle/aunt (yona's sibling).  [Shorashim p. 28, 29, 30, 32] His Pages of Testimony give b. 1892 (354047) and 1896 (431528); the Ungvár birth index gives 1893. Page 354047 says he died in Uzhhorod in 1944; Page 431528 says Auschwitz, via the Uzhhorod ghetto.",
       "events": [],
       "sources": [
         "shorashim",
@@ -5835,15 +6130,15 @@
       "hebrew": "גיטל אורבך",
       "sex": "F",
       "birth": {
-        "date": "1900-08-14 (birth register) / 18 Jul 1900 (1910 census)",
-        "place": "Kraków"
+        "date": "1900-08-14",
+        "place": "Kraków, Plac Wolnica 6"
       },
       "death": null,
       "father": "chaim_nachum_flor",
       "mother": "reizel_urbach",
       "confidence": "confirmed",
       "relation": "Great-grand-aunt/uncle (sibling of Shlomo Reuven)",
-      "notes": "A sibling of Shlomo Reuven, found in the 1910 Kraków census. Not mentioned in the family document. Later fate unknown.",
+      "notes": "A sibling of Shlomo Reuven, found in the 1910 Kraków census. Not mentioned in the family document. Later fate unknown. The 1910 census gives her birth as 18 Jul 1900.",
       "events": [
         {
           "date": "1910",
@@ -5880,6 +6175,10 @@
           "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
           "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
+      ],
+      "other_names": [
+        "Chwula-Gitel (1900 birth act)",
+        "Gitla Urbach (1910 census)"
       ]
     },
     {
@@ -5896,7 +6195,7 @@
       "mother": "reizel_urbach",
       "confidence": "confirmed",
       "relation": "Great-grand-aunt/uncle (sibling of Shlomo Reuven)",
-      "notes": "A sibling of Shlomo Reuven, found in the 1910 Kraków census. Not mentioned in the family document. Later fate unknown.",
+      "notes": "A sibling of Shlomo Reuven, found in the 1910 Kraków census. Not mentioned in the family document. Later fate unknown. Her 1901 birth act leaves the father's column blank; Nuchem Fluhr is taken as her father from the 1910 household and her siblings' acts. The JRI index date (27 Aug 1901) is probably the registration date.",
       "events": [
         {
           "date": "1910",
@@ -5933,6 +6232,9 @@
           "claim": "Birth date and place; child of Rozalia Urbach in the same household as Salomon Ryven",
           "data": "Chaja Estera URBACH · b. 1901-08-15 · Kraków · Berka Joselewicza 9 · 1910"
         }
+      ],
+      "other_names": [
+        "Chaja Ester Urbach (1901 birth act)"
       ]
     },
     {
@@ -5988,7 +6290,11 @@
         }
       ],
       "spouse": "eliyahu_kamp",
-      "relation": "3rd-great-grandmother (mother of Dvora Kamp)"
+      "relation": "3rd-great-grandmother (mother of Dvora Kamp)",
+      "other_names": [
+        "Leja Süsskind (1899 marriage)",
+        "Lea Kampf"
+      ]
     },
     {
       "id": "berish_kampf",
@@ -6001,13 +6307,20 @@
       },
       "death": {
         "date": "1942",
-        "place": "murdered in the Shoah"
+        "place": "ghetto (Szczucin area; Yad Vashem geocoded it as Szczuczyn), murdered"
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
       "confidence": "probable",
       "notes": "Brother of Dvora Zinger née Kamp. Aged 80 when murdered in 1942.",
-      "events": [],
+      "events": [
+        {
+          "date": "1942",
+          "place": "ghetto (Szczucin area)",
+          "type": "holocaust",
+          "text": "Murdered in a ghetto, aged 80"
+        }
+      ],
       "sources": [
         "yadvashem"
       ],
@@ -6041,7 +6354,14 @@
       "mother": null,
       "confidence": "probable",
       "notes": "",
-      "events": [],
+      "events": [
+        {
+          "date": "1942",
+          "place": "Szczucin",
+          "type": "holocaust",
+          "text": "Murdered, aged 77; she lived in Szczucin"
+        }
+      ],
       "sources": [
         "yadvashem"
       ],
@@ -6074,8 +6394,15 @@
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
       "confidence": "probable",
-      "notes": "A brother of Frida not named in the family document. Married; lived in Mielec. Page of Testimony filed by his brother Shalom Yaakov Zinger.",
-      "events": [],
+      "notes": "A brother of Frida not named in the family document. Married; lived in Mielec. Page of Testimony filed by his brother Shalom Yaakov Zinger. His Page of Testimony gives his age as 26 in 1942, which does not fit his 1907 birth (35).",
+      "events": [
+        {
+          "date": "1942",
+          "place": "Mielec",
+          "type": "holocaust",
+          "text": "Married, living in Mielec; murdered there"
+        }
+      ],
       "sources": [
         "yadvashem",
         "jri_szczucin"
@@ -6098,7 +6425,11 @@
           "reason": "Both parents' names, born Szczucin, submitter = brother Yaakov."
         }
       ],
-      "relation": "Great-grand-uncle (brother of Frida)"
+      "relation": "Great-grand-uncle (brother of Frida)",
+      "other_names": [
+        "Abraham Simche Singer (1907 birth record)",
+        "Avraham Sniger / Zinger (Yad Vashem)"
+      ]
     },
     {
       "id": "malci_feierberger",
@@ -6116,8 +6447,15 @@
       "father": null,
       "mother": null,
       "confidence": "confirmed",
-      "notes": "Page filed by her sister Malka Zaks. Rated likely, not strong, because Yosef Friedman is a common name. NB: the family document lists a \"Malchi (1915)\" as Yosef's sister; this may be her. Her mother was Hani Feuerwerker. Married Yosef in Munkács on 5 Jan 1937.",
-      "events": [],
+      "notes": "Page filed by her sister Malka Zaks. Her Page of Testimony is rated likely because Yosef Friedman is a common name, but her 1937 civil marriage to Yosef (son of Samuel and Sifra) confirms her as his first wife. NB: the family document lists a \"Malchi (1915)\" as Yosef's sister; this may be her. Her mother was Hani Feuerwerker. Married Yosef in Munkács on 5 Jan 1937.",
+      "events": [
+        {
+          "date": "1937-01-05",
+          "place": "Munkács",
+          "type": "marriage",
+          "text": "Civil marriage to Josef Friedman (b. 3 Jun 1913, son of Samuel Friedman and Sifra Swarc)"
+        }
+      ],
       "sources": [
         "yadvashem",
         "jg_hungary"
@@ -6157,7 +6495,11 @@
         }
       ],
       "spouse": "yosef_f",
-      "relation": "First wife of great-grandfather Yosef Friedman"
+      "relation": "First wife of great-grandfather Yosef Friedman",
+      "other_names": [
+        "Amalie Feuerwerker (1937 marriage)",
+        "Malci (Amalia) Fridman née Feierberger (Yad Vashem)"
+      ]
     },
     {
       "id": "sidi_friedman",
@@ -6315,7 +6657,11 @@
         }
       ],
       "spouse": "bluma_katz",
-      "relation": "3rd-great-grandfather (father of Ben Zion Katz)"
+      "relation": "3rd-great-grandfather (father of Ben Zion Katz)",
+      "other_names": [
+        "Solomas Kacas (1929 death record)",
+        "Sholum Kats (1915 taxpayers)"
+      ]
     },
     {
       "id": "bluma_katz",
@@ -6403,7 +6749,10 @@
       ],
       "spouse": "golda_breshtz",
       "relation": "3rd-great-grandfather (father of Glika Katz)",
-      "occupation": "Carrier"
+      "occupation": "Carrier",
+      "other_names": [
+        "Shimel Breshch (1897 rabbi electors)"
+      ]
     },
     {
       "id": "golda_breshtz",
@@ -6493,7 +6842,11 @@
         }
       ],
       "relation": "3rd-great-grandfather (father of Rachel Ostroff-Leiman)",
-      "spouse": "bessie_jankelowitz"
+      "spouse": "bessie_jankelowitz",
+      "other_names": [
+        "Abel Nathan Jankelowitz (South African Jewry 1967–68)",
+        "Abel Jankelowitz (burial 1944)"
+      ]
     },
     {
       "id": "samuel_urbach",
@@ -6548,7 +6901,8 @@
           "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
           "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
-      ]
+      ],
+      "occupation": "Merchant (kupiec) in Chrzanów (1900)"
     },
     {
       "id": "sprynca_urbach",
@@ -6619,6 +6973,10 @@
           "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
           "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
+      ],
+      "other_names": [
+        "Sprince (1895 birth act)",
+        "Sprynza (1900 birth act)"
       ]
     },
     {
@@ -6670,6 +7028,10 @@
           "data": "LAKS Ezriel Eliasz 1923 M 72 | 33/276/114 | M 31y 4m | Tarnów | Szymon SINGER Beila Marie LAKS ++ FAUST Reizel | F 25y 6½m | Tarnów | Berl FAUST Sara ADLER",
           "reason": "Same parents and birth year as the 1892 Szczucin birth."
         }
+      ],
+      "other_names": [
+        "Bajla Marjem Lax (1935 death index)",
+        "Beila Maria Laks (1892 birth index of her son)"
       ]
     },
     {
@@ -6817,7 +7179,14 @@
       "confidence": "probable",
       "occupation": "",
       "notes": "Married Reizel Faust in Tarnów in 1923 (act 72) under his mother's surname, Laks.",
-      "events": [],
+      "events": [
+        {
+          "date": "1923",
+          "place": "Tarnów",
+          "type": "marriage",
+          "text": "Civil marriage (act 72) to Reizel Faust, daughter of Berl Faust and Sara Adler, under his mother's surname Laks"
+        }
+      ],
       "sources": [
         "jri_szczucin"
       ],
@@ -6838,6 +7207,10 @@
           "data": "LAKS Ezriel Eliasz 1923 M 72 | 33/276/114 | M 31y 4m | Tarnów | Szymon SINGER Beila Marie LAKS ++ FAUST Reizel | F 25y 6½m | Tarnów | Berl FAUST Sara ADLER",
           "reason": "Same parents and birth year as the 1892 Szczucin birth."
         }
+      ],
+      "other_names": [
+        "Ezriel Eliasz Singer (1892 birth index)",
+        "Ezriel Eliasz Laks (1923 marriage)"
       ]
     },
     {
@@ -7200,6 +7573,10 @@
           "data": "FRIEDMAN Volf | Szkatarszka | 54 / 29-SEP-1879 (Delo 6 / 19-33);  KIKINY Chayi | 60 / Dec-1891 | Kis Szolyva | Spouse Volf FRIEDMAN, deceased (Delo 91 / 73-54);  Hersch | Jun-1852 | FRIEDMAN Wolf / KITNY? [Kikin] Chaje | Kis Szolyva | Registered 1907 (Delo 84 / 36-212) [this Hersch = Jankel Hersch, husband of Sara Fuchs, d. 1935]",
           "reason": "Same small village and surname only; a second 'Hersch' with a different first name (Jankel) is the attested son of Wolf. (JewishGen record lists have no permalinks: run a Global Search for surname FRIEDMAN + town SKOTARSKE, region Hungary, and open the named database.)"
         }
+      ],
+      "other_names": [
+        "Hersko Friedman (1899)",
+        "Leibish Hersch Friedman (1872)"
       ]
     },
     {
@@ -7391,7 +7768,7 @@
       "spouse": "eszter_markovics",
       "relation": "3rd-great-grandfather (father of Roza Markovics)",
       "confidence": "probable",
-      "occupation": "",
+      "occupation": "Farmer (zsellér) in Kuzmino",
       "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven).",
       "events": [],
       "sources": [
@@ -8162,6 +8539,10 @@
     {
       "time": "2026-12-24T22:35:43Z",
       "text": "Original scans read for the Urbach/Flur family: Shlomo Reuven's 1895 Podgórze birth (father Nuchem Fluhr, a lubricant manufacturer; sandek Jakób Fluhr, probably a relative), Chaja Ester's 1901 and Wolf Leib's 1903 Kraków births, and Nuchem and Reisla's 1930 civil marriage (Rabbi Kornitzer; Starowiślna 36). Marked detail of the 1895 record added to the gallery."
+    },
+    {
+      "time": "2026-12-24T22:56:53Z",
+      "text": "Consistency pass: every person's names, dates, places, occupations and life events checked against their records. 136 updates: 48 record spellings added as other names, 39 life events (marriages, addresses, migrations, documents), 13 occupations, 11 refined birth or death dates and places, and 25 notes corrected where they contradicted the records."
     }
   ]
 }
