@@ -67,6 +67,22 @@
   "shlomo_reuven": {
    "images": [
     {
+     "src": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "thumb": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+     "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
+     "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
+     "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    },
+    {
+     "src": "media/archives/podgorze_1895_birth_page.jpg",
+     "thumb": "media/archives/podgorze_1895_birth_page.jpg",
+     "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+     "caption": "The full page of the 1895 Podgórze birth register with entry no. 267",
+     "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
+     "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    },
+    {
      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
      "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
@@ -1358,6 +1374,14 @@
   "chaim_nachum_flor": {
    "images": [
     {
+     "src": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "thumb": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+     "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
+     "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
+     "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    },
+    {
      "link": "https://app.geshergalicia.org/agd/?surname=Flur&phonetic=false&page_number=1",
      "caption": "Gesher Galicia All Galicia Database: search results for Flur (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
@@ -1367,6 +1391,14 @@
   },
   "reizel_urbach": {
    "images": [
+    {
+     "src": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "thumb": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+     "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
+     "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
+     "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    },
     {
      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
      "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
@@ -2063,6 +2095,30 @@
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, son of Józef and Beile, and Leja Süsskind of Wólka Mędrzechowska, daughter of Izak and Freida (detail, names marked in red)",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "Szczucin PSA Fond 375"
+    }
+   ]
+  },
+  "samuel_urbach": {
+   "images": [
+    {
+     "src": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "thumb": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+     "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
+     "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
+     "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    }
+   ]
+  },
+  "sprynca_urbach": {
+   "images": [
+    {
+     "src": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "thumb": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+     "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+     "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
+     "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
+     "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
     }
    ]
   }

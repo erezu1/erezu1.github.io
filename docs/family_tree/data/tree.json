@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T22:31:10Z",
+    "updated": "2026-12-24T22:35:43Z",
     "status": "Research in progress: 165 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -712,6 +712,14 @@
       ],
       "evidence": [
         {
+          "source": "Archiwum Narodowe w Krakowie · Podgórze Jewish births 1895, akt 267 (scan via UC Irvine \"Jewish Kraków\" image service)",
+          "url": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "match": "document",
+          "claim": "His birth record, read from the scan: Salomon Riwen, born 30 Dec 1895 at Podgórze no. 16; father Nuchem Fluhr, lubricant manufacturer in Podgórze; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr (I checked the scan)",
+          "data": "Read from the scan (image is rotated 90 degrees; bilingual German/Polish printed form). Akt 267. Born trzydziestego grudnia 1895 (30 Dec 1895), Podgórze, house no. 16. Circumcised [szóstego] stycznia 1896 (6 Jan 1896), Podgórze. Child: Salomon Riwen, male, illegitimate (nieślubne). Father column: Jako ojciec Nuchem Fluhr, fabrykant smarowideł (manufacturer of lubricants/grease) w Podgórzu; signed [as witness?] Breiter. Mother: Reisel, córka Samuela i Sprince Urbach z Chrzanowa. Sandek: Jakob Fluhr. Mohel: S. J. Feil, Kraków. Midwife: Pepi Wasserberg, Podgórze. Note below: checked and found identical with the duplicate copy for the use of the c.k. Starostwo, Wieliczka 23/1 1897, signed Stefański [?]. · Ref: Podgórze births 1895, akt 267 (page 128 of the volume; the entry carries a 23 Jan 1897 Wieliczka starostwo collation note, so this is the register as checked against its duplicate). Exact ANK fond/sygnatura not printed on the image; Podgórze Jewish births 1869-1911 are not in the szukajwarchiwach Kraków fond 29/1472",
+          "reason": "Exact date, place and rare double name Salomon Riwen; mother Reisel Urbach of Chrzanów, daughter of Samuel and Sprince, and father Nuchem Fluhr match the 1900 and 1901 Kraków acts and the 1910 census."
+        },
+        {
           "source": "JRI-Poland / JewishGen · Podgórze Jewish Births 1895, akt 267",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
           "match": "strong",
@@ -977,7 +985,7 @@
       "spouse": "reizel_urbach",
       "relation": "father's father's father's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name.",
+      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków.",
       "events": [
         {
           "date": "1910",
@@ -998,6 +1006,22 @@
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish marriages 1930, akt 122 (scan 18)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18",
+          "match": "strong",
+          "claim": "Their civil marriage, read from the scan: 3 Apr 1930 in Kraków, by Rabbi Józef Nechemja Kornitzer; both living at ul. Starowiślna 36; Nuchem a merchant, b. 21 Apr 1870 Bochnia; Reisla b. 18 Apr 1871 Chrzanów",
+          "data": "Read from the full-size scan: akt 122. Groom: Nuchem Fluhr, kupiec (merchant), born and raised in Bochnia on 21.IV.1870, living in Kraków at ul. Starowiślna 36; aged fifty-nine; single (wolny). Bride: Reisla Urbach, born and raised in Chrzanów on 18.IV.1871, living in Kraków at ul. Starowiślna 36; aged fifty-eight; single (wolna). Marriage: trzeciego kwietnia 1930 (3 Apr 1930), Kraków. Officiant: Józef Nechemja Kornitzer, rabin w Krakowie. Witnesses: Dawid [Taubenfeld] and Salomon [Hirsfeld?] of Kraków. Remarks: dispensation from presenting the birth certificates of both parties granted by the Voivodeship office (L. Ad. VI-55, Feb 1930); banns 15/2, 22/2 and 1/3 1930 (banns book p. 175, no. 697). The parents of the couple are NOT named (because of the dispensation). · Ref: fond 29/1472/0, sygn. 29/1472/0/2/641 (marriages 1930), page 31, akt 122; scan 18 of 60 (index to 1930 marriages: sygn. 29/1472/0/2/642)",
+          "reason": "Names, birthplaces Bochnia/Chrzanów and approximate birth years match the 1910 census and the children's birth acts; akt number matches the JewishGen Krakow marriage index."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Podgórze Jewish births 1895, akt 267 (scan via UC Irvine \"Jewish Kraków\" image service)",
+          "url": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "match": "document",
+          "claim": "Named as the father, \"Nuchem Fluhr, fabrykant smarowidła\" (lubricant manufacturer) of Podgórze, in his son Salomon Riwen's 1895 birth record",
+          "data": "Read from the scan (image is rotated 90 degrees; bilingual German/Polish printed form). Akt 267. Born trzydziestego grudnia 1895 (30 Dec 1895), Podgórze, house no. 16. Circumcised [szóstego] stycznia 1896 (6 Jan 1896), Podgórze. Child: Salomon Riwen, male, illegitimate (nieślubne). Father column: Jako ojciec Nuchem Fluhr, fabrykant smarowideł (manufacturer of lubricants/grease) w Podgórzu; signed [as witness?] Breiter. Mother: Reisel, córka Samuela i Sprince Urbach z Chrzanowa. Sandek: Jakob Fluhr. Mohel: S. J. Feil, Kraków. Midwife: Pepi Wasserberg, Podgórze. Note below: checked and found identical with the duplicate copy for the use of the c.k. Starostwo, Wieliczka 23/1 1897, signed Stefański [?]. · Ref: Podgórze births 1895, akt 267 (page 128 of the volume; the entry carries a 23 Jan 1897 Wieliczka starostwo collation note, so this is the register as checked against its duplicate). Exact ANK fond/sygnatura not printed on the image; Podgórze Jewish births 1869-1911 are not in the szukajwarchiwach Kraków fond 29/1472",
+          "reason": "Exact date, place and rare double name Salomon Riwen; mother Reisel Urbach of Chrzanów, daughter of Samuel and Sprince, and father Nuchem Fluhr match the 1900 and 1901 Kraków acts and the 1910 census."
+        },
         {
           "source": "JRI-Poland / JewishGen · Kraków Jewish Marriages 1930, akt 122",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -1077,7 +1101,8 @@
           "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
           "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
-      ]
+      ],
+      "occupation": "Lubricant manufacturer in Podgórze (1895); tea dealer in Kraków (1900, 1903); merchant (1930)"
     },
     {
       "id": "reizel_urbach",
@@ -1130,6 +1155,22 @@
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish marriages 1930, akt 122 (scan 18)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18",
+          "match": "strong",
+          "claim": "Their civil marriage, read from the scan: 3 Apr 1930 in Kraków, by Rabbi Józef Nechemja Kornitzer; both living at ul. Starowiślna 36; Nuchem a merchant, b. 21 Apr 1870 Bochnia; Reisla b. 18 Apr 1871 Chrzanów",
+          "data": "Read from the full-size scan: akt 122. Groom: Nuchem Fluhr, kupiec (merchant), born and raised in Bochnia on 21.IV.1870, living in Kraków at ul. Starowiślna 36; aged fifty-nine; single (wolny). Bride: Reisla Urbach, born and raised in Chrzanów on 18.IV.1871, living in Kraków at ul. Starowiślna 36; aged fifty-eight; single (wolna). Marriage: trzeciego kwietnia 1930 (3 Apr 1930), Kraków. Officiant: Józef Nechemja Kornitzer, rabin w Krakowie. Witnesses: Dawid [Taubenfeld] and Salomon [Hirsfeld?] of Kraków. Remarks: dispensation from presenting the birth certificates of both parties granted by the Voivodeship office (L. Ad. VI-55, Feb 1930); banns 15/2, 22/2 and 1/3 1930 (banns book p. 175, no. 697). The parents of the couple are NOT named (because of the dispensation). · Ref: fond 29/1472/0, sygn. 29/1472/0/2/641 (marriages 1930), page 31, akt 122; scan 18 of 60 (index to 1930 marriages: sygn. 29/1472/0/2/642)",
+          "reason": "Names, birthplaces Bochnia/Chrzanów and approximate birth years match the 1910 census and the children's birth acts; akt number matches the JewishGen Krakow marriage index."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Podgórze Jewish births 1895, akt 267 (scan via UC Irvine \"Jewish Kraków\" image service)",
+          "url": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "match": "document",
+          "claim": "Named as the mother, \"Reizel, daughter of Samuel and Sprince Urbach of Chrzanów\", in her son's 1895 birth record",
+          "data": "Read from the scan (image is rotated 90 degrees; bilingual German/Polish printed form). Akt 267. Born trzydziestego grudnia 1895 (30 Dec 1895), Podgórze, house no. 16. Circumcised [szóstego] stycznia 1896 (6 Jan 1896), Podgórze. Child: Salomon Riwen, male, illegitimate (nieślubne). Father column: Jako ojciec Nuchem Fluhr, fabrykant smarowideł (manufacturer of lubricants/grease) w Podgórzu; signed [as witness?] Breiter. Mother: Reisel, córka Samuela i Sprince Urbach z Chrzanowa. Sandek: Jakob Fluhr. Mohel: S. J. Feil, Kraków. Midwife: Pepi Wasserberg, Podgórze. Note below: checked and found identical with the duplicate copy for the use of the c.k. Starostwo, Wieliczka 23/1 1897, signed Stefański [?]. · Ref: Podgórze births 1895, akt 267 (page 128 of the volume; the entry carries a 23 Jan 1897 Wieliczka starostwo collation note, so this is the register as checked against its duplicate). Exact ANK fond/sygnatura not printed on the image; Podgórze Jewish births 1869-1911 are not in the szukajwarchiwach Kraków fond 29/1472",
+          "reason": "Exact date, place and rare double name Salomon Riwen; mother Reisel Urbach of Chrzanów, daughter of Samuel and Sprince, and father Nuchem Fluhr match the 1900 and 1901 Kraków acts and the 1910 census."
+        },
         {
           "source": "JRI-Poland / JewishGen · Kraków Jewish Marriages 1930, akt 122",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -1220,8 +1261,8 @@
       ],
       "sex": "M",
       "birth": {
-        "date": "1903-04-28",
-        "place": "Kraków"
+        "date": "1903-04-27",
+        "place": "Kraków, Plac Wolnica 6"
       },
       "death": null,
       "father": "chaim_nachum_flor",
@@ -1244,6 +1285,14 @@
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1903, akt 337 (scan 61)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+          "match": "strong",
+          "claim": "His birth record, read from the scan: Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6, circumcised 4 May; father Nachem Flühr of Bochnia, tea dealer in Kraków; mother Reizel Urbach of Chrzanów, daughter of Samuel, merchant, and Sprynza",
+          "data": "Read from the full-size scan: akt 337. Born dwudziestego siódmego kwietnia 1903 (27 Apr 1903), Kraków, 6 Plac Wolnica. Circumcised czwartego maja 1903 (4 May 1903), Kraków, 6 Plac Wolnica. Child: Wolf Leib, son, illegitimate (nieślubny). Father: Nachem Flühr z Bochni, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha, kupca w Chrzanowie, i żony jego Sprynzy. Sandek: Izrael Schönfeld, kupiec w Krakowie. Mohel: Löbel Kornitzer w Krakowie. Midwife: Taube Rapaport w Krakowie. Remarks: Oświadczam, że jestem ojcem tego dziecka, Kraków [3/5] 1903, Nuchem Flühr ojciec m.p.; witnesses [Michał] Eisenberg and Salomon [Rosenblatt?] m.p. · Ref: fond 29/1472/0, sygn. 29/1472/0/1/494 (births 1903), page 113, akt 337; scan 61",
+          "reason": "Akt number 337 matches the JRI/JewishGen index; child Wolf Leib with parents Nachem Flühr of Bochnia and Reizel Urbach of Chrzanów, daughter of Samuel and Sprynca, matches the 1910 census and the sibling acts."
+        },
         {
           "source": "JRI-Poland / JewishGen · Kraków Jewish Births 1903, akt 337 (StGKr 1188)",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -5839,8 +5888,8 @@
       "hebrew": "חיה אסתר אורבך",
       "sex": "F",
       "birth": {
-        "date": "1901-08-27 (birth register)",
-        "place": "Kraków"
+        "date": "1901-08-15",
+        "place": "Kraków, Plac Wolnica 6"
       },
       "death": null,
       "father": "chaim_nachum_flor",
@@ -5861,6 +5910,14 @@
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1901, akt 669 (scan 117)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719847?_Jednostka_delta=1&_Jednostka_cur=117",
+          "match": "strong",
+          "claim": "Her birth record, read from the scan: Chaja Ester, born 15 Aug 1901 at Plac Wolnica 6, Kraków; mother Reizel Urbach, daughter of Samuel and Sprynza; father left blank",
+          "data": "Read from the medium-resolution scan (the full-size image would not load, so some words are uncertain): akt 669, born [pietnastego] sierpnia 1901 (15 Aug 1901), Kraków, 6 Plac Wolnica. Child: Chaja Ester, daughter, illegitimate (nieślubna). Father column left blank. Mother: Reizel Urbach [handlarka] z Chrzanowa, daughter of Samuel Urbach, merchant of Chrzanów, and his wife Sprynza (same formula as akt 617 of 1900). Kantor [Löbel Schreiber], midwife [Taube] Rapaport. Signatures at the foot of the entry include Reizel Urbach matka m.p. and a witness Wolf [Friedman?]. · Ref: fond 29/1472/0, sygn. 29/1472/0/1/482 (births 1901), page 223, akt 669; scan 117",
+          "reason": "Akt number 669 matches the JRI/JewishGen index; name, date, mother Reizel Urbach of Chrzanów and address match the 1900 entry of her sister."
+        },
         {
           "source": "JRI-Poland / JewishGen · Kraków Jewish Births 1901, akt 669 (StGKr 1186)",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -6460,6 +6517,14 @@
       ],
       "evidence": [
         {
+          "source": "Archiwum Narodowe w Krakowie · Podgórze Jewish births 1895, akt 267 (scan via UC Irvine \"Jewish Kraków\" image service)",
+          "url": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "match": "document",
+          "claim": "Named as Reizel's father in his grandson Salomon Riwen's 1895 birth record",
+          "data": "Read from the scan (image is rotated 90 degrees; bilingual German/Polish printed form). Akt 267. Born trzydziestego grudnia 1895 (30 Dec 1895), Podgórze, house no. 16. Circumcised [szóstego] stycznia 1896 (6 Jan 1896), Podgórze. Child: Salomon Riwen, male, illegitimate (nieślubne). Father column: Jako ojciec Nuchem Fluhr, fabrykant smarowideł (manufacturer of lubricants/grease) w Podgórzu; signed [as witness?] Breiter. Mother: Reisel, córka Samuela i Sprince Urbach z Chrzanowa. Sandek: Jakob Fluhr. Mohel: S. J. Feil, Kraków. Midwife: Pepi Wasserberg, Podgórze. Note below: checked and found identical with the duplicate copy for the use of the c.k. Starostwo, Wieliczka 23/1 1897, signed Stefański [?]. · Ref: Podgórze births 1895, akt 267 (page 128 of the volume; the entry carries a 23 Jan 1897 Wieliczka starostwo collation note, so this is the register as checked against its duplicate). Exact ANK fond/sygnatura not printed on the image; Podgórze Jewish births 1869-1911 are not in the szukajwarchiwach Kraków fond 29/1472",
+          "reason": "Exact date, place and rare double name Salomon Riwen; mother Reisel Urbach of Chrzanów, daughter of Samuel and Sprince, and father Nuchem Fluhr match the 1900 and 1901 Kraków acts and the 1910 census."
+        },
+        {
           "source": "JRI-Poland / JewishGen · Podgórze Jewish Births 1895, akt 267",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
           "match": "strong",
@@ -6506,6 +6571,14 @@
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Podgórze Jewish births 1895, akt 267 (scan via UC Irvine \"Jewish Kraków\" image service)",
+          "url": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "match": "document",
+          "claim": "Named as Reizel's mother (\"Sprince\") in her grandson Salomon Riwen's 1895 birth record",
+          "data": "Read from the scan (image is rotated 90 degrees; bilingual German/Polish printed form). Akt 267. Born trzydziestego grudnia 1895 (30 Dec 1895), Podgórze, house no. 16. Circumcised [szóstego] stycznia 1896 (6 Jan 1896), Podgórze. Child: Salomon Riwen, male, illegitimate (nieślubne). Father column: Jako ojciec Nuchem Fluhr, fabrykant smarowideł (manufacturer of lubricants/grease) w Podgórzu; signed [as witness?] Breiter. Mother: Reisel, córka Samuela i Sprince Urbach z Chrzanowa. Sandek: Jakob Fluhr. Mohel: S. J. Feil, Kraków. Midwife: Pepi Wasserberg, Podgórze. Note below: checked and found identical with the duplicate copy for the use of the c.k. Starostwo, Wieliczka 23/1 1897, signed Stefański [?]. · Ref: Podgórze births 1895, akt 267 (page 128 of the volume; the entry carries a 23 Jan 1897 Wieliczka starostwo collation note, so this is the register as checked against its duplicate). Exact ANK fond/sygnatura not printed on the image; Podgórze Jewish births 1869-1911 are not in the szukajwarchiwach Kraków fond 29/1472",
+          "reason": "Exact date, place and rare double name Salomon Riwen; mother Reisel Urbach of Chrzanów, daughter of Samuel and Sprince, and father Nuchem Fluhr match the 1900 and 1901 Kraków acts and the 1910 census."
+        },
         {
           "source": "JRI-Poland / JewishGen · Podgórze Jewish Births 1895, akt 267",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -8085,6 +8158,10 @@
     {
       "time": "2026-12-24T22:31:10Z",
       "text": "Full-resolution Amsterdam scans with Shlomo Reuven's entries marked in red: in 1916 he was a 20-year-old Talmud student from Kraków (Alte Weichselgasse 36), who had lived in Antwerp (Kievitstraat 15) and carried an Austrian passport issued in May 1914. Red-marked detail crops also added for the 1915 Farkas–Markovics marriage and the Szczucin registers."
+    },
+    {
+      "time": "2026-12-24T22:35:43Z",
+      "text": "Original scans read for the Urbach/Flur family: Shlomo Reuven's 1895 Podgórze birth (father Nuchem Fluhr, a lubricant manufacturer; sandek Jakób Fluhr, probably a relative), Chaja Ester's 1901 and Wolf Leib's 1903 Kraków births, and Nuchem and Reisla's 1930 civil marriage (Rabbi Kornitzer; Starowiślna 36). Marked detail of the 1895 record added to the gallery."
     }
   ]
 }
