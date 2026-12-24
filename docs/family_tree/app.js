@@ -1157,7 +1157,7 @@
       const rel = key && !key.includes('~') ? relationLabel(key).title : '';
       const { s, n } = strengthOf(p);
       const line = lineOfKey(key);
-      tip.append(
+      put(tip, 
         rel ? H('div', { class: 'tip-k', style: line ? `--lc: var(--l-${line})` : null }, rel + (line ? ` · ${lineLabel(line)} line` : '')) : null,
         H('div', { class: 'tip-n' }, displayName(p)),
         str(p.hebrew) ? H('div', { class: 'tip-h', dir: 'rtl', lang: 'he' }, str(p.hebrew)) : null,
@@ -1383,7 +1383,7 @@
     const st = chartStats();
     const nPeople = m.byId.size, nSources = m.sources.size;
     const tile = (v, l) => H('div', { class: 'tile' }, H('div', { class: 'v' }, v), H('div', { class: 'l' }, l));
-    tiles.append(
+    put(tiles, 
       tile(String(nPeople), `people, ${st.anc.size} of them direct ancestors`),
       tile(String(st.gens), st.hi > 0 ? `generations, back to ${genLabel(st.hi).toLowerCase()}` : 'generations'),
       tile(st.earliest ? String(st.earliest.y) : '—', st.earliest
@@ -1400,7 +1400,7 @@
     const box = $('lines');
     box.textContent = '';
     const ch = state.chart;
-    if (!state.lines.length) { box.append(H('p', { class: 'muted' }, 'No grandparents recorded yet.')); return; }
+    if (!state.lines.length) { put(box, H('p', { class: 'muted' }, 'No grandparents recorded yet.')); return; }
     const gMax = Math.max(6, st.hi + 1);
     for (const L of state.lines) {
       const per = new Map(), ids = new Set();
@@ -1422,7 +1422,7 @@
           title: `${genLabel(g)}: ${found} of ${slots} found`,
         }));
       }
-      box.append(H('button', {
+      put(box, H('button', {
         class: 'line-row', type: 'button', 'data-line': L.id, style: `--lc: var(--l-${L.id})`,
         title: `Focus on the ${L.label} line`, onclick: () => focusLine(L.id),
       },
@@ -1444,7 +1444,7 @@
       box._sig = want;
       box.textContent = '';
       for (const L of state.lines) {
-        box.append(H('button', { class: 'll', type: 'button', 'data-line': L.id, style: `--lc: var(--l-${L.id})`, title: `Focus on the ${L.label} line`, onclick: () => focusLine(L.id) },
+        put(box, H('button', { class: 'll', type: 'button', 'data-line': L.id, style: `--lc: var(--l-${L.id})`, title: `Focus on the ${L.label} line`, onclick: () => focusLine(L.id) },
           H('i', { 'aria-hidden': 'true' }), H('span', null, L.label)));
       }
     }
@@ -1482,7 +1482,7 @@
       }, k === 'r' ? 'You' : shortName(n.p)));
     }
     const line = lineOfKey(fk);
-    box.append(
+    put(box, 
       H('span', { class: 'cr-label', style: line ? `--lc: var(--l-${line})` : null }, line ? `${lineLabel(line)} line` : 'Focus'),
       H('span', { class: 'cr-items' }, items),
       H('button', { class: 'cr-clear', type: 'button', title: 'Show everyone (Esc)', onclick: closePanel }, 'Show all'));
@@ -1592,6 +1592,8 @@
   }
   function prettyKey(k) { return String(k).replace(/[_-]+/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/^./, (c) => c.toUpperCase()); }
 
+  // Element.append() prints null/undefined as text ("null"), so drop empty children first.
+  function put(el, ...kids) { el.append(...kids.flat(Infinity).filter((k) => k != null && k !== false && k !== '')); }
   function section(title, ...body) {
     const content = body.flat(Infinity).filter(Boolean);
     if (!content.length) return null;
@@ -1817,7 +1819,7 @@
         thumb({ ...pt, caption: pt.caption || displayName(p) }, () => openLightbox(all, 0), 'p-portrait-btn', true),
         pt.credit ? H('figcaption', null, pt.credit) : null);
     }
-    body.append(
+    put(body, 
       H('div', { class: 'panel-grip', 'aria-hidden': 'true' }),
       H('div', { class: 'p-head' }, head, portraitEl),
       H('div', { class: 'p-pills' },
@@ -1851,7 +1853,7 @@
         H('dd', null, typeof p[k] === 'object' ? H('pre', { class: 'p-pre' }, JSON.stringify(p[k], null, 2)) : String(p[k])),
       ])) : null),
     );
-    if (!sources.length) body.append(H('section', { class: 'p-section' }, H('h3', null, 'Sources'), H('p', { class: 'muted' }, 'No sources cited yet.')));
+    if (!sources.length) put(body, H('section', { class: 'p-section' }, H('h3', null, 'Sources'), H('p', { class: 'muted' }, 'No sources cited yet.')));
     body.scrollTop = scroll;
   }
 
@@ -1880,7 +1882,7 @@
       if (!usedBy.has(k)) usedBy.set(k, []);
       usedBy.get(k).push(String(p.id));
     }
-    body.append(
+    put(body, 
       H('div', { class: 'panel-grip', 'aria-hidden': 'true' }),
       H('div', { class: 'p-kicker' }, H('span', null, 'Bibliography')),
       H('h2', { class: 'p-name' }, 'Sources'),
