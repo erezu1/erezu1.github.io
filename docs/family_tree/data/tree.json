@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T22:20:48Z",
+    "updated": "2026-12-24T22:31:10Z",
     "status": "Research in progress: 165 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -632,7 +632,7 @@
       "spouse": "frida",
       "relation": "paternal great-grandfather (father's father's father)",
       "confidence": "confirmed",
-      "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910. The Dutch and Belgian officials recorded him as \"Urbach recte Fluhr\", i.e. legally a Fluhr after his father Nuchem, known by his mother's surname Urbach. The Amsterdam index gives his birth as 31 Dec 1895, one day after the Podgórze register (30 Dec). Possible kin in Antwerp: Bernard (b. 1870), Elias (b. 1897) and Feigel (b. 1875) Urbach, all born in Kraków (foreigners' files 106373, 186848, 135885); no link proven.",
+      "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910. The Dutch and Belgian officials recorded him as \"Urbach recte Fluhr\", i.e. legally a Fluhr after his father Nuchem, known by his mother's surname Urbach. The Amsterdam index gives his birth as 31 Dec 1895, one day after the Podgórze register (30 Dec). Possible kin in Antwerp: Bernard (b. 1870), Elias (b. 1897) and Feigel (b. 1875) Urbach, all born in Kraków (foreigners' files 106373, 186848, 135885); no link proven. The 1916 Amsterdam register describes him at 20: 1.65 m tall, black hair, brown eyes; his Kraków address was Alte Weichselgasse 36 (Kazimierz), and he signed \"Salomon Urbach\".",
       "events": [
         {
           "date": "",
@@ -687,6 +687,18 @@
           "place": "Amsterdam",
           "type": "residence",
           "text": "In the Amsterdam population register again, fitting the family account that he edited a Jewish newspaper in Holland"
+        },
+        {
+          "date": "1914-05",
+          "place": "Kraków",
+          "type": "document",
+          "text": "Austrian passport no. 35322 issued to him in Kraków (recorded in the 1916 Amsterdam foreigners register)"
+        },
+        {
+          "date": "before 1916",
+          "place": "Antwerp, Kievitstraat 15",
+          "type": "residence",
+          "text": "Earlier address, given when he registered in Amsterdam"
         }
       ],
       "sources": [
@@ -731,9 +743,9 @@
         {
           "source": "Stadsarchief Amsterdam · Foreigners register 1916 (archive 5225, vol. 935)",
           "url": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
-          "match": "strong",
+          "match": "document",
           "claim": "Registered as a foreigner in Amsterdam on 30 Oct 1916, aged 20, as \"Salomon Riwen Urbach recte Fluhr\", born Podgórze (scan checked)",
-          "data": "'Salomon Riwown Urbach recte Fluhr', born Krakau/Podgorze; registered in the Amsterdam foreigners register 30 Oct 1916. · Ref: SAA 5225 / 935 (register run labelled 'Periode: 1922'); image file A01589000051; registration dated 30-10-1916",
+          "data": "'Salomon Riwown Urbach recte Fluhr', born Krakau/Podgorze; registered in the Amsterdam foreigners register 30 Oct 1916. · Ref: SAA 5225 / 935 (register run labelled 'Periode: 1922'); image file A01589000051; registration dated 30-10-1916 · Read from the full-resolution scan: entry no. 788, 30 Oct 1916; \"Urbach recte Fluhr, Salomon Riwen\"; born Krakau (Podgórze) 31 December 1895; occupation Talmudist; previous addresses Antwerp, Kievitstraat 15, and Kraków, Alte Weichselgasse 36; Austrian passport no. 35322 issued in Kraków, May 1914; age 20, height 1.65 m, black hair, brown eyes; signed \"Salomon Urbach\".",
           "reason": "Unusual given name Salomon + Riwen, surname Urbach with the 'recte Fluhr' gloss matching father Nuchem Flur, and birthplace Krakau/Podgorze all agree with the known facts. No other person fits."
         },
         {
@@ -760,7 +772,8 @@
           "data": "'Salomon Riwen Urbach recta Fluhr', born 1895 at Krakau, Austria; Antwerp police foreigners' file opened in 1916-1930. · Ref: Foreigners' file (vreemdelingendossier) no. 156923, file period 1916-1930; FamilySearch record id 004331465_00446_22",
           "reason": "Exact name with the same 'recte Fluhr' formula, birth year 1895 and Krakau. It also fits the Amsterdam 'Adres: Antwerpen' remark."
         }
-      ]
+      ],
+      "occupation": "Talmud student (\"Talmudist\", 1916)"
     },
     {
       "id": "frida",
@@ -8067,6 +8080,10 @@
     {
       "time": "2026-12-24T22:20:48Z",
       "text": "Evidence audit: 37 more records attached across the tree, including Mendel Zinger's 1936 death act (no. 36, right after his father's), Gitla's 1900 birth act read from the scan (Samuel Urbach a merchant of Chrzanów; Nachem Flühr a tea dealer), Yona's 1906 birth notice in the Ungvár press, and the 1915 Farkas–Markovics marriage scan (both mothers already deceased). Two mis-attached Zinger records removed and five broken South African links fixed."
+    },
+    {
+      "time": "2026-12-24T22:31:10Z",
+      "text": "Full-resolution Amsterdam scans with Shlomo Reuven's entries marked in red: in 1916 he was a 20-year-old Talmud student from Kraków (Alte Weichselgasse 36), who had lived in Antwerp (Kievitstraat 15) and carried an Austrian passport issued in May 1914. Red-marked detail crops also added for the 1915 Farkas–Markovics marriage and the Szczucin registers."
     }
   ]
 }
