@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T23:14:37Z",
-    "status": "Research in progress: 175 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "updated": "2026-12-24T23:21:18Z",
+    "status": "Research in progress: 178 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -1450,12 +1450,13 @@
       "name": "Menachem Mendel Gavriel Zinger",
       "hebrew": "מנחם מנדל גבריאל זינגר",
       "other_names": [
-        "Mendel Singer (civil records)"
+        "Mendel Singer (civil records)",
+        "Mendel Gawriel Zynger (1875 birth act)"
       ],
       "sex": "M",
       "birth": {
-        "date": "Apr 1875",
-        "place": "Pińczów, Russian Poland"
+        "date": "1875-03-28",
+        "place": "Pińczów, Kielce gubernia (Russian Poland)"
       },
       "death": {
         "date": "1936",
@@ -1486,6 +1487,14 @@
         "jri_szczucin"
       ],
       "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1875, akt 27 (21/2341/0/-/59, scan 12)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+          "match": "document",
+          "claim": "His birth record, read from the scan (Russian): born 16/28 Mar 1875 in Pińczów, named Mendel Gabriel; father Szymon Zynger, 21, \"living with his parents in Pińczów\"; mother his lawful wife Bajla Marja née Laks, 19 (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pińczów, 20 March / 1 April 1875, 9 a.m. Appeared in person Szymon ZYNGER (Шимон Зынгер), aged 21, living WITH HIS PARENTS in the town of Pińczów ('при родителях ... жительствующий'), with witnesses Zelman Zylberband, school-man (szkolnik), 74, and Herszel Szak, synagogue servant, 45, both of Pińczów, and presented a male child, declaring that he was born here in Pińczów on 16/28 March of the current year at 7 a.m. of his LAWFUL wife Bajla Marja née LAKS (Байли Марии урожденной Лякс), aged 19. At the circumcision the child was given the names MENDEL GABRIEL (Мендель Габриель). Signed by the father in Hebrew script and 'значит Шимон Зынгер'; mayor Grzywacz(?).",
+          "reason": "Father Szymon Zynger, mother Bajla Marja née Laks, child Mendel Gabriel, Pińczów 1875: every element matches the 1902 Szczucin marriage (Mendel Singer z Pińczowa, b. 1875, son of Simon and Beile Marjem née Laks) and the family's 'Menachem Mendel Gavriel'. Birth date is 28 March 1875 (Gregorian; 16 March Julian); the 1902 marriage's 'April 1875' is the registration month. Szymon's age 21 gives birth c.1853-54, agreeing with age 82 at death in 1936. Bajla's age 19 gives birth c.1855-56, conflicting with the 7 Dec 1859 of the 1935 death index."
+        },
         {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
           "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
@@ -1654,7 +1663,7 @@
       "sex": "M",
       "birth": {
         "date": "c. 1854",
-        "place": ""
+        "place": "probably Pińczów"
       },
       "death": {
         "date": "1936",
@@ -1665,13 +1674,21 @@
       "spouse": "beila_laks",
       "relation": "3rd-great-grandfather (Jacob's great-grandfather)",
       "confidence": "probable",
-      "notes": "3rd-great-grandfather (jacob's great-grandfather). Rabbi; died 1936 (death act 35, Dąbrowa Tarnowska; the family account says 1938). Oldest generation on the paternal line together with Eliyahu Kamp. [Shorashim p. 12, 14] Lived in Pińczów (Russian Poland) when his son Mendel was born, c. 1875; later in Szczucin (son Ezriel Eliasz born there 1892) and Dąbrowa Tarnowska. The registers are civil and do not give him the title rabbi; that comes from the family account. His and Mendel's deaths are consecutive acts (35, 36) of the same 1936 Dąbrowa register, which fits the story that Mendel died on the way to his father's funeral.",
+      "notes": "3rd-great-grandfather (jacob's great-grandfather). Rabbi; died 1936 (death act 35, Dąbrowa Tarnowska; the family account says 1938). Oldest generation on the paternal line together with Eliyahu Kamp. [Shorashim p. 12, 14] Lived in Pińczów (Russian Poland) when his son Mendel was born, c. 1875; later in Szczucin (son Ezriel Eliasz born there 1892) and Dąbrowa Tarnowska. The registers are civil and do not give him the title rabbi; that comes from the family account. His and Mendel's deaths are consecutive acts (35, 36) of the same 1936 Dąbrowa register, which fits the story that Mendel died on the way to his father's funeral. In March 1875 he was 21 and \"living with his parents in Pińczów\" (his son Mendel's birth act 27), so his parents were alive there then. Candidate father, unproven: Haskiel (Chaskiel) Zyngier, small trader of Pińczów, son of the late Haim Josek and Sara (1858 marriage act 34), with wives Sora née Lubelska (d. c. 1857) and Maryem Füx (m. 1858); but Shimon's own birth is not in the Pińczów indexes and no record names his parents. No civil record calls him a rabbi.",
       "events": [],
       "sources": [
         "shorashim",
         "jri_szczucin"
       ],
       "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1875, akt 27",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+          "match": "document",
+          "claim": "Registered his son Mendel Gabriel's birth on 1 Apr 1875, aged 21, \"living with his parents in Pińczów\" (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pińczów, 20 March / 1 April 1875, 9 a.m. Appeared in person Szymon ZYNGER (Шимон Зынгер), aged 21, living WITH HIS PARENTS in the town of Pińczów ('при родителях ... жительствующий'), with witnesses Zelman Zylberband, school-man (szkolnik), 74, and Herszel Szak, synagogue servant, 45, both of Pińczów, and presented a male child, declaring that he was born here in Pińczów on 16/28 March of the current year at 7 a.m. of his LAWFUL wife Bajla Marja née LAKS (Байли Марии урожденной Лякс), aged 19. At the circumcision the child was given the names MENDEL GABRIEL (Мендель Габриель). Signed by the father in Hebrew script and 'значит Шимон Зынгер'; mayor Grzywacz(?).",
+          "reason": "Father Szymon Zynger, mother Bajla Marja née Laks, child Mendel Gabriel, Pińczów 1875: every element matches the 1902 Szczucin marriage (Mendel Singer z Pińczowa, b. 1875, son of Simon and Beile Marjem née Laks) and the family's 'Menachem Mendel Gavriel'. Birth date is 28 March 1875 (Gregorian; 16 March Julian); the 1902 marriage's 'April 1875' is the registration month. Szymon's age 21 gives birth c.1853-54, agreeing with age 82 at death in 1936. Bajla's age 19 gives birth c.1855-56, conflicting with the 7 Dec 1859 of the 1935 death index."
+        },
         {
           "source": "JRI-Poland, Dąbrowa Tarnowska PSA Fond 374 (AN Kraków Oddz. Tarnów)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672",
@@ -6911,7 +6928,7 @@
       "spouse": "sprynca_urbach",
       "confidence": "probable",
       "relation": "3rd-great-grandfather (father of Reizel Urbach)",
-      "notes": "Named in two independent birth records of Reizel's children (Podgórze 1895, Kraków 1900). This is how the Urbach surname reaches Erez: Samuel → Reizel → Shlomo Reuven → Jacob → Shlomo → Erez.",
+      "notes": "Named in two independent birth records of Reizel's children (Podgórze 1895, Kraków 1900). This is how the Urbach surname reaches Erez: Samuel → Reizel → Shlomo Reuven → Jacob → Shlomo → Erez. Searched (Dec 2026): JRI-Poland indexes the Chrzanów Jewish registers only for some years (births 1902; marriages 1883–1904 in part; deaths 1882–83, 1897–98, 1900, 1902–03), and none names Samuel or Sprynca, so they did not die in those years and no child of theirs married there then. Leads, unproven: an older Samuel Urbach and his wife Chana of Chrzanów, whose daughters Sara Frymet Friediger (d. 1902, aged 90) and Debora Jachet Reicher (d. 1903, aged 85) died there; he was born c. 1785–95 and could be our Samuel's grandfather, for whom he was named. A Chava Urbach buried in Chrzanów in 1939, daughter of \"Shmuel Juda\", could be Reizel's sister if that is our Samuel (gravestone not checked).",
       "events": [],
       "sources": [
         "jri_krakow"
@@ -7033,25 +7050,41 @@
       "hebrew": "ביילה מרים זינגר",
       "sex": "F",
       "birth": {
-        "date": "1859-12-07",
-        "place": ""
+        "date": "1853-10-20",
+        "place": "Pińczów"
       },
       "death": {
         "date": "1935-06-14",
         "place": "Dąbrowa Tarnowska"
       },
-      "father": null,
-      "mother": null,
+      "father": "abram_simcha_laks",
+      "mother": "gitla_miodownik",
       "spouse": "shimon_zinger",
       "relation": "3rd-great-grandmother (mother of Menachem Mendel Zinger)",
       "confidence": "confirmed",
       "occupation": "",
-      "notes": "Named as Mendel's mother in his 1902 marriage. Her son Ezriel Eliasz was registered under her surname Laks, a sign of a religious-only marriage.",
+      "notes": "Named as Mendel's mother in his 1902 marriage. Her son Ezriel Eliasz was registered under her surname Laks, a sign of a religious-only marriage. Born 20 Oct 1853 in Pińczów (births act 72), daughter of Abram Szymcha Lax and Gitla. Her 1935 death index gives 7 Dec 1859, and her son's 1875 birth act gives her age as 19; the 1853 record is the best evidence, and 1859 would have made her a mother at 15.",
       "events": [],
       "sources": [
         "jri_szczucin"
       ],
       "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1853, akt 72 (21/2341/0/-/34, scan 16)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
+          "match": "strong",
+          "claim": "Her birth record: Maryem Bajla, born 20 Oct 1853 in Pińczów; father Abram Szymcha Lax, trader, 25; mother Giela/Gitla, 24",
+          "data": "READ FROM THE SCAN (Polish): Pińczów, 28 (corrected from 16) October 1853, 2 p.m. Appeared the Old-Testament believer Abram Szymcha LAX, trader (handlarz), aged 25, living here in Pińczów, with witnesses Zelman Zylberband, school-man, 52, and Majer Szat, synagogue servant, 48, and presented a female child born here in Pińczów on 20 October of the current year at 7 a.m. of his wife Giela [=Gitla] LAX, aged 24, who at the religious ceremony was given the names MARYEM BAJLA. Signed 'Znaczy Abram Szymcha Lax' and in Hebrew.",
+          "reason": "Same exact double name (Marjem/Miriam Bajla), same surname, same town; and her father Abram Szymcha Lax (25 in 1853, so b. c.1828) is the same man as 'Simcha Abram Laks', 45 in 1875 (b. c.1830), whose son's birth was registered in Pińczów at the same hour as, and directly before, the birth of Bajla Marja's son Mendel Gabriel Zynger (1875 acts 26 and 27). His wife is Gitla in both records (24 in 1853, 40 in 1875; the ages are loose but compatible). So Beila was born 20 Oct 1853 in Pińczów, daughter of Abram Simcha Laks and Gitla née Miodownik. CONFLICT: the 1935 Dąbrowa death index says born 7 Dec 1859, and the 1875 act gives her age as 19 (b. c.1855-56). The 1853 birth act is the primary record; the 1859 date (which would make her 15 at Mendel's birth) is probably an error in the late death register."
+        },
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1875, akt 27",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+          "match": "document",
+          "claim": "Named as mother, \"Bajla Marja née Laks, 19\", in her son Mendel Gabriel's birth act (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pińczów, 20 March / 1 April 1875, 9 a.m. Appeared in person Szymon ZYNGER (Шимон Зынгер), aged 21, living WITH HIS PARENTS in the town of Pińczów ('при родителях ... жительствующий'), with witnesses Zelman Zylberband, school-man (szkolnik), 74, and Herszel Szak, synagogue servant, 45, both of Pińczów, and presented a male child, declaring that he was born here in Pińczów on 16/28 March of the current year at 7 a.m. of his LAWFUL wife Bajla Marja née LAKS (Байли Марии урожденной Лякс), aged 19. At the circumcision the child was given the names MENDEL GABRIEL (Мендель Габриель). Signed by the father in Hebrew script and 'значит Шимон Зынгер'; mayor Grzywacz(?).",
+          "reason": "Father Szymon Zynger, mother Bajla Marja née Laks, child Mendel Gabriel, Pińczów 1875: every element matches the 1902 Szczucin marriage (Mendel Singer z Pińczowa, b. 1875, son of Simon and Beile Marjem née Laks) and the family's 'Menachem Mendel Gavriel'. Birth date is 28 March 1875 (Gregorian; 16 March Julian); the 1902 marriage's 'April 1875' is the registration month. Szymon's age 21 gives birth c.1853-54, agreeing with age 82 at death in 1936. Bajla's age 19 gives birth c.1855-56, conflicting with the 7 Dec 1859 of the 1935 death index."
+        },
         {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
           "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
@@ -7079,7 +7112,9 @@
       ],
       "other_names": [
         "Bajla Marjem Lax (1935 death index)",
-        "Beila Maria Laks (1892 birth index of her son)"
+        "Beila Maria Laks (1892 birth index of her son)",
+        "Maryem Bajla Lax (1853 birth act)",
+        "Bajla Marja née Laks (1875)"
       ]
     },
     {
@@ -8760,6 +8795,121 @@
           "reason": "Daughter of Shmuel and Golde; probable younger sister of Glika."
         }
       ]
+    },
+    {
+      "id": "abram_simcha_laks",
+      "name": "Abram Simcha (Szymcha) Laks",
+      "hebrew": "אברהם שמחה לאקס",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1828–30",
+        "place": "Pińczów?"
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "gitla_miodownik",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "Trader (1853)",
+      "notes": "Beila's father. In 1853, aged 25, he registered the birth of his daughter Maryem Bajla (Pińczów births act 72); in 1875, aged 45, as \"Simcha Abram Laks\", the birth of his son Hersz Lemel (act 26), at the same hour and with the same witnesses as his grandson Mendel Zinger's act 27. Candidate father (unproven): Mendel Lax, d. Pińczów 1849; Beila named her first son Mendel.",
+      "events": [],
+      "sources": [
+        "apkielce_pinczow"
+      ],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1853, akt 72 (21/2341/0/-/34, scan 16)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
+          "match": "strong",
+          "claim": "Father, \"Abram Szymcha Lax\", trader, 25, of Maryem Bajla, born 20 Oct 1853",
+          "data": "READ FROM THE SCAN (Polish): Pińczów, 28 (corrected from 16) October 1853, 2 p.m. Appeared the Old-Testament believer Abram Szymcha LAX, trader (handlarz), aged 25, living here in Pińczów, with witnesses Zelman Zylberband, school-man, 52, and Majer Szat, synagogue servant, 48, and presented a female child born here in Pińczów on 20 October of the current year at 7 a.m. of his wife Giela [=Gitla] LAX, aged 24, who at the religious ceremony was given the names MARYEM BAJLA. Signed 'Znaczy Abram Szymcha Lax' and in Hebrew.",
+          "reason": "Same exact double name (Marjem/Miriam Bajla), same surname, same town; and her father Abram Szymcha Lax (25 in 1853, so b. c.1828) is the same man as 'Simcha Abram Laks', 45 in 1875 (b. c.1830), whose son's birth was registered in Pińczów at the same hour as, and directly before, the birth of Bajla Marja's son Mendel Gabriel Zynger (1875 acts 26 and 27). His wife is Gitla in both records (24 in 1853, 40 in 1875; the ages are loose but compatible). So Beila was born 20 Oct 1853 in Pińczów, daughter of Abram Simcha Laks and Gitla née Miodownik. CONFLICT: the 1935 Dąbrowa death index says born 7 Dec 1859, and the 1875 act gives her age as 19 (b. c.1855-56). The 1853 birth act is the primary record; the 1859 date (which would make her 15 at Mendel's birth) is probably an error in the late death register."
+        },
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1875, akt 26 (21/2341/0/-/59, scan 11)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+          "match": "document",
+          "claim": "Registered his son Hersz Lemel's birth, aged 45, on the same morning and with the same witnesses as Mendel Zinger's act 27 (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pińczów, 20 March / 1 April 1875, 9 a.m. (the SAME date and hour as Mendel Gabriel Zynger's act 27, which follows it directly, with the same two witnesses). Appeared Simcha Abram LAKS (Симха Абрам Лякс), 45, living in Pińczów, and presented a male child born in Pińczów on 12/24 March 1875 at 7 p.m. of his lawful wife Gitla née MIODOWNIK, 40. Named HERSZ LEMEL. Signed in Hebrew by the father ('значит Симха Абрам Лякс').",
+          "reason": "Named as father of Maryem Bajla Lax in her 1853 Pińczów birth act (Abram Szymcha Lax, trader, 25, wife Giela/Gitla 24), and as 'Simcha Abram Laks', 45, with wife Gitla née Miodownik, 40, in the 1875 act registered at the same hour as Bajla's son Mendel Gabriel. Occupation 1853: handlarz (trader). Hebrew signature on both acts."
+        }
+      ]
+    },
+    {
+      "id": "gitla_miodownik",
+      "name": "Gitla (Giela) Laks née Miodownik",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1829–35",
+        "place": ""
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "abram_simcha_laks",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Beila's mother: \"Giela/Gitla\", 24, in 1853; \"Gitla née Miodownik\", 40, in 1875.",
+      "events": [],
+      "sources": [
+        "apkielce_pinczow"
+      ],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1875, akt 26",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+          "match": "document",
+          "claim": "Mother, \"his lawful wife Gitla née Miodownik, 40\", of Hersz Lemel Laks (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pińczów, 20 March / 1 April 1875, 9 a.m. (the SAME date and hour as Mendel Gabriel Zynger's act 27, which follows it directly, with the same two witnesses). Appeared Simcha Abram LAKS (Симха Абрам Лякс), 45, living in Pińczów, and presented a male child born in Pińczów on 12/24 March 1875 at 7 p.m. of his lawful wife Gitla née MIODOWNIK, 40. Named HERSZ LEMEL. Signed in Hebrew by the father ('значит Симха Абрам Лякс').",
+          "reason": "Named as father of Maryem Bajla Lax in her 1853 Pińczów birth act (Abram Szymcha Lax, trader, 25, wife Giela/Gitla 24), and as 'Simcha Abram Laks', 45, with wife Gitla née Miodownik, 40, in the 1875 act registered at the same hour as Bajla's son Mendel Gabriel. Occupation 1853: handlarz (trader). Hebrew signature on both acts."
+        },
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1853, akt 72",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
+          "match": "strong",
+          "claim": "Mother (\"Giela/Gitla\", 24) of Maryem Bajla Lax",
+          "data": "READ FROM THE SCAN (Polish): Pińczów, 28 (corrected from 16) October 1853, 2 p.m. Appeared the Old-Testament believer Abram Szymcha LAX, trader (handlarz), aged 25, living here in Pińczów, with witnesses Zelman Zylberband, school-man, 52, and Majer Szat, synagogue servant, 48, and presented a female child born here in Pińczów on 20 October of the current year at 7 a.m. of his wife Giela [=Gitla] LAX, aged 24, who at the religious ceremony was given the names MARYEM BAJLA. Signed 'Znaczy Abram Szymcha Lax' and in Hebrew.",
+          "reason": "Same exact double name (Marjem/Miriam Bajla), same surname, same town; and her father Abram Szymcha Lax (25 in 1853, so b. c.1828) is the same man as 'Simcha Abram Laks', 45 in 1875 (b. c.1830), whose son's birth was registered in Pińczów at the same hour as, and directly before, the birth of Bajla Marja's son Mendel Gabriel Zynger (1875 acts 26 and 27). His wife is Gitla in both records (24 in 1853, 40 in 1875; the ages are loose but compatible). So Beila was born 20 Oct 1853 in Pińczów, daughter of Abram Simcha Laks and Gitla née Miodownik. CONFLICT: the 1935 Dąbrowa death index says born 7 Dec 1859, and the 1875 act gives her age as 19 (b. c.1855-56). The 1853 birth act is the primary record; the 1859 date (which would make her 15 at Mendel's birth) is probably an error in the late death register."
+        }
+      ]
+    },
+    {
+      "id": "hersz_lemel_laks",
+      "name": "Hersz Lemel Laks",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "1875-03-24",
+        "place": "Pińczów"
+      },
+      "death": null,
+      "father": "abram_simcha_laks",
+      "mother": "gitla_miodownik",
+      "spouse": null,
+      "relation": "Brother of Beila Laks",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Born 12/24 Mar 1875, four days before his nephew Mendel Zinger.",
+      "events": [],
+      "sources": [
+        "apkielce_pinczow"
+      ],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish births 1875, akt 26",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+          "match": "document",
+          "claim": "His birth record (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pińczów, 20 March / 1 April 1875, 9 a.m. (the SAME date and hour as Mendel Gabriel Zynger's act 27, which follows it directly, with the same two witnesses). Appeared Simcha Abram LAKS (Симха Абрам Лякс), 45, living in Pińczów, and presented a male child born in Pińczów on 12/24 March 1875 at 7 p.m. of his lawful wife Gitla née MIODOWNIK, 40. Named HERSZ LEMEL. Signed in Hebrew by the father ('значит Симха Абрам Лякс').",
+          "reason": "Named as father of Maryem Bajla Lax in her 1853 Pińczów birth act (Abram Szymcha Lax, trader, 25, wife Giela/Gitla 24), and as 'Simcha Abram Laks', 45, with wife Gitla née Miodownik, 40, in the 1875 act registered at the same hour as Bajla's son Mendel Gabriel. Occupation 1853: handlarz (trader). Hebrew signature on both acts."
+        }
+      ]
     }
   ],
   "sources": [
@@ -8866,6 +9016,12 @@
       "title": "LitvakSIG All-Lithuania Database (via JewishGen): revision lists, family lists, marriages",
       "url": "https://www.jewishgen.org/databases/Lithuania/",
       "type": "index"
+    },
+    {
+      "id": "apkielce_pinczow",
+      "title": "Archiwum Państwowe w Kielcach · Pińczów Jewish civil registers (fond 21/2341), scans on szukajwarchiwach.gov.pl",
+      "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739",
+      "type": "archive"
     }
   ],
   "log": [
@@ -8976,6 +9132,14 @@
     {
       "time": "2026-12-24T23:14:37Z",
       "text": "Lithuanian line corrected and extended: Glika and Ben Zion Katz married in Linkuva on 7 Nov 1906 (record checked). The Linkuva family lists show her father Shmuel was the son of Izrael son of Movsha and Bassia, so the Breshch line now runs back to Movsha (born about 1795) and the earlier Itsik line is detached. Added Glika's four siblings and Ben Zion's three brothers. Bessie Jankelowitz was Pesse née Isahowitz and died in 1945 (the 1963 burial was a different woman)."
+    },
+    {
+      "time": "2026-12-24T23:16:03Z",
+      "text": "Chrzanów: every indexed Urbach record searched. Samuel and Sprynca do not appear in the indexed years, so the next generation needs the unscanned Chrzanów birth books. One lead recorded: an older Samuel and Chana Urbach of Chrzanów, born about 1790, possibly the grandparents."
+    },
+    {
+      "time": "2026-12-24T23:21:18Z",
+      "text": "Zinger/Laks: Beila Laks's parents found in the Pińczów registers. She was born there on 20 Oct 1853 to Abram Simcha Laks and Gitla née Miodownik, whose son Hersz Lemel was registered on the same morning in 1875 as Beila's own son. Mendel Gavriel Zinger's birth act (28 Mar 1875, checked on the scan) shows his father Shimon, then 21, still living with his parents in Pińczów."
     }
   ]
 }

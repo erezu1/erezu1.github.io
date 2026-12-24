@@ -1410,6 +1410,14 @@
   "menachem_mendel_zinger": {
    "images": [
     {
+     "src": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+     "caption": "Mendel Gabriel Zinger's birth act, Pińczów 1875, no. 27 (Russian): father Shimon Zynger, 21, living with his parents; mother Bajla Marja née Laks, 19",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 27"
+    },
+    {
      "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
@@ -1494,6 +1502,14 @@
   },
   "shimon_zinger": {
    "images": [
+    {
+     "src": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+     "caption": "Mendel Gabriel Zinger's birth act, Pińczów 1875, no. 27 (Russian): father Shimon Zynger, 21, living with his parents; mother Bajla Marja née Laks, 19",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 27"
+    },
     {
      "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
@@ -2052,6 +2068,30 @@
   "beila_laks": {
    "images": [
     {
+     "src": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
+     "thumb": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
+     "caption": "Beila's birth act, Pińczów 1853, no. 72 (Polish): Maryem Bajla, born 20 Oct 1853, daughter of Abram Szymcha Lax and Gitla",
+     "source": "AP Kielce 21/2341/0/-/34, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1853, akt 72"
+    },
+    {
+     "src": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+     "caption": "Mendel Gabriel Zinger's birth act, Pińczów 1875, no. 27 (Russian): father Shimon Zynger, 21, living with his parents; mother Bajla Marja née Laks, 19",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 27"
+    },
+    {
+     "src": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+     "caption": "Hersz Lemel Laks's birth act, Pińczów 1875, no. 26: father Simcha Abram Laks, 45; mother Gitla née Miodownik, 40, registered on the same morning as act 27",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 26"
+    },
+    {
      "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
@@ -2154,6 +2194,58 @@
      "caption": "Munkács civil marriage 1916, no. 96 (detail): the bride Sifra Schwartz's parents, \"néh. Jozsef\" and \"néh. Golde Rifke Pie-cernik\" (the late), i.e. Pieczernik",
      "source": "DAZO f.1606 op.15 spr.143, via Wikimedia Commons",
      "evidence_source_contains": "1916 entry no. 96"
+    }
+   ]
+  },
+  "abram_simcha_laks": {
+   "images": [
+    {
+     "src": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
+     "thumb": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
+     "caption": "Beila's birth act, Pińczów 1853, no. 72 (Polish): Maryem Bajla, born 20 Oct 1853, daughter of Abram Szymcha Lax and Gitla",
+     "source": "AP Kielce 21/2341/0/-/34, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1853, akt 72"
+    },
+    {
+     "src": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+     "caption": "Hersz Lemel Laks's birth act, Pińczów 1875, no. 26: father Simcha Abram Laks, 45; mother Gitla née Miodownik, 40, registered on the same morning as act 27",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 26"
+    }
+   ]
+  },
+  "gitla_miodownik": {
+   "images": [
+    {
+     "src": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
+     "thumb": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
+     "caption": "Beila's birth act, Pińczów 1853, no. 72 (Polish): Maryem Bajla, born 20 Oct 1853, daughter of Abram Szymcha Lax and Gitla",
+     "source": "AP Kielce 21/2341/0/-/34, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1853, akt 72"
+    },
+    {
+     "src": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+     "caption": "Hersz Lemel Laks's birth act, Pińczów 1875, no. 26: father Simcha Abram Laks, 45; mother Gitla née Miodownik, 40, registered on the same morning as act 27",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 26"
+    }
+   ]
+  },
+  "hersz_lemel_laks": {
+   "images": [
+    {
+     "src": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_26_hersz_lemel_laks.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=11",
+     "caption": "Hersz Lemel Laks's birth act, Pińczów 1875, no. 26: father Simcha Abram Laks, 45; mother Gitla née Miodownik, 40, registered on the same morning as act 27",
+     "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1875, akt 26"
     }
    ]
   }
