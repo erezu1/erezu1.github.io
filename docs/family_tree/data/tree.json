@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T23:21:18Z",
-    "status": "Research in progress: 178 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "updated": "2026-12-24T23:22:50Z",
+    "status": "Research in progress: 181 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -1001,12 +1001,12 @@
         "place": "Bochnia, Galicia"
       },
       "death": null,
-      "father": null,
-      "mother": null,
+      "father": "jakob_fluhr",
+      "mother": "beile_frisch",
       "spouse": "reizel_urbach",
       "relation": "father's father's father's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'.",
+      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'. Parents (probable, Dec 2026): Jakób Fluhr and Beile née Frisch; see their records. His own 1870 Bochnia birth may be indexed under FRISCH; his death (Kraków 1937–42 volumes, not online) would name his parents.",
       "events": [
         {
           "date": "1910",
@@ -8910,6 +8910,116 @@
           "reason": "Named as father of Maryem Bajla Lax in her 1853 Pińczów birth act (Abram Szymcha Lax, trader, 25, wife Giela/Gitla 24), and as 'Simcha Abram Laks', 45, with wife Gitla née Miodownik, 40, in the 1875 act registered at the same hour as Bajla's son Mendel Gabriel. Occupation 1853: handlarz (trader). Hebrew signature on both acts."
         }
       ]
+    },
+    {
+      "id": "jakob_fluhr",
+      "name": "Jakób (Jakob) Fluhr",
+      "hebrew": "",
+      "other_names": [
+        "Jakób Flühr",
+        "Jankiew Fluhr (grave)"
+      ],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1845",
+        "place": "Bochnia area?"
+      },
+      "death": {
+        "date": "1915-01-13",
+        "place": "Kraków, ul. Starowiślna 36"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "beile_frisch",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "Iron merchant in Bochnia (1908); former merchant, Kraków (1915)",
+      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven.",
+      "events": [],
+      "sources": [
+        "jri_krakow"
+      ],
+      "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish deaths 1915, akt 17 (29/1472/0/3/574, scan 5)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374507?_Jednostka_delta=1&_Jednostka_cur=5",
+          "match": "strong",
+          "claim": "His death: Jakób Flühr, married, former merchant, aged 70, died 13 Jan 1915 at ul. Starowiślna 36",
+          "data": "Read from the full-size scan (Polish printed death-register form, 10 entries per opening). Akt 17. Death-inspection card: 15 stycznia 1915, L. 36, Dr. M. Rozpędnikowski [reading uncertain]. Died: o 9 wieczorem (9 p.m.), trzynastego (13th) stycznia (January) 1915 (dziewięćset piętnaście), in Kraków, ul. Starowiślna 36. Buried: piętnastego (15th) stycznia 1915, Kraków. Deceased: Jakób Flühr, żonaty (married), b[yły] kupiec (former merchant); residence Kraków, house no. 36; sex: mężczyzna (male); age 70. Cause: Myocarditis chronica, Emphysema pulmonum. Parents are not named (this register form only names parents for children). Remarks column empty.",
+          "reason": "This is almost certainly the Jakób Fluhr who was sandek at Nuchem's son Salomon Riwen's circumcision in Podgórze (6 Jan 1896). He died at ul. Starowiślna 36, Kraków, the very address where Nuchem Fluhr and Reisla Urbach were living in 1930 (their marriage act no. 122): the flat or house passed to, or was shared with, Nuchem. Age 70 gives birth c. 1844-45, so he was about 25 when Nuchem was born (Apr 1870), and the right age to be his father. Honouring a grandfather with sandek is the usual custom. He is 'married' in Jan 1915, and a Beile Fluhr died in Kraków in 1916 (Geneteka: deaths 1916 no. 459), fitting Jakob Fluhr's wife Beile née Frisch of Bochnia. Not proven as a document: no record yet names Nuchem's parents. Confidence that Jakób is Nuchem's father: likely/strong (circumstantial: same surname, Bochnia origin, sandek role, shared address, right age)."
+        }
+      ]
+    },
+    {
+      "id": "beile_frisch",
+      "name": "Beile Fluhr née Frisch",
+      "hebrew": "",
+      "other_names": [
+        "Beile Flühr recte Frisch"
+      ],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1846",
+        "place": ""
+      },
+      "death": {
+        "date": "1916-11-29",
+        "place": "Kraków, ul. Starowiślna 36"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "jakob_fluhr",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Probably Nuchem's mother. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870.",
+      "events": [],
+      "sources": [
+        "jri_krakow"
+      ],
+      "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish deaths 1916, akt 459 (29/1472/0/3/582, scan 51)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
+          "match": "document",
+          "claim": "Her death, read from the scan: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, Kraków, ul. Starowiślna 36 (I checked the scan)",
+          "data": "Read from the full-size scan. Akt 459. Death-inspection card: 30 listopada 1916, L. 189, Dr. J. Żiarko. Died: o 10 wieczór (10 p.m.), dwudziestego dziewiątego listopada (29 Nov) 1916, Kraków, ul. Starowiślna 36. Buried: pierwszego grudnia (1 Dec) 1916, Kraków. Deceased: Beile Flühr recte Frisch, wdowa po Jakóbie Flühr z Bochni (widow of Jakób Flühr of Bochnia); residence Kraków, house no. 36; kobieta (female); age 70. Cause: Carcinoma ventr[iculi] (stomach cancer). Parents not named.",
+          "reason": "Ties the Kraków couple to Bochnia: she is the widow of 'Jakób Flühr of Bochnia', i.e. the Jakob Fluhr & Beile Frisch who had children in Bochnia 1877-1889 (their religious-only marriage explains 'Flühr recte Frisch'). Both she and Jakób (d. 1915) died at ul. Starowiślna 36, the address of Nuchem Fluhr and Reisla Urbach in 1930. Age 70 gives birth c. 1846, so she was about 24 when Nuchem was born in Bochnia in Apr 1870: she can be his mother. Her known children were born from c. 1877 (Hirsch, d. 1893 aged 16) to 1889; Bochnia births of 1874 and 1877-1881 are not in the JRI index, so an elder son born 1870 is entirely possible. Nuchem's own religious-only marriage and his children's use of the mother's surname mirror his parents' situation. Confidence that Beile is Nuchem's mother: likely (circumstantial)."
+        }
+      ]
+    },
+    {
+      "id": "chawe_frisch",
+      "name": "Chawe (Chawa) Frisch (Fluhr)",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1879",
+        "place": "Bochnia"
+      },
+      "death": null,
+      "father": "jakob_fluhr",
+      "mother": "beile_frisch",
+      "spouse": null,
+      "relation": "Probably a sister of Chaim Nachum Flor",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Married in Kraków in 1908 (akt 65), living at ul. Starowiślna 34; daughter of Beile Frisch and the \"unmarried father Jakób Fluhr, iron merchant in Bochnia\".",
+      "events": [],
+      "sources": [
+        "jri_krakow"
+      ],
+      "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish marriages 1908, akt 65 (29/1472/0/2/526, scan 13)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719870?_Jednostka_delta=1&_Jednostka_cur=13",
+          "match": "strong",
+          "claim": "Her marriage: daughter of Beile Frisch and the unmarried father Jakób Fluhr, iron merchant in Bochnia",
+          "data": "Read from the full-size scan. Akt 65, Kraków, March 1908 (index: 1 Mar 1908). Groom: Hirsz-Kalman Glücklich, born in Kraków, owner of real estate (właściciel realności), living in Kraków at no. 34 ul. Starowiślna, son of the late Berek Glücklich and Haja née Sobel; widower; aged 64. Bride: Chawe Frisch, born in Bochnia, living in Kraków at no. 34 ul. Starowiślna, 'córka Beili Frisch i nieślubnego ojca Jakóba Fluhra, handlarza żelazem w Bochni' (daughter of Beile Frisch and of the unmarried [religious-only] father Jakób Fluhr, iron merchant in Bochnia); single; aged 29. Witnesses are the standing community officials (Józef Lederberger, Aron Hersch Fischler), not relatives. Later note: the marriage was declared dissolved by the Kraków district civil court on 18 May 1917 (Statthalterei rescript 28 Jul 1917).",
+          "reason": "Gives Jakób Fluhr's occupation (iron merchant in Bochnia) and confirms the religious-only union Jakób Fluhr + Beile Frisch whose children carried the surname Frisch in civil records, exactly the pattern Nuchem later followed with Reizel Urbach. The family was living on ul. Starowiślna (no. 34) in Kraków already in 1908; Jakób and Beile died at no. 36 (1915, 1916), and Nuchem and Reizel lived at no. 36 in 1930. Chawe is very probably Nuchem's younger (half- or full) sister if Jakób is his father."
+        }
+      ]
     }
   ],
   "sources": [
@@ -9140,6 +9250,10 @@
     {
       "time": "2026-12-24T23:21:18Z",
       "text": "Zinger/Laks: Beila Laks's parents found in the Pińczów registers. She was born there on 20 Oct 1853 to Abram Simcha Laks and Gitla née Miodownik, whose son Hersz Lemel was registered on the same morning in 1875 as Beila's own son. Mendel Gavriel Zinger's birth act (28 Mar 1875, checked on the scan) shows his father Shimon, then 21, still living with his parents in Pińczów."
+    },
+    {
+      "time": "2026-12-24T23:22:50Z",
+      "text": "Flur: Nuchem's probable parents found. Jakób Fluhr, an iron merchant of Bochnia, and Beile née Frisch both died in 1915–16 at ul. Starowiślna 36 in Kraków, the house where Nuchem and Reizel later lived. Beile's 1916 death act (checked) calls her \"widow of Jakób Flühr of Bochnia\". Jakób was the sandek at Nuchem's son's circumcision in 1896. A sister, Chawe (b. c. 1879), is also added."
     }
   ]
 }

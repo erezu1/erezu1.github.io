@@ -1386,6 +1386,14 @@
      "caption": "Gesher Galicia All Galicia Database: search results for Flur (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
      "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:931"
+    },
+    {
+     "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
+     "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
+     "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "deaths 1916, akt 459"
     }
    ]
   },
@@ -2246,6 +2254,30 @@
      "caption": "Hersz Lemel Laks's birth act, Pińczów 1875, no. 26: father Simcha Abram Laks, 45; mother Gitla née Miodownik, 40, registered on the same morning as act 27",
      "source": "AP Kielce 21/2341/0/-/59, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "births 1875, akt 26"
+    }
+   ]
+  },
+  "beile_frisch": {
+   "images": [
+    {
+     "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
+     "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
+     "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "deaths 1916, akt 459"
+    }
+   ]
+  },
+  "jakob_fluhr": {
+   "images": [
+    {
+     "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
+     "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
+     "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "deaths 1916, akt 459"
     }
    ]
   }
