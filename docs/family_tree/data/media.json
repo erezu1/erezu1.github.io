@@ -73,6 +73,36 @@
      "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:934"
     },
     {
+     "link": "https://archief.amsterdam/indexen/deeds/09f8d63e-9169-4e17-88eb-b38b32443567",
+     "caption": "Amsterdam temporary-residence register 1914–1918 (archive 5007, vol. 271): 'Salamon Urbach', born 31-12-1895 in Krakau, later address Antwerp",
+     "evidence_source_contains": "Temporary-residence",
+     "source": "Stadsarchief Amsterdam",
+     "src": "https://images.memorix.nl/ams/thumb/640x480/7aafd533-402c-1422-1fda-a54da660d1e5.jpg",
+     "thumb": "https://images.memorix.nl/ams/thumb/640x480/7aafd533-402c-1422-1fda-a54da660d1e5.jpg"
+    },
+    {
+     "link": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
+     "caption": "Amsterdam foreigners register, entry of 30 Oct 1916 (archive 5225, vol. 935): 'Urbach recte Fluhr, Salomon Riwen', born Podgórze 1895 (top entry)",
+     "evidence_source_contains": "Foreigners register",
+     "source": "Stadsarchief Amsterdam",
+     "src": "https://images.memorix.nl/ams/thumb/640x480/6ae41024-c3eb-de2e-b76b-16ac2dc413fe.jpg",
+     "thumb": "https://images.memorix.nl/ams/thumb/640x480/6ae41024-c3eb-de2e-b76b-16ac2dc413fe.jpg"
+    },
+    {
+     "link": "https://www.openarchieven.nl/far:74a999d7-d58b-a0fa-9e95-4d0dd20aaa38/en",
+     "caption": "Antwerp police foreigners' file no. 156923, 1916–1930: 'Salomon Riwen Urbach recta Fluhr' (index entry; the scans are on FamilySearch, which needs a free login)",
+     "evidence_source_contains": "FelixArchief",
+     "source": "FelixArchief, Antwerp"
+    },
+    {
+     "link": "https://archief.amsterdam/indexen/deeds/0c5316b9-e5ba-4c45-b3f5-65216cccaa48",
+     "caption": "Amsterdam population register, c. 1930 (archive 5416, vol. 225): 'Urbach recte Fluhr, Salomon Riwen', born 31-12-1895 in Krakau-Podgórze (top entry)",
+     "evidence_source_contains": "Population register",
+     "source": "Stadsarchief Amsterdam",
+     "src": "https://images.memorix.nl/ams/thumb/640x480/fada3358-026c-2f42-ee0c-5b02c3768ac6.jpg",
+     "thumb": "https://images.memorix.nl/ams/thumb/640x480/fada3358-026c-2f42-ee0c-5b02c3768ac6.jpg"
+    },
+    {
      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1&locality_id=178",
      "caption": "Gesher Galicia All Galicia Database: Urbach in Bolechów (marriage index 1938-1942). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
@@ -89,20 +119,20 @@
   "frida": {
    "images": [
     {
-     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
-     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
      "caption": "Frida's birth register entry, Szczucin 1904 no. 4: 'Freida', born 29 Feb 1904 at house 145; father Mendel Singer, merchant; mother Dobra, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg"
     },
     {
-     "src": "media/archives/szczucin_1904_birth_book_scan7_full.jpg",
-     "thumb": "media/archives/szczucin_1904_birth_book_scan7_full.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
      "caption": "The full page of the 1904 Szczucin birth register with Frida's entry (no. 4)",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1904_birth_book_scan7_full.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_book_scan7_full.jpg"
     },
     {
      "src": "media/shorashim/p50_jacob_polish_id_1950.jpg",
@@ -1284,28 +1314,28 @@
   "menachem_mendel_zinger": {
    "images": [
     {
-     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg"
     },
     {
-     "src": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "The full page of the 1902 Szczucin marriage register (entry no. 3)",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg"
     },
     {
-     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
-     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
      "caption": "Frida's birth register entry, Szczucin 1904 no. 4: 'Freida', born 29 Feb 1904 at house 145; father Mendel Singer, merchant; mother Dobra, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg"
     },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
@@ -1319,20 +1349,20 @@
   "dvora_kamp": {
    "images": [
     {
-     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg"
     },
     {
-     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
-     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501",
      "caption": "Frida's birth register entry, Szczucin 1904 no. 4: 'Freida', born 29 Feb 1904 at house 145; father Mendel Singer, merchant; mother Dobra, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1904_birth_4_freida_singer.jpg",
+     "thumb": "media/archives/szczucin_1904_birth_4_freida_singer.jpg"
     },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
@@ -1361,32 +1391,32 @@
   "shimon_zinger": {
    "images": [
     {
-     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg"
     }
    ]
   },
   "eliyahu_kamp": {
    "images": [
     {
-     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
-     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg"
     },
     {
-     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg"
     },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
@@ -1695,20 +1725,20 @@
   "lea_kamp": {
    "images": [
     {
-     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
-     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg"
     },
     {
-     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg"
     },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
@@ -1891,60 +1921,60 @@
   "beila_laks": {
    "images": [
     {
-     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
-     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea Kampf",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg",
+     "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf.jpg"
     }
    ]
   },
   "jozef_kampf": {
    "images": [
     {
-     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
-     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg"
     }
    ]
   },
   "beile_kampf": {
    "images": [
     {
-     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
-     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg"
     }
    ]
   },
   "izak_susskind": {
    "images": [
     {
-     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
-     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg"
     }
    ]
   },
   "freida_susskind": {
    "images": [
     {
-     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
-     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
      "caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, 62, son of Józef and Beile, and Leja Süsskind, 62, of Wólka Mędrzechowska, daughter of Izak and Freida",
+     "evidence_source_contains": "Szczucin",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "Szczucin"
+     "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg",
+     "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind.jpg"
     }
    ]
   }

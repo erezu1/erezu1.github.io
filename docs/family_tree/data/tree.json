@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T21:46:48Z",
+    "updated": "2026-12-24T22:11:41Z",
     "status": "Research in progress: 165 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -616,7 +616,7 @@
       "spouse": "frida",
       "relation": "paternal great-grandfather (father's father's father)",
       "confidence": "confirmed",
-      "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910.",
+      "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910. The Dutch and Belgian officials recorded him as \"Urbach recte Fluhr\", i.e. legally a Fluhr after his father Nuchem, known by his mother's surname Urbach. The Amsterdam index gives his birth as 31 Dec 1895, one day after the Podgórze register (30 Dec). Possible kin in Antwerp: Bernard (b. 1870), Elias (b. 1897) and Feigel (b. 1875) Urbach, all born in Kraków (foreigners' files 106373, 186848, 135885); no link proven.",
       "events": [
         {
           "date": "",
@@ -653,13 +653,33 @@
           "place": "Bolechów",
           "type": "marriage",
           "text": "Civil marriage registered (Bolechów Jewish marriages, p. 89, no. 22)"
+        },
+        {
+          "date": "1916-10-30",
+          "place": "Amsterdam",
+          "type": "residence",
+          "text": "Registered as a foreigner in Amsterdam, probably as a Galician refugee of the First World War"
+        },
+        {
+          "date": "1916–1930",
+          "place": "Antwerp",
+          "type": "residence",
+          "text": "Lived in Antwerp at some point (police foreigners' file no. 156923)"
+        },
+        {
+          "date": "c. 1930",
+          "place": "Amsterdam",
+          "type": "residence",
+          "text": "In the Amsterdam population register again, fitting the family account that he edited a Jewish newspaper in Holland"
         }
       ],
       "sources": [
         "shorashim",
         "agd_krakow1910",
         "agd_bolechow1939",
-        "jri_krakow"
+        "jri_krakow",
+        "saa_amsterdam",
+        "felix_antwerp"
       ],
       "evidence": [
         {
@@ -691,6 +711,38 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "paternal great-grandfather (father's father's father) · b. 1898, Kraków (stated 'from the city of Kraków') · d. 1940-03-21 (13 Nisan 5700, day before Erev Pesach), Bolechów (Soviet-occupied), probably"
+        },
+        {
+          "source": "Stadsarchief Amsterdam · Foreigners register 1916 (archive 5225, vol. 935)",
+          "url": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
+          "match": "strong",
+          "claim": "Registered as a foreigner in Amsterdam on 30 Oct 1916, aged 20, as \"Salomon Riwen Urbach recte Fluhr\", born Podgórze (scan checked)",
+          "data": "'Salomon Riwown Urbach recte Fluhr', born Krakau/Podgorze; registered in the Amsterdam foreigners register 30 Oct 1916. · Ref: SAA 5225 / 935 (register run labelled 'Periode: 1922'); image file A01589000051; registration dated 30-10-1916",
+          "reason": "Unusual given name Salomon + Riwen, surname Urbach with the 'recte Fluhr' gloss matching father Nuchem Flur, and birthplace Krakau/Podgorze all agree with the known facts. No other person fits."
+        },
+        {
+          "source": "Stadsarchief Amsterdam · Temporary-residence register 1914–18 (archive 5007, vol. 271)",
+          "url": "https://archief.amsterdam/indexen/deeds/09f8d63e-9169-4e17-88eb-b38b32443567",
+          "match": "strong",
+          "claim": "Living in Amsterdam during the First World War: \"Salamon Urbach\", born 31 Dec 1895 in Krakau, with Antwerp as a later address (scan checked)",
+          "data": "'Salamon Urbach', born 31-12-1895 at Krakau. Index remarks: 'Overleden: Ja' and 'Adres: Antwerpen'. · Ref: SAA 5007 / 271 (Periode 1914-1918)",
+          "reason": "Same birth date (within a day), birthplace Krakau and name as the 1916 and 1930 Amsterdam entries, which name him in full."
+        },
+        {
+          "source": "Stadsarchief Amsterdam · Population register c. 1930 (archive 5416, vol. 225)",
+          "url": "https://archief.amsterdam/indexen/deeds/0c5316b9-e5ba-4c45-b3f5-65216cccaa48",
+          "match": "strong",
+          "claim": "Back in Amsterdam around 1930: \"Salomon Riwen Urbach recte Fluhr\", born 31 Dec 1895 in Krakau-Podgórze (scan checked)",
+          "data": "'Salomon Riwen Urbach recte Fluhr', born 31-12-1895 at Krakau Podgorze; entry in a register volume of c. 1930. · Ref: SAA 5416 / 225 (Periode 1930); inventory link https://archief.amsterdam/archief/5416/225",
+          "reason": "Full name, 'recte Fluhr', birth date and birthplace Krakau Podgorze all match."
+        },
+        {
+          "source": "FelixArchief Antwerp · Foreigners' police file no. 156923 (1916–1930)",
+          "url": "https://www.openarchieven.nl/far:74a999d7-d58b-a0fa-9e95-4d0dd20aaa38/en",
+          "match": "strong",
+          "claim": "An Antwerp police file on foreigners exists for \"Salomon Riwen Urbach recta Fluhr\", born 1895 in Krakau; scans on FamilySearch (free login)",
+          "data": "'Salomon Riwen Urbach recta Fluhr', born 1895 at Krakau, Austria; Antwerp police foreigners' file opened in 1916-1930. · Ref: Foreigners' file (vreemdelingendossier) no. 156923, file period 1916-1930; FamilySearch record id 004331465_00446_22",
+          "reason": "Exact name with the same 'recte Fluhr' formula, birth year 1895 and Krakau. It also fits the Amsterdam 'Adres: Antwerpen' remark."
         }
       ]
     },
@@ -2855,7 +2907,7 @@
       "spouse": "rachel_yankelovich",
       "relation": "2nd-great-grandfather (Rivka's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (rivka's father). Died before Rachel's remarriage. Namesake of Roi Shalom. [Shorashim p. 10, 12, 23] Origin unknown. Weak candidate: Sholem Ostrov, born 24 Mar 1875 in Biržai, son of Girsh Leib and Khaia (his son Harry/Hirsh would fit a grandfather Girsh).",
+      "notes": "2nd-great-grandfather (rivka's father). Died before Rachel's remarriage. Namesake of Roi Shalom. [Shorashim p. 10, 12, 23] Origin unknown. Weak candidate: Sholem Ostrov, born 24 Mar 1875 in Biržai, son of Girsh Leib and Khaia (his son Harry/Hirsh would fit a grandfather Girsh). In South Africa by 1903 if the Cape naturalisation file is his.",
       "events": [
         {
           "date": "early 1900s",
@@ -2866,7 +2918,8 @@
       ],
       "sources": [
         "shorashim",
-        "jg_lithuania_sa"
+        "jg_lithuania_sa",
+        "naairs"
       ],
       "evidence": [
         {
@@ -2899,6 +2952,22 @@
           "claim": "Weak candidate for his birth: Sholem Ostrov, Biržai 1875",
           "data": "OSTROV, Sholem / 24-3-1875 / 29 Adar II | Girsh, Abram / Khaia | Birzai / Panevezys / Kaunas | Birth / Birzai / 1875 / M15 -- 1887 Birzai: OSTROV, Sholom | Girsh Leib | Nephew | 13 | Son of Girsh Leib's second marriage",
           "reason": "Name only; no record links this Birzai Sholom to Johannesburg. Ostrov/Ostroff is common, and no South African document giving Solomon Ostroff's birthplace has been found yet. Treat as a lead only."
+        },
+        {
+          "source": "National Archives of South Africa · Estate file TAB MHG 1057/47",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink)",
+          "match": "strong",
+          "claim": "His estate file, 1947: \"Ostroff, Solomon\"; surviving spouse Rachael Frieda Ostroff, born Jankelowitz",
+          "data": "Estate file 'OSTROFF, SOLOMON.', 1947. Remarks: 'SURVIVING SPOUSE RACHAEL FRIEDA OSTROFF. (BORN JANKELOWITZ).' · Ref: TAB, MHG, vol. 0, ref. 1057/47 (1947)",
+          "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman."
+        },
+        {
+          "source": "National Archives of South Africa · Cape naturalisation 1903; Johannesburg court cases 1913, 1933",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (databases TAB and RSA, keyword OSTROFF)",
+          "match": "likely",
+          "claim": "Probably the same man: naturalisation application in the Cape Colony, 1903 (KAB CO 8577 ref. 22), which would give his birthplace",
+          "data": "Civil cases in Johannesburg in 1913 and 1933; a Cape Colony naturalisation application in 1903; Free State court applications in 1921. · Ref: TAB WLD 5/228 ref 721/1913 (Lewis and Gordon v. Solomon Ostroff, 1913); TAB WLD ref 520/1933 (Solomon Ostroff v. Thomas Samuel Corteen, 1933); KAB CO vol. 8577 ref. 22 (application for letters of naturalization, Solomon Ostroff, 1903); VAB HG 4/2/1/1/193 ref 23/1921 and HG 4/2/1/1/210 ref 632/1921 (applications, Solomon Ostroff, 1921)",
+          "reason": "Only three Ostroff men appear in the whole NAAIRS index (Solomon, Julius, Mrs E.), so the Johannesburg WLD cases very probably concern the same Solomon. The 1903 Cape and 1921 Free State entries are less certain: Solomon Ostroff is not a unique name, and there is no link beyond the name."
         }
       ]
     },
@@ -2945,7 +3014,8 @@
       "sources": [
         "shorashim",
         "gravez",
-        "jg_lithuania_sa"
+        "jg_lithuania_sa",
+        "naairs"
       ],
       "evidence": [
         {
@@ -2970,6 +3040,22 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "2nd-great-grandmother (Rivka's mother) · b. 1889, Russia · d. 1978, Savyon, Israel"
+        },
+        {
+          "source": "National Archives of South Africa · Supreme Court, Witwatersrand, 1954 and 1955",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (database TAB, keyword OSTROFF or LEIMAN)",
+          "match": "strong",
+          "claim": "Court applications: Rachel Frieda Leiman v. Julius Ostroff and six others (1954), and Julius Ostroff v. Rachel Freda Leiman (1955), probably over Solomon's estate",
+          "data": "1954: 'OPPOSED APPLICATION. RACHEL FRIEDA LEIMAN VERSUS JULIUS OSTROFF AND SIX OTHERS.' 1955: 'OPPOSED APPLICATION. JULIUS OSTROFF VERSUS RACHEL FREDA LEIMAN.' · Ref: TAB, WLD, vol. 0, ref. 1079/1954; and TAB, WLD, vol. 0, ref. 696/1955",
+          "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff."
+        },
+        {
+          "source": "National Archives of South Africa · Estate file TAB MHG 1057/47",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink)",
+          "match": "strong",
+          "claim": "Named as surviving spouse, \"born Jankelowitz\", in Solomon Ostroff's 1947 estate file",
+          "data": "Estate file 'OSTROFF, SOLOMON.', 1947. Remarks: 'SURVIVING SPOUSE RACHAEL FRIEDA OSTROFF. (BORN JANKELOWITZ).' · Ref: TAB, MHG, vol. 0, ref. 1057/47 (1947)",
+          "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman."
         }
       ]
     },
@@ -3074,7 +3160,8 @@
       "notes": "Great-grand-uncle/aunt (rivka's sibling).  [Shorashim p. 12, 23]",
       "events": [],
       "sources": [
-        "shorashim"
+        "shorashim",
+        "naairs"
       ],
       "evidence": [
         {
@@ -3083,6 +3170,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-uncle/aunt (Rivka's sibling)"
+        },
+        {
+          "source": "National Archives of South Africa · Supreme Court, Witwatersrand, 1954 and 1955",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (database TAB, keyword OSTROFF or LEIMAN)",
+          "match": "strong",
+          "claim": "Court applications: Rachel Frieda Leiman v. Julius Ostroff and six others (1954), and Julius Ostroff v. Rachel Freda Leiman (1955), probably over Solomon's estate",
+          "data": "1954: 'OPPOSED APPLICATION. RACHEL FRIEDA LEIMAN VERSUS JULIUS OSTROFF AND SIX OTHERS.' 1955: 'OPPOSED APPLICATION. JULIUS OSTROFF VERSUS RACHEL FREDA LEIMAN.' · Ref: TAB, WLD, vol. 0, ref. 1079/1954; and TAB, WLD, vol. 0, ref. 696/1955",
+          "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff."
         }
       ]
     },
@@ -7578,6 +7673,27 @@
       "type": "vital record",
       "url": "https://www.jewishgen.org/databases/Lithuania/",
       "accessed": "2026-12-24"
+    },
+    {
+      "id": "saa_amsterdam",
+      "title": "Stadsarchief Amsterdam: foreigners register (5225), temporary-residence register 1914–18 (5007), population register (5416)",
+      "type": "archive",
+      "url": "https://archief.amsterdam/indexen",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "felix_antwerp",
+      "title": "FelixArchief (Antwerp City Archives): index of foreigners' police files, 1840–1930",
+      "type": "archive",
+      "url": "https://www.openarchieven.nl/far:74a999d7-d58b-a0fa-9e95-4d0dd20aaa38/en",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "naairs",
+      "title": "National Archives of South Africa (NAAIRS index): estate files and Supreme Court records",
+      "type": "archive",
+      "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
+      "accessed": "2026-12-24"
     }
   ],
   "log": [
@@ -7660,6 +7776,10 @@
     {
       "time": "2026-12-24T21:46:48Z",
       "text": "JewishGen/LitvakSIG and South African records: Ben Zion Katz's father Shalom died in Pasvitinys on 16 Jul 1929 aged 86, son of Israel Katz (b. c. 1815–20). Glika's family is Breshch of Linkuva/Pasvitinys, possibly back to an Abram Breshch (d. 1868). Rachel Freida was born 15 Mar 1892 in Žagarė; her parents Abel Nathan and Bessie May Jankelowitz died in Johannesburg (1944, 1963). Her second husband was David (not Harry) Leiman. Morris = Maurice Ostroff (1925–2015)."
+    },
+    {
+      "time": "2026-12-24T22:11:41Z",
+      "text": "Dutch, Belgian and South African archives: Shlomo Reuven appears in Amsterdam's registers in 1916, 1914–18 and c. 1930, and in an Antwerp police file on foreigners, always as \"Salomon Riwen Urbach recte Fluhr\", born 31 Dec 1895 in Krakau-Podgórze. Register scans added. Solomon Ostroff's 1947 estate file names his widow Rachael Frieda, born Jankelowitz; she and Julius Ostroff were in court over it in 1954–55."
     }
   ]
 }
