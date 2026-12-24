@@ -1366,16 +1366,73 @@
 
     const status = str(meta.status) || (d ? '' : 'Connecting…');
     const st = $('status');
-    $('status-text').textContent = state.online === false ? 'Data file unreachable — retrying…' : euroDates(status);
-    $('status-text').title = euroDates(status);
+    const stText = $('status-text');
+    const latest = latestLog();
+    const sig = state.online === false ? 'offline' : latest ? latest.key : 'status|' + status;
+    if (stText._sig !== sig) {
+      const changed = stText._sig != null && !!latest && stText._sig !== 'offline';
+      stText._sig = sig;
+      stText.textContent = '';
+      if (state.online === false) {
+        stText.textContent = 'Data file unreachable — retrying…';
+        st.title = '';
+      } else if (latest) {
+        const t = Date.parse(latest.time);
+        const has = !isNaN(t);
+        const msg = euroDates(firstSentence(str(latest.text)));
+        put(stText,
+          H('span', { class: 'st-sep', 'aria-hidden': 'true' }, '·'),
+          has ? H('span', { class: 'st-long' }, logStamp(t, false)) : null,
+          has ? H('span', { class: 'st-short' }, logStamp(t, true)) : null,
+          has ? ' — ' : null,
+          H('span', { class: 'st-msg' }, msg));
+        st.title = `Latest research-log entry${has ? ', ' + fmtStamp(t) : ''}:\n${euroDates(str(latest.text))}\n\nClick to open the research log.`;
+        if (changed) { st.classList.remove('fresh'); void st.offsetWidth; st.classList.add('fresh'); setTimeout(() => st.classList.remove('fresh'), 3600); }
+      } else {
+        stText.textContent = euroDates(status);
+        st.title = euroDates(status);
+      }
+    }
     const live = state.online !== false && !!d && !/^done/i.test(status);
     st.classList.toggle('live', live);
     st.classList.toggle('offline', state.online === false);
     st.querySelector('.live-word').textContent = state.online === false ? 'Offline' : live ? 'Live' : 'Status';
 
+    // The overall status sentence lives on the "Updated" line now.
     const up = meta.updated;
-    $('updated').textContent = up ? `Updated ${relTime(up)}` : '';
-    $('updated').title = absTime(up);
+    const showStatus = latest && status && state.online !== false;
+    $('updated').textContent = [up ? `Updated ${relTime(up)}` : '', showStatus ? euroDates(status) : ''].filter(Boolean).join(' · ');
+    $('updated').title = [absTime(up), showStatus ? euroDates(status) : ''].filter(Boolean).join('\n');
+  }
+
+  // Most recent research-log entry, by time (the last item when times are missing).
+  function logEntries() {
+    const d = state.data;
+    return (Array.isArray(d && d.log) ? d.log : [])
+      .map((e, i) => (typeof e === 'string' ? { text: e, i } : e && typeof e === 'object' ? { ...e, i } : null))
+      .filter(Boolean)
+      .map((e) => ({ ...e, key: `${e.i}|${e.time}|${e.text}` }));
+  }
+  function latestLog() {
+    let best = null, bt = -Infinity;
+    for (const e of logEntries()) {
+      const t = Date.parse(e.time);
+      const v = isNaN(t) ? -Infinity : t;
+      if (!best || v >= bt) { best = e; bt = v; }
+    }
+    return best;
+  }
+  function firstSentence(s) {
+    const m = s.match(/^.*?[.!?](?=\s+[A-Z0-9“"'(‘]|$)/s);
+    return (m ? m[0] : s).replace(/\s+/g, ' ').trim();
+  }
+  // "25 Dec, 01:12" (local time); short form: "01:12" today, else "25 Dec".
+  function logStamp(t, short) {
+    const d = new Date(t), now = new Date();
+    const today = d.toDateString() === now.toDateString();
+    const day = `${d.getDate()} ${MONTHS[d.getMonth()]}${d.getFullYear() !== now.getFullYear() ? ' ' + d.getFullYear() : ''}`;
+    const time = `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+    return short ? (today ? time : day) : `${day}, ${time}`;
   }
 
   function chartStats() {
@@ -1531,7 +1588,7 @@
     for (const e of entries) {
       const k = `${e.i}|${e.time}|${e.text}`;
       keys.add(k);
-      const li = H('li', { class: !state.firstLoad && !state.logKeys.has(k) ? 'fresh' : null },
+      const li = H('li', { class: !state.firstLoad && !state.logKeys.has(k) ? 'fresh' : null, 'data-key': k },
         e.time ? H('time', { datetime: str(e.time), title: absTime(e.time) }, relTime(e.time)) : null,
         H('p', null, str(e.text)));
       list.appendChild(li);
@@ -1564,8 +1621,10 @@
     setTimeout(() => requestAnimationFrame(() => {
       const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
       $('log').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
-      const first = $('log-list').firstElementChild;
+      const lt = latestLog();
+      const first = (lt && [...$('log-list').children].find((li) => li.dataset.key === lt.key)) || $('log-list').firstElementChild;
       if (first && !first.classList.contains('muted')) {
+        if (first !== $('log-list').firstElementChild) first.scrollIntoView({ block: 'nearest' });
         first.classList.remove('flash');
         void first.offsetWidth;
         first.classList.add('flash');
@@ -1866,8 +1925,8 @@
         thumb({ ...pt, caption: pt.caption || displayName(p) }, () => openLightbox(all, 0), 'p-portrait-btn', true),
         pt.credit ? H('figcaption', null, pt.credit) : null);
     }
+    setSheetTitle(line ? `${lineLabel(line)} line · ${rel.title || 'Relative'}` : rel.title || 'Relative', displayName(p), line);
     put(body, 
-      H('div', { class: 'panel-grip', 'aria-hidden': 'true' }),
       H('div', { class: 'p-head' }, head, portraitEl),
       H('div', { class: 'p-pills' },
         H('span', { class: `pill conf-${conf(p)}` }, H('i', { 'aria-hidden': 'true' }), str(p.confidence) || 'unrated'),
@@ -1929,8 +1988,8 @@
       if (!usedBy.has(k)) usedBy.set(k, []);
       usedBy.get(k).push(String(p.id));
     }
+    setSheetTitle('Bibliography', 'Sources', null);
     put(body, 
-      H('div', { class: 'panel-grip', 'aria-hidden': 'true' }),
       H('div', { class: 'p-kicker' }, H('span', null, 'Bibliography')),
       H('h2', { class: 'p-name' }, 'Sources'),
       H('div', { class: 'p-life' }, `${list.length} ${list.length === 1 ? 'source' : 'sources'} consulted`),
@@ -1948,6 +2007,7 @@
 
   function openPanel() {
     const was = document.body.classList.contains('panel-open');
+    if (!was) { $('panel').classList.remove('sheet-full', 'dragging'); $('panel').style.height = ''; }
     document.body.classList.add('panel-open');
     $('panel').setAttribute('aria-hidden', 'false');
     closeRailOnPhone();
@@ -1973,6 +2033,7 @@
     applyFocus();
     renderPanel();
     $('panel-body').scrollTop = 0;
+    $('panel').classList.remove('scrolled');
     openPanel();
     history.replaceState(null, '', '#person=' + encodeURIComponent(id));
     if (!opts.center && key) setTimeout(() => ensureVisible(key), 60);
@@ -1994,26 +2055,117 @@
 
   $('panel-close').addEventListener('click', closePanel);
 
-  // Bottom sheet on phones: pull down (from the top of its content) to close.
+  // Compact title pinned in the sheet's head on phones; shown once the big name scrolls away.
+  function setSheetTitle(kicker, name, line) {
+    $('sheet-kicker').textContent = kicker || '';
+    $('sheet-name').textContent = name || '';
+    $('sheet-head').style.setProperty('--lc', line ? `var(--l-${line})` : 'var(--ink)');
+  }
+  $('panel-body').addEventListener('scroll', () => {
+    $('panel').classList.toggle('scrolled', $('panel-body').scrollTop > 56);
+  }, { passive: true });
+
+  // Bottom sheet on phones. The head (grip + compact title) is pinned; the body scrolls on
+  // its own. Drag the head at any time, or the body when it is scrolled to the top, to move
+  // the sheet between half and full height, or down to close it.
   (() => {
-    const panel = $('panel');
-    let sy = null, dy = 0;
-    panel.addEventListener('touchstart', (e) => {
-      if (!isPhone() || e.touches.length !== 1) { sy = null; return; }
-      const atTop = $('panel-body').scrollTop <= 0 || e.target.closest('.panel-grip');
-      sy = atTop ? e.touches[0].clientY : null; dy = 0;
+    const panel = $('panel'), head = $('sheet-head'), body = $('panel-body');
+    const SLOP = 6;
+    // Snap heights in the same svh units as the CSS, so the address bar can't make it jump.
+    const probe = H('div', { 'aria-hidden': 'true', style: 'position:fixed;left:-9px;top:0;width:1px;height:100svh;visibility:hidden;pointer-events:none' });
+    document.body.appendChild(probe);
+    const snaps = () => {
+      const vh = probe.getBoundingClientRect().height || window.innerHeight;
+      return { half: Math.round(vh * 0.64), full: Math.round(vh - 56) };
+    };
+    let drag = null;   // { y0, h0, h, samples, active, source }
+
+    function begin(y, source) {
+      drag = { y0: y, h0: panel.getBoundingClientRect().height, h: 0, samples: [[performance.now(), y]], active: false, source };
+    }
+    function move(y) {
+      if (!drag) return false;
+      const dy = y - drag.y0;
+      if (!drag.active) {
+        if (Math.abs(dy) < SLOP) return false;
+        drag.active = true;
+        panel.classList.add('dragging');
+      }
+      const { full } = snaps();
+      let h = drag.h0 - dy;
+      if (h > full) h = full + (h - full) * 0.25;   // rubber band above full height
+      drag.h = Math.max(0, h);
+      panel.style.height = drag.h + 'px';
+      const now = performance.now();
+      drag.samples.push([now, y]);
+      while (drag.samples.length > 2 && now - drag.samples[0][0] > 100) drag.samples.shift();
+      return true;
+    }
+    function end() {
+      const d = drag;
+      drag = null;
+      if (!d || !d.active) return;
+      panel.classList.remove('dragging');
+      const [t0, y0] = d.samples[0], [t1, y1] = d.samples[d.samples.length - 1];
+      const v = t1 > t0 ? (y1 - y0) / (t1 - t0) : 0;   // px/ms, positive = down
+      const { half, full } = snaps();
+      const wasFull = d.h0 > (half + full) / 2;
+      let to;
+      if (v > 0.6) to = wasFull && d.h > half * 0.75 ? 'half' : 'close';
+      else if (v < -0.6) to = 'full';
+      else if (d.h < half * 0.62) to = 'close';
+      else to = Math.abs(d.h - half) <= Math.abs(d.h - full) ? 'half' : 'full';
+      if (to === 'close') {
+        closePanel();
+        setTimeout(() => { if (!document.body.classList.contains('panel-open')) { panel.style.height = ''; panel.classList.remove('sheet-full'); } }, 400);
+        return;
+      }
+      panel.classList.toggle('sheet-full', to === 'full');
+      panel.style.height = (to === 'full' ? full : half) + 'px';
+      // Hand back to CSS (svh units) once the snap animation has finished.
+      setTimeout(() => { if (!drag) panel.style.height = ''; }, 360);
+    }
+
+    // Head: pointer events, touch-action none. Capture only once a drag starts, so taps
+    // on the close button still click.
+    head.addEventListener('pointerdown', (e) => {
+      if (!isPhone() || !e.isPrimary || e.button > 0) return;
+      begin(e.clientY, 'head');
+      drag.pid = e.pointerId;
+      // Capture right away (except on buttons, so taps still click) so a fast drag that
+      // leaves the head still reaches it; touch input is captured implicitly anyway.
+      if (!e.target.closest('button, a')) { try { head.setPointerCapture(e.pointerId); } catch (_) {} }
+    });
+    head.addEventListener('pointermove', (e) => {
+      if (!drag || drag.source !== 'head' || e.pointerId !== drag.pid) return;
+      const was = drag.active;
+      if (move(e.clientY) && !was) { try { head.setPointerCapture(e.pointerId); } catch (_) {} }
+    });
+    const headEnd = (e) => { if (drag && drag.source === 'head' && e.pointerId === drag.pid) end(); };
+    head.addEventListener('pointerup', headEnd);
+    head.addEventListener('pointercancel', headEnd);
+
+    // Body: touch events, so normal scrolling keeps working. A downward pull at the top of
+    // the content moves the sheet instead of the (contained) overscroll.
+    body.addEventListener('touchstart', (e) => {
+      if (!isPhone() || e.touches.length !== 1) { if (drag && drag.source === 'body') { drag = null; panel.classList.remove('dragging'); panel.style.height = ''; } return; }
+      begin(e.touches[0].clientY, 'body');
+      drag.top = body.scrollTop <= 0;
     }, { passive: true });
-    panel.addEventListener('touchmove', (e) => {
-      if (sy == null) return;
-      dy = e.touches[0].clientY - sy;
-      if (dy > 0) { panel.style.transition = 'none'; panel.style.transform = `translateY(${dy}px)`; }
-    }, { passive: true });
-    panel.addEventListener('touchend', () => {
-      if (sy == null) return;
-      panel.style.transition = ''; panel.style.transform = '';
-      if (dy > 110) closePanel();
-      sy = null;
-    }, { passive: true });
+    body.addEventListener('touchmove', (e) => {
+      if (!drag || drag.source !== 'body') return;
+      if (e.touches.length !== 1) { end(); return; }
+      const y = e.touches[0].clientY;
+      if (!drag.active) {
+        const dy = y - drag.y0;
+        if (Math.abs(dy) < SLOP) return;
+        if (!drag.top || dy < 0 || body.scrollTop > 0) { drag = null; return; }   // ordinary scroll
+      }
+      if (move(y) && e.cancelable) e.preventDefault();
+    }, { passive: false });
+    body.addEventListener('touchend', () => { if (drag && drag.source === 'body') end(); }, { passive: true });
+    body.addEventListener('touchcancel', () => { if (drag && drag.source === 'body') end(); }, { passive: true });
+
   })();
 
   // ------------------------------------------------------------------ main render
