@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T22:11:41Z",
+    "updated": "2026-12-24T22:20:48Z",
     "status": "Research in progress: 165 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -523,6 +523,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "paternal grandfather · b. 1937-02-12 (1 Adar 5697), Bolechów (Bolekhiv), near Stanisławów, Galicia, Poland (now Ukraine)"
+        },
+        {
+          "source": "JewishGen Yizkor book · Memorial Book of the Martyrs of Bolechow (1957), Hebrew p.117 / Yiddish p.301",
+          "url": "https://www.jewishgen.org/yizkor/bolekhov/bol117.html",
+          "match": "weak",
+          "claim": "Context: in 1940 most refugees in Bolechów who refused Soviet citizenship were deported to Siberia by special train, the event the family document describes. The family is not named",
+          "data": "Narrative: most refugees who had fled the Germans to Bolechów, and refused Soviet citizenship, were deported to Siberia by special train (1940).",
+          "reason": "The family is not named; the page describes the event the family document reports."
         }
       ]
     },
@@ -557,6 +565,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "paternal grandfather's brother · b. 1938, Bolechów (presumably) · d. 1943, hospital, Kyzylorda oblast, Kazakhstan"
+        },
+        {
+          "source": "JewishGen Yizkor book · Memorial Book of the Martyrs of Bolechow (1957), Hebrew p.117 / Yiddish p.301",
+          "url": "https://www.jewishgen.org/yizkor/bolekhov/bol117.html",
+          "match": "weak",
+          "claim": "Context: in 1940 most refugees in Bolechów who refused Soviet citizenship were deported to Siberia by special train, the event the family document describes. The family is not named",
+          "data": "Narrative: most refugees who had fled the Germans to Bolechów, and refused Soviet citizenship, were deported to Siberia by special train (1940).",
+          "reason": "The family is not named; the page describes the event the family document reports."
         }
       ]
     },
@@ -824,6 +840,30 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "paternal great-grandmother (father's father's mother) · b. 1904, Szczucin, Galicia (her home town) · d. 1984, (Israel, presumably)"
+        },
+        {
+          "source": "National Library of Israel historical press (JPress) · HaDor, no. 502, 6 Jul 1950, p.1",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
+          "match": "likely",
+          "claim": "Probable aliyah ship, with her son Jacob and her second husband Yehoshua: the S.S. Galila, Venice to Haifa, arriving 6 Jul 1950 with about 680 immigrants from Poland",
+          "data": "'הגיעו עולים מפולין' – Haifa, Thursday: 680 immigrants from Poland will arrive today, Thursday, on the ship 'Galila' (גלילה) at Haifa port; on the same ship come about 50 tourists who boarded the Galila at Venice.",
+          "reason": "The family's documents show an Austrian border stamp 29 Jun 1950 and Venice stamps c. 30 Jun–2 Jul 1950; the Galila is the Poland-immigrant transport that left Venice in that window and docked 6 Jul. Davar of 7 Jul says the next Warsaw convoy only left on 4 Jul, so no other Polish transport fits. No passenger list naming the family has been found yet."
+        },
+        {
+          "source": "National Library of Israel historical press (JPress) · Davar, 7 Jul 1950",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+          "match": "likely",
+          "claim": "The Galila docked at Haifa on 6 Jul 1950 with the Polish transport; the next convoy left Warsaw only on 4 Jul, after the family had crossed Austria",
+          "data": "'עולים מפולין' – 'Galila' arrived yesterday in Haifa with 580 [OCR; HaDor says 680] immigrants from Poland and 50 tourists. On Tuesday 4.7.50 the 21st immigrant convoy (500 people) left Warsaw; another convoy of 820 will leave on 10.7.50. (Same item: Machane Yisrael B camp, where many Polish immigrants were concentrated, was being emptied.)",
+          "reason": "Same as above: the dates on the family's travel documents match the Galila voyage exactly; the next convoy left Warsaw after the family had already crossed Austria."
+        },
+        {
+          "source": "JewishGen Yizkor book · Memorial Book of the Martyrs of Bolechow (1957), Hebrew p.117 / Yiddish p.301",
+          "url": "https://www.jewishgen.org/yizkor/bolekhov/bol117.html",
+          "match": "weak",
+          "claim": "Context: in 1940 most refugees in Bolechów who refused Soviet citizenship were deported to Siberia by special train, the event the family document describes. The family is not named",
+          "data": "Narrative: most refugees who had fled the Germans to Bolechów, and refused Soviet citizenship, were deported to Siberia by special train (1940).",
+          "reason": "The family is not named; the page describes the event the family document reports."
         }
       ]
     },
@@ -886,6 +926,22 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "step-great-grandfather (second husband of Frida)"
+        },
+        {
+          "source": "National Library of Israel historical press (JPress) · HaDor, no. 502, 6 Jul 1950, p.1",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
+          "match": "likely",
+          "claim": "Probable aliyah ship, with Frida and her son Jacob: the S.S. Galila, Venice to Haifa, arriving 6 Jul 1950 with about 680 immigrants from Poland",
+          "data": "'הגיעו עולים מפולין' – Haifa, Thursday: 680 immigrants from Poland will arrive today, Thursday, on the ship 'Galila' (גלילה) at Haifa port; on the same ship come about 50 tourists who boarded the Galila at Venice.",
+          "reason": "The family's documents show an Austrian border stamp 29 Jun 1950 and Venice stamps c. 30 Jun–2 Jul 1950; the Galila is the Poland-immigrant transport that left Venice in that window and docked 6 Jul. Davar of 7 Jul says the next Warsaw convoy only left on 4 Jul, so no other Polish transport fits. No passenger list naming the family has been found yet."
+        },
+        {
+          "source": "National Library of Israel historical press (JPress) · Davar, 7 Jul 1950",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+          "match": "likely",
+          "claim": "The Galila docked at Haifa on 6 Jul 1950 with the Polish transport; the next convoy left Warsaw only on 4 Jul, after the family had crossed Austria",
+          "data": "'עולים מפולין' – 'Galila' arrived yesterday in Haifa with 580 [OCR; HaDor says 680] immigrants from Poland and 50 tourists. On Tuesday 4.7.50 the 21st immigrant convoy (500 people) left Warsaw; another convoy of 820 will leave on 10.7.50. (Same item: Machane Yisrael B camp, where many Polish immigrants were concentrated, was being emptied.)",
+          "reason": "Same as above: the dates on the family's travel documents match the Galila voyage exactly; the next convoy left Warsaw after the family had already crossed Austria."
         }
       ]
     },
@@ -982,6 +1038,30 @@
           "claim": "Candidate kin: the family of Jakob Fluhr and Beile Frisch in Bochnia",
           "data": "Bochnia births: Abraham & Berisch (twins) 1883 B 122/123, Dobe Niche 1885 B 114, Isaak 1889 B 149 (Jakub/Jakob FLUHR & Beile FRISCH). Deaths: Schulim 1881, Schrul 1881, Abraham 1884, Beresch 1885, Hirsch 1893 aged 16. Krakow marriage 1908 akt 65: GLUCKLICH Hirsch Kalman & FLUHR Chawe, 29, from Bochnia, b. 1879, parents Jakob / Beile FRISCH.",
           "reason": "Beile's children were born 1877-1889, so she is unlikely to be the mother of Nuchem (b. 1870), though it is not impossible. Probably kin. (JewishGen record lists have no permalinks: run a Global Search for URBACH, Is Exactly, and open the named database.)"
+        },
+        {
+          "source": "Gesher Galicia AGD · Bochnia Births index book 1877-1882, #121:121-168",
+          "url": "https://app.geshergalicia.org/agd/?surname=Fluhr&phonetic=false&page_number=1",
+          "match": "weak",
+          "claim": "Context: Fluhr births registered in Bochnia 1877-1881 (Hirsch, Hirsch Leib, Chawe, Mordche, Israel, Abraham, Schulem), possibly his younger siblings or cousins. The index gives no parents",
+          "data": "FLUHR births at Bochnia: Hirsch 1877 (p.10 no.55), Hirsch Leib 1877 (p.23 no.134), Chawe 1879 (no.19), Mordche 1879 (no.79), Israel 1880 (no.57), Abraham 1880 (no.103), Schulem 1881 (no.59). Index gives no parents.",
+          "reason": "Same surname and town; these could be Nuchem's younger siblings or cousins, but the index lacks parents' names. Re-run: AGD search, surname Fluhr, locality Bochnia."
+        },
+        {
+          "source": "Gesher Galicia AGD · Sambor Jewish Marriage Banns 1904-1926, #206:529",
+          "url": "https://app.geshergalicia.org/agd/?surname=Flur&phonetic=false&page_number=1",
+          "match": "weak",
+          "claim": "Context: Doba Flur of Bochnia, daughter of Józef Flur (trader) and Mindel, had marriage banns with Samuel Jona Schlichter in Nov 1911. Józef could be Nuchem's father or brother; nothing links them",
+          "data": "Bride Doba FLUR, b. Bochnia, residing Bochnia, father Józef FLUR (trader, of Bochnia), mother Mindel; groom Samuel Jona SCHLICHTER; banns Nov 1911.",
+          "reason": "Only Flur family of Bochnia with named parents; Józef could be Nuchem's father or brother, but nothing links them. Re-run: AGD search, surname Flur, record 206:529."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1900, sygn. 29/1472/0/1/476, akt 617 (scan 120)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120",
+          "match": "strong",
+          "claim": "Birth act of his daughter Chwula-Gitel (14 Aug 1900, Kraków): he is \"Nachem Flühr of Kopaliny [reading uncertain], Bochnia district, tea dealer in Kraków\", and he signed an acknowledgement of paternity on 23 Aug 1900",
+          "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
+          "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
       ]
     },
@@ -1074,6 +1154,46 @@
           "claim": "Ruled out as her father: Józef Urbach (b. 1846), whose 1880 household lists no Reisel; his own parents were Mojżesz Jakob and Ruchela Leya",
           "data": "Census 1880, district 8, house 23-818: URBACH Jozef head (Chrzanow) b. 3-Mar-1846; Chana wife b. 20-Jul-1837; children Salomon 1867, Berysz 1870, Abraham 1874, Hirsch 1878, Rachel (MUNDIG) 1862, Jetta 1869, Feigel 1875, Ester 1877. Marriage 1893 akt 162: URBACH Jozef (47), parents Mojzesz Jakob / Ruchela Leya; HOCZNER Chana Hinda, parents Herschel / Cwetla ENGLENDER.",
           "reason": "This is an exclusion. Jozef's parents were Mojzesz Jakob and Ruchela Leya, which may make him a relative of Samuel, but nothing proves it. (JewishGen record lists have no permalinks: run a Global Search for URBACH, Is Exactly, and open the named database.)"
+        },
+        {
+          "source": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910, #739:4236-4237",
+          "url": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+          "match": "weak",
+          "claim": "Józef Urbach (b. 1846 Chrzanów) and his wife Chane were living in Kazimierz in 1910. He was a candidate for Rozalia's father, later ruled out by his 1880 household (see the Kraków Census 1880 entry)",
+          "data": "Józef URBACH b. 03 MAR 1846 Chrzanów, married, Dietlowska 3, Kazimierz, registered Kraków; wife Chane URBACH b. 15 MAY 1840 Kraków.",
+          "reason": "Same surname and same birthplace (Chrzanów) as Rozalia, but no record links them; Chane b. 1840 would have been 30 at Rozalia's birth (possible). Needs Rozalia's 1870 Chrzanów birth record. Exclusion: jg_urbach_flur.json finding 6. Re-run: AGD search, surname Urbach, record 739:4236."
+        },
+        {
+          "source": "Gesher Galicia AGD · Austrian Ministry of Interior, Changes of Names 1900-1918, #518:536",
+          "url": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+          "match": "weak",
+          "claim": "Context: another Urbach child born in Chrzanów in 1870 under the mother's surname (Anschel Uscher Kühnreich, son of David Urbach and Mariem Kühnreich). No link to Rozalia is shown",
+          "data": "Anschel Uscher KÜHNREICH, b. 1870 Chrzanów, child of David URBACH and Mariem KÜHNREICH; legitimate surname URBACH; document 1910.",
+          "reason": "Same town and year as Rozalia's birth; shows an Urbach family in Chrzanów c.1870, but no link to Rozalia is shown. Re-run: AGD search, surname Urbach, record 518:536."
+        },
+        {
+          "source": "Gesher Galicia AGD · Austrian Ministry of Interior, Small-Scale Trading 1899-1909 #502:21, #502:91; Ministry of Justice pardons #513:975",
+          "url": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+          "match": "weak",
+          "claim": "Context: Abraham Urbach, a trader in Chrzanów in 1900. Possibly kin of Rozalia, unproven",
+          "data": "Abraham URBACH, Chrzanów, 1900 (two trading-licence files); Abraham URBACH, criminal case/pardon 1898.",
+          "reason": "Chrzanów Urbach family, possibly Rozalia's kin; unproven. Re-run: AGD search, surname Urbach, records 502:21, 502:91, 513:975."
+        },
+        {
+          "source": "FelixArchief Antwerp · Foreigners' files 106373, 186848, 135885 (via Open Archives)",
+          "url": "https://www.openarchieven.nl/far:225de5a0-4fdb-d947-0e1c-cddee4517b4e/en",
+          "match": "weak",
+          "claim": "Context: Urbachs born in Kraków living in Antwerp 1901-1930 (Bernard b. 1870, Elias/Eliasz b. 1897, Feigel b. 1875). Possibly Rozalia's relatives, which could explain why Salomon went to Antwerp; nothing links them yet",
+          "data": "Urbach family members born in Krakau who lived in Antwerp 1901-1930. · Ref: Files 106373 (Bernard and Elias, 1901-1915), 186848 (Eliasz, 1916-1930), 135885 (Feigel, 1901-1915)",
+          "reason": "Same surname and city of origin only. None of them is named Rozalia, and none is shown to be related. Other files: https://www.openarchieven.nl/far:98422a02-27c5-91a5-df5f-7336c3f4ddfa/en ; https://www.openarchieven.nl/far:672c8994-a87d-97a5-14cf-bb6fd70b404b/en"
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1900, sygn. 29/1472/0/1/476, akt 617 (scan 120)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120",
+          "match": "strong",
+          "claim": "Birth act of her daughter Chwula-Gitel (14 Aug 1900, Kraków): she is \"Reizel Urbach of Chrzanów, daughter of Samuel Urbach, merchant in Chrzanów, and his wife Sprynza\"",
+          "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
+          "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
       ]
     },
@@ -1230,14 +1350,6 @@
       ],
       "evidence": [
         {
-          "source": "JRI-Poland Szczucin",
-          "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm",
-          "match": "weak",
-          "claim": "Szeindla Jetti SINGER",
-          "data": "SINGER Szeindla Jetti 1926 D 1 | 33/375/52 | F | 68y | Szczucin",
-          "reason": "Relationship to Szymon unknown."
-        },
-        {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
           "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
           "match": "strong",
@@ -1267,6 +1379,22 @@
           "claim": "Dąbrowa Tarnowska community",
           "data": "Chapter on Dąbrowa Tarnowska",
           "reason": "Searched the text for Singer/Zinger/Kamp/Szczucin."
+        },
+        {
+          "source": "JRI-Poland, Dąbrowa Tarnowska PSA Fond 374 (AN Kraków Oddz. Tarnów) · Deaths 1936, act 36",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672",
+          "match": "strong",
+          "claim": "His death record: Mendel Singer of Szczucin, aged 60, death act 36 of 1936 in Dąbrowa Tarnowska, registered right after act 35 for his father Szymon. This fits the family story that he died on the way to his father's funeral, but puts it in 1936, not 1938",
+          "data": "SINGER Mendel 1936 D 36 | 33/374/64 | M | 60y | Szczucin",
+          "reason": "Consecutive death acts of Szymon (father) and Mendel (son) in the same 1936 Dąbrowa register; age 60 fits the 1902 marriage age 25. Scan of the 1936 book: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672 (22 scans; acts 35-36 not yet located - image server was failing). Index entry found via JRI-Poland legacy search (Surname SINGER, town Dąbrowa Tarnowska)."
+        },
+        {
+          "source": "Yad Vashem · Page of Testimony #920870 (submitted by Sala Zinger, niece)",
+          "url": "https://collections.yadvashem.org/en/names/920870",
+          "match": "weak",
+          "claim": "Ruled out as him: a different Mendel Zinger of Szczucin (b. 1882, wife Karolina, murdered in the Shoah), probably a relative",
+          "data": "Mendel Zinger, b. 1882 Szczucin (Dąbrowa, Kraków), merchant, married to Karolina, lived in Szczucin, murdered; submitted by Sala Zinger (niece).",
+          "reason": "NOT our Menachem Mendel: wife is Karolina, not Dvora, and he was murdered in the Shoah rather than dying in 1938. He is likely kin, since a second Mendel in the family is plausible if two cousins were named for the same ancestor."
         }
       ],
       "occupation": "Merchant (kupiec) in Szczucin"
@@ -1292,7 +1420,7 @@
       "spouse": "menachem_mendel_zinger",
       "relation": "father's father's mother's mother (2nd-great-grandmother)",
       "confidence": "confirmed",
-      "notes": "Father's father's mother's mother (2nd-great-grandmother). Left behind in Szczucin (German side) with daughter Esther when sons Eli and Yaakov fled east (1939/40). Fate not stated (presumably murdered in Holocaust). [Shorashim p. 12, 15]",
+      "notes": "Father's father's mother's mother (2nd-great-grandmother). Left behind in Szczucin (German side) with daughter Esther when sons Eli and Yaakov fled east (1939/40). Fate not stated (presumably murdered in Holocaust). [Shorashim p. 12, 15] Her own birth record cannot be found: the Szczucin birth books for 1877 and 1882 are missing.",
       "events": [],
       "sources": [
         "shorashim",
@@ -1354,6 +1482,14 @@
           "claim": "Szczucin community (Yizkor / Pinkas Hakehillot)",
           "data": "Chapter on Szczucin",
           "reason": "Community history; corroborates the 1939 shooting and the 1942 deportation to Tarnów."
+        },
+        {
+          "source": "Yad Vashem · Central Database of Shoah Victims' Names, search Kamp (synonyms) + Szczucin",
+          "url": "https://collections.yadvashem.org/en/names/search-results?page=1&s_last_name_search_en=Kamp&t_last_name_search_en=yvSynonym&s_place_permanent_search_en=Szczucin&t_place_permanent_search_en=yvSynonym",
+          "match": "weak",
+          "claim": "Context: many Kampf victims from Szczucin have Pages of Testimony (e.g. Jozef Kampf b. 1868), supporting a Kampf family of Szczucin. None names Eliyahu or Dvora",
+          "data": "Kampf victims from Szczucin (Pages of Testimony): Jozef Kampf b. 1868, Avigdor 1908, Shahne 1910, Pola Peshie 1912, Izak 1909, Cyla 1903, Baila, Rifka, Fajwel, Feibel 1936.",
+          "reason": "Surname and town match; no record names Eliyahu Kamp or Dvora. The link is a saved search: last name Kamp (synonyms), permanent place Szczucin (synonyms)."
         }
       ]
     },
@@ -1390,14 +1526,6 @@
           "claim": "Rabbi Shimon ZINGER = Szymon SINGER (death)",
           "data": "SINGER Szymon 1936 D 35 | 33/374/64 | M 82y | Dąbrowa",
           "reason": "Name Szymon = Shimon; wife Bajla Marjem Lax and son Mendel identified in other records; consecutive acts with Mendel."
-        },
-        {
-          "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
-          "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm",
-          "match": "strong",
-          "claim": "Jakób Schulem SINGER (sibling of Frida)",
-          "data": "SINGER Jakób Schulem 1916 B 14 | 33/375/56 | M | Szczucin | Mendel | Doba KAMPF",
-          "reason": "Same parents; name Jakob matches."
         },
         {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
@@ -2503,6 +2631,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "father's mother's father (great-grandfather) · b. 1912, Riga, Latvia (family lived in Riga)"
+        },
+        {
+          "source": "National Archives of South Africa (NAAIRS) · TAB, KAB and RSA databases",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
+          "match": "weak",
+          "claim": "Unconfirmed: several South African files for an Israel Katz (estates 1963 and 1971, applications 1939, Interior 1909); none mentions Riga, his parents or a wife Rivka",
+          "data": "Several Israel Katz entries; none mentions Riga, Ben Zion or Gelika, or a wife Rebecca/Rivka. · Ref: Candidates only: TAB MHG 6468/71 (Katz, Israel, 1971, surviving spouse Florrie Katz); TAB MHG 6097/63 (Katz, Israel, 1963, unmarried); TAB WLD 771/1939 and TPD 8/931 ref 215/1939 (ex parte applications, Israel Katz, 1939); SAB IND 914 ref E17078 (Israel Katz, 1909)",
+          "reason": "The 1963 (unmarried) and 1971 (wife Florrie) estates do not fit a husband of Rebecca Ostroff unless she died first and he remarried. The 1909 Interior file is too early for a man born in 1912. Ex parte applications in 1939 are often linked to marriage or naturalisation, but the description gives nothing that identifies him. NAAIRS is session-based with no permalinks: search database TAB (and RSA), keyword KATZ ISRAEL."
         }
       ]
     },
@@ -2599,6 +2735,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "father's mother's mother (great-grandmother) · b. 1920, South Africa · d. 2000 (aged 80), (Israel)"
+        },
+        {
+          "source": "National Archives of South Africa (NAAIRS) · TAB, Witwatersrand and Transvaal courts",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
+          "match": "weak",
+          "claim": "Unconfirmed: four ex parte court applications by a Rebecca Katz (1939, 1947, 1960, 1961); one may be her, but nothing names Ostroff or Israel",
+          "data": "Four ex parte court applications by a Rebecca Katz (1939, 1947, 1960, 1961). · Ref: TAB WLD ref 9/1939; TAB WLD ref 307/1947; TAB TPD ref 1779/1960; TAB TPD ref 145/1961 (all 'EX PARTE APPLICATION. REBECCA KATZ.')",
+          "reason": "Name only. The surname is common, and nothing in the descriptions names Ostroff or Israel. NAAIRS is session-based with no permalinks: search database TAB, keywords KATZ REBECCA."
         }
       ]
     },
@@ -2955,19 +3099,19 @@
         },
         {
           "source": "National Archives of South Africa · Estate file TAB MHG 1057/47",
-          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink)",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
           "match": "strong",
           "claim": "His estate file, 1947: \"Ostroff, Solomon\"; surviving spouse Rachael Frieda Ostroff, born Jankelowitz",
           "data": "Estate file 'OSTROFF, SOLOMON.', 1947. Remarks: 'SURVIVING SPOUSE RACHAEL FRIEDA OSTROFF. (BORN JANKELOWITZ).' · Ref: TAB, MHG, vol. 0, ref. 1057/47 (1947)",
-          "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman."
+          "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman. Search: NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink"
         },
         {
           "source": "National Archives of South Africa · Cape naturalisation 1903; Johannesburg court cases 1913, 1933",
-          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (databases TAB and RSA, keyword OSTROFF)",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
           "match": "likely",
           "claim": "Probably the same man: naturalisation application in the Cape Colony, 1903 (KAB CO 8577 ref. 22), which would give his birthplace",
           "data": "Civil cases in Johannesburg in 1913 and 1933; a Cape Colony naturalisation application in 1903; Free State court applications in 1921. · Ref: TAB WLD 5/228 ref 721/1913 (Lewis and Gordon v. Solomon Ostroff, 1913); TAB WLD ref 520/1933 (Solomon Ostroff v. Thomas Samuel Corteen, 1933); KAB CO vol. 8577 ref. 22 (application for letters of naturalization, Solomon Ostroff, 1903); VAB HG 4/2/1/1/193 ref 23/1921 and HG 4/2/1/1/210 ref 632/1921 (applications, Solomon Ostroff, 1921)",
-          "reason": "Only three Ostroff men appear in the whole NAAIRS index (Solomon, Julius, Mrs E.), so the Johannesburg WLD cases very probably concern the same Solomon. The 1903 Cape and 1921 Free State entries are less certain: Solomon Ostroff is not a unique name, and there is no link beyond the name."
+          "reason": "Only three Ostroff men appear in the whole NAAIRS index (Solomon, Julius, Mrs E.), so the Johannesburg WLD cases very probably concern the same Solomon. The 1903 Cape and 1921 Free State entries are less certain: Solomon Ostroff is not a unique name, and there is no link beyond the name. Search: databases TAB and RSA, keyword OSTROFF"
         }
       ]
     },
@@ -3043,19 +3187,19 @@
         },
         {
           "source": "National Archives of South Africa · Supreme Court, Witwatersrand, 1954 and 1955",
-          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (database TAB, keyword OSTROFF or LEIMAN)",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
           "match": "strong",
           "claim": "Court applications: Rachel Frieda Leiman v. Julius Ostroff and six others (1954), and Julius Ostroff v. Rachel Freda Leiman (1955), probably over Solomon's estate",
           "data": "1954: 'OPPOSED APPLICATION. RACHEL FRIEDA LEIMAN VERSUS JULIUS OSTROFF AND SIX OTHERS.' 1955: 'OPPOSED APPLICATION. JULIUS OSTROFF VERSUS RACHEL FREDA LEIMAN.' · Ref: TAB, WLD, vol. 0, ref. 1079/1954; and TAB, WLD, vol. 0, ref. 696/1955",
-          "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff."
+          "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff. Search: database TAB, keyword OSTROFF or LEIMAN"
         },
         {
           "source": "National Archives of South Africa · Estate file TAB MHG 1057/47",
-          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink)",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
           "match": "strong",
           "claim": "Named as surviving spouse, \"born Jankelowitz\", in Solomon Ostroff's 1947 estate file",
           "data": "Estate file 'OSTROFF, SOLOMON.', 1947. Remarks: 'SURVIVING SPOUSE RACHAEL FRIEDA OSTROFF. (BORN JANKELOWITZ).' · Ref: TAB, MHG, vol. 0, ref. 1057/47 (1947)",
-          "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman."
+          "reason": "Solomon = Shalom, and the surviving spouse Rachael Frieda née Jankelowitz matches Rachel Ostroff née Yankelovich. The later court cases below show the same Rachel Frieda remarried as Leiman. Search: NAAIRS, database TAB, keyword OSTROFF; session-based results, no permalink"
         }
       ]
     },
@@ -3173,11 +3317,11 @@
         },
         {
           "source": "National Archives of South Africa · Supreme Court, Witwatersrand, 1954 and 1955",
-          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl (database TAB, keyword OSTROFF or LEIMAN)",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
           "match": "strong",
           "claim": "Court applications: Rachel Frieda Leiman v. Julius Ostroff and six others (1954), and Julius Ostroff v. Rachel Freda Leiman (1955), probably over Solomon's estate",
           "data": "1954: 'OPPOSED APPLICATION. RACHEL FRIEDA LEIMAN VERSUS JULIUS OSTROFF AND SIX OTHERS.' 1955: 'OPPOSED APPLICATION. JULIUS OSTROFF VERSUS RACHEL FREDA LEIMAN.' · Ref: TAB, WLD, vol. 0, ref. 1079/1954; and TAB, WLD, vol. 0, ref. 696/1955",
-          "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff."
+          "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff. Search: database TAB, keyword OSTROFF or LEIMAN"
         }
       ]
     },
@@ -3636,6 +3780,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "mother's father's father (great-grandfather) · b. 1913, Munkács · d. 1987"
+        },
+        {
+          "source": "JewishGen Hungary · Subcarpathia and Vicinity Births (Mukacheve area births 1905, Fund 1606/15/69 no.43; 1909-1912, Delo 72 p.96 no.250; 1917-1920, Delo 75 p.259 no.355; alphabetical index 1907-1917, Delo 156 pp.249, 255)",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
+          "match": "strong",
+          "claim": "Birth-index entry for Josef, born 1913 in Munkács, indexed under the surname SCHWARCZ with the note \"Father's surname is FRIEDMAN\" (index only)",
+          "data": "Hani | 24-Feb-1905 / F | FRIEDMAN Samuel / SCHVARCZ Sifre, Lemberg, Lviv | Munkacs | Delo 69 / 43;  Mali | 24-Apr-1910 / F | FRIEDMAN Samuel / SCHVARCZ Sarolta | Munkacs | Delo 72 / 96-250;  Josef | 1913 | SCHWARCZ Samuel | Munkacs | Father's surname is FRIEDMAN. Index only | Delo 156 / 255;  Rezsi | 23-Jun-1920 / F | FRIEDMAN Samuel / SCHWARCZ Sarolta | Munkacs | Delo 75 / 259-355",
+          "reason": "Parents Samuel Friedman + Sifra/Sarolta Schwarcz in Munkács; given names and the 1920 year match the family document. (JewishGen record lists have no permalinks: run a Global Search for surname FRIEDMAN + surname SCHWARTZ, region Hungary, and open the named database.)"
         }
       ]
     },
@@ -3732,7 +3884,7 @@
       "spouse": "shifra_schwimmer",
       "relation": "2nd-great-grandfather (Yosef's father)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandfather (yosef's father).  [Shorashim p. 27, 35]",
+      "notes": "2nd-great-grandfather (yosef's father).  [Shorashim p. 27, 35] No Munkács civil marriage for him and Shifra in 1895–1905 (they registered it only in 1916).",
       "events": [
         {
           "date": "1916-10-08",
@@ -3832,6 +3984,14 @@
           "claim": "Named as Schwartz/Schvarcz in her children's birth records",
           "data": "Hani | 24-Feb-1905 / F | FRIEDMAN Samuel / SCHVARCZ Sifre, Lemberg, Lviv | Munkacs | Delo 69 / 43;  Mali | 24-Apr-1910 / F | FRIEDMAN Samuel / SCHVARCZ Sarolta | Munkacs | Delo 72 / 96-250;  Josef | 1913 | SCHWARCZ Samuel | Munkacs | Father's surname is FRIEDMAN. Index only | Delo 156 / 255;  Rezsi | 23-Jun-1920 / F | FRIEDMAN Samuel / SCHWARCZ Sarolta | Munkacs | Delo 75 / 259-355",
           "reason": "Parents Samuel Friedman + Sifra/Sarolta Schwarcz in Munkács; given names and the 1920 year match the family document. To find it again: surname FRIEDMAN + surname SCHWARTZ -> Subcarpathia and Vicinity Births"
+        },
+        {
+          "source": "Hungaricana · Trade directory of Hungary, Budapest 1892, p. 804 (Kis-Almás, Bereg county)",
+          "url": "https://library.hungaricana.hu/en/view/FszekCimNevTarak_25_023/?query=%22Schwimmer%20S%C3%A1muel%22&pg=885",
+          "match": "weak",
+          "claim": "Context: a Sámuel Schwimmer was a tradesman in Kisalmás, Bereg county, in 1892. Surname and county only; no link to Shifra",
+          "data": "Kis-Almás (Bereg county) trades list: 'Schwimmer Sámuel'. · Ref: FszekCimNevTarak_25_023, viewer page 885 (printed p. 804)",
+          "reason": "Same surname and same county only; no link to Shifra."
         }
       ]
     },
@@ -3969,6 +4129,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-aunt (Yosef's sister) · b. 1920, Munkács · d. 1944, Holocaust"
+        },
+        {
+          "source": "JewishGen Hungary · Subcarpathia and Vicinity Births (Mukacheve area births 1905, Fund 1606/15/69 no.43; 1909-1912, Delo 72 p.96 no.250; 1917-1920, Delo 75 p.259 no.355; alphabetical index 1907-1917, Delo 156 pp.249, 255)",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
+          "match": "strong",
+          "claim": "Her birth record: Rezsi Friedman, born 23 Jun 1920 in Munkács to Samuel Friedman and Sarolta Schwarcz",
+          "data": "Hani | 24-Feb-1905 / F | FRIEDMAN Samuel / SCHVARCZ Sifre, Lemberg, Lviv | Munkacs | Delo 69 / 43;  Mali | 24-Apr-1910 / F | FRIEDMAN Samuel / SCHVARCZ Sarolta | Munkacs | Delo 72 / 96-250;  Josef | 1913 | SCHWARCZ Samuel | Munkacs | Father's surname is FRIEDMAN. Index only | Delo 156 / 255;  Rezsi | 23-Jun-1920 / F | FRIEDMAN Samuel / SCHWARCZ Sarolta | Munkacs | Delo 75 / 259-355",
+          "reason": "Parents Samuel Friedman + Sifra/Sarolta Schwarcz in Munkács; given names and the 1920 year match the family document. (JewishGen record lists have no permalinks: run a Global Search for surname FRIEDMAN + surname SCHWARTZ, region Hungary, and open the named database.)"
         }
       ]
     },
@@ -4084,6 +4252,14 @@
           "claim": "Weak lead: Ferencz Farkas, farmer of Botrágy (d. 1886, aged 50), possibly his grandfather",
           "data": "Zseni | 10-MAY-1888 / F | - - / FARKAS Jolia, Botragy | Botragy / Berehovia / Bereg | GLUCK Mihaly (100: 122-42); FARKAS Ferencz | Farmer / Botragy | 50 years / 21-FEB-1886 | Botragy / Beregszasz / Bereg (Delo 81: 25-1); SENFELD David / FARKAS Roza | 19-Oct-1880 Botragy | bride's father Ferencz; Regi | 8-DEC-1873 | FARKAS Ferencz / KLEIN Pepi | Botragy",
           "reason": "Julianna's own birth or parents were not found; the link to Ferencz rests on the village, surname and Ashkenazi naming after a dead grandfather. To find it again: surname FARKAS + town BOTRAGY -> Subcarpathia births / deaths / marriages"
+        },
+        {
+          "source": "State Archive of Zakarpattia Oblast (DAZO) f.1606 op.15 spr.143 (Munkács marriages 1913-1920), scan on Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20143.%201913-1920%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=62",
+          "match": "strong",
+          "claim": "Image of his civil marriage register entry: Farkas Ferenc married Markovics Róza (Reizel) at Munkács on 18 Jun 1915 (1915 no. 38); his mother is given as the late Julianna Farkas",
+          "data": "Munkács state civil marriage register 1915 no. 38, married at Munkács 18 June 1915: groom Farkas Ferenc, (occupation hard to read, possibly 'üveges segéd' = glazier's assistant), izr., born 1890 Sept 14 at Mező-Kaszony (reading uncertain), living Munkács; parent column: 'néh. Farkas Julianna' (late Julianna Farkas; no father named). Bride Markovics Róza (Reizel), izr., born 189[2/3?] May 4 at Bereg... (probably Beregszász; reading uncertain), living Munkács; parent column: 'néh. Markovics Eszter' (late Eszter Markovics; no father named). Witnesses: Juttrinder(?) Oszkár and Kaufman Vilmos, both Munkács, Kossuth L. u. 19. Index: 'Farkas Ferenc - Markovics Róza (Reizel) 1915, 38'. · Ref: DAZO f.1606 op.15 spr.163, image 49 (index, letter F, year 1915, no. 38); DAZO f.1606 op.15 spr.143, image 62 (register, 1915 entry no. 38)",
+          "reason": "Exact names, both Jewish (izr.), in Munkács, at the right age, and the bride's Yiddish name Reizel is a standard form of Róza. But the written birth years (1890 for him; about 1892/93 for her) differ from the family's 1889/1890, the Hebrew name Ephraim is not shown, and Farkas Ferenc is a common name. The handwriting should be checked against the full image. The link opens the register page (spr.143, image 62); the alphabetical index entry is spr.163, image 49: https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20163.%201895-1925%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82%20%D0%BA%20%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%D0%BC%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=49 I read the scan (page 62 of the register on Wikimedia Commons): entry no. 38, Munkács, 18 Jun 1915; Farkas Ferenc, shoemaker's assistant, b. 14 Sep 1890, mother the late Farkas Juliánna; Markovics Róza (Reizel), b. 4 May 1889 Beregszilvás, mother the late Markovics Eszter; witnesses Juttrider Osias and Kaufman Vilmos."
         }
       ],
       "occupation": "Shoemaker"
@@ -4156,6 +4332,14 @@
           "claim": "Her civil marriage, 1915: born 4 May 1889; mother Eszter Markovics",
           "data": "FARKAS Ferencz / MARKOVICS Roza / Reizel | 14-SEP-1890 / 4-MAY-1889 | czipesz seged [shoemaker's assistant], Ko…y / Munkacs, Mukacheve | - , FARKAS Julianna / - , MARKOVICS Eszter | 18-JUN-1915 / Munkacs, Mukacheve / Munkacs / Bereg | JUTTRIDER Osias / KAUFMAN Vilmos | Groom's and bride's mothers are deceased",
           "reason": "Both names, Ferenc's occupation (YV: shoemaker), birthplace 'Ko…y' (= Mezőkaszony, as on his YV Page), and both birth dates match the separate birth records found. To find it again: FARKAS + MARKOVICS -> Subcarpathia and Vicinity Marriages"
+        },
+        {
+          "source": "State Archive of Zakarpattia Oblast (DAZO) f.1606 op.15 spr.143 (Munkács marriages 1913-1920), scan on Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20143.%201913-1920%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=62",
+          "match": "strong",
+          "claim": "Image of her civil marriage register entry: Markovics Róza (Reizel) married Farkas Ferenc at Munkács on 18 Jun 1915 (1915 no. 38); her mother is given as the late Eszter Markovics",
+          "data": "Munkács state civil marriage register 1915 no. 38, married at Munkács 18 June 1915: groom Farkas Ferenc, (occupation hard to read, possibly 'üveges segéd' = glazier's assistant), izr., born 1890 Sept 14 at Mező-Kaszony (reading uncertain), living Munkács; parent column: 'néh. Farkas Julianna' (late Julianna Farkas; no father named). Bride Markovics Róza (Reizel), izr., born 189[2/3?] May 4 at Bereg... (probably Beregszász; reading uncertain), living Munkács; parent column: 'néh. Markovics Eszter' (late Eszter Markovics; no father named). Witnesses: Juttrinder(?) Oszkár and Kaufman Vilmos, both Munkács, Kossuth L. u. 19. Index: 'Farkas Ferenc - Markovics Róza (Reizel) 1915, 38'. · Ref: DAZO f.1606 op.15 spr.163, image 49 (index, letter F, year 1915, no. 38); DAZO f.1606 op.15 spr.143, image 62 (register, 1915 entry no. 38)",
+          "reason": "Exact names, both Jewish (izr.), in Munkács, at the right age, and the bride's Yiddish name Reizel is a standard form of Róza. But the written birth years (1890 for him; about 1892/93 for her) differ from the family's 1889/1890, the Hebrew name Ephraim is not shown, and Farkas Ferenc is a common name. The handwriting should be checked against the full image. The link opens the register page (spr.143, image 62); the alphabetical index entry is spr.163, image 49: https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20163.%201895-1925%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82%20%D0%BA%20%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%D0%BC%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=49 I read the scan (page 62 of the register on Wikimedia Commons): entry no. 38, Munkács, 18 Jun 1915; Farkas Ferenc, shoemaker's assistant, b. 14 Sep 1890, mother the late Farkas Juliánna; Markovics Róza (Reizel), b. 4 May 1889 Beregszilvás, mother the late Markovics Eszter; witnesses Juttrider Osias and Kaufman Vilmos."
         }
       ]
     },
@@ -4403,7 +4587,7 @@
       "spouse": "yona_yuta",
       "relation": "mother's mother's father (great-grandfather)",
       "confidence": "probable",
-      "notes": "Mother's mother's father (great-grandfather).  [Shorashim p. 28, 29, 32, 33]",
+      "notes": "Mother's mother's father (great-grandfather).  [Shorashim p. 28, 29, 32, 33] His 1903 Ungvár birth is not in the indexed registers; later Ungvár births are not indexed.",
       "events": [
         {
           "date": "",
@@ -4561,6 +4745,14 @@
           "claim": "Named as Antonia Jotta, wife of Jakab Keszler, in his 1939 death record",
           "data": "KESZLER Jakab | 33 / 13-Nov-1939 | KESZLER Herman / KESZLER Gizella | Munkacs, Mukacheve / Munkacs / Bereg | Spouse Antonia JOTTA. Lived in Ungvar / Mukacheve area deaths 1938-1941; Fund 1606, Opus 15, Delo 243 / 1939-624",
           "reason": "Rare surname JOTTA + given name Antonia + residence Ungvár + husband's surname Keszler, all matching the YV Pages for Antonia 'Yotta' and her Keszler children. To find it again: surname KESZLER or JUTA, D-M soundex, region Hungary -> 'Subcarpathia and Vicinity Deaths'"
+        },
+        {
+          "source": "Hungaricana · \"Ung\" (Ungvár weekly), 18 Mar 1906, p. 7, civil-registry digest 10 Feb - 17 Mar 1906",
+          "url": "https://library.hungaricana.hu/en/view/Beregszasz_Ung_1906_01-06/?query=%22Jotta%20Izr%C3%A1el%22&pg=106",
+          "match": "strong",
+          "claim": "Her birth notice: a daughter of Izráel Jotta and Leni Klein was registered in Ungvár between 10 Feb and 17 Mar 1906 (the child's name is not printed)",
+          "data": "Births (Születtek) registered in Ungvár 10 Feb - 17 Mar 1906 include: 'Jotta Izráel és Klein Leni leány' (Izráel Jotta and Leni Klein, a daughter). The child's given name is not printed in this column. · Ref: Ung, 1906. január-június, viewer page 106 (issue 1906-03-18 / 12. szám, 7. oldal)",
+          "reason": "Father's name (Izráel ~ Azriel), mother's maiden name and short form (Klein Leni = Leah/Leni Klein), sex (daughter), town (Ungvár) and window (registered 10 Feb-17 Mar 1906, which brackets 19 Feb 1906) all match; only one Jotta/Juta birth in the column. The child's name is not printed, so final proof needs the register entry. Page scan without search highlighting: https://library.hungaricana.hu/en/view/Beregszasz_Ung_1906_01-06/?pg=106"
         }
       ]
     },
@@ -5127,6 +5319,22 @@
           "claim": "Possible children in the Ungvár birth index (Jotta, 1890–94)",
           "data": "Ignatz | 1890 | JOTTA | Uzhorod, Ungvar (139-131); Jozsef | 1891 | JOTTA | Ungvar (184-186); Samuel | 1894 | JOTTA | Ungvar (270-173)  [all 'Index book only; no additional info']",
           "reason": "Index entries give no parents; inferred only from the rare surname, town and the sibling Vilmos. To find it again: surname JUTA, D-M soundex, region Hungary -> 'Subcarpathia and Vicinity Births'"
+        },
+        {
+          "source": "Hungaricana · \"Ung\" (Ungvár weekly), 18 Mar 1906, p. 7, civil-registry digest 10 Feb - 17 Mar 1906",
+          "url": "https://library.hungaricana.hu/en/view/Beregszasz_Ung_1906_01-06/?query=%22Jotta%20Izr%C3%A1el%22&pg=106",
+          "match": "strong",
+          "claim": "Names him as Izráel Jotta, father of a daughter (Yona) registered in Ungvár in Feb/Mar 1906, with mother Leni Klein",
+          "data": "Births (Születtek) registered in Ungvár 10 Feb - 17 Mar 1906 include: 'Jotta Izráel és Klein Leni leány' (Izráel Jotta and Leni Klein, a daughter). The child's given name is not printed in this column. · Ref: Ung, 1906. január-június, viewer page 106 (issue 1906-03-18 / 12. szám, 7. oldal)",
+          "reason": "Father's name (Izráel ~ Azriel), mother's maiden name and short form (Klein Leni = Leah/Leni Klein), sex (daughter), town (Ungvár) and window (registered 10 Feb-17 Mar 1906, which brackets 19 Feb 1906) all match; only one Jotta/Juta birth in the column. The child's name is not printed, so final proof needs the register entry."
+        },
+        {
+          "source": "Hungaricana · \"Ung\" newspaper, 21 Sep 1913 (no. 39)",
+          "url": "https://library.hungaricana.hu/en/view/Beregszasz_Ung_1913_07-12/?query=%22Jotta%20Izr%C3%A1el%22&pg=91",
+          "match": "likely",
+          "claim": "An Izráel Jotta living in Ungvár in 1913 passed a cholera-prevention nursing course; probably the same man",
+          "data": "Report on the cholera-prevention nursing course run by the Ungvár city physician Dr. Ország at the town hall: 19 professional and volunteer nurses passed the practical exam; the first listed participant is 'Jotta Izráel' (others: Klein József, Braun Márk, Herskovits Jenő, ... Friedman Efraim ...). · Ref: Ung, 1913. július-december, viewer page 91 (issue 1913-09-21 / 39. szám)",
+          "reason": "Same rare surname spelling and given name as Yona's father in the 1906 birth notice, same town, seven years later; no other Izráel Jotta found in the Ungvár papers. Not proven to be the same man (no age or wife given). Page scan: https://library.hungaricana.hu/en/view/Beregszasz_Ung_1913_07-12/?pg=91"
         }
       ]
     },
@@ -5170,6 +5378,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "2nd-great-grandmother (Yona's mother) · d. 1944, Holocaust"
+        },
+        {
+          "source": "Hungaricana · \"Ung\" (Ungvár weekly), 18 Mar 1906, p. 7, civil-registry digest 10 Feb - 17 Mar 1906",
+          "url": "https://library.hungaricana.hu/en/view/Beregszasz_Ung_1906_01-06/?query=%22Jotta%20Izr%C3%A1el%22&pg=106",
+          "match": "strong",
+          "claim": "Names her as Leni Klein, mother of a daughter (Yona) of Izráel Jotta registered in Ungvár in Feb/Mar 1906",
+          "data": "Births (Születtek) registered in Ungvár 10 Feb - 17 Mar 1906 include: 'Jotta Izráel és Klein Leni leány' (Izráel Jotta and Leni Klein, a daughter). The child's given name is not printed in this column. · Ref: Ung, 1906. január-június, viewer page 106 (issue 1906-03-18 / 12. szám, 7. oldal)",
+          "reason": "Father's name (Izráel ~ Azriel), mother's maiden name and short form (Klein Leni = Leah/Leni Klein), sex (daughter), town (Ungvár) and window (registered 10 Feb-17 Mar 1906, which brackets 19 Feb 1906) all match; only one Jotta/Juta birth in the column. The child's name is not printed, so final proof needs the register entry."
         }
       ]
     },
@@ -5592,6 +5808,14 @@
           "match": "strong",
           "claim": "Birth date and place; child of Rozalia Urbach in the same household as Salomon Ryven",
           "data": "Gitla URBACH · b. 1900-07-18 · Kraków · Berka Joselewicza 9 · 1910"
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1900, sygn. 29/1472/0/1/476, akt 617 (scan 120)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120",
+          "match": "strong",
+          "claim": "Her birth act, read from the scan: Chwula-Gitel, born 14 Aug 1900 at Plac Wolnica 6, Kraków, to Nachem Flühr and Reizel Urbach; her father acknowledged paternity on 23 Aug 1900",
+          "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
+          "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
       ]
     },
@@ -6187,6 +6411,14 @@
           "claim": "Burial: Abel Jankelowitz, d. 27 Jul 1944, West Park, Johannesburg",
           "data": "JANKELOWITZ, Abel | 27-Jul-1944 | West Park Cemetery / Johannesburg / South Africa",
           "reason": "Abel Jankelowitz in the same cemetery (West Park) as Solomon Ostroff, with Bessie Jankelowitz (the mother's English name) buried there too; the given name Abel matches the 1967 directory. The index has no Hebrew patronymic."
+        },
+        {
+          "source": "LitvakSIG · Žagarė revision list 1858 (LVIA 1262/1/99), voters 1880 (LVIA 1567/1/2216), candle tax 1846",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "weak",
+          "claim": "Yankelovich families recorded in Žagarė (Rachel's birthplace) in the 19th century: Meyer son of Shmuel (b. c.1808) and his sons, and Yudel son of Mendel. None is yet linked to Abel Nathan",
+          "data": "1858 Zagare: YANKELOVICH, Meyer | Shmuel | Head | 50 || Shmuel son of Meyer 17 || Idel 14 || Abram 13 || wife Sore daughter of Movsha || Gene. 1880 voters Zagare: YANKELOVITCH, Meyer son of Shmuel 72; Abram son of Meyer 35; Yudel son of Mendel 45",
+          "reason": "No indexed record names an Abel/Aba Nota Yankelovich in Zagare, so Rachel's grandfather cannot yet be chosen among these. Context only. Re-run: JewishGen Lithuania Database / LitvakSIG, surname YANKELOVICH, town Zagare."
         }
       ],
       "relation": "3rd-great-grandfather (father of Rachel Ostroff-Leiman)",
@@ -6228,6 +6460,14 @@
           "claim": "Named as maternal grandfather of Chwula Gitel, born 1900",
           "data": "1900, Aug 14, akt 617 | child Chwula Gitel | father FLUHR Nachem | mother URBACH Reizel | mother's father Samuel | mother's mother Sprynca",
           "reason": "In the 1910 census Gitla is b. 18 Jul 1900 Krakow, child of Rozalia Urbach in Nuchem Flur's household. Here we have a 1900 Krakow birth with father Nachem FLUHR and mother Reizel (=Rozalia) URBACH. The index date (14 Aug) is probably the registration date. (JewishGen record lists have no permalinks: run a Global Search for URBACH, Is Exactly, and open the named database.)"
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1900, sygn. 29/1472/0/1/476, akt 617 (scan 120)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120",
+          "match": "strong",
+          "claim": "Birth act of his granddaughter Chwula-Gitel (Kraków, 1900) names him as Samuel Urbach, a merchant in Chrzanów, father of Reizel",
+          "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
+          "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
       ]
     },
@@ -6267,6 +6507,30 @@
           "claim": "Named as maternal grandmother of Chwula Gitel, born 1900",
           "data": "1900, Aug 14, akt 617 | child Chwula Gitel | father FLUHR Nachem | mother URBACH Reizel | mother's father Samuel | mother's mother Sprynca",
           "reason": "In the 1910 census Gitla is b. 18 Jul 1900 Krakow, child of Rozalia Urbach in Nuchem Flur's household. Here we have a 1900 Krakow birth with father Nachem FLUHR and mother Reizel (=Rozalia) URBACH. The index date (14 Aug) is probably the registration date. (JewishGen record lists have no permalinks: run a Global Search for URBACH, Is Exactly, and open the named database.)"
+        },
+        {
+          "source": "JewishGen Kraków Marriage Banns 1846 akt 20; JRI-Poland Kraków Marriages 1847 akt 11 (Fond 1472)",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
+          "match": "weak",
+          "claim": "Unlinked candidate: a Sprinca Urbach married Faibus Kalman Reiner in Kraków in 1847. Her marriage to a Reiner and her age make her an unlikely mother of Rozalia, but she could be an aunt",
+          "data": "Banns 1846 akt 20: REINER Faibus Kalman & URBACH Sprinca. Marriage 1847 akt 11: REINER Faibus Kalman & URBACH Sprintza.",
+          "reason": "Same rare given name as Rozalia's mother, but she married a Reiner, and her age (c. 45 in 1870) makes her an unlikely mother of Rozalia. Possibly an aunt, or the name passed down in the family. (JewishGen record lists have no permalinks: run a Global Search for URBACH, Is Exactly, and open the named database.) The database is \"Poland: Krakow Marriage Intentions/Banns Records\"."
+        },
+        {
+          "source": "JewishGen JOWBR · Chrzanów cemetery (J_KRAKOW_0003964)",
+          "url": "https://www.jewishgen.org/search/jowbr-record.php?rec=J_KRAKOW_0003964",
+          "match": "weak",
+          "claim": "Ruled out: Feigel Shprinza Urbach, d. 1935 in Chrzanów, was the wife of Mordechai (not Samuel), so she is not Rozalia's mother",
+          "data": "URBACH, Feigel Shprinza, d. 1935, spouse Mordechai, father Jakob, plot 3785, Chrzanow (POL-06250)",
+          "reason": "Name only; the spouse does not match."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1900, sygn. 29/1472/0/1/476, akt 617 (scan 120)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120",
+          "match": "strong",
+          "claim": "Birth act of her granddaughter Chwula-Gitel (Kraków, 1900) names her as Sprynza, wife of Samuel Urbach of Chrzanów and mother of Reizel",
+          "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
+          "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
         }
       ]
     },
@@ -6840,6 +7104,14 @@
           "claim": "Named as father (Hersch) in Shmiel's 1916 marriage, deceased by then",
           "data": "FRIDMAN Samuel Wolf / SCHWARTZ Sifra | 1875 / 10-MAR-1880 | savonya… kereskedo seged [merchant's assistant], Kis Szolyva, Skotars'ke / Kopi… Galiczia | Hersch, FRIDMAN Ruchel / Jozsef, PIEBERNIK? Golde Rifke | 8-OCT-1916 / Munkacs, Mukacheve / Munkacs / Bereg | witnesses FRIDMAN Bernatne / SZEGEL Lipot",
           "reason": "Same couple Samuel Friedman + Sifra Schwartz as the parents on Yosef's 1937 marriage and on the births of Hani (1905), Mali (1910) and Rezsi (1920); birth year 1875 fits the family document's 1874. To find it again: surname FRIEDMAN + surname SCHWARTZ -> Subcarpathia and Vicinity Marriages"
+        },
+        {
+          "source": "JewishGen Hungary · Subcarpathia deaths & births (Volovets area deaths 1871-1885, Fund 1606/16/6 p.19 no.33; deaths 1907-1920, Fund 1606/4/91 p.73 no.54; births 1907-1914, Fund 1606/4/84 p.36 no.212)",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
+          "match": "weak",
+          "claim": "Possible older generation in Kis Szolyva: Wolf Friedman (c.1825-1879) and Chaje Kikin. No record links them to Leib Hersch, and the timing argues against a father-son link",
+          "data": "FRIEDMAN Volf | Szkatarszka | 54 / 29-SEP-1879 (Delo 6 / 19-33);  KIKINY Chayi | 60 / Dec-1891 | Kis Szolyva | Spouse Volf FRIEDMAN, deceased (Delo 91 / 73-54);  Hersch | Jun-1852 | FRIEDMAN Wolf / KITNY? [Kikin] Chaje | Kis Szolyva | Registered 1907 (Delo 84 / 36-212) [this Hersch = Jankel Hersch, husband of Sara Fuchs, d. 1935]",
+          "reason": "Same small village and surname only; a second 'Hersch' with a different first name (Jankel) is the attested son of Wolf. (JewishGen record lists have no permalinks: run a Global Search for surname FRIEDMAN + town SKOTARSKE, region Hungary, and open the named database.)"
         }
       ]
     },
@@ -7062,6 +7334,14 @@
           "claim": "His surname appears as Roza's (\"Sachen\") in her daughter Piroska's 1922 birth record",
           "data": "Piroska | 09-Dec-1922 / F | FARKAS Ferencz / SACHEN / MARKOVICS Roza | Munkacs, Mukacheve / Munkacs / Bereg | Mukacheve area births 1922-1923; Fund 1606, Opus 15, Delo 77 / 137-847",
           "reason": "Both parents and year match; the SACHEN alias links to Roza's birth record. To find it again: FARKAS + MARKOVICS -> Subcarpathia and Vicinity Births"
+        },
+        {
+          "source": "JewishGen Hungary · Subcarpathia births/deaths/marriages (Benedykivtsi area 1863-1895; Mukacheve District Vital Records 1863-1895)",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
+          "match": "weak",
+          "claim": "Possible brothers in Kuzmino: Jonasz Szachin (d. 1873) and Hersko Szachin. All three named a son Szachje, which hints that their father was a Szachje (Zechariah) Szachin",
+          "data": "SZACHIN Jonasz | foldmivo | 41 / 28-JUL-1873 | Kuzmino (Delo 431: 14-37) [wife Szure SPIEGEL; children Szachje 14-Jun-1867, Feige 15-Aug-1869, Malke 13-Apr-1872]; SZACHIN Hersko & WEINBERGER Rifke Leie of Kuzmino [children Szachje c.1858 (m.1884), Reiszel 1869, Menachem 1872, Chana 1874, Marjem 1876, Benjamin, Rezi, Hani]",
+          "reason": "Inference from a single small village and repeated naming; no record names Leba's parents. (JewishGen record lists have no permalinks: run a Global Search for surname SZACHIN, region Hungary, and open the named database.)"
         }
       ]
     },
@@ -7075,8 +7355,8 @@
         "place": "Prikopa (Prekopa), Ung county"
       },
       "death": {
-        "date": "before 1915",
-        "place": ""
+        "date": "before Jun 1915",
+        "place": "(\"the late\", in her child's 1915 marriage entry)"
       },
       "father": null,
       "mother": null,
@@ -7264,7 +7544,10 @@
         "date": "c. 1860s",
         "place": "Botrágy (Batrad'), Bereg county"
       },
-      "death": null,
+      "death": {
+        "date": "before Jun 1915",
+        "place": "(\"the late\", in her child's 1915 marriage entry)"
+      },
       "father": null,
       "mother": null,
       "spouse": null,
@@ -7780,6 +8063,10 @@
     {
       "time": "2026-12-24T22:11:41Z",
       "text": "Dutch, Belgian and South African archives: Shlomo Reuven appears in Amsterdam's registers in 1916, 1914–18 and c. 1930, and in an Antwerp police file on foreigners, always as \"Salomon Riwen Urbach recte Fluhr\", born 31 Dec 1895 in Krakau-Podgórze. Register scans added. Solomon Ostroff's 1947 estate file names his widow Rachael Frieda, born Jankelowitz; she and Julius Ostroff were in court over it in 1954–55."
+    },
+    {
+      "time": "2026-12-24T22:20:48Z",
+      "text": "Evidence audit: 37 more records attached across the tree, including Mendel Zinger's 1936 death act (no. 36, right after his father's), Gitla's 1900 birth act read from the scan (Samuel Urbach a merchant of Chrzanów; Nachem Flühr a tea dealer), Yona's 1906 birth notice in the Ungvár press, and the 1915 Farkas–Markovics marriage scan (both mothers already deceased). Two mis-attached Zinger records removed and five broken South African links fixed."
     }
   ]
 }
