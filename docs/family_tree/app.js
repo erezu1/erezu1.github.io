@@ -86,15 +86,16 @@
         const v = attrs[k];
         if (v == null || v === false) continue;
         if (k === 'class') el.className = v;
-        else if (k === 'text') el.textContent = v;
+        else if (k === 'text') el.textContent = euroDates(v);
         else if (k === 'style') el.setAttribute('style', v);
         else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+        else if (k === 'title') el.setAttribute(k, euroDates(v));
         else el.setAttribute(k, v === true ? '' : v);
       }
     }
     for (const kid of kids.flat(Infinity)) {
       if (kid == null || kid === false || kid === '') continue;
-      el.appendChild(typeof kid === 'string' || typeof kid === 'number' ? document.createTextNode(String(kid)) : kid);
+      el.appendChild(typeof kid === 'string' ? document.createTextNode(euroDates(kid)) : typeof kid === 'number' ? document.createTextNode(String(kid)) : kid);
     }
     return el;
   }
@@ -116,6 +117,31 @@
   }
 
   const str = (v) => (v == null ? '' : String(v)).trim();
+
+  // European dates for display: day before month, short English month names, 24-hour clock.
+  //   1937-02-12 -> "12 Feb 1937", 1937-02 -> "Feb 1937" (only when that is the whole value),
+  //   2026-12-24T21:40:00Z -> "24 Dec 2026, 22:40" in the viewer's local time. Other text is left alone.
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const pad2 = (n) => String(n).padStart(2, '0');
+  function fmtStamp(t) {
+    const d = new Date(t);
+    return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}, ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+  }
+  const ISO_RE = /(?<![\d-])(\d{4})-(\d{2})-(\d{2})(T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?)?(?![\d-])/g;
+  function euroDates(v) {
+    const s = v == null ? '' : String(v);
+    if (!/\d{4}-\d{2}/.test(s)) return s;
+    const ym = s.trim().match(/^(\d{4})-(\d{2})(?:\/(\d{2}))?$/);   // 1944-05, 1950-06/07
+    if (ym) {
+      const ms = [ym[2], ym[3]].filter(Boolean).map(Number);
+      return ms.every((m) => m >= 1 && m <= 12) ? `${ms.map((m) => MONTHS[m - 1]).join('/')} ${ym[1]}` : s;
+    }
+    return s.replace(ISO_RE, (m, y, mo, d, time) => {
+      if (+mo < 1 || +mo > 12 || +d < 1 || +d > 31) return m;
+      if (time) { const t = Date.parse(m); if (!isNaN(t)) return fmtStamp(t); }
+      return `${+d} ${MONTHS[+mo - 1]} ${y}`;
+    });
+  }
   const ref = (v) => (v == null || v === '' ? null : String(v));
   function lifeObj(x) {
     if (x && typeof x === 'object') return x;
@@ -213,9 +239,9 @@
 
   function relTime(iso) {
     const t = Date.parse(iso);
-    if (isNaN(t)) return str(iso);
+    if (isNaN(t)) return euroDates(str(iso));
     const s = (Date.now() - t) / 1000;
-    if (s < -120) return new Date(t).toLocaleString();
+    if (s < -120) return fmtStamp(t);
     if (s < 45) return 'just now';
     if (s < 90) return '1 min ago';
     if (s < 3600) return `${Math.round(s / 60)} min ago`;
@@ -223,9 +249,10 @@
     if (s < 86400) return `${Math.round(s / 3600)} hours ago`;
     if (s < 172800) return 'yesterday';
     if (s < 7 * 86400) return `${Math.round(s / 86400)} days ago`;
-    return new Date(t).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+    const d = new Date(t);
+    return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
   }
-  function absTime(iso) { const t = Date.parse(iso); return isNaN(t) ? '' : new Date(t).toLocaleString(); }
+  function absTime(iso) { const t = Date.parse(iso); return isNaN(t) ? '' : fmtStamp(t); }
 
   function genLabelShort(g) {
     if (g === 0) return 'You';
@@ -1322,7 +1349,7 @@
 
   function renderHeader() {
     const d = state.data, meta = (d && d.meta) || {};
-    const title = str(meta.title) || 'Family Tree';
+    const title = 'The Urbach Family Tree';
     if ($('title').textContent !== title) $('title').textContent = title;
     document.title = title;
 
@@ -1339,8 +1366,8 @@
 
     const status = str(meta.status) || (d ? '' : 'Connecting…');
     const st = $('status');
-    $('status-text').textContent = state.online === false ? 'Data file unreachable — retrying…' : status;
-    $('status-text').title = status;
+    $('status-text').textContent = state.online === false ? 'Data file unreachable — retrying…' : euroDates(status);
+    $('status-text').title = euroDates(status);
     const live = state.online !== false && !!d && !/^done/i.test(status);
     st.classList.toggle('live', live);
     st.classList.toggle('offline', state.online === false);
@@ -1527,6 +1554,26 @@
   }
   function closeRailOnPhone() { if (isPhone() && !railEl.classList.contains('collapsed')) setRail(false); }
   $('log-toggle').addEventListener('click', () => setRail(railEl.classList.contains('collapsed')));
+
+  // The LIVE status in the masthead opens the rail and jumps to the research log.
+  function showLog() {
+    const opening = railEl.classList.contains('collapsed');
+    if (opening) setRail(true);
+    // On desktop the rail widens over 0.32 s; scroll once the text has stopped reflowing.
+    const wait = opening && !isPhone() && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 360 : 0;
+    setTimeout(() => requestAnimationFrame(() => {
+      const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      $('log').scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+      const first = $('log-list').firstElementChild;
+      if (first && !first.classList.contains('muted')) {
+        first.classList.remove('flash');
+        void first.offsetWidth;
+        first.classList.add('flash');
+        setTimeout(() => first.classList.remove('flash'), 1600);
+      }
+    }), wait);
+  }
+  $('status').addEventListener('click', showLog);
 
   // ------------------------------------------------------------------ side panel
 
@@ -1725,8 +1772,8 @@
     lb.el.classList.remove('failed');
     if (isRemote(it.src)) q.img.setAttribute('referrerpolicy', 'no-referrer'); else q.img.removeAttribute('referrerpolicy');
     q.img.src = it.src; q.img.alt = it.caption || '';
-    q.cap.textContent = it.caption || '';
-    q.src.textContent = it.source || it.credit || '';
+    q.cap.textContent = euroDates(it.caption || '');
+    q.src.textContent = euroDates(it.source || it.credit || '');
     q.open.href = it.link || it.src;
     q.open.textContent = it.link && it.link !== it.src ? 'Open original record ↗' : 'Open image ↗';
     const many = lb.items.length > 1;

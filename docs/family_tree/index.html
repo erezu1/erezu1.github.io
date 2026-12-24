@@ -5,21 +5,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <title>Family Tree</title>
+  <title>The Urbach Family Tree</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="masthead">
     <div class="mh-main">
-      <div class="kicker">A family history <span class="k-sep">·</span> <span class="k-soft">Researched live</span></div>
-      <h1 id="title">Family Tree</h1>
+      <h1 id="title">The Urbach Family Tree</h1>
       <p class="dek" id="dek"></p>
     </div>
     <div class="mh-status">
-      <div class="status" id="status">
+      <button type="button" class="status" id="status" aria-controls="log" aria-label="Live research status: open the research log">
         <span class="live-tag" aria-hidden="true"><i class="dot"></i><span class="live-word">Live</span></span>
         <span class="status-text" id="status-text">Connecting&hellip;</span>
-      </div>
+      </button>
       <div class="updated" id="updated"></div>
     </div>
   </header>

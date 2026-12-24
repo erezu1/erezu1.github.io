@@ -101,15 +101,6 @@ button { font: inherit; color: inherit; }
   z-index: 5;
   background: var(--bg);
 }
-.kicker {
-  font: 700 11px/1.2 var(--sans);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-.kicker .k-sep { color: var(--ink3); margin: 0 4px; }
-.kicker .k-soft { color: var(--ink2); }
 h1 { margin: 0; font: 700 34px/1.05 var(--serif); letter-spacing: -0.012em; }
 .dek {
   margin: 8px 0 0;
@@ -127,6 +118,13 @@ h1 { margin: 0; font: 700 34px/1.05 var(--serif); letter-spacing: -0.012em; }
   font: 400 13.5px/1.35 var(--sans);
   color: var(--ink2);
 }
+button.status {
+  margin: 0; padding: 0; border: 0; background: none;
+  cursor: pointer; text-align: inherit;
+  border-radius: 2px;
+}
+button.status:hover .status-text, button.status:hover .live-word { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .status-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
 .live-tag {
   flex: none;
@@ -251,6 +249,7 @@ h1 { margin: 0; font: 700 34px/1.05 var(--serif); letter-spacing: -0.012em; }
 .log-list li:first-child time { color: var(--live); }
 .log-list p { margin: 0; font: 400 14px/1.45 var(--serif); color: var(--ink); text-wrap: pretty; }
 .log-list li.fresh { animation: fresh-bg 3.5s ease-out; }
+.log-list li.flash { animation: fresh-bg 1.5s ease-out; }
 @keyframes fresh-bg { 0% { background: var(--hl); } 100% { background: transparent; } }
 
 .rail.collapsed { width: 40px; }
@@ -768,7 +767,6 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
 @media (max-width: 640px) {
   :root { --panel-w: 100vw; }
   .masthead { grid-template-columns: 1fr; gap: 6px; padding: 12px 16px 10px; }
-  .kicker { font-size: 10px; margin-bottom: 4px; }
   h1 { font-size: 25px; }
   .dek { display: none; }
   .mh-status { text-align: left; max-width: 100%; padding: 0; }
