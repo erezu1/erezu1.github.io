@@ -1667,7 +1667,18 @@
     }
    ]
   },
-  "shifra_schwimmer": {},
+  "shifra_schwimmer": {
+   "images": [
+    {
+     "src": "media/archives/munkacs_1916_marriage_96_schwartz_pieczernik_detail.jpg",
+     "thumb": "media/archives/munkacs_1916_marriage_96_schwartz_pieczernik_detail.jpg",
+     "link": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4.1606,_%D0%BE%D0%BF.15,_%D0%B4%D0%B5%D0%BB%D0%BE_143._1913-1920_%D0%B3%D0%BE%D0%B4%D1%8B._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE._%D0%91%D1%80%D0%B0%D0%BA.pdf&page=113",
+     "caption": "Munkács civil marriage 1916, no. 96 (detail): the bride Sifra Schwartz's parents, \"néh. Jozsef\" and \"néh. Golde Rifke Pie-cernik\" (the late), i.e. Pieczernik",
+     "source": "DAZO f.1606 op.15 spr.143, via Wikimedia Commons",
+     "evidence_source_contains": "1916 entry no. 96"
+    }
+   ]
+  },
   "friedman_chani": {},
   "friedman_malchi": {},
   "friedman_rozi": {},
@@ -2119,6 +2130,30 @@
      "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
      "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
      "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    }
+   ]
+  },
+  "golde_rifke": {
+   "images": [
+    {
+     "src": "media/archives/munkacs_1916_marriage_96_schwartz_pieczernik_detail.jpg",
+     "thumb": "media/archives/munkacs_1916_marriage_96_schwartz_pieczernik_detail.jpg",
+     "link": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4.1606,_%D0%BE%D0%BF.15,_%D0%B4%D0%B5%D0%BB%D0%BE_143._1913-1920_%D0%B3%D0%BE%D0%B4%D1%8B._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE._%D0%91%D1%80%D0%B0%D0%BA.pdf&page=113",
+     "caption": "Munkács civil marriage 1916, no. 96 (detail): the bride Sifra Schwartz's parents, \"néh. Jozsef\" and \"néh. Golde Rifke Pie-cernik\" (the late), i.e. Pieczernik",
+     "source": "DAZO f.1606 op.15 spr.143, via Wikimedia Commons",
+     "evidence_source_contains": "1916 entry no. 96"
+    }
+   ]
+  },
+  "jozsef_schwartz": {
+   "images": [
+    {
+     "src": "media/archives/munkacs_1916_marriage_96_schwartz_pieczernik_detail.jpg",
+     "thumb": "media/archives/munkacs_1916_marriage_96_schwartz_pieczernik_detail.jpg",
+     "link": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4.1606,_%D0%BE%D0%BF.15,_%D0%B4%D0%B5%D0%BB%D0%BE_143._1913-1920_%D0%B3%D0%BE%D0%B4%D1%8B._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE._%D0%91%D1%80%D0%B0%D0%BA.pdf&page=113",
+     "caption": "Munkács civil marriage 1916, no. 96 (detail): the bride Sifra Schwartz's parents, \"néh. Jozsef\" and \"néh. Golde Rifke Pie-cernik\" (the late), i.e. Pieczernik",
+     "source": "DAZO f.1606 op.15 spr.143, via Wikimedia Commons",
+     "evidence_source_contains": "1916 entry no. 96"
     }
    ]
   }

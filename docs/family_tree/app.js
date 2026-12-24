@@ -1374,7 +1374,7 @@
       stText._sig = sig;
       stText.textContent = '';
       if (state.online === false) {
-        stText.textContent = 'Data file unreachable — retrying…';
+        put(stText, H('span', { class: 'st-msg' }, 'Data file unreachable — retrying…'));
         st.title = '';
       } else if (latest) {
         const t = Date.parse(latest.time);
@@ -1384,12 +1384,12 @@
           H('span', { class: 'st-sep', 'aria-hidden': 'true' }, '·'),
           has ? H('span', { class: 'st-long' }, logStamp(t, false)) : null,
           has ? H('span', { class: 'st-short' }, logStamp(t, true)) : null,
-          has ? ' — ' : null,
+          has ? H('span', { class: 'st-dash' }, ' — ') : null,
           H('span', { class: 'st-msg' }, msg));
         st.title = `Latest research-log entry${has ? ', ' + fmtStamp(t) : ''}:\n${euroDates(str(latest.text))}\n\nClick to open the research log.`;
         if (changed) { st.classList.remove('fresh'); void st.offsetWidth; st.classList.add('fresh'); setTimeout(() => st.classList.remove('fresh'), 3600); }
       } else {
-        stText.textContent = euroDates(status);
+        put(stText, H('span', { class: 'st-msg' }, euroDates(status)));
         st.title = euroDates(status);
       }
     }
@@ -1401,7 +1401,9 @@
     // The overall status sentence lives on the "Updated" line now.
     const up = meta.updated;
     const showStatus = latest && status && state.online !== false;
-    $('updated').textContent = [up ? `Updated ${relTime(up)}` : '', showStatus ? euroDates(status) : ''].filter(Boolean).join(' · ');
+    const upEl = $('updated');
+    upEl.textContent = '';
+    put(upEl, up ? H('span', { class: 'up-time' }, `Updated ${relTime(up)}`) : null, showStatus ? H('span', { class: 'up-status' }, euroDates(status)) : null);
     $('updated').title = [absTime(up), showStatus ? euroDates(status) : ''].filter(Boolean).join('\n');
   }
 

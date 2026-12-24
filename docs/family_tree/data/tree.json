@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-24T22:56:53Z",
-    "status": "Research in progress: 165 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "updated": "2026-12-24T23:14:37Z",
+    "status": "Research in progress: 175 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -3019,8 +3019,8 @@
       ],
       "sex": "M",
       "birth": {
-        "date": "1868 (Riga archives) / 1890 (Page of Testimony)",
-        "place": "Pašvitinys, Šiauliai district, Lithuania"
+        "date": "c. 1876",
+        "place": "Lygumai / Pasvitinys area, Lithuania"
       },
       "death": {
         "date": "c. 1941",
@@ -3031,7 +3031,7 @@
       "spouse": "gelika_katz",
       "relation": "2nd-great-grandfather (Shoshana's paternal grandfather)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (shoshana's paternal grandfather). Lived in Riga; sons tried but failed to bring him to South Africa; murdered in the Holocaust. [Shorashim p. 12, 22, 23] A Shlema son of Sholum Kats (probably his brother) also owned a house in Pasvitinys in 1915. Caution: Mortkhel son of Izrael had a son \"Bentsel\" (a pet form of Ben Zion), born c. 1866; either way Ben Zion is a grandson of Israel Katz of Pasvitinys. His Page of Testimony gives his death as Riga, 1942.",
+      "notes": "2nd-great-grandfather (shoshana's paternal grandfather). Lived in Riga; sons tried but failed to bring him to South Africa; murdered in the Holocaust. [Shorashim p. 12, 22, 23] A Shlema son of Sholum Kats (probably his brother) also owned a house in Pasvitinys in 1915. Caution: Mortkhel son of Izrael had a son \"Bentsel\" (a pet form of Ben Zion), born c. 1866; either way Ben Zion is a grandson of Israel Katz of Pasvitinys. His Page of Testimony gives his death as Riga, 1942. His 1906 marriage gives his age as 30 (born c. 1876); earlier sources gave 1868 or 1890. In 1915 he was listed with his father Sholom, Glika and his brothers among deportees who returned to Pandelys.",
       "events": [],
       "sources": [
         "shorashim",
@@ -3039,6 +3039,22 @@
         "jg_lithuania_sa"
       ],
       "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Marriages and Divorces: Linkuva rabbinate 1906, record no. 10, LVIA/1226/1/2194 (not filmed)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "document",
+          "claim": "His marriage, Linkuva 1906: \"Bentsel Kats\", 30, of Lygumai, son of Sholom (index checked on JewishGen)",
+          "data": "Marriage 7 Nov 1906 (3 Kislev [5667]), Linkuva, Panevezys uyezd: Groom KATS, Bentsel, age 30, of Lygumai, father Sholom. Bride BRETS, Glika, age 24, of Linkuva, father Shmuel. Rabbi Girsh LEVITAS.",
+          "reason": "Groom Bentsel (Ben Zion) son of Sholom and bride Glika daughter of Shmuel are exactly the couple of the Yad Vashem pages (Khaim Bentzion son of Shalom; Rakhel Glika nee Breshtz daughter of Shmuel and Golda). BRETS is the same surname as BRESHCH/Breshtz. Their first sons Yudel and Israel (1912) and Leyzer (1913) follow this 1906 marriage. New facts: marriage date and place; Ben Zion born c.1876 (not 1868 or 1890); Glika born c.1882 (not 1895); Ben Zion was registered in Lygumai (Siauliai uyezd), Glika in Linkuva."
+        },
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who Returned to Pandelys', 1915, KRA/I-6/1/57, page 7, registration 33",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Listed with his father Sholom and brothers Iudel, Izrael and Leyzer among the deportees who returned to Pandelys, 1915",
+          "data": "KATS, Sholom, Head of Household, 'from Pasvitinys com.; returned from Pasvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
+          "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pasvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pasvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name)."
+        },
         {
           "source": "Yad Vashem · Page of Testimony #4326565 (submitted by Tehila Abramov Katz, grandson (sic; granddaughter on the wife's page))",
           "url": "https://collections.yadvashem.org/en/names/4326565",
@@ -3092,8 +3108,8 @@
       ],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": "Pašvitinys, Lithuania"
+        "date": "c. 1882",
+        "place": "Linkuva, Lithuania"
       },
       "death": {
         "date": "c.1941",
@@ -3105,12 +3121,27 @@
       "relation": "2nd-great-grandmother (Shoshana's paternal grandmother)",
       "confidence": "probable",
       "notes": "2nd-great-grandmother (shoshana's paternal grandmother). Name as written גליקה (Gelika/Glika?). [Shorashim p. 12, 22, 23] Her Page of Testimony gives b. 1895 and death in Riga, 1942; 1895 is doubtful because her sons were born in 1912 and 1913.",
-      "events": [],
+      "events": [
+        {
+          "date": "1906-11-07",
+          "place": "Linkuva",
+          "type": "marriage",
+          "text": "Married Bentsel (Chaim Ben Zion) Katz of Lygumai; Rabbi Girsh Levitas"
+        }
+      ],
       "sources": [
         "shorashim",
         "yadvashem"
       ],
       "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Marriages and Divorces: Linkuva rabbinate 1906, record no. 10, LVIA/1226/1/2194 (not filmed)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "document",
+          "claim": "Her marriage, Linkuva, 7 Nov 1906 (3 Kislev 5667), record 10: \"Glika Brets\", 24, of Linkuva, daughter of Shmuel, to \"Bentsel Kats\", 30, of Lygumai, son of Sholom; Rabbi Girsh Levitas (index checked on JewishGen)",
+          "data": "Marriage 7 Nov 1906 (3 Kislev [5667]), Linkuva, Panevezys uyezd: Groom KATS, Bentsel, age 30, of Lygumai, father Sholom. Bride BRETS, Glika, age 24, of Linkuva, father Shmuel. Rabbi Girsh LEVITAS.",
+          "reason": "Groom Bentsel (Ben Zion) son of Sholom and bride Glika daughter of Shmuel are exactly the couple of the Yad Vashem pages (Khaim Bentzion son of Shalom; Rakhel Glika nee Breshtz daughter of Shmuel and Golda). BRETS is the same surname as BRESHCH/Breshtz. Their first sons Yudel and Israel (1912) and Leyzer (1913) follow this 1906 marriage. New facts: marriage date and place; Ben Zion born c.1876 (not 1868 or 1890); Glika born c.1882 (not 1895); Ben Zion was registered in Lygumai (Siauliai uyezd), Glika in Linkuva."
+        },
         {
           "source": "Yad Vashem · Page of Testimony #5252958 (submitted by Tehila Abramov, granddaughter)",
           "url": "https://collections.yadvashem.org/en/names/5252958",
@@ -4210,7 +4241,7 @@
       "spouse": "shmiel_f",
       "relation": "2nd-great-grandmother (Yosef's mother)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandmother (yosef's mother).  [Shorashim p. 27, 35] CORRECTION: every civil record (1905–1944) gives her maiden name as Schwartz, not Schwimmer. \"Schwimmer\" was the maiden name of her daughter Rezsi's mother-in-law, Roza Schwimmer, and may have been confused with it. The family account gives b. 1874; her 1916 civil marriage gives 10 Mar 1880.",
+      "notes": "2nd-great-grandmother (yosef's mother).  [Shorashim p. 27, 35] CORRECTION: every civil record (1905–1944) gives her maiden name as Schwartz, not Schwimmer. \"Schwimmer\" was the maiden name of her daughter Rezsi's mother-in-law, Roza Schwimmer, and may have been confused with it. The family account gives b. 1874; her 1916 civil marriage gives 10 Mar 1880. Her birthplace in the 1916 marriage entry looks like \"Kopiels\", Galicia (reading uncertain).",
       "events": [],
       "sources": [
         "shorashim",
@@ -6624,6 +6655,14 @@
       ],
       "evidence": [
         {
+          "source": "LitvakSIG · LitvakSIG Lithuania Taxpayers and Voters: Lygumai, Alphabetical index of males, 1908, KRA/I-224/1/17, p.13",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "\"Sholom son of Izrael\", Lygumai, family no. 868, in the 1908 index of males",
+          "data": "KATS, Sholom, son of Izrael, Lygumai, Siauliai uyezd, family registration no. 868 (1908 alphabetical index of males of the Lygumai Jewish community).",
+          "reason": "Sholom son of Izrael is the Pasvitinys house owner and the father of Bentsel, who gives Lygumai as his place of registration at his 1906 marriage. So the Katz family was registered in the Lygumai community (family no. 868), although they lived in nearby Pasvitinys. The Lygumai 1908 family list (KRA/I-224 series) for family no. 868 should list Sholom's whole family, including Bentsel, his siblings and possibly Bluma; it is not yet indexed in detail."
+        },
+        {
           "source": "JewishGen / LitvakSIG All-Lithuania Database - Lithuania Deaths (LVIA 1817/1/43, Joniskis rabbinate 1929, M15)",
           "url": "https://www.jewishgen.org/databases/Lithuania/",
           "match": "likely",
@@ -6660,7 +6699,8 @@
       "relation": "3rd-great-grandfather (father of Ben Zion Katz)",
       "other_names": [
         "Solomas Kacas (1929 death record)",
-        "Sholum Kats (1915 taxpayers)"
+        "Sholum Kats (1915 taxpayers)",
+        "Sholom Kats, son of Izrael"
       ]
     },
     {
@@ -6700,20 +6740,36 @@
       "hebrew": "שמואל",
       "sex": "M",
       "birth": {
-        "date": "c. 1852",
+        "date": "c. 1847",
         "place": "Linkuva, Lithuania"
       },
       "death": null,
-      "father": "itsik_breshch",
-      "mother": null,
-      "confidence": "possible",
-      "notes": "Probably the Shimel son of Itsik Breshch, a carrier in Pasvitinys in 1897, who moved there from Linkuva. His wife is not named in these records, so \"Golda\" (from Yad Vashem) is unconfirmed. An alternative is Shmuel son of Izrael Breshch of Linkuva, whose wife was Golde, but no daughter Glika is listed for him.",
+      "father": "izrael_breshch",
+      "mother": "bassia_breshch",
+      "confidence": "probable",
+      "notes": "Glika's father. The Linkuva family lists of 1868, 1883 and 1908 show him as the son of Izrael son of Movsha and Bassia; he was 21 in 1868, and his wife was Golde. Earlier versions of this tree made him the son of Itsik son of Shimel; the revision lists show that Itsik had a different family, so that line has been detached (kept below as possible relatives). Daughters married in Linkuva in 1888 and 1893 are also recorded as daughters of Shmuel.",
       "events": [],
       "sources": [
         "yadvashem",
         "jg_lithuania_sa"
       ],
       "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG: Linkuva marriages 1888 no.5 and 1893 no.3 (LVIA/1226/1/2194); Linkuva revision lists 1868 (KRA/I-214/1/1 p.42 reg.18), 1883 (KRA/I-214/1/4 p.7 reg.8), family list 1908 (",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Fathers of the brides in the Linkuva marriages of 1888 (Khane) and 1893 (Dveire Rashe): Shmuel (index checked on JewishGen)",
+          "data": "Marriage 8 Jul 1888 (12 Av), Linkuva: Abram Itsek SHER 24, father Shmerel, x Khane BRETS 20, father Shmuel. Marriage 9 Mar 1893 (4 Nisan), Linkuva: Eliash Vigder LIGUM 25, of Lygumai, father Girsh, x Dveire Rashe BRETS 20, father Shmuel. 1868: household of Abram Wulf son of Movsha (43): Izrel son of Movsha, brother, 38; Shmuel son of Izrel, nephew, 21; Bassia, sister-in-law, 37; Golde, nephew's wife, 21. 1883: Shmuel son of Izrael 30; Golde, Shmuel's wife, 36; daughters Chana Rivke 16 (married), Dveyre 10 (married), Geshke 6, Gena (2 in 1887); son Movsh b. 23 Jun 1883 (to Subacius community 1901). Births: Moisei 23 Jul 1883 and Gene 5 Jul 1886, father Shmuel son of Izrael, mother Golde. 1908: Shmuel son of Izrail 55, Golda daughter-in-law 61, Gena 23, in the household of Izrail son of Movsha, 83. 1915: Shmuel son of Izrael, 62, passport for one year, sent to Riga.",
+          "reason": "REVISED IDENTIFICATION of Glika's father. The 1906 marriage says Glika daughter of Shmuel was registered in LINKUVA. Of the two candidates, Shimel son of Itsik had moved his registration to Pasvitinys before 1883, while Shmuel son of Izrael stayed registered in Linkuva. Shmuel son of Izrael's wife was GOLDE, exactly the mother's name on Glika's Page of Testimony. His daughters Chana Rivke and Dveyre married in Linkuva under the same spelling BRETS with father Shmuel (1888 and 1893), as Glika did in 1906; one of them married a man from Lygumai, the Katz family's community. The 1883 daughter 'Geshke', aged 6, is probably Glika (Gelke) misread (Cyrillic Гелке/Гешке); and Shmuel's passport was sent to Riga in 1915, where Glika lived. Glika is not otherwise listed, so 'Geshke = Glika' is an inference. Recommend changing shmuel_breshtz to Shmuel son of Izrael Breshch, b. c.1847-53 Linkuva, alive 1915 (passport to Riga), wife Golde (b. c.1847, alive 1908)."
+        },
+        {
+          "source": "LitvakSIG · Linkuva revision lists 1868, 1883; family list 1908 (KRA/I-214/1/9 p.19 reg.18/18 in 1887); box taxpayers 1893 (KRA/I-49/1/17524)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Son of Izrael son of Movsha, aged 21 in 1868; wife Golde",
+          "data": "1868: Izrel son of Movsha, 38, brother of the head Abram Wulf son of Movsha; wife Bassia 37; son Shmuel 21. 1883: Izrael son of Movsha(?), 58, 'Leyzer's? nephew', wife Base 52 (later marked died). 1908: Izrail son of Movsha, head, 83; son Shmuel 55; daughter-in-law Golda 61; granddaughter Gena 23. 1893: Izrael Breshch, box taxpayer, Linkuva.",
+          "reason": "Shmuel's father in every list. Glika's paternal grandparents were therefore Izrael son of Movsha (b. c.1825-30, still alive in 1908) and Base/Bassia (b. c.1831, died after 1883)."
+        },
         {
           "source": "JewishGen / LitvakSIG - Lithuania Taxpayers and Voters (Rabbi Electors 1897, KRA I-49/1/19637)",
           "url": "https://www.jewishgen.org/databases/Lithuania/",
@@ -6729,14 +6785,6 @@
           "claim": "Named as father of Rachel Glika Katz",
           "data": "Last Name: Katz · First Name: Rakhel / Glika · Maiden Name: Breshtz · Gender: Female · Date of Birth: 1895 · Place of Birth: Pasvitinys, Siauliai, Lithuania · Father's First Name: Shmuel · Mother's First Name: Golda · Spouse's First Name: Khaim / Bentzion · Residence: Riga · Place of Death: Riga · Date of Death: 1942 · Status: murdered",
           "reason": "Same family as 4326565; birth year 1895 is doubtful if her son was born in 1912/1913 (archival record of the son below), but names and places fit."
-        },
-        {
-          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
-          "url": "https://www.jewishgen.org/databases/Lithuania/",
-          "match": "likely",
-          "claim": "Linkuva revision lists 1874/1883: Shimel son of Itsik, transferred to Pasvitinys",
-          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
-          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
         },
         {
           "source": "JewishGen / LitvakSIG - Linkuva revision lists 1868, 1883 and 1908 family list (KRA I-214/1/1, /4, /9); Linkuva births 1883 and 1886; passport register 1915 (KRA I-214/1/29)",
@@ -6767,7 +6815,7 @@
       "father": null,
       "mother": null,
       "confidence": "possible",
-      "notes": "",
+      "notes": "Recorded as Golde, wife of Shmuel son of Izrael, in the Linkuva family list of 1908; mother of Moisei and Gene (1883, 1886). Her maiden name is not indexed.",
       "events": [],
       "sources": [
         "yadvashem"
@@ -6801,7 +6849,7 @@
       "father": null,
       "mother": null,
       "confidence": "probable",
-      "notes": "Named as her father on Rachel's headstone.",
+      "notes": "Named as her father on Rachel's headstone. An Abel Jankelowitz was sued in Cape Town in 1904 (KAB CSC 2/2/1/260/93); if he is ours, the family reached South Africa between 1892 and 1904.",
       "events": [],
       "sources": [
         "gravez",
@@ -7526,7 +7574,7 @@
         "place": ""
       },
       "death": {
-        "date": "before 1899",
+        "date": "before 13 Jun 1894",
         "place": ""
       },
       "father": null,
@@ -7535,12 +7583,20 @@
       "relation": "3rd-great-grandfather (father of Shmiel Friedman)",
       "confidence": "probable",
       "occupation": "Innkeeper",
-      "notes": "Innkeeper in Kis Szolyva (Skotars'ke), Bereg county. Possibly a son of Wolf Friedman (c. 1825–1879) and Chaje Kikin of the same village (unproven).",
+      "notes": "Innkeeper in Kis Szolyva (Skotars'ke), Bereg county. Possibly a son of Wolf Friedman (c. 1825–1879) and Chaje Kikin of the same village (unproven). Died before 13 Jun 1894, when his eldest son Abraham Josef named a son Leibish Hersch (Volovets births, delo 4 p.105 no.39); Ashkenazi children are named only after the dead. Hypothesis (weak, unproven): his father may have been Chaim Ber Friedman of Kis Szolyva (wife Freide Neuman, daughter Ruchla c.1856–1927); Leib Hersch named a son Chaim Ber in 1878.",
       "events": [],
       "sources": [
         "jg_hungary"
       ],
       "evidence": [
+        {
+          "source": "JewishGen Hungary - Subcarpathia and Vicinity Births: Volovets area births 1886-1895; Fund 1606, Opus 16, Delo 4, p.105 no.39",
+          "url": "https://www.jewishgen.org/search/Global_Search.php (surname FRIEDMAN phonetic + town starts SKOTARS, region Hungary -> Subcarpathia and Vicinity Births)",
+          "match": "strong",
+          "claim": "Died before 13 Jun 1894: his grandson was named Leibish Hersch after him on that date",
+          "data": "Leibish Hersch | 13-Jun-1894 M | father FRIEDMAN Joszef, Kis Szolyva; mother ERMIL Marjem, Vozslow, Galicia | born Kis Szolyva (Skotars'ke) | sandek ERMIL Joszef, Zugo | extensive comment dated 1940 re legitimacy, reference to Abraham FRIEDMAN",
+          "reason": "The father is Abraham Josef Friedman (b. 10 Feb 1872), Leib Hersch's eldest known son, whose 1931 civil marriage names his wife Marjem ARMEL (=Ermil) of Wyzlovo and his parents Leibis Hersch and Ruchel Friedman. Ashkenazi custom names a child only after a dead relative, so naming this grandson Leibish Hersch in June 1894 implies that Leib Hersch Friedman had died before 13 Jun 1894 (narrowing 'before 1899'). His death is not in the indexed Volovets deaths 1871-1885 or 1895-1939; the 1886-1895 Volovets deaths are apparently not indexed, so he probably died c.1886-1894."
+        },
         {
           "source": "JewishGen Hungary · Subcarpathia and Vicinity Births (Volovets area births 1898-1901, Fund 1606, Opus 4, Delo 81 no.167; Volovets area births 1914-1924, Delo 86 p.59 no.124)",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -7588,19 +7644,30 @@
         "date": "c. 1840s",
         "place": "Stryj, Galicia"
       },
-      "death": null,
+      "death": {
+        "date": "after Oct 1916",
+        "place": ""
+      },
       "father": null,
       "mother": null,
       "spouse": "leib_hersch_friedman",
       "relation": "3rd-great-grandmother (mother of Shmiel Friedman)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Maiden name not given (the records write Friedman).",
+      "notes": "Maiden name not given (the records write Friedman). Still alive on 8 Oct 1916: in her son Samuel's marriage entry only the father is marked \"néh.\" (the late). A witness, \"Fridman Bernátné\", probably her daughter-in-law (wife of Chaim Ber).",
       "events": [],
       "sources": [
         "jg_hungary"
       ],
       "evidence": [
+        {
+          "source": "Munkács civil marriage register 1916 no. 96 (DAZO f.1606 op.15 spr.143, Commons image 113) - see above",
+          "url": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4.1606,_%D0%BE%D0%BF.15,_%D0%B4%D0%B5%D0%BB%D0%BE_143._1913-1920_%D0%B3%D0%BE%D0%B4%D1%8B._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE._%D0%91%D1%80%D0%B0%D0%BA.pdf&page=113",
+          "match": "document",
+          "claim": "Alive in Oct 1916: not marked \"the late\" in her son Samuel's marriage entry",
+          "data": "Groom's parents: 'néh. Fridman Herszly' [deceased] / 'Fridman Ruchel' [no 'néh.' = living], 8 Oct 1916.",
+          "reason": "The register marks dead parents 'néh.' (néhai); it is written before the father's name but not before Ruchel's, and the bride's parents are both marked. So Ruchel was alive in October 1916 and her death (with her parents' names) should be in a Hungarian/Czechoslovak civil death register after 1916, probably in Munkács or Kis Szolyva. It was not found in the JewishGen Subcarpathia death index under Friedman + Ruch*, so she may be indexed under her maiden name or as Rachel/Rózsi."
+        },
         {
           "source": "JewishGen Hungary · Subcarpathia and Vicinity Births (Volovets area births 1898-1901, Fund 1606, Opus 4, Delo 81 no.167; Volovets area births 1914-1924, Delo 86 p.59 no.124)",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -7720,7 +7787,7 @@
     },
     {
       "id": "golde_rifke",
-      "name": "Golde Rifke Schwartz (née Piebernik?)",
+      "name": "Golde Rifke Schwartz née Pieczernik",
       "hebrew": "גולדה רבקה שוורץ",
       "sex": "F",
       "birth": {
@@ -7737,12 +7804,20 @@
       "relation": "3rd-great-grandmother (mother of Shifra)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "",
+      "notes": "Her maiden name is written across a line break in her daughter's 1916 Munkács marriage entry as \"Pie-/cernik\", i.e. Pieczernik (or Pieczenik); I read the scan, the reading is fairly clear but the spelling is Hungarian-clerk phonetic.",
       "events": [],
       "sources": [
         "jg_hungary"
       ],
       "evidence": [
+        {
+          "source": "Munkács state civil marriage register 1913-1920 (all religions), 1916 entry no. 96, married 8 Oct 1916 - DAZO f.1606 op.15 spr.143, Wikimedia Commons PDF image 113 (register p.104)",
+          "url": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4.1606,_%D0%BE%D0%BF.15,_%D0%B4%D0%B5%D0%BB%D0%BE_143._1913-1920_%D0%B3%D0%BE%D0%B4%D1%8B._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE._%D0%91%D1%80%D0%B0%D0%BA.pdf&page=113",
+          "match": "document",
+          "claim": "Her daughter Sifra's civil marriage, Munkács, 8 Oct 1916, no. 96: bride's parents \"the late Jozsef Schwartz\" and \"the late Golde Rifke Pie-cernik\" (scan read)",
+          "data": "My reading of the scan (bottom entry, no. 96): Munkács 1916 okt. 8. Groom: Fridman Sámuel, savanyúvíz-kereskedő segéd [mineral-water dealer's assistant], izr., szül. 1875. év Kisszolyva, lak. Munkács, Lavorna(?) u. 15(?). Groom's parents: 'néh. Fridman Herszl[y]' (the late Herschel Fridman) and 'Fridman Ruchel' (NO 'néh.' = still living). Bride: Schwartz Sifra, izr., szül. 1880 márc. 10. 'Kopiels(?)' (Galicia), lak. Munkács. Bride's parents: 'néh. Schwartz József' and 'néh. Golde Rifke Pie-cernik(?)' (both deceased). Witnesses: 'Fridman Bernátné, Munkács, Lavorna(?) u. 10' and 'Szegel Lipót, Munkács(?)'.",
+          "reason": "This is the original entry behind the JewishGen index line already used in the tree (Delo 143, 104-96). The maiden name of Golde Rifke, which the JewishGen indexer read 'PIEBERNIK?', is written across a line break as 'Pie-' / '?ernik'. The second part looks like 'cernik' (possibly 'czernik' or 'csnik'), so the name is more likely PIECZERNIK or PIECZENIK (Pieczenik is a known Galician Jewish surname) than Piebernik. Still uncertain. Shifra's birthplace is written as something like 'Kopiels' / 'Kopiele' (Galicia), not clearly Kopyczynce. Two new facts for the Friedman line: (1) Ruchel Friedman of Stryj was still ALIVE on 8 Oct 1916 (only Hersch is marked 'néh.'); (2) the first witness, 'Mrs Bernát Fridman' living on the same street as the groom, is almost certainly the wife of Samuel's brother Chaim Ber (Bernát = Ber) Friedman, who married Freide Rup in Munkács in 1905."
+        },
         {
           "source": "JewishGen Hungary · Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1916; also alphabetical marriage index 1895-1925, Fund 1606, Opus 15, Delo 167, p.46 no.96 and p.175 no.96)",
           "url": "https://www.jewishgen.org/search/Global_Search.php",
@@ -7751,6 +7826,9 @@
           "data": "FRIDMAN Samuel Wolf / SCHWARTZ Sifra | 1875 / 10-MAR-1880 | savonya… kereskedo seged [merchant's assistant], Kis Szolyva, Skotars'ke / Kopi… Galiczia | Hersch, FRIDMAN Ruchel / Jozsef, PIEBERNIK? Golde Rifke | 8-OCT-1916 / Munkacs, Mukacheve / Munkacs / Bereg | witnesses FRIDMAN Bernatne / SZEGEL Lipot",
           "reason": "Same couple Samuel Friedman + Sifra Schwartz as the parents on Yosef's 1937 marriage and on the births of Hani (1905), Mali (1910) and Rezsi (1920); birth year 1875 fits the family document's 1874. To find it again: surname FRIEDMAN + surname SCHWARTZ -> Subcarpathia and Vicinity Marriages"
         }
+      ],
+      "other_names": [
+        "Golde Rifke Piecernik (1916 marriage, as written)"
       ]
     },
     {
@@ -7769,7 +7847,7 @@
       "relation": "3rd-great-grandfather (father of Roza Markovics)",
       "confidence": "probable",
       "occupation": "Farmer (zsellér) in Kuzmino",
-      "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven).",
+      "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven). Two Szachjen children died in Kuzmino, Markusz (1868, aged 1) and Eszter (1869, aged 5), possibly his and Eszter's first children; if so he was born c. 1835–40.",
       "events": [],
       "sources": [
         "jg_hungary"
@@ -8018,7 +8096,7 @@
       "relation": "3rd-great-grandmother (mother of Ephraim Ferenc Farkas)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "No father is named for her children. Ferencz Farkas, a farmer of Botrágy (c. 1836–1886), may have been her father (weak).",
+      "notes": "No father is named for her children. Ferencz Farkas, a farmer of Botrágy (c. 1836–1886), may have been her father (weak). Probably had a sister Eli (Ele) Farkas, who also had a son, Herman, five days earlier in May 1888, with sandek Marton Farkas of Botrágy. Ferencz Farkas of Botrágy (d. 1886) is a candidate for her father, unproven.",
       "events": [],
       "sources": [
         "jg_hungary"
@@ -8210,10 +8288,10 @@
       "father": "shimel_breshch_sr",
       "mother": null,
       "spouse": null,
-      "relation": "3rd-great-grandfather (father of Shmuel Breshch)",
+      "relation": "Breshch of Linkuva, possibly related (not an ancestor)",
       "confidence": "possible",
       "occupation": "",
-      "notes": "",
+      "notes": "Detached: the revision lists show that Glika's father Shmuel was the son of Izrael son of Movsha, not of Itsik. This Breshch family of Linkuva may still be related.",
       "events": [],
       "sources": [
         "jg_lithuania_sa"
@@ -8245,10 +8323,10 @@
       "father": "abram_breshch",
       "mother": null,
       "spouse": null,
-      "relation": "4th-great-grandfather (father of Itsik Breshch)",
-      "confidence": "hypothesis",
+      "relation": "Breshch of Linkuva, possibly related (not an ancestor)",
+      "confidence": "possible",
       "occupation": "",
-      "notes": "",
+      "notes": "Detached: the revision lists show that Glika's father Shmuel was the son of Izrael son of Movsha, not of Itsik. This Breshch family of Linkuva may still be related.",
       "events": [],
       "sources": [
         "jg_lithuania_sa"
@@ -8280,10 +8358,10 @@
       "father": null,
       "mother": null,
       "spouse": null,
-      "relation": "5th-great-grandfather (father of Shimel Breshch)",
-      "confidence": "hypothesis",
+      "relation": "Breshch of Linkuva, possibly related (not an ancestor)",
+      "confidence": "possible",
       "occupation": "",
-      "notes": "",
+      "notes": "Detached: the revision lists show that Glika's father Shmuel was the son of Izrael son of Movsha, not of Itsik. This Breshch family of Linkuva may still be related.",
       "events": [],
       "sources": [
         "jg_lithuania_sa"
@@ -8301,7 +8379,7 @@
     },
     {
       "id": "bessie_jankelowitz",
-      "name": "Bessie May Yankelovich (Jankelowitz)",
+      "name": "Pesse (Pessa Mary, Bessie May) Jankelowitz née Isahowitz",
       "hebrew": "",
       "sex": "F",
       "birth": {
@@ -8309,7 +8387,7 @@
         "place": ""
       },
       "death": {
-        "date": "1963-04-01",
+        "date": "1945-06-14",
         "place": "Johannesburg (West Park Cemetery)"
       },
       "father": null,
@@ -8318,12 +8396,28 @@
       "relation": "3rd-great-grandmother (mother of Rachel Freida)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "",
+      "notes": "Correction: the Bessie Jankelowitz who died in 1963 was née Lampert, widow of a Samuel Jankelowitz (estate MHG 3563/63), a different woman.",
       "events": [],
       "sources": [
         "jg_lithuania_sa"
       ],
       "evidence": [
+        {
+          "source": "National Archives of South Africa (NAAIRS) · TAB MHG 3800/44 and 3203/45",
+          "url": "http://www.national.archsrch.gov.za/",
+          "match": "strong",
+          "claim": "Her husband Abel's estate file (TAB MHG 3800/44, 1944) names his widow as Pesse, born Isahowitz; her own estate is MHG 3203/45",
+          "data": "MHG 3800/44, 1944: JANKELOWITZ, ABEL. Remarks: SURVIVING SPOUSE PESSE JANKELOWITZ (BORN ISAHOWITZ). -- MHG 3203/45, 1945: JANKELOWITZ, PESSE. Remarks: PREDECEASED SPOUSE ABEL JANKELOWITZ.",
+          "reason": "Abel Jankelowitz who died in 1944 (JOWBR: Abel Jankelowitz d. 27 Jul 1944, West Park) is Rachel Freda's father Abel Nathan. His widow was PESSE, born ISAHOWITZ. 'Pesse' (Yiddish Pesye/Pessie) is commonly anglicised as 'Bessie', so she is the 'Bessie May Jankelowitz' of the 1967 directory. NEW: Bessie's maiden name was ISAHOWITZ (probably for Isakovich/Itzkowitz/Isaacowitz, 'son of Isaac'), and she died in 1945, not 1963. This is the only Abel Jankelowitz estate in the Transvaal index."
+        },
+        {
+          "source": "JOWBR · West Park Cemetery, Johannesburg",
+          "url": "https://www.jewishgen.org/databases/Cemetery/",
+          "match": "strong",
+          "claim": "Burial: Pessa Mary Jankelowitz, d. 14 Jun 1945, West Park, Johannesburg",
+          "data": "JANKELOWITZ, Pessa Mary | died 14-Jun-1945 | West Park Cemetery / Johannesburg / South Africa (no Hebrew name or age in the index).",
+          "reason": "'Pessa Mary' is the formal form of 'Bessie May' (Pesse -> Bessie, Mary -> May), the name of Rachel's mother in the 1967 directory, and her death year 1945 matches the estate file MHG 3203/45 of Pesse Jankelowitz, widow of Abel. She is buried in the same cemetery as Abel (d. 27 Jul 1944). So Bessie May died 14 Jun 1945, about ten months after her husband."
+        },
         {
           "source": "JewishGen - South African Jewry 1967-68 (biographical directory)",
           "url": "https://www.jewishgen.org/databases/SAfrica/",
@@ -8331,14 +8425,339 @@
           "claim": "Named as Rachel's mother in South African Jewry 1967–68",
           "data": "LEIMAN, Rachel Freda | 15-Mar-1892 / Zager, Lithuania | | Solomon OSTROFF / David LEIMAN | Abel Nathan JANKELOWITZ / Bessie May JANKELOWITZ | Housewife",
           "reason": "Names of both husbands (Ostroff and Leiman), her full name Rachel Freda (= Rachel Freida on the Holon stone), her father Abel Nathan (= Abba Natan on the stone) and her birth year (1892 vs 5651 on the stone, 1889 in the document) all agree."
-        },
+        }
+      ]
+    },
+    {
+      "id": "katz_iudel",
+      "name": "Iudel (Yehuda) Katz",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "",
+        "place": ""
+      },
+      "death": null,
+      "father": "shalom_katz",
+      "mother": "bluma_katz",
+      "spouse": null,
+      "relation": "Brother of Chaim Ben Zion Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
         {
-          "source": "JOWBR - South Africa, West Park Cemetery (J_SOUTHAFR_0058112)",
-          "url": "https://www.jewishgen.org/search/jowbr-record.php?rec=J_SOUTHAFR_0058112",
+          "source": "LitvakSIG · LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who Returned to Pandelys', 1915, KRA/I-6/1/57, page 7, registration 33",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Listed as a son of Sholom Kats in 1915",
+          "data": "KATS, Sholom, Head of Household, 'from Pasvitinys com.; returned from Pasvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
+          "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pasvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pasvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name)."
+        }
+      ]
+    },
+    {
+      "id": "katz_izrael",
+      "name": "Izrael Katz (son of Sholom)",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "",
+        "place": ""
+      },
+      "death": null,
+      "father": "shalom_katz",
+      "mother": "bluma_katz",
+      "spouse": null,
+      "relation": "Brother of Chaim Ben Zion Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who Returned to Pandelys', 1915, KRA/I-6/1/57, page 7, registration 33",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Listed as a son of Sholom Kats in 1915",
+          "data": "KATS, Sholom, Head of Household, 'from Pasvitinys com.; returned from Pasvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
+          "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pasvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pasvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name)."
+        }
+      ]
+    },
+    {
+      "id": "katz_leyzer",
+      "name": "Leyzer (Eliezer) Katz",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "",
+        "place": ""
+      },
+      "death": null,
+      "father": "shalom_katz",
+      "mother": "bluma_katz",
+      "spouse": null,
+      "relation": "Brother of Chaim Ben Zion Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who Returned to Pandelys', 1915, KRA/I-6/1/57, page 7, registration 33",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Listed as a son of Sholom Kats in 1915",
+          "data": "KATS, Sholom, Head of Household, 'from Pasvitinys com.; returned from Pasvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
+          "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pasvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pasvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name)."
+        }
+      ]
+    },
+    {
+      "id": "movsha_breshch",
+      "name": "Movsha Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1790s–1800",
+        "place": "Linkuva"
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": null,
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "",
+      "notes": "Father of Izrael and Abram Wulf, both recorded as \"son of Movsha\" in the Linkuva family lists. Probably a son of Ovsei son of Abram (Linkuva 1834), which is likely but not proven.",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · Linkuva revision lists 1834 (LVIA/515/25/431 p.293 reg.11), 1868, 1883",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
           "match": "likely",
-          "claim": "Burial: Bessie Jankelowitz, d. 1 Apr 1963, West Park, Johannesburg",
-          "data": "JANKELOWITZ, Bessie | 01-Apr-1963 | West Park Cemetery / Johannesburg / South Africa",
-          "reason": "The name exactly matches the mother named in the 1967 directory, in the same cemetery as Abel."
+          "claim": "Probably a son of Ovsei son of Abram (Linkuva 1834)",
+          "data": "Izrael and Abram Wulf are both 'son of Movsha'. In 1883 Izrael and Wulf Abram are described as 'Leyzer's? nephew', Leyzer being Leyzer son of Ovsey (b. c.1817-19). In 1834, household 293/11: Ovsei son of Abram, head, 50; wife Toube 55; sons Movsha 30 (wife Ryvke 31) and Leizer 17 (wife Rokhel 18); grandsons Shmuel son of Movsha 8, Beitselel 1.",
+          "reason": "If Izrael and Wulf Abram are nephews of Leyzer son of Ovsei, their father Movsha is Leyzer's brother Movsha son of Ovsei (b. c.1804). Caveat: the indexer marked the 1883 relationships with '?', and Izrael and Wulf Abram (b. c.1825-30) are not in Movsha's 1834 household as indexed. If correct, the line is Glika <- Shmuel <- Izrael <- Movsha <- Ovsei son of Abram (b. c.1784) <- Abram, and Ovsei (reg. 11) and Shymel (reg. 12) sons of Abram, both 50 in 1834, were probably brothers."
+        }
+      ]
+    },
+    {
+      "id": "izrael_breshch",
+      "name": "Izrael Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1830",
+        "place": "Linkuva"
+      },
+      "death": null,
+      "father": "movsha_breshch",
+      "mother": null,
+      "spouse": "bassia_breshch",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Recorded in Linkuva in 1868 (aged 38, brother of the head, Abram Wulf son of Movsha), 1883 (aged 58) and 1908 as \"Izrael son of Movsha\". His son Shmuel was 21 in 1868.",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · Linkuva revision lists 1868, 1883; family list 1908 (KRA/I-214/1/9 p.19 reg.18/18 in 1887); box taxpayers 1893 (KRA/I-49/1/17524)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Father of Shmuel (aged 21 in 1868), in the Linkuva family lists of 1868, 1883 and 1908",
+          "data": "1868: Izrel son of Movsha, 38, brother of the head Abram Wulf son of Movsha; wife Bassia 37; son Shmuel 21. 1883: Izrael son of Movsha(?), 58, 'Leyzer's? nephew', wife Base 52 (later marked died). 1908: Izrail son of Movsha, head, 83; son Shmuel 55; daughter-in-law Golda 61; granddaughter Gena 23. 1893: Izrael Breshch, box taxpayer, Linkuva.",
+          "reason": "Shmuel's father in every list. Glika's paternal grandparents were therefore Izrael son of Movsha (b. c.1825-30, still alive in 1908) and Base/Bassia (b. c.1831, died after 1883)."
+        }
+      ]
+    },
+    {
+      "id": "bassia_breshch",
+      "name": "Bassia (Base) Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1831",
+        "place": ""
+      },
+      "death": {
+        "date": "after 1883",
+        "place": "Linkuva"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "izrael_breshch",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Wife of Izrael son of Movsha: aged 37 in 1868 and 52 in 1883 (later marked as died).",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · Linkuva revision lists 1868 (Bassia, sister-in-law 37) and 1883 (Base, Izrael's wife 52, died)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Wife of Izrael son of Movsha, Linkuva 1868 and 1883",
+          "data": "Wife of Izrael son of Movsha.",
+          "reason": "Wife of Shmuel's father Izrael in both lists."
+        }
+      ]
+    },
+    {
+      "id": "breshch_khane",
+      "name": "Chana Rivke (Khane) Sher née Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1868",
+        "place": "Linkuva"
+      },
+      "death": null,
+      "father": "shmuel_breshtz",
+      "mother": "golda_breshtz",
+      "spouse": null,
+      "relation": "Sibling of Glika Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Married Abram Itsek Sher, son of Shmerel, in Linkuva on 8 Jul 1888",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG: Linkuva marriages 1888 no.5 and 1893 no.3 (LVIA/1226/1/2194); Linkuva revision lists 1868 (KRA/I-214/1/1 p.42 reg.18), 1883 (KRA/I-214/1/4 p.7 reg.8), family list 1908 (",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Married Abram Itsek Sher, son of Shmerel, in Linkuva on 8 Jul 1888",
+          "data": "Marriage 8 Jul 1888 (12 Av), Linkuva: Abram Itsek SHER 24, father Shmerel, x Khane BRETS 20, father Shmuel. Marriage 9 Mar 1893 (4 Nisan), Linkuva: Eliash Vigder LIGUM 25, of Lygumai, father Girsh, x Dveire Rashe BRETS 20, father Shmuel. 1868: household of Abram Wulf son of Movsha (43): Izrel son of Movsha, brother, 38; Shmuel son of Izrel, nephew, 21; Bassia, sister-in-law, 37; Golde, nephew's wife, 21. 1883: Shmuel son of Izrael 30; Golde, Shmuel's wife, 36; daughters Chana Rivke 16 (married), Dveyre 10 (married), Geshke 6, Gena (2 in 1887); son Movsh b. 23 Jun 1883 (to Subacius community 1901). Births: Moisei 23 Jul 1883 and Gene 5 Jul 1886, father Shmuel son of Izrael, mother Golde. 1908: Shmuel son of Izrail 55, Golda daughter-in-law 61, Gena 23, in the household of Izrail son of Movsha, 83. 1915: Shmuel son of Izrael, 62, passport for one year, sent to Riga.",
+          "reason": "REVISED IDENTIFICATION of Glika's father. The 1906 marriage says Glika daughter of Shmuel was registered in LINKUVA. Of the two candidates, Shimel son of Itsik had moved his registration to Pasvitinys before 1883, while Shmuel son of Izrael stayed registered in Linkuva. Shmuel son of Izrael's wife was GOLDE, exactly the mother's name on Glika's Page of Testimony. His daughters Chana Rivke and Dveyre married in Linkuva under the same spelling BRETS with father Shmuel (1888 and 1893), as Glika did in 1906; one of them married a man from Lygumai, the Katz family's community. The 1883 daughter 'Geshke', aged 6, is probably Glika (Gelke) misread (Cyrillic Гелке/Гешке); and Shmuel's passport was sent to Riga in 1915, where Glika lived. Glika is not otherwise listed, so 'Geshke = Glika' is an inference. Recommend changing shmuel_breshtz to Shmuel son of Izrael Breshch, b. c.1847-53 Linkuva, alive 1915 (passport to Riga), wife Golde (b. c.1847, alive 1908)."
+        }
+      ]
+    },
+    {
+      "id": "breshch_dveire",
+      "name": "Dveire Rashe Ligum née Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1873",
+        "place": "Linkuva"
+      },
+      "death": null,
+      "father": "shmuel_breshtz",
+      "mother": "golda_breshtz",
+      "spouse": null,
+      "relation": "Sibling of Glika Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Married Eliash Vigder Ligum of Lygumai, son of Girsh, in Linkuva on 9 Mar 1893",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · LitvakSIG: Linkuva marriages 1888 no.5 and 1893 no.3 (LVIA/1226/1/2194); Linkuva revision lists 1868 (KRA/I-214/1/1 p.42 reg.18), 1883 (KRA/I-214/1/4 p.7 reg.8), family list 1908 (",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Married Eliash Vigder Ligum of Lygumai, son of Girsh, in Linkuva on 9 Mar 1893",
+          "data": "Marriage 8 Jul 1888 (12 Av), Linkuva: Abram Itsek SHER 24, father Shmerel, x Khane BRETS 20, father Shmuel. Marriage 9 Mar 1893 (4 Nisan), Linkuva: Eliash Vigder LIGUM 25, of Lygumai, father Girsh, x Dveire Rashe BRETS 20, father Shmuel. 1868: household of Abram Wulf son of Movsha (43): Izrel son of Movsha, brother, 38; Shmuel son of Izrel, nephew, 21; Bassia, sister-in-law, 37; Golde, nephew's wife, 21. 1883: Shmuel son of Izrael 30; Golde, Shmuel's wife, 36; daughters Chana Rivke 16 (married), Dveyre 10 (married), Geshke 6, Gena (2 in 1887); son Movsh b. 23 Jun 1883 (to Subacius community 1901). Births: Moisei 23 Jul 1883 and Gene 5 Jul 1886, father Shmuel son of Izrael, mother Golde. 1908: Shmuel son of Izrail 55, Golda daughter-in-law 61, Gena 23, in the household of Izrail son of Movsha, 83. 1915: Shmuel son of Izrael, 62, passport for one year, sent to Riga.",
+          "reason": "REVISED IDENTIFICATION of Glika's father. The 1906 marriage says Glika daughter of Shmuel was registered in LINKUVA. Of the two candidates, Shimel son of Itsik had moved his registration to Pasvitinys before 1883, while Shmuel son of Izrael stayed registered in Linkuva. Shmuel son of Izrael's wife was GOLDE, exactly the mother's name on Glika's Page of Testimony. His daughters Chana Rivke and Dveyre married in Linkuva under the same spelling BRETS with father Shmuel (1888 and 1893), as Glika did in 1906; one of them married a man from Lygumai, the Katz family's community. The 1883 daughter 'Geshke', aged 6, is probably Glika (Gelke) misread (Cyrillic Гелке/Гешке); and Shmuel's passport was sent to Riga in 1915, where Glika lived. Glika is not otherwise listed, so 'Geshke = Glika' is an inference. Recommend changing shmuel_breshtz to Shmuel son of Izrael Breshch, b. c.1847-53 Linkuva, alive 1915 (passport to Riga), wife Golde (b. c.1847, alive 1908)."
+        }
+      ]
+    },
+    {
+      "id": "breshch_moisei",
+      "name": "Moisei (Movsh) Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "1883",
+        "place": "Linkuva"
+      },
+      "death": null,
+      "father": "shmuel_breshtz",
+      "mother": "golda_breshtz",
+      "spouse": null,
+      "relation": "Sibling of Glika Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Born 1883 in Linkuva; moved to the Subačius community in 1901",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · Linkuva births 1883 M17 (LVIA/1226/1/2193); revision list 1883 note",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "likely",
+          "claim": "Born 1883 in Linkuva; moved to the Subačius community in 1901",
+          "data": "Moisei, father Shmuel son of Izrael, mother Golde; transferred to the Subacius community 29 Dec 1901.",
+          "reason": "Son of Shmuel and Golde; probable brother of Glika."
+        }
+      ]
+    },
+    {
+      "id": "breshch_gene",
+      "name": "Gene Breshch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "1886",
+        "place": "Linkuva"
+      },
+      "death": null,
+      "father": "shmuel_breshtz",
+      "mother": "golda_breshtz",
+      "spouse": null,
+      "relation": "Sibling of Glika Katz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Born 1886 in Linkuva; unmarried at 23 in 1908",
+      "events": [],
+      "sources": [
+        "litvaksig"
+      ],
+      "evidence": [
+        {
+          "source": "LitvakSIG · Linkuva births 1886 F15 (LVIA/1226/1/2193); family list 1908",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "likely",
+          "claim": "Born 1886 in Linkuva; unmarried at 23 in 1908",
+          "data": "Gene, father Shmuel son of Izrel, mother Golde; unmarried aged 23 in 1908.",
+          "reason": "Daughter of Shmuel and Golde; probable younger sister of Glika."
         }
       ]
     }
@@ -8441,6 +8860,12 @@
       "type": "archive",
       "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
       "accessed": "2026-12-24"
+    },
+    {
+      "id": "litvaksig",
+      "title": "LitvakSIG All-Lithuania Database (via JewishGen): revision lists, family lists, marriages",
+      "url": "https://www.jewishgen.org/databases/Lithuania/",
+      "type": "index"
     }
   ],
   "log": [
@@ -8543,6 +8968,14 @@
     {
       "time": "2026-12-24T22:56:53Z",
       "text": "Consistency pass: every person's names, dates, places, occupations and life events checked against their records. 136 updates: 48 record spellings added as other names, 39 life events (marriages, addresses, migrations, documents), 13 occupations, 11 refined birth or death dates and places, and 25 notes corrected where they contradicted the records."
+    },
+    {
+      "time": "2026-12-24T23:10:58Z",
+      "text": "Hungarian lines: the original 1916 Munkács marriage scan gives Shifra's mother as Golde Rifke née Pieczernik and shows Ruchel Friedman of Stryj still alive in 1916; Leib Hersch Friedman died before June 1894 (a grandson was named after him then)."
+    },
+    {
+      "time": "2026-12-24T23:14:37Z",
+      "text": "Lithuanian line corrected and extended: Glika and Ben Zion Katz married in Linkuva on 7 Nov 1906 (record checked). The Linkuva family lists show her father Shmuel was the son of Izrael son of Movsha and Bassia, so the Breshch line now runs back to Movsha (born about 1795) and the earlier Itsik line is detached. Added Glika's four siblings and Ben Zion's three brothers. Bessie Jankelowitz was Pesse née Isahowitz and died in 1945 (the 1963 burial was a different woman)."
     }
   ]
 }

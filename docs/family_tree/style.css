@@ -92,7 +92,7 @@ button { font: inherit; color: inherit; }
 
 .masthead {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+  grid-template-columns: minmax(0, 1fr) minmax(240px, auto);
   align-items: end;
   gap: 12px 40px;
   padding: 18px 32px 16px;
@@ -109,7 +109,7 @@ h1 { margin: 0; font: 700 34px/1.05 var(--serif); letter-spacing: -0.012em; }
   color: var(--dek);
   text-wrap: pretty;
 }
-.mh-status { text-align: right; min-width: 0; max-width: 520px; padding-bottom: 3px; }
+.mh-status { width: 100%; margin-left: auto; text-align: right; min-width: 240px; max-width: 520px; padding-bottom: 3px; }
 .status {
   display: inline-flex;
   align-items: baseline;
@@ -125,7 +125,10 @@ button.status {
 }
 button.status:hover .status-text, button.status:hover .live-word { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
 button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
-.status-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.status-text { display: inline-flex; align-items: baseline; white-space: nowrap; min-width: 0; }
+.status-text > * { flex: none; }
+.status-text .st-dash { white-space: pre; }
+.status-text > .st-msg { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .live-tag {
   flex: none;
   display: inline-flex;
@@ -135,6 +138,8 @@ button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink3);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .live-tag .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; position: relative; }
 .status.live .live-tag { color: var(--live); }
@@ -144,7 +149,10 @@ button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3
 }
 .status.offline .live-tag { color: var(--ev-weak); }
 @keyframes pulse { 0% { transform: scale(0.5); opacity: 0.9; } 100% { transform: scale(1.7); opacity: 0; } }
-.updated { margin-top: 4px; font: 400 12px var(--sans); color: var(--ink3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.updated { display: flex; justify-content: flex-end; margin-top: 4px; font: 400 12px var(--sans); color: var(--ink3); white-space: nowrap; min-width: 0; }
+.updated .up-time { flex: none; }
+.updated .up-status { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.updated .up-status::before { content: "·"; margin: 0 6px; }
 .status-text .st-sep { margin-right: 7px; color: var(--ink3); }
 .status-text .st-long, .status-text .st-short { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
 .status-text .st-short { display: none; }
@@ -283,9 +291,7 @@ button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3
 body.panel-open .toolbar { right: var(--panel-w); }
 /* The panel covers the right of the masthead: keep the dek's width, and let the status
    take what is left beside it, shortening with an ellipsis. */
-body.panel-open .masthead { padding-right: calc(var(--panel-w) + 24px); grid-template-columns: minmax(0, 46rem) minmax(64px, 1fr); }
-body.panel-open .mh-status { overflow: hidden; }
-body.panel-open .updated { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+body.panel-open .masthead { padding-right: calc(var(--panel-w) + 24px); grid-template-columns: minmax(0, 46rem) minmax(240px, 1fr); }
 .tb-spacer { flex: 1; }
 .seg { display: inline-flex; }
 .seg button, .tb-btn, .zoom button {
@@ -848,7 +854,7 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   .masthead { grid-template-columns: 1fr; gap: 6px; padding: 12px 16px 10px; }
   h1 { font-size: 25px; }
   .dek { display: none; }
-  .mh-status { text-align: left; max-width: 100%; padding: 0; }
+  .mh-status { margin-left: 0; text-align: left; min-width: 0; max-width: 100%; padding: 0; }
   .status { font-size: 12.5px; }
   .status-text .st-long { display: none; }
   .status-text .st-short { display: inline; }
@@ -874,7 +880,6 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   .toolbar { padding: 8px 10px; gap: 6px; flex-wrap: nowrap; }
   body.panel-open .toolbar { right: 0; padding-right: 10px; }
   body.panel-open .masthead { padding-right: 16px; grid-template-columns: 1fr; }
-  body.panel-open .mh-status { overflow: visible; }
   body.search-open .toolbar { z-index: 12; }
   .seg button, .tb-btn, .zoom button { min-height: 44px; min-width: 44px; font-size: 13.5px; }
   .zoom #zoom-out, .zoom #zoom-in { display: none; }
