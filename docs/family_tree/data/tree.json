@@ -126,7 +126,7 @@
     },
     {
       "id": "roi",
-      "name": "Roi Shalom Urbach",
+      "name": "Roy Shalom Urbach",
       "hebrew": "רועי (שלום) אורבך",
       "other_names": [],
       "sex": "M",
@@ -718,7 +718,8 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "paternal grandfather's sister · b. early 1940 · d. 1940 (aged six weeks), shortly after 21 Mar 1940, Bolechów area"
         }
-      ]
+      ],
+      "quiet": true
     },
     {
       "id": "shlomo_reuven",
@@ -4562,7 +4563,7 @@
       "spouse": "rachel_yankelovich",
       "relation": "2nd-great-grandfather (Rivka's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (rivka's father). Died before Rachel's remarriage. Namesake of Roi Shalom. [Shorashim p. 10, 12, 23] Origin unknown. Weak candidate: Sholem Ostrov, born 24 Mar 1875 in Biržai, son of Girsh Leib and Khaia (his son Harry/Hirsh would fit a grandfather Girsh). In South Africa by 1903 if the Cape naturalisation file is his.",
+      "notes": "2nd-great-grandfather (rivka's father). Died before Rachel's remarriage. Namesake of Roy Shalom. [Shorashim p. 10, 12, 23] Origin unknown. Weak candidate: Sholem Ostrov, born 24 Mar 1875 in Biržai, son of Girsh Leib and Khaia (his son Harry/Hirsh would fit a grandfather Girsh). In South Africa by 1903 if the Cape naturalisation file is his.",
       "events": [
         {
           "date": "early 1900s",

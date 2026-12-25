@@ -380,6 +380,9 @@
       for (const s of sp) addSp(id, ref(s));
     }
     const byBirth = (a, b) => {
+      // children who died at birth or in infancy ("quiet") always come last among siblings
+      const qa = byId.get(a).quiet ? 1 : 0, qb = byId.get(b).quiet ? 1 : 0;
+      if (qa !== qb) return qa - qb;
       const ya = yearOf(lifeObj(byId.get(a).birth).date) ?? 9999;
       const yb = yearOf(lifeObj(byId.get(b).birth).date) ?? 9999;
       return ya - yb || displayName(byId.get(a)).localeCompare(displayName(byId.get(b)));
