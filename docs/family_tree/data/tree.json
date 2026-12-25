@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T00:39:29Z",
+    "updated": "2026-12-25T00:46:26Z",
     "status": "Research in progress: 195 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -5837,7 +5837,7 @@
       "spouse": "azriel_yuta",
       "relation": "2nd-great-grandmother (Yona's mother)",
       "confidence": "probable",
-      "notes": "2nd-great-grandmother (yona's mother). Her sisters lived in the USA from the late 19th century. [Shorashim p. 28, 29, 30] Probable American sister: Jennie (Jeny) Mohr née Klein (c. 1883–1935), wife of Abraham Mohr, the \"uncle\" Regina went to in 1921. Jenny's 1904 Manhattan marriage names her parents as Josef [Klein] and Mary Lebowics; her 1935 death certificate gives \"Sam Falk\" and \"Mary Klein\". If she is Leah's sister, Leah's mother was Mary (Mari, Miriam) and her father Josef or Shmuel (Leah named sons Jozsef, 1891, and Samuel, 1894). Unproven: the house number on Regina's manifest is hard to read, and Jennie's gravestone (Mount Hebron, Queens), whose Hebrew patronymic would settle it, has not been photographed. The manifest's uncle's address reads 3781 3rd Ave, which supports the link to Jenny Klein's husband. Abraham and Jenny named their first son Samuel (b. 4 Mar 1905), suggesting her father Sam (Shmuel) had died by then. Born in Ungvár itself (1921 census), so the Kleins were local Ungvár Jews; her 1869 birth in the Ungvár register would name her parents.",
+      "notes": "2nd-great-grandmother (yona's mother). Her sisters lived in the USA from the late 19th century. [Shorashim p. 28, 29, 30] Probable American sister: Jennie (Jeny) Mohr née Klein (c. 1883–1935), wife of Abraham Mohr, the \"uncle\" Regina went to in 1921. Jenny's 1904 Manhattan marriage names her parents as Josef [Klein] and Mary Lebowics; her 1935 death certificate gives \"Sam Falk\" and \"Mary Klein\". If she is Leah's sister, Leah's mother was Mary (Mari, Miriam) and her father Josef or Shmuel (Leah named sons Jozsef, 1891, and Samuel, 1894). Unproven: the house number on Regina's manifest is hard to read, and Jennie's gravestone (Mount Hebron, Queens), whose Hebrew patronymic would settle it, has not been photographed. The manifest's uncle's address reads 3781 3rd Ave, which supports the link to Jenny Klein's husband. Abraham and Jenny named their first son Samuel (b. 4 Mar 1905), suggesting her father Sam (Shmuel) had died by then. Born in Ungvár itself (1921 census), so the Kleins were local Ungvár Jews; her 1869 birth in the Ungvár register would name her parents. Jennie Mohr's first son was named Samuel Falk Mohr (Manhattan, 1905), so the \"Sam Falk\" of her death certificate was her father Shmuel Falk Klein, dead by 1905, with \"Falk\" a second given name. If Jennie was Leah's sister, Leah's father was Shmuel Falk Klein; Leah named a son Samuel. Jennie's mother is given as Mary (Lebowics on the 1904 marriage).",
       "events": [],
       "sources": [
         "shorashim",
@@ -5851,6 +5851,14 @@
           "claim": "Léni Jotová, wife: born 28 Jan 1869 in Užhorod (Ungvár)",
           "data": "Jotová Léni (Leah), wife, b. 28 Jan 1869 (the year is partly hidden by the red coder's '69'), born Užhorod (Ungvár), Podk. Rus; domicile Užhorod; Jewish; housewife.",
           "reason": "Wife of Izrael Jotta at Kapos u. 27, mother of Antonia (Yona) and Regina. 'Léni' is the usual Hungarian/Slovak pet form of Leah/Helena. Note: if Jenny Mohr née Klein (b. c.1883) is her sister, Leah was about 14 years older; the 1904 NYC marriage gives Jenny's parents as Josef and Mary Lebowics, so they may be half-sisters or cousins rather than full sisters."
+        },
+        {
+          "source": "NYC Municipal Archives · Manhattan birth certificate no. 19178 of 1905",
+          "url": "https://a860-historicalvitalrecords.nyc.gov/view/1694364",
+          "match": "likely",
+          "claim": "Supports the identity of Jennie Mohr's father as Shmuel Falk Klein: her first son, born 1905, was named Samuel Falk",
+          "data": "Name of child: Samuel Falk Mohr · Male · born March 4, 1905 · 212 East 98th St. · Father: Abraham Mohr, tailor, b. Hungary, age 28 · Mother: Jennie Mohr, née Jennie Klein, b. Austria, age 22 · previous children 0",
+          "reason": "The child's names \"Samuel Falk\" match the father \"Sam Falk\" given on Jennie's 1935 death certificate. Ashkenazi Jews named children after dead relatives, so Jennie's father was probably Shmuel Falk (Klein), dead by 1905. \"Falk\" was his second given name, not a surname."
         },
         {
           "source": "Yad Vashem · Page of Testimony #354047 (submitted by Moshe Iuta, relative (nephew; son of bernard/dov))",
@@ -5960,6 +5968,14 @@
           "claim": "Her uncle's wife (probably her aunt): Probable sister Jennie Mohr, 51, born Hungary; father \"Sam Falk\", mother \"Mary Klein\"",
           "data": "Jennie Mohr, female, white, married, wife of Abraham; age 51; housewife; born Hungary; 36 years in the U.S. and in NYC (arrived c.1899); father Sam Falk, born Hungary; mother's maiden name Mary Klein, born Hungary; usual residence 1258 Grant Ave [Bronx]; died Mount Sinai Hospital, 1 E. 100th St; buried Mount Hebron [Cemetery, Queens], 16 Oct 1935; undertaker Riverside (?) Memorial Chapel / David Reich Co.",
           "reason": "Same woman as the 1904 bride Jeny Klein (wife of Abraham, born Hungary, b. 1883/84). The parents conflict with the 1904 certificate (father Josef, mother Mary Lebowics): both give a mother 'Mary', and the 1935 informant names the mother as Mary KLEIN and the father as Sam FALK - which would explain Jenny's surname Klein as her MOTHER's surname (a religious-only marriage, common in Hungary/Galicia). If Jenny is Leah's sister, then Leah's 'Klein' may likewise be her mother's surname. Note Azriel and Leah's sons Jozsef (1891) and Samuel (1894): a father Samuel/Shmuel who had died by 1894 would fit the naming."
+        },
+        {
+          "source": "NYC Municipal Archives · Manhattan birth certificate no. 19178 of 1905",
+          "url": "https://a860-historicalvitalrecords.nyc.gov/view/1694364",
+          "match": "likely",
+          "claim": "Her uncle's household in New York: Abraham Mohr, tailor, and Jennie née Klein, at 212 East 98th St. in 1905",
+          "data": "Name of child: Samuel Falk Mohr · Male · born March 4, 1905 · 212 East 98th St. · Father: Abraham Mohr, tailor, b. Hungary, age 28 · Mother: Jennie Mohr, née Jennie Klein, b. Austria, age 22 · previous children 0",
+          "reason": "The child's names \"Samuel Falk\" match the father \"Sam Falk\" given on Jennie's 1935 death certificate. Ashkenazi Jews named children after dead relatives, so Jennie's father was probably Shmuel Falk (Klein), dead by 1905. \"Falk\" was his second given name, not a surname."
         }
       ]
     },
@@ -7102,7 +7118,7 @@
       "spouse": "sprynca_urbach",
       "confidence": "probable",
       "relation": "3rd-great-grandfather (father of Reizel Urbach)",
-      "notes": "Named in two independent birth records of Reizel's children (Podgórze 1895, Kraków 1900). This is how the Urbach surname reaches Erez: Samuel → Reizel → Shlomo Reuven → Jacob → Shlomo → Erez. Searched (Dec 2026): JRI-Poland indexes the Chrzanów Jewish registers only for some years (births 1902; marriages 1883–1904 in part; deaths 1882–83, 1897–98, 1900, 1902–03), and none names Samuel or Sprynca, so they did not die in those years and no child of theirs married there then. Leads, unproven: an older Samuel Urbach and his wife Chana of Chrzanów, whose daughters Sara Frymet Friediger (d. 1902, aged 90) and Debora Jachet Reicher (d. 1903, aged 85) died there; he was born c. 1785–95 and could be our Samuel's grandfather, for whom he was named. A Chava Urbach buried in Chrzanów in 1939, daughter of \"Shmuel Juda\", could be Reizel's sister if that is our Samuel (gravestone not checked). Round 2: not in the 1914 Kraków death index (read from the scan); the 1899–1913 Kraków death books are scanned but their name indexes are not online. Weak lead: a grave of \"Smiel\" (Shmuel) Urbach in the Kraków New Jewish Cemetery, section 4, row 24, grave 29 (JRI cemetery register, no date or patronymic), the only adult Samuel Urbach buried in Kraków in any index. Context: a Sprinca Urbach married in Kraków in 1846/47, so the name ran in a Kraków Urbach family a generation earlier. Round 3: alive and a merchant in Chrzanów in April 1903, so his death is more likely in the Chrzanów registers after 1903 (AP Katowice, not online). Searched as Urbach, Auerbach and Orbach in the Kraków indexes 1930–33 and part of the 1903 death book, without result. Ruled out: Tauba Gitla Urbach (b. 1879, Chrzanów) was née Maltzer, a daughter-in-law of another Urbach family.",
+      "notes": "Named in two independent birth records of Reizel's children (Podgórze 1895, Kraków 1900). This is how the Urbach surname reaches Erez: Samuel → Reizel → Shlomo Reuven → Jacob → Shlomo → Erez. Searched (Dec 2026): JRI-Poland indexes the Chrzanów Jewish registers only for some years (births 1902; marriages 1883–1904 in part; deaths 1882–83, 1897–98, 1900, 1902–03), and none names Samuel or Sprynca, so they did not die in those years and no child of theirs married there then. Leads, unproven: an older Samuel Urbach and his wife Chana of Chrzanów, whose daughters Sara Frymet Friediger (d. 1902, aged 90) and Debora Jachet Reicher (d. 1903, aged 85) died there; he was born c. 1785–95 and could be our Samuel's grandfather, for whom he was named. A Chava Urbach buried in Chrzanów in 1939, daughter of \"Shmuel Juda\", could be Reizel's sister if that is our Samuel (gravestone not checked). Round 2: not in the 1914 Kraków death index (read from the scan); the 1899–1913 Kraków death books are scanned but their name indexes are not online. Weak lead: a grave of \"Smiel\" (Shmuel) Urbach in the Kraków New Jewish Cemetery, section 4, row 24, grave 29 (JRI cemetery register, no date or patronymic), the only adult Samuel Urbach buried in Kraków in any index. Context: a Sprinca Urbach married in Kraków in 1846/47, so the name ran in a Kraków Urbach family a generation earlier. Round 3: alive and a merchant in Chrzanów in April 1903, so his death is more likely in the Chrzanów registers after 1903 (AP Katowice, not online). Searched as Urbach, Auerbach and Orbach in the Kraków indexes 1930–33 and part of the 1903 death book, without result. Ruled out: Tauba Gitla Urbach (b. 1879, Chrzanów) was née Maltzer, a daughter-in-law of another Urbach family. The Kraków grave 4/24/29 is listed in the cemetery register both as \"Auerbach Samuel\" and as \"Urbach Smiel\" (six other Urbach graves are double-listed the same way), so it cannot be tied to him without dates. The Kraków death book for 1904, and January–May 1905, were read act by act from the scans, with no Urbach/Auerbach/Orbach. The JRI-Poland sound-alike search of Chrzanów and Kraków finds no birth, marriage or death for him or Sprynca.",
       "events": [],
       "sources": [
         "jri_krakow"
@@ -9157,7 +9173,7 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "Iron merchant in Bochnia (1908); former merchant, Kraków (1915)",
-      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Yosef Flor's Page of Testimony (filed by his daughter Sara Monderer, 1956) gives his parents as \"unknown\", so the brother link is still open.",
+      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Yosef Flor's Page of Testimony (filed by his daughter Sara Monderer, 1956) gives his parents as \"unknown\", so the brother link is still open. Henia Fluhr of Bochnia, aged 8, daughter of Józef, died in Kraków on 13 Jan 1904 (Kraków deaths 1904, act 19), probably a daughter of Józef Flor of Bochnia.",
       "events": [
         {
           "date": "1885-07-30",
@@ -11150,6 +11166,30 @@
         {
           "text": "Frajdla-Estera Laks",
           "id": "frajdla_estera_laks"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:41:24Z",
+      "text": "Urbach: the 1904 Kraków death book and the first half of 1905 were read act by act from the scans, and JRI-Poland was searched by sound for every Urbach in Chrzanów and Kraków. Still no trace of Samuel and Sprynca's deaths, and the Kraków grave of \"Smiel Urbach\" turns out to be double-listed as Samuel Auerbach. A side find: Henia Fluhr, daughter of Józef of Bochnia, died in Kraków in 1904.",
+      "links": [
+        {
+          "text": "Samuel and Sprynca",
+          "id": "samuel_urbach"
+        },
+        {
+          "text": "Józef of Bochnia",
+          "id": "jakob_fluhr"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:46:26Z",
+      "text": "Klein: Samuel Falk Mohr's 1905 Manhattan birth certificate (thank you for the download) shows Jennie Mohr née Klein, aged 22, named her first son Samuel Falk. That matches the \"Sam Falk\" on her death certificate, so her father was probably Shmuel Falk Klein, dead by 1905. If Jennie was Leah's sister, he was Leah's father too.",
+      "links": [
+        {
+          "text": "Leah",
+          "id": "leah_klein"
         }
       ]
     }

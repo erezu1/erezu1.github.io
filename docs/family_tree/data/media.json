@@ -699,6 +699,14 @@
      "evidence_source_contains": "marriage certificate 9115"
     },
     {
+     "src": "media/archives/nyc_1905_birth_19178_samuel_falk_mohr.jpg",
+     "thumb": "media/archives/nyc_1905_birth_19178_samuel_falk_mohr.jpg",
+     "link": "https://a860-historicalvitalrecords.nyc.gov/view/1694364",
+     "caption": "Manhattan birth certificate 19178 (1905): Samuel Falk Mohr, son of Abraham Mohr, tailor, b. Hungary, and Jennie née Klein, b. Austria, aged 22",
+     "source": "NYC Municipal Archives, Historical Vital Records",
+     "evidence_source_contains": "Manhattan birth certificate no. 19178"
+    },
+    {
      "src": "media/shorashim/p29_yuta_family.jpg",
      "caption": "Yuta family. Caption: top, from right, Yona and her sister Chani; bottom, from right, Azriel and Leah Yuta (Shorashim p. 29)",
      "source": "Shorashim roots project (family document), p. 29",
@@ -1852,6 +1860,14 @@
      "caption": "Manhattan marriage no. 9115, 5 May 1904: Abraham Mohr and Jeny Klein, 21, born Hungary; bride's parents Josef and Mary Lebowics; witness \"Elias Klein\". Jeny is probably Leah's sister, and Abraham the uncle Regina joined in 1921 (key entries boxed)",
      "source": "NYC Municipal Archives, historical vital records",
      "evidence_source_contains": "marriage certificate 9115"
+    },
+    {
+     "src": "media/archives/nyc_1905_birth_19178_samuel_falk_mohr.jpg",
+     "thumb": "media/archives/nyc_1905_birth_19178_samuel_falk_mohr.jpg",
+     "link": "https://a860-historicalvitalrecords.nyc.gov/view/1694364",
+     "caption": "Manhattan birth certificate 19178 (1905): Samuel Falk Mohr, son of Abraham Mohr, tailor, b. Hungary, and Jennie née Klein, b. Austria, aged 22",
+     "source": "NYC Municipal Archives, Historical Vital Records",
+     "evidence_source_contains": "Manhattan birth certificate no. 19178"
     },
     {
      "src": "media/archives/ungvar_1921_census_kapos_27_jotta_household.jpg",
