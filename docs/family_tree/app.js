@@ -1936,7 +1936,10 @@
         e.type ? H('span', { class: 't-type' }, str(e.type)) : null,
         str(e.text) ? H('span', { class: 't-text' }, linkedText(str(e.text))) : null,
         str(e.place) ? H('span', { class: 't-place' }, placeText(e.place)) : null,
-        str(e.date) && str(e.date) !== shortDate(e.date) ? H('span', { class: 't-place' }, str(e.date)) : null));
+        str(e.date) && str(e.date) !== shortDate(e.date) ? H('span', { class: 't-place' }, str(e.date)) : null,
+        str(e.image) ? H('button', { class: 't-thumb', type: 'button', title: str(e.image_caption) || 'Open document',
+          onclick: () => openLightbox([{ src: str(e.image), caption: str(e.image_caption), link: str(e.link) }], 0) },
+          H('img', { src: str(e.image), alt: str(e.image_caption) || '', loading: 'lazy' })) : null));
     return H('ol', { class: 'timeline' }, dated.map(row),
       undated.length ? H('li', { class: 't-sub', 'aria-hidden': 'true' }, 'Undated') : null,
       undated.map(row));

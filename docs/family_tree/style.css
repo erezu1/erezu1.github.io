@@ -1282,3 +1282,6 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
   .tb-spacer { display: none; }
   .search { margin-left: auto; }
 }
+
+.timeline .t-thumb { display: block; margin: 6px 0 2px; padding: 0; border: 1px solid var(--line2); background: #fff; cursor: zoom-in; max-width: 220px; }
+.timeline .t-thumb img { display: block; width: 100%; height: auto; }

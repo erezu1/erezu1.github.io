@@ -20,13 +20,7 @@
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
      "caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
      "source": "Davar, via the National Library of Israel historical newspapers",
-     "evidence_source_contains": "Davar"
-    },
-    {
-     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
-     "caption": "Davar, 7 Jul 1950: 'Immigrants from Poland' (Galila arrived in Haifa)",
-     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
-     "evidence_source_contains": "Davar, 7 Jul 1950, p. 8 (\"Olim from Poland\")"
+     "evidence_source_contains": "JPress) – Davar"
     },
     {
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
@@ -188,19 +182,13 @@
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
      "caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
      "source": "Davar, via the National Library of Israel historical newspapers",
-     "evidence_source_contains": "Davar"
+     "evidence_source_contains": "JPress) – Davar"
     },
     {
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
      "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",
      "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
      "evidence_source_contains": "National Library of Israel historical press (JPress) · HaDor, no. 502, 6 Jul 1950, p.1"
-    },
-    {
-     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
-     "caption": "Davar, 7 Jul 1950: 'Immigrants from Poland' (Galila arrived in Haifa)",
-     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
-     "evidence_source_contains": "National Library of Israel historical press (JPress) · Davar, 7 Jul 1950"
     },
     {
      "src": "media/shorashim/p50_jacob_polish_id_1950.jpg",
@@ -242,19 +230,13 @@
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
      "caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
      "source": "Davar, via the National Library of Israel historical newspapers",
-     "evidence_source_contains": "Davar"
+     "evidence_source_contains": "JPress) – Davar"
     },
     {
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
      "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",
      "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
      "evidence_source_contains": "National Library of Israel historical press (JPress) · HaDor, no. 502, 6 Jul 1950, p.1"
-    },
-    {
-     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
-     "caption": "Davar, 7 Jul 1950: 'Immigrants from Poland' (Galila arrived in Haifa)",
-     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
-     "evidence_source_contains": "National Library of Israel historical press (JPress) · Davar, 7 Jul 1950"
     },
     {
      "src": "media/shorashim/p19_yehoshua_oksenfeld.jpg",
@@ -2499,6 +2481,14 @@
   "abram_simcha_laks": {
    "images": [
     {
+     "src": "media/archives/pinczow_1829_birth_83_abram_simcha_lax.jpg",
+     "thumb": "media/archives/pinczow_1829_birth_83_abram_simcha_lax.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276718",
+     "caption": "Pińczów births 1829 no. 83: Abram Simche Lax, son of Mendel Lax, Hebrew teacher, and Freydla Estera née Lejzer",
+     "source": "State Archive in Kielce, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "src": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
      "thumb": "media/archives/pinczow_1853_birth_72_maryem_bajla_lax.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
@@ -2843,6 +2833,14 @@
   "mendel_laks": {
    "images": [
     {
+     "src": "media/archives/pinczow_1829_birth_83_abram_simcha_lax.jpg",
+     "thumb": "media/archives/pinczow_1829_birth_83_abram_simcha_lax.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276718",
+     "caption": "Pińczów births 1829 no. 83: Abram Simche Lax, son of Mendel Lax, Hebrew teacher, and Freydla Estera née Lejzer",
+     "source": "State Archive in Kielce, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "src": "media/archives/pinczow_1906_death_10_abram_simcha_laks.jpg",
      "thumb": "media/archives/pinczow_1906_death_10_abram_simcha_laks.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
@@ -2854,6 +2852,14 @@
   },
   "frajdla_estera_laks": {
    "images": [
+    {
+     "src": "media/archives/pinczow_1829_birth_83_abram_simcha_lax.jpg",
+     "thumb": "media/archives/pinczow_1829_birth_83_abram_simcha_lax.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276718",
+     "caption": "Pińczów births 1829 no. 83: Abram Simche Lax, son of Mendel Lax, Hebrew teacher, and Freydla Estera née Lejzer",
+     "source": "State Archive in Kielce, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
     {
      "src": "media/archives/pinczow_1906_death_10_abram_simcha_laks.jpg",
      "thumb": "media/archives/pinczow_1906_death_10_abram_simcha_laks.jpg",

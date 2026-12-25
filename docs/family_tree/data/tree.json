@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T01:28:34Z",
+    "updated": "2026-12-25T01:32:36Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -432,7 +432,7 @@
           "date": "1950-06/07",
           "place": "Warsaw -> Czechoslovakia -> Austria -> Venice -> Haifa",
           "type": "aliyah",
-          "text": "Aged 13 with mother and stepfather; transit visas Italy (issued Warsaw) and Austria; Austrian border police stamp 29 June 1950; Venezia stamps ~30 June / 2 July 1950; train to Venice, ship to Haifa (ship not named)"
+          "text": "Aged 13 with mother and stepfather; transit visas Italy (issued Warsaw) and Austria; Austrian border police stamp 29 June 1950; Venezia stamps ~30 June / 2 July 1950; train to Venice, ship to Haifa (ship not named in his papers)"
         },
         {
           "date": "1950-52",
@@ -480,7 +480,10 @@
           "date": "1950-07-06",
           "place": "Haifa",
           "type": "immigration",
-          "text": "Probably arrived on the S.S. Galila from Venice with 680 immigrants from Poland"
+          "text": "Probably arrived on the S.S. Galila from Venice with 680 immigrants from Poland",
+          "image": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+          "image_caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127"
         }
       ],
       "sources": [
@@ -488,14 +491,6 @@
         "jacob_id_1950"
       ],
       "evidence": [
-        {
-          "source": "Davar, 7 Jul 1950, p. 8 (\"Olim from Poland\")",
-          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
-          "match": "likely",
-          "claim": "The Galila reached Haifa on 6 Jul 1950 with 680 immigrants from Poland, matching his Austrian (29 Jun) and Venice stamps",
-          "data": "\"גלילה\" באה אתמול לחיפה עם 680 עולים מפולין, ו־50 תיירים. ביום ג׳, 4.7.50, יצאה מוארשה שיירת העולים ה־21, בת 500 איש.",
-          "reason": "Dates of the ship fit his travel stamps; no passenger list found, so the ship is probable, not certain."
-        },
         {
           "source": "National Library of Israel historical press (JPress) – HaDor, no. 502, 6 Jul 1950, p.1",
           "url": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
@@ -509,7 +504,7 @@
           "url": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
           "match": "likely",
           "claim": "Probable ship: the Galila, arriving in Haifa on 6 Jul 1950 from Venice with the Polish immigrant convoy, which fits his Austrian (29 Jun) and Venice (30 Jun–2 Jul) stamps",
-          "data": "'עולים מפולין' – 'Galila' arrived yesterday in Haifa with 580 [OCR; HaDor says 680] immigrants from Poland and 50 tourists. On Tuesday 4.7.50 the 21st immigrant convoy (500 people) left Warsaw; another convoy of 820 will leave on 10.7.50. (Same item: Machane Yisrael B camp, where many Polish immigrants were concentrated, was being emptied.)",
+          "data": "\"גלילה\" באה אתמול לחיפה עם 680 עולים מפולין, ו־50 תיירים. (\"The Galila arrived in Haifa yesterday with 680 immigrants from Poland and 50 tourists.\") 'עולים מפולין' – 'Galila' arrived yesterday in Haifa with 580 [OCR; HaDor says 680] immigrants from Poland and 50 tourists. On Tuesday 4.7.50 the 21st immigrant convoy (500 people) left Warsaw; another convoy of 820 will leave on 10.7.50. (Same item: Machane Yisrael B camp, where many Polish immigrants were concentrated, was being emptied.)",
           "reason": "Same as above: the dates on the family's travel documents match the Galila voyage exactly; the next convoy left Warsaw after the family had already crossed Austria."
         },
         {
@@ -9026,8 +9021,8 @@
       "other_names": [],
       "sex": "M",
       "birth": {
-        "date": "c. 1830",
-        "place": "Pińczów?"
+        "date": "1829-10-21",
+        "place": "Pińczów"
       },
       "death": {
         "date": "1906-04-09",
@@ -9052,6 +9047,14 @@
         "apkielce_pinczow"
       ],
       "evidence": [
+        {
+          "source": "Pińczów civil-religious births 1829, no. 83 (AP Kielce 21/2341/0/-/4)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276718",
+          "match": "document",
+          "claim": "Abram Simche Lax, born 21 Oct 1829 in Pińczów, son of Mendel Lax, Hebrew teacher (bakałarz), aged 43, and Freydla Estera née Lejzer, aged 41 (I checked the scan)",
+          "data": "READ ON THE SCAN (Polish): 'Działo się w mieście Pińczowie dnia dwudziestego ósmego Października tysiąc ośmset dwudziestego dziewiątego roku o godzinie dziewiątej przed południem. Stawił się Starozakonny MENDEL LAX, BAKAŁARZ [Hebrew teacher], tu w Pińczowie zamieszkały, lat czterdzieści trzy liczący, w obecności świadków Starozakonnych Wolfa Szat, posługacza [bóżniczego], lat czterdzieści siedm, i Herszla Pausza(?), czapnika, lat trzydzieści sześć liczącego, tu w Pińczowie zamieszkałych, i okazał nam dziecię płci męskiej urodzone tu w Pińczowie na dniu dwudziestym pierwszym bieżącego miesiąca i roku o godzinie dziewiątej w wieczór z małżonki jego FREYDLI ESTERY z LEJZERÓW [née Lejzer/Leyzer], lat czterdzieści jeden liczącej, któremu przy obrzezaniu nadane zostały imiona ABRAM SIMCHE LAX. Akt ten stawiającemu Ojcu i świadkom przeczytany i przez nich podpisany został.' Signed in Latin script 'Mendel Lax' and in Hebrew by the father, by Wolf Szat, Herszel Pausz(?) and the registrar Jan Możdżyński. In English: Pińczów, 28 October 1829, 9 a.m. Mendel Lax, teacher (bakałarz), 43, of Pińczów, presented a son born in Pińczów on 21 October 1829 at 9 p.m. to his wife Freydla Estera née Lejze",
+          "reason": "The names of child and parents match exactly the 1906 death act of Abram Simcha Laks ('son of Mendel and Frajdla-Estera'), and the date matches his ages: 25 in October 1853 (he turned 24 a week before that act; the age was rounded), 45 in March 1875, and 76 at his death in April 1906 (born October 1829). It also confirms Frajdla's double name Freydla Estera and her maiden name Lejzer (Leyzer), as in the Geneteka index of 1817-1822. New facts: Mendel was a bakałarz (melamed, Hebrew teacher), born c.1786; Freydla Estera born c.1788. Mendel's age (63 in 1849) fits the Mendel Lax who died in Pińcz"
+        },
         {
           "source": "AP Kielce · Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90, scan 201)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
@@ -9095,7 +9098,7 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Beila's mother: \"Giela/Gitla\", 24, in 1853; \"Gitla née Miodownik\", 40, in 1875. Lead to Pacanów: the only early Miodownik in Pińczów, Abram Icek (married there 1859), was a son of Izrael and Mirla Miodownik of Pacanów. An Ezryel Miodownik died in Pacanów in 1878, and Beila named a son Ezriel in 1892, so he may be Gitla's father or brother. Unproven. Round 3: Ezryel Miodownik, cantor of Pacanów (d. 1878, scan checked), and his wife Mirla are her probable parents; linked as possible until a record names her as their daughter. Not among the 88 acts of the 1886 Pińczów death book (read in full). Ezryel and Mirla's only proven child is Abram Icek Miodownik; Pacanów also had a second Miodownik line (Berek and Fajga née Mortkowicz).",
+      "notes": "Beila's mother: \"Giela/Gitla\", 24, in 1853; \"Gitla née Miodownik\", 40, in 1875. Lead to Pacanów: the only early Miodownik in Pińczów, Abram Icek (married there 1859), was a son of Izrael and Mirla Miodownik of Pacanów. An Ezryel Miodownik died in Pacanów in 1878, and Beila named a son Ezriel in 1892, so he may be Gitla's father or brother. Unproven. Round 3: Ezryel Miodownik, cantor of Pacanów (d. 1878, scan checked), and his wife Mirla are her probable parents; linked as possible until a record names her as their daughter. Not among the 88 acts of the 1886 Pińczów death book (read in full). Ezryel and Mirla's only proven child is Abram Icek Miodownik; Pacanów also had a second Miodownik line (Berek and Fajga née Mortkowicz). In Pacanów, Fiszel Miodownik married Perla née Zynger, and Zelik Mansdorf married Hena née Zynger (their children married in 1896); these show Zynger women of Shimon's generation in Pacanów, unlinked to him. Chaim Miodownik and Chana née Wajs of Pacanów (daughters married 1897, 1901) may be Gitla's brother's family.",
       "events": [],
       "sources": [
         "apkielce_pinczow"
@@ -9937,7 +9940,7 @@
       "other_names": [],
       "sex": "M",
       "birth": {
-        "date": "c. 1790s",
+        "date": "c. 1786",
         "place": ""
       },
       "death": {
@@ -9949,11 +9952,19 @@
       "spouse": "frajdla_estera_laks",
       "relation": "",
       "confidence": "probable",
-      "occupation": "",
-      "notes": "Father of Abram Simcha Laks, named in his 1906 death act. Very probably the Mendel Lax who died in Pińczów in 1849 (JRI index, death 77, not yet read). Beila named her first son Mendel in 1875. His 1849 death act is in a Pińczów volume with no online scans.",
+      "occupation": "Hebrew teacher (bakałarz) in Pińczów",
+      "notes": "Father of Abram Simcha Laks, named in his 1906 death act. Very probably the Mendel Lax who died in Pińczów in 1849 (JRI index, death 77, not yet read). Beila named her first son Mendel in 1875. His 1849 death act is in a Pińczów volume with no online scans. Registered his son Abram Simche's birth in 1829 as a Hebrew teacher, aged 43 (b. c. 1786), and signed in Latin and Hebrew letters. Earlier children with Freydla, from the Geneteka index only: Maria Rayzel (1817–1822), Layzer Zaywel (1820), Jakub Judka (1822) and Layb Hersz (d. 1823). Aged 63 in 1849, he fits the Mendel Lax who died in Pińczów that year.",
       "events": [],
       "sources": [],
       "evidence": [
+        {
+          "source": "Pińczów civil-religious births 1829, no. 83 (AP Kielce 21/2341/0/-/4)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276718",
+          "match": "document",
+          "claim": "Abram Simche Lax, born 21 Oct 1829 in Pińczów, son of Mendel Lax, Hebrew teacher (bakałarz), aged 43, and Freydla Estera née Lejzer, aged 41 (I checked the scan)",
+          "data": "READ ON THE SCAN (Polish): 'Działo się w mieście Pińczowie dnia dwudziestego ósmego Października tysiąc ośmset dwudziestego dziewiątego roku o godzinie dziewiątej przed południem. Stawił się Starozakonny MENDEL LAX, BAKAŁARZ [Hebrew teacher], tu w Pińczowie zamieszkały, lat czterdzieści trzy liczący, w obecności świadków Starozakonnych Wolfa Szat, posługacza [bóżniczego], lat czterdzieści siedm, i Herszla Pausza(?), czapnika, lat trzydzieści sześć liczącego, tu w Pińczowie zamieszkałych, i okazał nam dziecię płci męskiej urodzone tu w Pińczowie na dniu dwudziestym pierwszym bieżącego miesiąca i roku o godzinie dziewiątej w wieczór z małżonki jego FREYDLI ESTERY z LEJZERÓW [née Lejzer/Leyzer], lat czterdzieści jeden liczącej, któremu przy obrzezaniu nadane zostały imiona ABRAM SIMCHE LAX. Akt ten stawiającemu Ojcu i świadkom przeczytany i przez nich podpisany został.' Signed in Latin script 'Mendel Lax' and in Hebrew by the father, by Wolf Szat, Herszel Pausz(?) and the registrar Jan Możdżyński. In English: Pińczów, 28 October 1829, 9 a.m. Mendel Lax, teacher (bakałarz), 43, of Pińczów, presented a son born in Pińczów on 21 October 1829 at 9 p.m. to his wife Freydla Estera née Lejze",
+          "reason": "The names of child and parents match exactly the 1906 death act of Abram Simcha Laks ('son of Mendel and Frajdla-Estera'), and the date matches his ages: 25 in October 1853 (he turned 24 a week before that act; the age was rounded), 45 in March 1875, and 76 at his death in April 1906 (born October 1829). It also confirms Frajdla's double name Freydla Estera and her maiden name Lejzer (Leyzer), as in the Geneteka index of 1817-1822. New facts: Mendel was a bakałarz (melamed, Hebrew teacher), born c.1786; Freydla Estera born c.1788. Mendel's age (63 in 1849) fits the Mendel Lax who died in Pińcz"
+        },
         {
           "source": "AP Kielce · Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90, scan 201)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
@@ -9966,12 +9977,12 @@
     },
     {
       "id": "frajdla_estera_laks",
-      "name": "Frajdla-Estera Laks",
+      "name": "Frajdla Estera Laks née Lejzer",
       "hebrew": "",
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "c. 1800",
+        "date": "c. 1788",
         "place": ""
       },
       "death": null,
@@ -9981,10 +9992,18 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Mother of Abram Simcha Laks; her maiden name is \"unknown\" in his 1906 death act. A weak lead (an 1817 Pińczów birth index entry) gives a Mendel Lax and Frayda Leyzer.",
+      "notes": "Mother of Abram Simcha Laks; her maiden name is \"unknown\" in his 1906 death act. A weak lead (an 1817 Pińczów birth index entry) gives a Mendel Lax and Frayda Leyzer. Her maiden name was Lejzer (Leyzer), probably taken from her father's given name, Eliezer.",
       "events": [],
       "sources": [],
       "evidence": [
+        {
+          "source": "Pińczów civil-religious births 1829, no. 83 (AP Kielce 21/2341/0/-/4)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276718",
+          "match": "document",
+          "claim": "Abram Simche Lax, born 21 Oct 1829 in Pińczów, son of Mendel Lax, Hebrew teacher (bakałarz), aged 43, and Freydla Estera née Lejzer, aged 41 (I checked the scan)",
+          "data": "READ ON THE SCAN (Polish): 'Działo się w mieście Pińczowie dnia dwudziestego ósmego Października tysiąc ośmset dwudziestego dziewiątego roku o godzinie dziewiątej przed południem. Stawił się Starozakonny MENDEL LAX, BAKAŁARZ [Hebrew teacher], tu w Pińczowie zamieszkały, lat czterdzieści trzy liczący, w obecności świadków Starozakonnych Wolfa Szat, posługacza [bóżniczego], lat czterdzieści siedm, i Herszla Pausza(?), czapnika, lat trzydzieści sześć liczącego, tu w Pińczowie zamieszkałych, i okazał nam dziecię płci męskiej urodzone tu w Pińczowie na dniu dwudziestym pierwszym bieżącego miesiąca i roku o godzinie dziewiątej w wieczór z małżonki jego FREYDLI ESTERY z LEJZERÓW [née Lejzer/Leyzer], lat czterdzieści jeden liczącej, któremu przy obrzezaniu nadane zostały imiona ABRAM SIMCHE LAX. Akt ten stawiającemu Ojcu i świadkom przeczytany i przez nich podpisany został.' Signed in Latin script 'Mendel Lax' and in Hebrew by the father, by Wolf Szat, Herszel Pausz(?) and the registrar Jan Możdżyński. In English: Pińczów, 28 October 1829, 9 a.m. Mendel Lax, teacher (bakałarz), 43, of Pińczów, presented a son born in Pińczów on 21 October 1829 at 9 p.m. to his wife Freydla Estera née Lejze",
+          "reason": "The names of child and parents match exactly the 1906 death act of Abram Simcha Laks ('son of Mendel and Frajdla-Estera'), and the date matches his ages: 25 in October 1853 (he turned 24 a week before that act; the age was rounded), 45 in March 1875, and 76 at his death in April 1906 (born October 1829). It also confirms Frajdla's double name Freydla Estera and her maiden name Lejzer (Leyzer), as in the Geneteka index of 1817-1822. New facts: Mendel was a bakałarz (melamed, Hebrew teacher), born c.1786; Freydla Estera born c.1788. Mendel's age (63 in 1849) fits the Mendel Lax who died in Pińcz"
+        },
         {
           "source": "AP Kielce · Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90, scan 201)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
@@ -11914,6 +11933,28 @@
         {
           "text": "Lea Kampf",
           "id": "lea_kamp"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T01:32:36Z",
+      "text": "Laks: Abram Simcha Laks's 1829 Pińczów birth act (scan checked) shows his father Mendel Lax was a Hebrew teacher, born about 1786, and his mother was Freydla Estera née Lejzer, born about 1788. The index adds four older siblings born 1817–1823. Yaakov Urbach's card now shows the Davar clipping on his 1950 arrival.",
+      "links": [
+        {
+          "text": "Abram Simcha Laks",
+          "id": "abram_simcha_laks"
+        },
+        {
+          "text": "Mendel Lax",
+          "id": "mendel_laks"
+        },
+        {
+          "text": "Freydla Estera",
+          "id": "frajdla_estera_laks"
+        },
+        {
+          "text": "Yaakov Urbach's",
+          "id": "jacob"
         }
       ]
     }
