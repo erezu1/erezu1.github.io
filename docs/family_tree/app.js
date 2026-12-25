@@ -15,6 +15,7 @@
   const params = new URLSearchParams(location.search);
   const DATA_URL = safeDataUrl(params.get('data')) || 'data/tree.json';
   const MEDIA_URL = 'data/media.json';
+  const HL_URL = 'data/highlights.json';
   const POLL_MS = 3000;
   const ANIM_MS = 750;
   const FRESH_MS = 4500;
@@ -301,6 +302,7 @@
     online: null, firstLoad: true,
     media: {}, mediaText: null, fanBounds: null,
     places: null, placesText: null, pIdx: null, placeSel: null, journey: null,
+    highlights: null, hlText: null, hl: false,
   };
 
   // ------------------------------------------------------------------ media
@@ -2111,13 +2113,15 @@
   // ------------------------------------------------------------------ address: #view=…&person=… / &place=…
   // (a function declaration, and no outer consts: it runs while `state` is being built)
   function parseHash(h = location.hash) {
-    const VIEWS = ['pedigree', 'fan', 'map'];
+    const VIEWS = ['pedigree', 'fan', 'map', 'highlights'];
     const q = new URLSearchParams(String(h).replace(/^#/, ''));
     const v = q.get('view'), place = q.get('place') || null, person = q.get('person') || null;
     // old links: a place implies the map, anything else the pedigree
     return { view: VIEWS.includes(v) ? v : place ? 'map' : (person ? 'pedigree' : null), place, person, explicit: VIEWS.includes(v) };
   }
-  function hashFor({ view = state.mode, person = null, place = null } = {}) {
+  function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null } = {}) {
+    // a person or place link always leads to a chart view, never to the Highlights page
+    if (view === 'highlights' && (person || place)) view = place ? 'map' : state.mode;
     let h = '#view=' + view;
     if (place) h += '&place=' + encodeURIComponent(place);
     else if (person) h += '&person=' + encodeURIComponent(person);
@@ -2132,6 +2136,7 @@
 
   function select(id, opts = {}) {
     if (!state.model || !state.model.byId.has(id)) return;
+    closeHighlights();
     state.panelMode = 'person';
     state.placeSel = null;
     state.selected = id;
@@ -2332,6 +2337,7 @@
       const hp = parseHash();
       const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
       if (hp.place) openPlace(hp.place, { replace: true });
+      else if (hp.view === 'highlights' && state.highlights) openHighlights({ fromHistory: true });
       else {
         if (hp.view === 'map') setMode('map', { noHash: true });
         if (pid) select(pid);
@@ -2384,6 +2390,7 @@
     let mediaChanged = false;
     try { mediaChanged = await pollMedia(); } catch (_) { mediaChanged = false; }
     try { if (await pollPlaces()) mediaChanged = true; } catch (_) { /* keep the last gazetteer */ }
+    try { await pollHighlights(); } catch (_) { /* keep the last highlights */ }
     let treeChanged = false;
     try {
       const sep = DATA_URL.includes('?') ? '&' : '?';
@@ -2405,6 +2412,7 @@
       if (!(e instanceof TypeError) && !/^HTTP/.test(String(e && e.message))) console.error(e);
     } finally {
       if (mediaChanged && !treeChanged && state.data) { try { render(); } catch (e) { console.error(e); } }
+      if (state.hl && (mediaChanged || treeChanged || state.hlDirty)) { state.hlDirty = false; try { renderHighlights(); } catch (e) { console.error(e); } }
       setTimeout(poll, POLL_MS);
     }
   }
@@ -2443,6 +2451,7 @@
     $('view-pedigree').setAttribute('aria-pressed', String(mode === 'pedigree'));
     $('view-fan').setAttribute('aria-pressed', String(mode === 'fan'));
     $('view-map').setAttribute('aria-pressed', String(mode === 'map'));
+    syncViewBtns();
     syncRelBtn();
     hideTip();
     syncMapPill();
@@ -2472,9 +2481,18 @@
     state.userMoved = false; state.fitAll = true;
     fitView(true);
   }
-  $('view-pedigree').addEventListener('click', () => setMode('pedigree'));
-  $('view-fan').addEventListener('click', () => setMode('fan'));
-  $('view-map').addEventListener('click', () => setMode('map'));
+  // A view button: from the Highlights page it is a new page (a history entry), so Back returns.
+  function chooseView(mode) {
+    if (mode === 'highlights') { openHighlights(); return; }
+    if (!state.hl) { setMode(mode); return; }
+    closeHighlights();
+    if (mode !== state.mode) setMode(mode, { noHash: true });
+    history.pushState({ mode: state.mode }, '', hashFor({}));
+  }
+  $('view-pedigree').addEventListener('click', () => chooseView('pedigree'));
+  $('view-fan').addEventListener('click', () => chooseView('fan'));
+  $('view-map').addEventListener('click', () => chooseView('map'));
+  $('view-highlights').addEventListener('click', () => chooseView('highlights'));
   document.body.classList.toggle('mode-fan', state.mode === 'fan');
   $('view-pedigree').setAttribute('aria-pressed', String(state.mode === 'pedigree'));
   $('view-fan').setAttribute('aria-pressed', String(state.mode === 'fan'));
@@ -2506,6 +2524,8 @@
       return;
     }
     if (e.key === '/') { e.preventDefault(); focusSearch(); }
+    else if (e.key === 'h' || e.key === 'H') { if (state.highlights) chooseView(state.hl ? state.mode : 'highlights'); }
+    else if (state.hl) { if (e.key === 'v' || e.key === 'V' || e.key === 'm' || e.key === 'M') chooseView(/m/i.test(e.key) ? 'map' : state.mode === 'fan' ? 'pedigree' : 'fan'); else if (e.key === 'l' || e.key === 'L') $('log-toggle').click(); }
     else if (e.key === 'Escape') closePanel();
     else if (e.key === 'f' || e.key === 'F') doFit();
     else if (e.key === 'r' || e.key === 'R') toggleRelatives();
@@ -3725,6 +3745,7 @@
   function openPlace(id, opts = {}) {
     const pl = placeById(id);
     if (!pl) return;
+    closeHighlights();
     if (state.mode !== 'map') setMode('map', { noHash: true });
     state.panelMode = 'place';
     state.placeSel = id;
@@ -3971,12 +3992,166 @@
     tip.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
   }
 
+  // ------------------------------------------------------------------ highlights (#view=highlights)
+  // data/highlights.json: an editorial page of the most striking records, each linked to the
+  // people (their card in the pedigree), the places (the map) and the original record.
+
+  async function pollHighlights() {
+    let text = '';
+    try {
+      const res = await fetch(`${HL_URL}?_=${Date.now()}`, { cache: 'no-store' });
+      text = res.ok ? await res.text() : '';
+    } catch (_) { return false; }
+    if (text === state.hlText) return false;
+    let hd = null;
+    if (text) {
+      try { hd = JSON.parse(text); } catch (_) { return false; }   // mid-write: keep the last good copy
+    }
+    const items = hd && Array.isArray(hd.items) ? hd.items.filter((it) => it && typeof it === 'object' && str(it.title)) : [];
+    state.hlText = text;
+    state.highlights = items.length ? { ...hd, items } : null;
+    $('view-highlights').hidden = !state.highlights;
+    if (!state.highlights && state.hl) chooseView(state.mode);
+    else state.hlDirty = true;
+    return true;
+  }
+
+  function syncViewBtns() {
+    for (const m of ['pedigree', 'fan', 'map']) $('view-' + m).setAttribute('aria-pressed', String(!state.hl && state.mode === m));
+    $('view-highlights').setAttribute('aria-pressed', String(state.hl));
+  }
+
+  function openHighlights(opts = {}) {
+    if (!state.highlights) return;
+    const was = state.hl;
+    state.hl = true;
+    document.body.classList.add('mode-hl');
+    if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
+    hideTip();
+    closeRailOnPhone();
+    syncViewBtns();
+    if (!was || state.hlDirty) { state.hlDirty = false; renderHighlights(); }
+    const box = $('hl');
+    box.hidden = false;
+    // Back to the page restores where the reader was; a fresh visit starts at the top.
+    if (!was) box.scrollTop = opts.fromHistory ? state.hlScroll || 0 : 0;
+    if (!opts.fromHistory && !was) history.pushState({ mode: state.mode, hl: true }, '', '#view=highlights');
+  }
+
+  function closeHighlights() {
+    if (!state.hl) return false;
+    state.hl = false;
+    state.hlScroll = $('hl').scrollTop;
+    document.body.classList.remove('mode-hl');
+    $('hl').hidden = true;
+    syncViewBtns();
+    return true;
+  }
+
+  // The media.json entry for an image src (its caption, source and record link).
+  function mediaBySrc(src) {
+    const ppl = state.media && typeof state.media.people === 'object' && state.media.people ? state.media.people : {};
+    for (const id in ppl) {
+      const e = ppl[id];
+      if (!e || typeof e !== 'object') continue;
+      for (const raw of [e.portrait, ...(Array.isArray(e.images) ? e.images : [])]) {
+        if (raw && raw.src === src) { const it = normItem(raw); if (it && it.src) return it; }
+      }
+    }
+    return null;
+  }
+
+  function renderHighlights() {
+    const box = $('hl');
+    const hd = state.highlights;
+    box.textContent = '';
+    if (!hd) return;
+    const m = state.model;
+    const pics = [];
+    const cards = hd.items.map((it, i) => {
+      let img = null;
+      const s = safeMediaUrl(it.image);
+      if (s) {
+        img = mediaBySrc(s) || { src: s, link: '', caption: str(it.caption), source: str(it.credit), credit: '' };
+        if (str(it.caption)) img = { ...img, caption: str(it.caption) };
+        img.n = pics.push(img) - 1;
+      }
+      return { it, img, lead: i === 0 };
+    });
+
+    const personChip = (id) => {
+      const p = m && m.byId.get(id);
+      if (!p) return null;
+      const line = personLine(id);
+      return H('a', {
+        class: 'hl-chip hl-person', href: '#view=pedigree&person=' + encodeURIComponent(id),
+        style: `--lc: ${line ? `var(--l-${line})` : 'var(--ink3)'}`, title: `Open ${displayName(p)} in the pedigree`,
+        onclick: (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+          e.preventDefault();
+          closeHighlights();
+          if (state.mode !== 'pedigree') setMode('pedigree', { noHash: true });
+          select(id, { center: true, push: true });
+        },
+      }, H('i', { 'aria-hidden': 'true' }), displayName(p));
+    };
+    const placeChip = (id) => {
+      const pl = placeById(id);
+      if (!pl) return null;
+      return H('a', {
+        class: 'hl-chip hl-place', href: '#view=map&place=' + encodeURIComponent(id), title: `Show ${pl.name} on the map`,
+        onclick: (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+          e.preventDefault();
+          openPlace(id, { peek: isPhone() });
+        },
+      }, H('i', { 'aria-hidden': 'true' }), pl.name);
+    };
+
+    const card = ({ it, img, lead }) => {
+      const people = (Array.isArray(it.people) ? it.people : []).map((x) => personChip(String(x))).filter(Boolean);
+      const places = (Array.isArray(it.places) ? it.places : []).map((x) => placeChip(String(x))).filter(Boolean);
+      const link = safeMediaUrl(it.link);
+      const fig = img ? H('figure', { class: 'hl-fig' },
+        H('button', {
+          type: 'button', class: 'hl-img-btn', 'aria-label': `Enlarge the image: ${img.caption || str(it.title)}`,
+          onclick: () => openLightbox(pics, img.n),
+        }, H('img', { src: img.thumb || img.src, alt: img.caption || '', loading: lead ? null : 'lazy', decoding: 'async',
+          referrerpolicy: isRemote(img.src) ? 'no-referrer' : null,
+          onerror: (e) => { const f = e.target.closest('figure'); if (f) f.classList.add('hl-fig-failed'); } })),
+        H('figcaption', null,
+          img.caption ? H('span', { class: 'hl-cap' }, img.caption) : null,
+          img.source || img.credit ? H('span', { class: 'hl-src' }, img.source || img.credit) : null)) : null;
+      return H('article', { class: `hl-card${lead ? ' hl-lead' : ''}${img ? '' : ' hl-noimg'}`, id: it.id ? 'hl-' + str(it.id) : null },
+        fig,
+        H('div', { class: 'hl-text' },
+          str(it.kicker) ? H('div', { class: 'hl-kicker' }, str(it.kicker)) : null,
+          H(lead ? 'h2' : 'h3', { class: 'hl-h' }, str(it.title)),
+          str(it.body) ? H('p', { class: 'hl-body' }, str(it.body)) : null,
+          people.length ? H('div', { class: 'hl-chips' }, people) : null,
+          places.length ? H('div', { class: 'hl-chips hl-chips-pl' }, places) : null,
+          link ? H('a', { class: 'hl-rec', href: link, target: '_blank', rel: 'noopener noreferrer' },
+            H('span', { class: 'hl-rec-go' }, 'See the record ↗'),
+            str(it.link_label) ? H('span', { class: 'hl-rec-src' }, str(it.link_label)) : null) : null));
+    };
+
+    put(box, H('div', { class: 'hl-page' },
+      H('header', { class: 'hl-head' },
+        H('div', { class: 'hl-eyebrow' }, 'From the research'),
+        H('h2', { class: 'hl-title' }, str(hd.title) || 'Highlights'),
+        str(hd.dek) ? H('p', { class: 'hl-dek' }, str(hd.dek)) : null),
+      cards.length ? card(cards[0]) : null,
+      cards.length > 1 ? H('div', { class: 'hl-grid' }, cards.slice(1).map(card)) : null));
+  }
+
   // ------------------------------------------------------------------ history (#person= / #place=)
 
   window.addEventListener('popstate', (e) => {
     if (!state.model) return;
     const hs = e.state || {};
     const hp = parseHash();
+    if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true }); return; }
+    closeHighlights();
     if (hp.place) { openPlace(hp.place, { fromHistory: true }); return; }
     const view = hp.view || hs.mode || 'pedigree';
     const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;

@@ -1,0 +1,167 @@
+{
+  "title": "Highlights",
+  "dek": "The most striking records and discoveries so far: the documents that moved a line back a generation, explained a mystery, or simply tell a story. Each one links to the people, the places and the original record.",
+  "items": [
+    {
+      "id": "galila",
+      "kicker": "1950 · Warsaw to Haifa",
+      "title": "A boy of 13, and a ship called Galila",
+      "body": "Yaakov's Polish identity card, issued in Warsaw on 19 April 1950, names his parents Salomon and Fryda and gives his last home as Ząbkowice. The stamps on the back trace the way out: an Israeli visa, the Austrian border on 29 June, Venice in the first days of July. On 7 July the newspaper Davar reported that the Galila had docked in Haifa the day before with hundreds of immigrants from Poland. That ship fits his stamps, and it is probably the one that brought him, with his mother and stepfather.",
+      "people": ["jacob", "frida", "yehoshua_oksenfeld"],
+      "places": ["warsaw", "zabkowice", "venice", "haifa"],
+      "image": "media/shorashim/p50_jacob_polish_id_1950.jpg",
+      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+      "link_label": "Davar, 7 Jul 1950"
+    },
+    {
+      "id": "amsterdam",
+      "kicker": "1916 · Amsterdam",
+      "title": "“Urbach recte Fluhr”",
+      "body": "On 30 October 1916 a 20-year-old from Kraków signed the Amsterdam foreigners' register as “Salomon Urbach”. The clerk described a Talmud student, 1.65 m tall, with black hair and brown eyes, who had come from Antwerp on an Austrian passport issued in May 1914. He entered him as “Urbach recte Fluhr”: Urbach, properly Fluhr, after his father Nuchem. The same words follow Shlomo Reuven through an Antwerp police file and an Amsterdam register of about 1930.",
+      "people": ["shlomo_reuven", "chaim_nachum_flor"],
+      "places": ["amsterdam", "antwerp", "krakow"],
+      "image": "media/archives/amsterdam_1916_foreigners_register_urbach_recte_fluhr_detail.jpg",
+      "link": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
+      "link_label": "Amsterdam City Archives"
+    },
+    {
+      "id": "surname",
+      "kicker": "1910 · Kraków",
+      "title": "Why the family is called Urbach",
+      "body": "In the 1910 census of Kazimierz, Nuchem Flur and Rozalia (Reizel) Urbach share a home at ul. Berka Joselewicza 9, both listed as single, with six children, every one under her surname. Their marriage was a religious one, which Austrian law did not recognise, so the children were registered as illegitimate and carried their mother's name. The couple registered a civil marriage only on 3 April 1930, when he was 59 and she 58. That is how a family of Fluhrs became the Urbachs.",
+      "people": ["chaim_nachum_flor", "reizel_urbach", "shlomo_reuven", "zeev_flor", "gitla_urbach"],
+      "places": ["kazimierz", "krakow"],
+      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
+      "link_label": "Gesher Galicia, Kraków residents 1910"
+    },
+    {
+      "id": "podgorze-1895",
+      "kicker": "1895 · Podgórze",
+      "title": "One entry, three generations",
+      "body": "Entry 267 in the Podgórze birth register of 1895 records Salomon Riwen, born on 30 December: Shlomo Reuven, Yaakov's father. It names his father, Nuchem Fluhr, a manufacturer of lubricants, and his mother Reizel, “daughter of Samuel and Sprince Urbach of Chrzanów”. Those two names carry the Urbach line back to people born around the 1840s. The sandek at the circumcision was a Jakób Fluhr, probably Nuchem's father.",
+      "people": ["shlomo_reuven", "chaim_nachum_flor", "reizel_urbach", "samuel_urbach", "sprynca_urbach", "jakob_fluhr"],
+      "places": ["podgorze", "chrzanow"],
+      "image": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+      "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+      "link_label": "Podgórze births 1895"
+    },
+    {
+      "id": "frisch-1889",
+      "kicker": "1889 · Bochnia",
+      "title": "“I acknowledge paternity”",
+      "body": "The same pattern runs a generation further back. At the birth of his son Isaak in November 1889, Jakób Flühr, an iron dealer of Bochnia, signed the register: “Przyznaję się do ojcowstwa”, I acknowledge paternity. The mother, Beila Frisch, is entered as unmarried, the daughter of the late Rubin Frisch, a liquor-lease holder, and of Chaja Estera née Wohlmuth of Kopaliny. When she died in Kraków in 1916 she was “Beile Flühr recte Frisch, widow of Jakób Flühr”. Jakób and Beile are probably Nuchem's parents.",
+      "people": ["jakob_fluhr", "beile_frisch", "isaak_fluhr", "rubin_frisch", "chaja_estera_wohlmuth", "chaim_nachum_flor"],
+      "places": ["bochnia", "kopaliny", "krakow"],
+      "image": "media/archives/bochnia_births_1889_akt149_paternity_jakob_fluhr.jpg",
+      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+      "link_label": "Bochnia births 1889, act 149"
+    },
+    {
+      "id": "journey",
+      "kicker": "1940–1946 · Siberia and Kazakhstan",
+      "title": "Three years old, on a freight train east",
+      "body": "In 1940 Soviet soldiers deported Frida, three-year-old Yaakov, his brother Nachum and two of Frida's brothers from Bolechów, by truck and then by freight train, to a labour camp in the Novosibirsk region where the women carried bricks. Released after the Polish–Soviet agreement, they reached Dzhusaly in Kazakhstan in 1942, and Nachum died of tuberculosis in a hospital in the Kyzylorda region in 1943. The memorial book of Bolechów describes the same special train that took the refugees who refused Soviet citizenship to Siberia.",
+      "people": ["jacob", "frida", "nachum", "eli_zinger", "yaakov_zinger"],
+      "places": ["bolechow", "novosibirsk", "dzhusaly", "kyzylorda"],
+      "image": "media/shorashim/p21_jacob_journey_map.jpg",
+      "link": "https://www.jewishgen.org/yizkor/bolekhov/bol117.html",
+      "link_label": "Memorial Book of Bolechów"
+    },
+    {
+      "id": "zinger-1936",
+      "kicker": "1936 · Dąbrowa Tarnowska",
+      "title": "Father and son, acts 35 and 36",
+      "body": "The family remembered that Menachem Mendel Zinger died, apparently of a stroke, on his way to the funeral of his father, Rabbi Shimon. The Dąbrowa Tarnowska death register fits the story: act 35 of 1936 is Szymon Singer, aged 82, and act 36, directly after it, is Mendel Singer of Szczucin, aged 60. The register also moves both deaths from 1938, as the family recalled them, to 1936.",
+      "people": ["menachem_mendel_zinger", "shimon_zinger", "frida"],
+      "places": ["dabrowa_tarnowska", "szczucin"],
+      "image": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672",
+      "link_label": "Dąbrowa Tarnowska deaths 1936"
+    },
+    {
+      "id": "cantor",
+      "kicker": "1878 · Pacanów",
+      "title": "The cantor of Pacanów",
+      "body": "Ezryel Miodownik died in Pacanów on 18 November 1878, aged 67, and his death act calls him the singer of the synagogue: its cantor. He is probably the father of Gitla Miodownik, whose daughter Beila married Shimon Zinger and named a son Ezriel in 1892. Zinger itself means singer, and Pacanów also had a large Zynger family. Music on both sides could explain the name and the family's memory of “Rabbi” Shimon, but that is a guess, not a finding.",
+      "people": ["ezryel_miodownik", "mirla_miodownik", "gitla_miodownik", "beila_laks", "shimon_zinger"],
+      "places": ["pacanow", "pinczow", "szczucin"],
+      "image": "media/archives/pacanow_1878_death_23_ezryel_miodownik.jpg",
+      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15288283?_Jednostka_delta=1&_Jednostka_cur=26",
+      "link_label": "Pacanów deaths 1878, act 23"
+    },
+    {
+      "id": "yona",
+      "kicker": "1944 · Auschwitz-Birkenau",
+      "title": "Notes across the fence",
+      "body": "In Birkenau, Yona worked in the camp kitchen, smuggled food through tunnels under the fences, and exchanged notes with her eldest son Shimon across a fence. In the family's account he died after the war had ended, believing she was dead; her husband Jakab had died in 1939, and none of her four sons survived. She came home to Ungvár with four nieces, married them off and sent them to Israel, and brought back a camp fork stamped with the emblem of the German police.",
+      "people": ["yona_yuta", "yona_son_shimon", "yona_son_miklos", "yona_son_ochi", "yona_son_lojos", "yona_husband1"],
+      "places": ["auschwitz", "ungvar"],
+      "image": "media/shorashim/p30_yona_first_family.jpg"
+    },
+    {
+      "id": "yad-vashem",
+      "kicker": "Yad Vashem · Pages of Testimony",
+      "title": "Names written down by the survivors",
+      "body": "Much of what is known about the family's victims comes from Pages of Testimony that relatives filed at Yad Vashem. Grandmother Leah, as Lea Friedman, filed pages for the four sons Yona lost, Shimon, Ochi, Miklós and Zoltán, calling herself their sister. Charlotte filed for her father Ferenc and her siblings Lajos, Ignác and Etta, and Shalom Yaakov Zinger for his mother Dvora, his sister Ester and his brothers. Parents' names on such pages took four lines of the tree a generation further back.",
+      "people": ["leah_k", "yona_son_shimon", "yona_son_ochi", "yona_son_miklos", "yona_son_lojos", "charlotte", "ephraim_farkas", "yaakov_zinger", "dvora_kamp"],
+      "places": ["ungvar", "munkacs", "auschwitz"],
+      "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+      "link": "https://collections.yadvashem.org/en/names/1480229",
+      "link_label": "Page of Testimony for Shimon Keszler"
+    },
+    {
+      "id": "ungvar-1921",
+      "kicker": "1921 · Ungvár",
+      "title": "The Jota family at Kapos utca 27",
+      "body": "The 1921 census of Ungvár finds Yona's family at Kapos utca 27. Her father Izrael Jota, born in May 1866 in Galicia, probably in Podkamień near Brody, sold vegetables at the market. Her mother Léni was born in Ungvár in 1869, and with them were the daughters Regina, Antonia (Yona) and Hani. The sheet also shows that Azriel was not a native of Ungvár but an immigrant from Galicia.",
+      "people": ["azriel_yuta", "leah_klein", "yuta_regina", "yona_yuta", "yuta_chana"],
+      "places": ["ungvar", "podkamien"],
+      "image": "media/archives/ungvar_1921_census_kapos_27_jotta_household.jpg",
+      "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+      "link_label": "Hungaricana, 1921 census"
+    },
+    {
+      "id": "ellis-island",
+      "kicker": "1921 · Ellis Island",
+      "title": "Regina sails to her uncle in New York",
+      "body": "Months after that census, on 3 September 1921, the S.S. Princess Matoika brought “Regina Jottova”, 17, a servant from Uzhhorod, to New York. Her manifest names her father Izrael at Kapus utca 27 and sends her to her uncle Abraham Mohr on Third Avenue. His wife Jennie née Klein was probably Leah's sister: their first son, born in Manhattan in 1905, was named Samuel Falk, probably after Jennie's late father, Shmuel Falk Klein. In the family's account, Regina was Yona's only close relative to survive.",
+      "people": ["yuta_regina", "azriel_yuta", "leah_klein", "yona_yuta"],
+      "places": ["ungvar", "new_york"],
+      "image": "media/archives/nyc_1905_birth_19178_samuel_falk_mohr.jpg",
+      "link": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
+      "link_label": "Ellis Island passenger list"
+    },
+    {
+      "id": "typhus-1885",
+      "kicker": "1885 · Kis Szolyva",
+      "title": "An innkeeper's death in the Carpathians",
+      "body": "On 9 January 1885 Leib Hersch Friedman, an innkeeper of Kis Szolyva, died of typhus at 35, and was buried the next day at Alsó-Verecke. His son Shmiel, Yosef Friedman's father, was about nine. The death register names his parents, Chaim Ber and Freide, a generation no other record had reached, and his widow Rachel. Fifty-five years later typhus, apparently, also killed Shlomo Reuven Urbach in Bolechów, on the other side of the family.",
+      "people": ["leib_hersch_friedman", "chaim_ber_friedman_sr", "freide_friedman", "ruchel_friedman", "shmiel_f", "shlomo_reuven"],
+      "places": ["kis_szolyva", "bolechow"],
+      "image": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+      "link": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606,_%D0%BE%D0%BF._16,_%D1%81%D0%BF%D1%80_6._1871-1895._%D0%92%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD._%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C.pdf&page=36",
+      "link_label": "Volovets deaths 1885"
+    },
+    {
+      "id": "breshch",
+      "kicker": "1834 · Linkuva",
+      "title": "The oldest names in the tree",
+      "body": "The earliest-born people in the tree are Ovsei (Govsei) Breshch, son of Abram, and his wife Toube, entered in the 1834 revision list of Linkuva, Lithuania, at 50 and 55: born around 1784 and 1779. Their son Movsha appears in an earlier list, of 1818, as “Movsha son of Govsei”. From him the Russian tax lists lead down to Glika Breshch, who married Ben Zion Katz in Linkuva in 1906. The step from Movsha to his son Izrael is likely but not yet proven, so these oldest names are marked as possible.",
+      "people": ["ovsei_breshch", "toube_breshch", "movsha_breshch", "izrael_breshch", "gelika_katz"],
+      "places": ["linkuva"],
+      "link": "https://www.jewishgen.org/databases/Lithuania/",
+      "link_label": "LitvakSIG revision lists"
+    },
+    {
+      "id": "trowel",
+      "kicker": "1945 · Johannesburg",
+      "title": "A silver trowel",
+      "body": "On 26 August 1945 Israel Katz, president of the Sydenham Highlands North Hebrew Congregation in Johannesburg, laid the foundation stone of its synagogue and was given an engraved silver trowel, which the family kept. Thirty years earlier, aged about three, he had been listed in Lithuania among deportees returning to Pandėlys, in the household of his grandfather Sholom Kats. His parents, Ben Zion and Glika, stayed in Riga, and were murdered there.",
+      "people": ["israel_katz", "ben_zion_katz", "gelika_katz", "shalom_katz"],
+      "places": ["johannesburg", "riga"],
+      "image": "media/shorashim/p48_israel_katz_trowel.jpg",
+      "link": "https://www.jewishgen.org/databases/Lithuania/",
+      "link_label": "LitvakSIG, Pandėlys 1915"
+    }
+  ]
+}

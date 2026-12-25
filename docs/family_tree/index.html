@@ -52,6 +52,7 @@
           <button type="button" id="view-pedigree" aria-pressed="true" title="Pedigree chart (V)">Pedigree</button>
           <button type="button" id="view-fan" aria-pressed="false" title="Fan chart of direct ancestors (V)">Fan</button>
           <button type="button" id="view-map" aria-pressed="false" title="Map of the places in the family's records (M)">Map</button>
+          <button type="button" id="view-highlights" aria-pressed="false" title="Highlights: the most striking records and discoveries (H)" aria-label="Highlights" hidden><svg class="hl-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8l1.85 3.95 4.3.5-3.18 2.95.85 4.25L8 11.3l-3.82 2.15.85-4.25L1.85 6.25l4.3-.5z"/></svg><span class="hl-lbl">Highlights</span></button>
         </div>
         <div class="line-legend" id="line-legend" aria-label="Family lines"></div>
         <div class="tb-spacer"></div>
@@ -104,6 +105,8 @@
         <div class="map-size" id="map-size"></div>
         <div class="map-credit">Basemap: Natural Earth</div>
       </div>
+
+      <div class="hl" id="hl" role="region" aria-label="Highlights" hidden></div>
 
       <div class="empty" id="empty">Waiting for the first records&hellip;</div>
 
