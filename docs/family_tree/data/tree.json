@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T09:54:34Z",
+    "updated": "2026-12-25T10:06:33Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -1544,15 +1544,15 @@
         "place": "Pińczów, Kielce gubernia (Russian Poland)"
       },
       "death": {
-        "date": "1936",
-        "place": "Dąbrowa Tarnowska"
+        "date": "1936-12-16",
+        "place": "Dąbrowa Tarnowska, ul. Jagiellońska 19"
       },
       "father": "shimon_zinger",
       "mother": "beila_laks",
       "spouse": "dvora_kamp",
       "relation": "father's father's mother's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's mother's father (2nd-great-grandfather). Died apparently of a stroke (brain haemorrhage) on the way to the funeral of his father Rabbi Shimon Zinger. The family account dates this to 1938; the consecutive Dąbrowa Tarnowska death acts 35 (Szymon) and 36 (Mendel) place both deaths in 1936. [Shorashim p. 12, 14]",
+      "notes": "Father's father's mother's father (2nd-great-grandfather). Died apparently of a stroke (brain haemorrhage) on the way to the funeral of his father Rabbi Shimon Zinger. The family account dates this to 1938; the consecutive Dąbrowa Tarnowska death acts 35 (Szymon) and 36 (Mendel) place both deaths in 1936. [Shorashim p. 12, 14] The register refines the family story: he died on 16 Dec 1936, the day after his father's burial, in his father's house in Dąbrowa (ul. Jagiellońska 19), of a cerebral haemorrhage.",
       "events": [
         {
           "date": "1902-09-16",
@@ -1632,6 +1632,14 @@
           "claim": "Ruled out as him: a different Mendel Zinger of Szczucin (b. 1882, wife Karolina, murdered in the Shoah), probably a relative",
           "data": "Mendel Zinger, b. 1882 Szczucin (Dąbrowa, Kraków), merchant, married to Karolina, lived in Szczucin, murdered; submitted by Sala Zinger (niece).",
           "reason": "NOT our Menachem Mendel: wife is Karolina, not Dvora, and he was murdered in the Shoah rather than dying in 1938. He is likely kin, since a second Mendel in the family is plausible if two cousins were named for the same ancestor."
+        },
+        {
+          "source": "Dąbrowa Tarnowska deaths 1936, act 36 (AN Kraków 33/374, scan 18)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672?_Jednostka_delta=1&_Jednostka_cur=18",
+          "match": "document",
+          "claim": "Death",
+          "data": "Mendel Singer, husband of Debora Singer of Szczucin · aged 60 · cerebral haemorrhage · died 16 Dec 1936 at 9 o'clock, ul. Jagiellońska 19 · buried 17 Dec 1936",
+          "reason": "Read from the scan; directly after his father's act 35."
         }
       ],
       "occupation": "Merchant (kupiec) in Szczucin"
@@ -1755,15 +1763,15 @@
         "place": "probably Pińczów"
       },
       "death": {
-        "date": "1936",
-        "place": "Dąbrowa Tarnowska"
+        "date": "1936-12-14?",
+        "place": "Dąbrowa Tarnowska, ul. Jagiellońska 19"
       },
       "father": null,
       "mother": null,
       "spouse": "beila_laks",
       "relation": "3rd-great-grandfather (Jacob's great-grandfather)",
       "confidence": "probable",
-      "notes": "3rd-great-grandfather (jacob's great-grandfather). Rabbi; died 1936 (death act 35, Dąbrowa Tarnowska; the family account says 1938). Oldest generation on the paternal line together with Eliyahu Kamp. [Shorashim p. 12, 14] Lived in Pińczów (Russian Poland) when his son Mendel was born, c. 1875; later in Szczucin (son Ezriel Eliasz born there 1892) and Dąbrowa Tarnowska. The registers are civil and do not give him the title rabbi; that comes from the family account. His and Mendel's deaths are consecutive acts (35, 36) of the same 1936 Dąbrowa register, which fits the story that Mendel died on the way to his father's funeral. In March 1875 he was 21 and \"living with his parents in Pińczów\" (his son Mendel's birth act 27), so his parents were alive there then. Candidate father, unproven: Haskiel (Chaskiel) Zyngier, small trader of Pińczów, son of the late Haim Josek and Sara (1858 marriage act 34), with wives Sora née Lubelska (d. c. 1857) and Maryem Füx (m. 1858); but Shimon's own birth is not in the Pińczów indexes and no record names his parents. No civil record calls him a rabbi. Round 2: every entry of the Pińczów birth indexes for 1853–55 was read on the scans, and he is not there, so he was born elsewhere or never registered. Sora Zyngier, first wife of the candidate father Haskel, died in Pińczów on 30 Mar 1857 aged 30, leaving two small children (act 18, read on the scan); only one of them (Etla, 1853) is in the Pińczów births, so Shimon could be the other, but nothing proves it. Lead: Pacanów, 10 km from Szczucin, had a large Zynger family; its pre-1875 registers have not been found online. Szczucin has no entry in the 1912 rabbinic directory Ohalei Shem (checked by Erez), so Shimon was probably not an officially listed community rabbi there; the family's \"Rabbi\" may reflect his learning, or a cantor or teacher's role. A Zynger family lived in Pacanów in the 1840s–60s: Perla née Zynger married Fiszel Lejb Miodownik there, and their son Mordka married in Pacanów in 1889. This ties the Zyngers and Miodowniks to the same small town a generation before Shimon married Beila Laks. Pacanów's registers before 1875 are not online. Note on the name: Zinger (singer) came down Shimon's own father's line. His wife Beila's grandfather Ezryel Miodownik was a cantor, but that is on her side, so it cannot explain the surname; at most it may lie behind the family's memory of \"Rabbi\" Shimon.",
+      "notes": "3rd-great-grandfather (jacob's great-grandfather). Rabbi; died 1936 (death act 35, Dąbrowa Tarnowska; the family account says 1938). Oldest generation on the paternal line together with Eliyahu Kamp. [Shorashim p. 12, 14] Lived in Pińczów (Russian Poland) when his son Mendel was born, c. 1875; later in Szczucin (son Ezriel Eliasz born there 1892) and Dąbrowa Tarnowska. The registers are civil and do not give him the title rabbi; that comes from the family account. His and Mendel's deaths are consecutive acts (35, 36) of the same 1936 Dąbrowa register, which fits the story that Mendel died on the way to his father's funeral. In March 1875 he was 21 and \"living with his parents in Pińczów\" (his son Mendel's birth act 27), so his parents were alive there then. Candidate father, unproven: Haskiel (Chaskiel) Zyngier, small trader of Pińczów, son of the late Haim Josek and Sara (1858 marriage act 34), with wives Sora née Lubelska (d. c. 1857) and Maryem Füx (m. 1858); but Shimon's own birth is not in the Pińczów indexes and no record names his parents. No civil record calls him a rabbi. Round 2: every entry of the Pińczów birth indexes for 1853–55 was read on the scans, and he is not there, so he was born elsewhere or never registered. Sora Zyngier, first wife of the candidate father Haskel, died in Pińczów on 30 Mar 1857 aged 30, leaving two small children (act 18, read on the scan); only one of them (Etla, 1853) is in the Pińczów births, so Shimon could be the other, but nothing proves it. Lead: Pacanów, 10 km from Szczucin, had a large Zynger family; its pre-1875 registers have not been found online. Szczucin has no entry in the 1912 rabbinic directory Ohalei Shem (checked by Erez), so Shimon was probably not an officially listed community rabbi there; the family's \"Rabbi\" may reflect his learning, or a cantor or teacher's role. A Zynger family lived in Pacanów in the 1840s–60s: Perla née Zynger married Fiszel Lejb Miodownik there, and their son Mordka married in Pacanów in 1889. This ties the Zyngers and Miodowniks to the same small town a generation before Shimon married Beila Laks. Pacanów's registers before 1875 are not online. Note on the name: Zinger (singer) came down Shimon's own father's line. His wife Beila's grandfather Ezryel Miodownik was a cantor, but that is on her side, so it cannot explain the surname; at most it may lie behind the family's memory of \"Rabbi\" Shimon. His death act (1936 no. 35) leaves the parents' column blank. The candidate father Haskiel (Haskel) Zinger of Pińczów died on 8 Jan 1894 aged 68, son of Haim Josek and Laja (Pińczów deaths 1893 no. 88); in May 1875 he registered a son, Majlich Fiszel, six weeks after Shimon registered Mendel \"living with his parents\". He was the only Zinger household head of the right age in Pińczów then, but no record names him as Shimon's father, and no grandson was named Chaskel. The Pińczów birth indexes for 1852–57 have now all been read with no Zinger birth; Shimon and Beila did not marry civilly in Pińczów in 1871–75.",
       "events": [
         {
           "date": "1875-04-01",
@@ -1813,6 +1821,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "3rd-great-grandfather (Jacob's great-grandfather) · d. 1938"
+        },
+        {
+          "source": "Dąbrowa Tarnowska deaths 1936, act 35 (AN Kraków 33/374, scan 18)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672?_Jednostka_delta=1&_Jednostka_cur=18",
+          "match": "document",
+          "claim": "Death",
+          "data": "Szymon Singer · widower · aged 82 · heart attack · died c. 14 Dec 1936 at ul. Jagiellońska 19 · registered and buried 15 Dec 1936 · parents not named",
+          "reason": "Read from the scan; the next act is his son Mendel."
         }
       ],
       "occupation": "Labourer/craftsman (wyrobnik) in Szczucin, 1902; 'Rabbi' in the family account only"
@@ -12977,6 +12993,20 @@
         {
           "text": "Rebecca Ostroff",
           "id": "rivka_ostroff"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T10:06:33Z",
+      "text": "Zinger: the 1936 Dąbrowa death register, read in full, shows Shimon Zinger died aged 82 and was buried on 15 December; his son Mendel died the next morning, 16 December, in the same house at ul. Jagiellońska 19, of a cerebral haemorrhage. The candidate father of Shimon, Haskel Zinger of Pińczów, died in 1894, son of Haim Josek and Laja; still unproven.",
+      "links": [
+        {
+          "text": "Shimon Zinger",
+          "id": "shimon_zinger"
+        },
+        {
+          "text": "Mendel",
+          "id": "menachem_mendel_zinger"
         }
       ]
     }

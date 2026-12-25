@@ -1607,6 +1607,14 @@
      "evidence_source_contains": "Szczucin PSA Fond 375"
     },
     {
+     "src": "media/archives/dabrowa_1936_death_35_szymon_singer_36_mendel_singer.jpg",
+     "thumb": "media/archives/dabrowa_1936_death_35_szymon_singer_36_mendel_singer.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672?_Jednostka_delta=1&_Jednostka_cur=18",
+     "caption": "Dąbrowa Tarnowska deaths 1936, acts 35 and 36: Szymon Singer (82) and, the next day, his son Mendel Singer of Szczucin (60)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020933_372_1476/185.jpg",
      "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020933_372_1476/185.jpg",
      "link": "https://collections.yadvashem.org/en/names/920870",
@@ -1676,12 +1684,36 @@
      "evidence_source_contains": "births 1875, akt 27"
     },
     {
+     "src": "media/archives/pinczow_1875_birth_64_majlich_fiszel_zinger_father_haskel.jpg",
+     "thumb": "media/archives/pinczow_1875_birth_64_majlich_fiszel_zinger_father_haskel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=21",
+     "caption": "Pińczów births 1875, no. 64: Majlich Fiszel, son of Haskel Zinger, 50 (candidate father of Shimon)",
+     "source": "State Archive in Kielce, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
+     "src": "media/archives/pinczow_1893_death_88_haskel_zinger.jpg",
+     "thumb": "media/archives/pinczow_1893_death_88_haskel_zinger.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276758?_Jednostka_delta=1&_Jednostka_cur=137",
+     "caption": "Pińczów deaths 1893, no. 88: Haskel Zinger, d. 8 Jan 1894 aged 68, son of Haim Josek and Laja (candidate father of Shimon; unproven)",
+     "source": "State Archive in Kielce, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "src": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "thumb": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503",
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea (detail, names marked in red)",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "Szczucin PSA Fond 375"
+    },
+    {
+     "src": "media/archives/dabrowa_1936_death_35_szymon_singer_36_mendel_singer.jpg",
+     "thumb": "media/archives/dabrowa_1936_death_35_szymon_singer_36_mendel_singer.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/19203672?_Jednostka_delta=1&_Jednostka_cur=18",
+     "caption": "Dąbrowa Tarnowska deaths 1936, acts 35 and 36: Szymon Singer (82) and, the next day, his son Mendel Singer of Szczucin (60)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
     }
    ]
   },
