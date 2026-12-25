@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T14:20:10Z",
+    "updated": "2026-12-25T14:36:20Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -25,16 +25,20 @@
       "notes": "Self. Triplet (with Yael and Tomer). Birth weight 1090 g. Name Erez = cedar (Psalms 92). Second name Yosef (namesake not stated; possibly great-grandfather Yosef Friedman, d. 1987 - inference). Co-author of this project (PDF metadata: 'Erez and Yael Urbach', file dated Feb 2017; project written in 7th grade, c. 2005-06). [Shorashim p. 5, 9, 12, 27, 52]",
       "events": [
         {
-          "date": "",
+          "date": "c. 2006",
           "place": "Rehovot",
           "type": "residence",
-          "text": "Lives with parents and siblings in Rehovot"
+          "text": "Lives with parents and siblings in Rehovot",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1999",
           "place": "Rehovot",
           "type": "education",
-          "text": "Bechor Levi elementary school from age 6.5; then Amos De-Shalit junior high, Rehovot"
+          "text": "Bechor Levi elementary school from age 6.5; then Amos De-Shalit junior high, Rehovot",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -199,49 +203,65 @@
           "date": "1963",
           "place": "Ramat Chen",
           "type": "residence",
-          "text": "Lived in Ramat Chen until one month old, then Petah Tikva"
+          "text": "Lived in Ramat Chen until one month old, then Petah Tikva",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "c. 1969–79",
           "place": "Petah Tikva",
           "type": "education",
-          "text": "Netzach Israel - Banim school; then Nachal Yitzhak yeshiva high school in Moshav Nehalim"
+          "text": "Netzach Israel - Banim school; then Nachal Yitzhak yeshiva high school in Moshav Nehalim",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1979",
           "place": "Poughkeepsie, New York",
           "type": "migration",
-          "text": "At 16 moved with family to Poughkeepsie; boarding school in New York City"
+          "text": "At 16 moved with family to Poughkeepsie; boarding school in New York City",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1981",
           "place": "Israel",
           "type": "return",
-          "text": "Returned alone after two years while parents stayed in USA"
+          "text": "Returned alone after two years while parents stayed in USA",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "after 1981",
           "place": "Bar-Ilan University",
           "type": "education",
-          "text": "Physics and computer science (Atuda academic reserve)"
+          "text": "Physics and computer science (Atuda academic reserve)",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "after 1981",
           "place": "",
           "type": "military",
-          "text": "Five years in the Israeli Air Force; met Esti Friedman during service (at a military dentist)"
+          "text": "Five years in the Israeli Air Force; met Esti Friedman during service (at a military dentist)",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1989",
           "place": "",
           "type": "marriage",
-          "text": "Married Esti Friedman"
+          "text": "Married Esti Friedman",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.2006",
           "place": "Weizmann Institute",
           "type": "occupation",
-          "text": "Worked as programmer; then computer-science student at Weizmann Institute"
+          "text": "Worked as programmer; then computer-science student at Weizmann Institute",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -283,37 +303,57 @@
           "date": "1972",
           "place": "USSR -> Vienna -> Lod -> Dimona",
           "type": "aliyah",
-          "text": "Aged 3, with parents and grandmother Yona, after 5 years as refuseniks; train to Vienna, flight to Lod, absorption center in Dimona (~half a year)"
+          "text": "Aged 3, with parents and grandmother Yona, after 5 years as refuseniks; train to Vienna, flight to Lod, absorption center in Dimona (~half a year)",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1973",
           "place": "Tel Aviv (Nahalat Yitzhak)",
           "type": "residence",
-          "text": "Moved at age 3.5"
+          "text": "Moved at age 3.5",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1974",
           "place": "Hod HaSharon",
           "type": "residence",
-          "text": "Moved at age 5; Mamlakhti Aleph school, HaRishonim junior high, high-school biology major"
+          "text": "Moved at age 5",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "c. 1975–87",
+          "place": "Hod HaSharon",
+          "type": "education",
+          "text": "Mamlakhti Aleph school, HaRishonim junior high, high-school biology major",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "c. 1987–89",
           "place": "",
           "type": "military",
-          "text": "IDF dental assistant"
+          "text": "IDF dental assistant",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1989",
           "place": "",
           "type": "marriage",
-          "text": "Married Shlomo Urbach"
+          "text": "Married Shlomo Urbach",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "",
           "place": "",
           "type": "education",
-          "text": "BA social sciences (Open University), parent-group facilitation (Bar-Ilan), MA art therapy (Lesley University)"
+          "text": "BA social sciences (Open University), parent-group facilitation (Bar-Ilan), MA art therapy (Lesley University)",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -349,133 +389,173 @@
       "spouse": "shoshana",
       "relation": "paternal grandfather",
       "confidence": "confirmed",
-      "notes": "Paternal grandfather. Born to a religious family. Story told to the children 'with a map in hand' and recorded. Map p21: Bolechów -> Novosibirsk -> Dzhusaly -> Ząbkowice -> Venice -> Haifa. The PDF does NOT say Jacob himself lived in Kraków; it says his FATHER Shlomo Reuven was 'from the city of Kraków'. [Shorashim p. 12, 14, 15, 16, 17, 18, 19, 20, 21, 24, 25, 50, 54]",
+      "notes": "Paternal grandfather. Born to a religious family. Story told to the children 'with a map in hand' and recorded. Map p21: Bolechów -> Novosibirsk -> Dzhusaly -> Ząbkowice -> Venice -> Haifa. The PDF does NOT say Jacob himself lived in Kraków; it says his FATHER Shlomo Reuven was 'from the city of Kraków'. [Shorashim p. 12, 14, 15, 16, 17, 18, 19, 20, 21, 24, 25, 50, 54] His father Shlomo Reuven was 'from the city of Kraków' (Shorashim p. 14).",
       "events": [
-        {
-          "date": "",
-          "place": "Kraków",
-          "type": "note",
-          "text": "His father Shlomo Reuven was 'from the city of Kraków' (Shorashim p. 14)"
-        },
         {
           "date": "1939",
           "place": "Bolechów",
           "type": "war",
-          "text": "Red Army occupied eastern Poland incl. Bolechów; rest of family (Zinger) on German side in Szczucin"
+          "text": "Red Army occupied eastern Poland incl. Bolechów; rest of family (Zinger) on German side in Szczucin",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1940-03-21",
           "place": "Bolechów (Soviet zone)",
           "type": "family",
-          "text": "Father Shlomo Reuven died of typhus; a six-week-old sister died soon after"
+          "text": "Father Shlomo Reuven died of typhus; a six-week-old sister died soon after",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1940",
           "place": "Bolechów -> Siberia",
           "type": "deportation",
-          "text": "Soviet soldiers deported Frida, Jacob (aged 3), Nachum and uncles Eli and Yaakov Zinger by truck then freight train; ~1 month journey; Jacob had measles en route"
+          "text": "Soviet soldiers deported Frida, Jacob (aged 3), Nachum and uncles Eli and Yaakov Zinger by truck then freight train; ~1 month journey; Jacob had measles en route",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1940-41",
           "place": "Novosibirsk oblast, Siberia",
           "type": "labor camp",
-          "text": "Labor camp for women and children; women carried bricks"
+          "text": "Labor camp for women and children; women carried bricks",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1941-42",
           "place": "Dzhusaly, Kyzylorda oblast, Kazakhstan (on Syr Darya)",
           "type": "evacuation",
-          "text": "Released after Polish-Soviet agreement; arrived Dzhusaly 1942 by train/truck aged 4-5; lived in rented mud-brick house"
+          "text": "Released after Polish-Soviet agreement; arrived Dzhusaly 1942 by train/truck aged 4-5; lived in rented mud-brick house",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1942-43",
           "place": "Korean kolkhoz near Dzhusaly",
           "type": "residence",
-          "text": "One winter on a Korean collective farm, returned to Dzhusaly 1943 until war's end"
+          "text": "One winter on a Korean collective farm, returned to Dzhusaly 1943 until war's end",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1943",
           "place": "Kyzylorda",
           "type": "family",
-          "text": "Brother Nachum died of tuberculosis in hospital"
+          "text": "Brother Nachum died of tuberculosis in hospital",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1944-46",
           "place": "Dzhusaly",
           "type": "education",
-          "text": "Tutored for two years by Mrs. Kulik and daughter Chana Kulik (Lithuanian Hebrew-school refugees, later founders of Kibbutz Lohamei HaGeta'ot); learned Russian from neighbour boy"
+          "text": "Tutored for two years by Mrs. Kulik and daughter Chana Kulik (Lithuanian Hebrew-school refugees, later founders of Kibbutz Lohamei HaGeta'ot); learned Russian from neighbour boy",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1946-05",
           "place": "Ząbkowice, Poland",
           "type": "repatriation",
-          "text": "Aged 9, returned with mother to Poland, to Ząbkowice (ID card: 'Ząbkowice'); Jewish school"
+          "text": "Aged 9, returned with mother to Poland, to Ząbkowice (ID card: 'Ząbkowice'); Jewish school",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1947",
           "place": "Ząbkowice",
           "type": "family",
-          "text": "Mother married Yehoshua Oksenfeld"
+          "text": "Mother married Yehoshua Oksenfeld",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1950-04-19",
           "place": "Warsaw",
           "type": "document",
-          "text": "Polish exit identity card (Dowód Tożsamości, Nr D.O. 7666, Seria E 14351): Urbach Jakub, b. 12.2.1937 Bolechów, father Salomon, mother Fryda, single, pupil, Jewish nationality, last residence Ząbkowice, valid to 19 July 1950"
+          "text": "Polish exit identity card (Dowód Tożsamości, Nr D.O. 7666, Seria E 14351): Urbach Jakub, b. 12.2.1937 Bolechów, father Salomon, mother Fryda, single, pupil, Jewish nationality, last residence Ząbkowice, valid to 19 July 1950",
+          "source_ref": 2,
+          "source": "Polish identity card (dowód osobisty), Warsaw, 19 Apr 1950",
+          "image": "media/shorashim/p50_jacob_polish_id_1950.jpg",
+          "image_caption": "Jacob's Polish identity card (dowód tożsamości), issued in Warsaw on 19 Apr 1950: Urbach Jakub, b. 12.2.1937 Bolechów, father Salomon, mother Fryda, last residence Ząbkowice (Shorashim p. 50)"
         },
         {
           "date": "1950-04-26",
           "place": "Warsaw",
           "type": "document",
-          "text": "Israeli immigration visa (Visa d'entrée, Etat d'Israel) issued at Warsaw"
+          "text": "Israeli immigration visa (Visa d'entrée, Etat d'Israel) issued at Warsaw",
+          "source_ref": 3,
+          "source": "Israeli immigrant visa (Warsaw, 26 Apr 1950) and Austrian and Venice…",
+          "image": "media/shorashim/p21_jacob_journey_map.jpg",
+          "image_caption": "Map of Jacob's journey: Bolechów → Novosibirsk → Dzhusaly → Ząbkowice → Venice → Haifa (Shorashim p. 21)"
         },
         {
           "date": "1950-06/07",
           "place": "Warsaw -> Czechoslovakia -> Austria -> Venice -> Haifa",
           "type": "aliyah",
-          "text": "Aged 13 with mother and stepfather; transit visas Italy (issued Warsaw) and Austria; Austrian border police stamp 29 June 1950; Venezia stamps ~30 June / 2 July 1950; train to Venice, ship to Haifa (ship not named in his papers)"
+          "text": "Aged 13 with mother and stepfather; transit visas Italy (issued Warsaw) and Austria; Austrian border police stamp 29 June 1950; Venezia stamps ~30 June / 2 July 1950; train to Venice, ship to Haifa (ship not named in his papers)",
+          "source_ref": 3,
+          "source": "Israeli immigrant visa (Warsaw, 26 Apr 1950) and Austrian and Venice…",
+          "image": "media/shorashim/p21_jacob_journey_map.jpg",
+          "image_caption": "Map of Jacob's journey: Bolechów → Novosibirsk → Dzhusaly → Ząbkowice → Venice → Haifa (Shorashim p. 21)"
         },
         {
           "date": "1950-52",
           "place": "Beit Lid",
           "type": "residence",
-          "text": "Two years in immigrant camp at Beit Lid"
+          "text": "Two years in immigrant camp at Beit Lid",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1952",
           "place": "Netanya",
           "type": "residence",
-          "text": "Moved to Netanya at 15"
+          "text": "Moved to Netanya at 15",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1955",
           "place": "",
           "type": "military",
-          "text": "Enlisted at 18 in Israeli Air Force, aircraft maintenance"
+          "text": "Enlisted at 18 in Israeli Air Force, aircraft maintenance",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "after 1955",
           "place": "",
           "type": "occupation",
-          "text": "One year at Israel Electric Company, then IBM"
+          "text": "One year at Israel Electric Company, then IBM",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1962-07",
           "place": "",
           "type": "marriage",
-          "text": "Married Shoshana (Bernice) Katz, met at ulpan in Netanya"
+          "text": "Married Shoshana (Bernice) Katz, met at ulpan in Netanya",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1979-81",
           "place": "Poughkeepsie, NY, USA",
           "type": "residence",
-          "text": "Lived in USA with family (son Shlomo returned earlier)"
+          "text": "Lived in USA with family (son Shlomo returned earlier)",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.2006",
           "place": "Petah Tikva",
           "type": "residence",
-          "text": "Lives in Petah Tikva"
+          "text": "Lives in Petah Tikva",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1950-07-06",
@@ -484,7 +564,9 @@
           "text": "Probably arrived on the S.S. Galila from Venice with 680 immigrants from Poland",
           "image": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
           "image_caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
-          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127"
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+          "source_ref": 1,
+          "source": "National Library of Israel historical press (JPress) – Davar, 7 Jul…"
         }
       ],
       "sources": [
@@ -646,70 +728,115 @@
       "notes": "Paternal great-grandfather (father's father's father).  [Shorashim p. 12, 14, 16, 50] The family document gives b. 1898; the 1910 Kraków census gives 30 Dec 1895, Podgórze. Lived at ul. Berka Joselewicza 9, Kazimierz, in 1910. The Dutch and Belgian officials recorded him as \"Urbach recte Fluhr\", i.e. legally a Fluhr after his father Nuchem, known by his mother's surname Urbach. The Amsterdam index gives his birth as 31 Dec 1895, one day after the Podgórze register (30 Dec). Possible kin in Antwerp: Bernard (b. 1870), Elias (b. 1897) and Feigel (b. 1875) Urbach, all born in Kraków (foreigners' files 106373, 186848, 135885); no link proven. The 1916 Amsterdam register describes him at 20: 1.65 m tall, black hair, brown eyes; his Kraków address was Alte Weichselgasse 36 (Kazimierz), and he signed \"Salomon Urbach\". The Amsterdam temporary-residence index (SAA 5007/271) carries the remark 'Overleden: Ja' (deceased), which conflicts with his later life; check it on the scan (possibly a later annotation).",
       "events": [
         {
-          "date": "",
+          "date": "c. 1930?",
           "place": "Netherlands",
           "type": "occupation",
-          "text": "Editor of a Jewish newspaper in Holland"
+          "text": "Editor of a Jewish newspaper in Holland",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "c. 1930–36",
           "place": "Galicia, Poland",
           "type": "occupation",
-          "text": "Returned to Poland, joined Poalei Agudat Israel, which set up the 'Yesodei Torah' school network; he established Jewish schools in Galicia"
+          "text": "Returned to Poland, joined Poalei Agudat Israel, which set up the 'Yesodei Torah' school network; he established Jewish schools in Galicia",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1936",
           "place": "",
           "type": "marriage",
-          "text": "Married Frida Zinger of Szczucin; moved together to Bolechów"
+          "text": "Married Frida Zinger of Szczucin",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "c.1936",
+          "place": "Bolechów",
+          "type": "residence",
+          "text": "Moved together with Frida to Bolechów",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1940-03-21",
           "place": "",
           "type": "death",
-          "text": "Died, apparently of typhus epidemic"
+          "text": "Died, apparently of typhus epidemic",
+          "source_ref": 4,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9 (Kazimierz)",
           "type": "census",
-          "text": "Listed as a child in his mother Rozalia Urbach's household"
+          "text": "Listed as a child in his mother Rozalia Urbach's household",
+          "source_ref": 2,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         },
         {
           "date": "1939",
           "place": "Bolechów",
           "type": "marriage",
-          "text": "Civil marriage registered (Bolechów Jewish marriages, p. 89, no. 22)"
+          "text": "Civil marriage registered (Bolechów Jewish marriages, p. 89, no. 22)",
+          "source_ref": 3,
+          "source": "Bolechów Jewish Marriages index book 1938–1942",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1&locality_id=178"
         },
         {
           "date": "1916-10-30",
           "place": "Amsterdam",
           "type": "residence",
-          "text": "Registered as a foreigner in Amsterdam, probably as a Galician refugee of the First World War"
+          "text": "Registered as a foreigner in Amsterdam, probably as a Galician refugee of the First World War",
+          "source_ref": 5,
+          "source": "Foreigners register 1916",
+          "link": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
+          "image": "media/archives/amsterdam_1916_foreigners_register_urbach_recte_fluhr_detail.jpg",
+          "image_caption": "Amsterdam foreigners register, no. 788 of 30 Oct 1916 (archive 5225, vol. 935): 'Urbach recte Fluhr, Salomon Riwen', born Krakau (Podgórze) 31 Dec 1895, Talmud student, last addresses Antwerp and Kraków, with his signature (detail, name marked in red)"
         },
         {
           "date": "1916–1930",
           "place": "Antwerp",
           "type": "residence",
-          "text": "Lived in Antwerp at some point (police foreigners' file no. 156923)"
+          "text": "Lived in Antwerp at some point (police foreigners' file no. 156923)",
+          "source_ref": 8,
+          "source": "Foreigners' police file no. 156923 (1916–1930)",
+          "link": "https://www.openarchieven.nl/far:74a999d7-d58b-a0fa-9e95-4d0dd20aaa38/en"
         },
         {
           "date": "c. 1930",
           "place": "Amsterdam",
           "type": "residence",
-          "text": "In the Amsterdam population register again, fitting the family account that he edited a Jewish newspaper in Holland"
+          "text": "In the Amsterdam population register again, fitting the family account that he edited a Jewish newspaper in Holland",
+          "source_ref": 7,
+          "source": "Population register c. 1930",
+          "link": "https://archief.amsterdam/indexen/deeds/0c5316b9-e5ba-4c45-b3f5-65216cccaa48",
+          "image": "media/archives/amsterdam_c1930_population_register_urbach_recte_fluhr_detail.jpg",
+          "image_caption": "Amsterdam population register, c. 1930 (archive 5416, vol. 225): 'Urbach recte Fluhr, Salomon Riwen', born Krakau-Podgórze 31-12-1895, Talmud student, arrived from Antwerp 30-10-1916 (detail, name marked in red)"
         },
         {
           "date": "1914-05",
           "place": "Kraków",
           "type": "document",
-          "text": "Austrian passport no. 35322 issued to him in Kraków (recorded in the 1916 Amsterdam foreigners register)"
+          "text": "Austrian passport no. 35322 issued to him in Kraków (recorded in the 1916 Amsterdam foreigners register)",
+          "source_ref": 5,
+          "source": "Foreigners register 1916",
+          "link": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
+          "image": "media/archives/amsterdam_1916_foreigners_register_urbach_recte_fluhr_detail.jpg",
+          "image_caption": "Amsterdam foreigners register, no. 788 of 30 Oct 1916 (archive 5225, vol. 935): 'Urbach recte Fluhr, Salomon Riwen', born Krakau (Podgórze) 31 Dec 1895, Talmud student, last addresses Antwerp and Kraków, with his signature (detail, name marked in red)"
         },
         {
           "date": "before 1916",
           "place": "Antwerp, Kievitstraat 15",
           "type": "residence",
-          "text": "Earlier address, given when he registered in Amsterdam"
+          "text": "Earlier address, given when he registered in Amsterdam",
+          "source_ref": 5,
+          "source": "Foreigners register 1916",
+          "link": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
+          "image": "media/archives/amsterdam_1916_foreigners_register_urbach_recte_fluhr_detail.jpg",
+          "image_caption": "Amsterdam foreigners register, no. 788 of 30 Oct 1916 (archive 5225, vol. 935): 'Urbach recte Fluhr, Salomon Riwen', born Krakau (Podgórze) 31 Dec 1895, Talmud student, last addresses Antwerp and Kraków, with his signature (detail, name marked in red)"
         }
       ],
       "sources": [
@@ -790,6 +917,14 @@
           "claim": "An Antwerp police file on foreigners exists for \"Salomon Riwen Urbach recta Fluhr\", born 1895 in Krakau; scans on FamilySearch (free login)",
           "data": "'Salomon Riwen Urbach recta Fluhr', born 1895 at Krakau, Austria; Antwerp police foreigners' file opened in 1916-1930. · Ref: Foreigners' file (vreemdelingendossier) no. 156923, file period 1916-1930; FamilySearch record id 004331465_00446_22",
           "reason": "Exact name with the same 'recte Fluhr' formula, birth year 1895 and Krakau. It also fits the Amsterdam 'Adres: Antwerpen' remark."
+        },
+        {
+          "source": "Amsterdam temporary-residence register 1915–17, archive 5007, inv. 268, fol. 53",
+          "url": "https://archief.amsterdam/indexen/deeds/f5e111ef-b671-4058-b085-b28417792929",
+          "match": "strong",
+          "claim": "In Amsterdam with his brother Markus, from Antwerp 1 May 1915",
+          "data": "Fluhr Markus, 20 j., broeder Salomon, 18 j., diamantklovers · Weesperstraat 2",
+          "reason": "Confirms the family account that his older brother went with him."
         }
       ],
       "occupation": "Talmud student (\"Talmudist\", Amsterdam 1916); later editor of a Jewish newspaper in Holland and founder of Yesodei Torah schools in Galicia (family account)"
@@ -824,31 +959,42 @@
           "date": "1940",
           "place": "",
           "type": "deportation",
-          "text": "Deported with her sons to Siberia; later Kazakhstan (see Jacob)"
+          "text": "Deported with her sons to Siberia; later Kazakhstan (see Jacob)",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1942-46",
           "place": "Dzhusaly",
           "type": "survival",
-          "text": "Sold soap, sardines and small items from the suitcase brought from Poland"
+          "text": "Sold soap, sardines and small items from the suitcase brought from Poland",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1947",
           "place": "Ząbkowice",
           "type": "marriage",
-          "text": "Second marriage to Yehoshua Oksenfeld"
+          "text": "Second marriage to Yehoshua Oksenfeld",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "1950",
-          "place": "",
-          "type": "aliyah",
-          "text": "With Jacob and Yehoshua"
+          "date": "1950-07-06",
+          "place": "Haifa",
+          "type": "immigration",
+          "text": "Aliyah with Jacob and Yehoshua; probably arrived on the S.S. Galila from Venice with about 680 immigrants from Poland",
+          "source_ref": 3,
+          "source": "National Library of Israel historical press (JPress): HaDor",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17"
         },
         {
           "date": "c. 1936",
           "place": "Bolechów",
           "type": "residence",
-          "text": "Moved with her husband Shlomo Reuven to Bolechów after their marriage"
+          "text": "Moved with her husband Shlomo Reuven to Bolechów after their marriage",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1904-03-06",
@@ -861,12 +1007,6 @@
           "place": "",
           "type": "marriage",
           "text": "Married Shlomo Reuven Urbach (family account); civil registration in Bolechów, 1939 (p. 89, no. 22)"
-        },
-        {
-          "date": "1950-07-06",
-          "place": "Haifa",
-          "type": "immigration",
-          "text": "Probably arrived on the S.S. Galila from Venice with about 680 immigrants from Poland"
         }
       ],
       "sources": [
@@ -961,31 +1101,35 @@
           "date": "1904-08-20",
           "place": "Długosiodło",
           "type": "birth",
-          "text": "Born to Efraim and Fruma Oksenfeld"
+          "text": "Born to Efraim and Fruma Oksenfeld",
+          "source_ref": 4,
+          "source": "Arolsen Archives, inquiry card (\"Red Line Cards\"), doc. 103224804,…",
+          "link": "https://collections.arolsen-archives.org/en/document/103224804"
         },
         {
           "date": "1939-41",
           "place": "",
           "type": "war",
-          "text": "Fled with family from German- to Soviet-occupied zone; at some stage enlisted in the Red Army and so survived"
+          "text": "Fled with family from German- to Soviet-occupied zone; at some stage enlisted in the Red Army and so survived",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1947",
           "place": "Ząbkowice",
           "type": "marriage",
-          "text": "Married Frida Urbach"
-        },
-        {
-          "date": "1950",
-          "place": "",
-          "type": "aliyah",
-          "text": "With Frida and Jacob"
+          "text": "Married Frida Urbach",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1950-07-06",
           "place": "Haifa",
           "type": "immigration",
-          "text": "Probably arrived on the S.S. Galila from Venice with Frida and Jacob"
+          "text": "Aliyah with Frida and Jacob; probably arrived on the S.S. Galila from Venice",
+          "source_ref": 2,
+          "source": "National Library of Israel historical press (JPress): HaDor",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17"
         }
       ],
       "sources": [
@@ -1076,25 +1220,39 @@
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9",
           "type": "census",
-          "text": "Head of household (registered in the Bochnia community)"
+          "text": "Head of household (registered in the Bochnia community)",
+          "source_ref": 3,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Flur&phonetic=false&page_number=1"
         },
         {
           "date": "1930-04-03",
           "place": "Kraków",
           "type": "marriage",
-          "text": "Civil marriage to Reisel Urbach registered (akt 122)"
+          "text": "Civil marriage to Reisel Urbach registered (akt 122)",
+          "source_ref": 0,
+          "source": "Kraków Jewish marriages 1930",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18"
         },
         {
           "date": "1895-12",
           "place": "Podgórze",
           "type": "occupation",
-          "text": "Lubricant manufacturer (fabrykant smarowideł) in Podgórze, named as father of Salomon Riwen"
+          "text": "Lubricant manufacturer (fabrykant smarowideł) in Podgórze, named as father of Salomon Riwen",
+          "source_ref": 1,
+          "source": "Podgórze Jewish births 1895",
+          "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "image": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+          "image_caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr"
         },
         {
           "date": "1900-08-23",
           "place": "Kraków, Plac Wolnica 6",
           "type": "document",
-          "text": "Tea dealer in Kraków; signed an acknowledgement of paternity of his daughter Chwula-Gitel"
+          "text": "Tea dealer in Kraków; signed an acknowledgement of paternity of his daughter Chwula-Gitel",
+          "source_ref": 11,
+          "source": "Kraków Jewish births 1900",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120"
         },
         {
           "date": "1903-05",
@@ -1106,7 +1264,10 @@
           "date": "1930",
           "place": "Kraków, ul. Starowiślna 36",
           "type": "residence",
-          "text": "Living with Reisla Urbach at ul. Starowiślna 36; merchant (kupiec)"
+          "text": "Living with Reisla Urbach at ul. Starowiślna 36; merchant (kupiec)",
+          "source_ref": 0,
+          "source": "Kraków Jewish marriages 1930",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18"
         }
       ],
       "sources": [
@@ -1245,19 +1406,30 @@
           "date": "1895",
           "place": "Podgórze",
           "type": "residence",
-          "text": "Son Salomon Ryven born"
+          "text": "Son Salomon Ryven born",
+          "source_ref": 1,
+          "source": "Podgórze Jewish births 1895",
+          "link": "https://www.ics.uci.edu/~dan/genealogy/Krakow/PodBimage.html",
+          "image": "media/archives/podgorze_1895_birth_267_salomon_riwen_detail.jpg",
+          "image_caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr"
         },
         {
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9",
           "type": "census",
-          "text": "Listed with her six children"
+          "text": "Listed with her six children",
+          "source_ref": 3,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         },
         {
           "date": "1930-04-03",
           "place": "Kraków",
           "type": "marriage",
-          "text": "Civil marriage to Nuchem Fluhr registered (akt 122)"
+          "text": "Civil marriage to Nuchem Fluhr registered (akt 122)",
+          "source_ref": 0,
+          "source": "Kraków Jewish marriages 1930",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18"
         },
         {
           "date": "1900–1903",
@@ -1269,7 +1441,10 @@
           "date": "1930",
           "place": "Kraków, ul. Starowiślna 36",
           "type": "residence",
-          "text": "Living with Nuchem Fluhr at the time of their civil marriage"
+          "text": "Living with Nuchem Fluhr at the time of their civil marriage",
+          "source_ref": 0,
+          "source": "Kraków Jewish marriages 1930",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18"
         }
       ],
       "sources": [
@@ -1406,13 +1581,18 @@
           "date": "1939-40",
           "place": "Bolechów",
           "type": "refugee",
-          "text": "Arrived in Bolechów as refugee (fleeing German-occupied Poland) with wife and daughter"
+          "text": "Arrived in Bolechów as refugee (fleeing German-occupied Poland) with wife and daughter",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9 (Kazimierz)",
           "type": "census",
-          "text": "Listed as Wolf Leib Urbach in his mother Rozalia Urbach's household"
+          "text": "Listed as Wolf Leib Urbach in his mother Rozalia Urbach's household",
+          "source_ref": 2,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         },
         {
           "date": "1963-10-04",
@@ -1558,7 +1738,12 @@
           "date": "1902-09-16",
           "place": "Szczucin",
           "type": "marriage",
-          "text": "Civil marriage to Dobra Kampf, registrar Rabbi Isak Horowitz (1902 no. 3)"
+          "text": "Civil marriage to Dobra Kampf, registrar Rabbi Isak Horowitz (1902 no. 3)",
+          "source_ref": 1,
+          "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe…",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
+          "image": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
+          "image_caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea (detail, names marked in red)"
         },
         {
           "date": "1902",
@@ -1671,19 +1856,32 @@
           "date": "1902-09-16",
           "place": "Szczucin",
           "type": "marriage",
-          "text": "Civil marriage to Mendel Singer (1902 no. 3), registrar Rabbi Isak Horowitz; both living at Szczucin no. 80"
+          "text": "Civil marriage to Mendel Singer (1902 no. 3), registrar Rabbi Isak Horowitz; both living at Szczucin no. 80",
+          "source_ref": 1,
+          "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe…",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
+          "image": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
+          "image_caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea (detail, names marked in red)"
         },
         {
           "date": "1942",
           "place": "Tarnów",
           "type": "holocaust",
-          "text": "Murdered in Tarnów, aged 59 per her Page of Testimony"
+          "text": "Murdered in Tarnów, aged 59 per her Page of Testimony",
+          "source_ref": 3,
+          "source": "Page of Testimony #330036 (submitted by Shalom Yaakov Zinger, son)",
+          "link": "https://collections.yadvashem.org/en/names/330036",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
+          "image_caption": "Page of Testimony for Debora (Dvora) Singer née Kamp, filed by her son Shalom Yaakov Zinger"
         },
         {
           "date": "1940",
           "place": "Szczucin",
           "type": "residence",
-          "text": "On the JDC list of Jews in Szczucin receiving matzot"
+          "text": "On the JDC list of Jews in Szczucin receiving matzot",
+          "source_ref": 0,
+          "source": "Yad Vashem - List of Jews in Szczucin who received matzot from the…",
+          "link": "https://collections.yadvashem.org/en/names/9888390"
         }
       ],
       "sources": [
@@ -1777,7 +1975,12 @@
           "date": "1875-04-01",
           "place": "Pińczów",
           "type": "residence",
-          "text": "Registered his son Mendel's birth, aged 21, 'living with his parents in Pińczów'"
+          "text": "Registered his son Mendel's birth, aged 21, 'living with his parents in Pińczów'",
+          "source_ref": 0,
+          "source": "Pińczów Jewish births 1875",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+          "image": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+          "image_caption": "Mendel Gabriel Zinger's birth act, Pińczów 1875, no. 27 (Russian): father Shimon Zynger, 21, living with his parents; mother Bajla Marja née Laks, 19"
         },
         {
           "date": "1892",
@@ -1863,7 +2066,12 @@
           "date": "1863",
           "place": "Odmęt, near Szczucin",
           "type": "residence",
-          "text": "Innkeeper at Odmęt, at the birth of his son Berel Berisch"
+          "text": "Innkeeper at Odmęt, at the birth of his son Berel Berisch",
+          "source_ref": 3,
+          "source": "Szczucin Jewish births 1863 no. 10 (ANK Tarnów 33/375/0/-/4)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=64",
+          "image": "media/archives/szczucin_1863_birth_10_berel.jpg",
+          "image_caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899"
         }
       ],
       "sources": [
@@ -1951,16 +2159,28 @@
       "notes": "Great-grand-uncle (frida's brother). Died in the labor camp. [Shorashim p. 12, 15, 16, 17, 18] Open question: the Szczucin registers show the brother named Elias/Eliyahu (b. 1913) was murdered in Szczucin in 1939. The brother who died in a Soviet camp may be Isak (b. 1910), with \"Eli\" a mix-up in the family memory.",
       "events": [
         {
-          "date": "1939-40",
+          "date": "1939-09?",
           "place": "Szczucin -> Bolechów",
           "type": "flight",
-          "text": "Fled with brother Yaakov to Soviet side after Nazis murdered 40 young men of Szczucin; later tried to return to German side; registered with Soviets, interrogated"
+          "text": "Fled with brother Yaakov to Soviet side after Nazis murdered 40 young men of Szczucin",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "1939-40",
+          "place": "",
+          "type": "event",
+          "text": "Later tried to return to German side; registered with Soviets, interrogated",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1940",
           "place": "",
           "type": "deportation",
-          "text": "Deported to Siberia (separately from Frida)"
+          "text": "Deported to Siberia (separately from Frida)",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2005,19 +2225,33 @@
           "date": "1940",
           "place": "",
           "type": "deportation",
-          "text": "Deported to Siberia"
+          "text": "Deported to Siberia",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "c. 1941–46",
+          "place": "Kazakhstan",
+          "type": "residence",
+          "text": "Reached Kazakhstan alone (did not meet Frida there)",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "before 1949",
           "place": "Kazakhstan",
           "type": "marriage",
-          "text": "Reached Kazakhstan alone (did not meet Frida there); married Polish refugee Zelda"
+          "text": "Married Polish refugee Zelda",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1949",
           "place": "",
           "type": "aliyah",
-          "text": "Immigrated with Zelda and Zelda's mother"
+          "text": "Immigrated with Zelda and Zelda's mother",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2134,7 +2368,12 @@
           "date": "1942",
           "place": "Tarnów ghetto",
           "type": "holocaust",
-          "text": "Murdered in the Tarnów ghetto"
+          "text": "Murdered in the Tarnów ghetto",
+          "source_ref": 1,
+          "source": "Page of Testimony #337879 (submitted by Shalom Yaakov Zinger, brother)",
+          "link": "https://collections.yadvashem.org/en/names/337879",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/245.jpg",
+          "image_caption": "Page of Testimony for Ester Singer, filed by her brother Shalom Yaakov Zinger"
         }
       ],
       "sources": [
@@ -2196,7 +2435,12 @@
           "date": "1939",
           "place": "Szczucin",
           "type": "holocaust",
-          "text": "Killed in Szczucin aged 26; probably one of about 40 men murdered by the Wehrmacht in the Szczucin school building on 12 Sep 1939"
+          "text": "Killed in Szczucin aged 26; probably one of about 40 men murdered by the Wehrmacht in the Szczucin school building on 12 Sep 1939",
+          "source_ref": 1,
+          "source": "Page of Testimony #671759 (submitted by Shalom Yaakov Zinger, brother)",
+          "link": "https://collections.yadvashem.org/en/names/671759",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/188.jpg",
+          "image_caption": "Page of Testimony for Eliyahu Singer, killed in Szczucin in 1939, filed by his brother Shalom Yaakov Zinger"
         }
       ],
       "sources": [
@@ -2255,25 +2499,33 @@
           "date": "1961",
           "place": "South Africa -> Israel",
           "type": "aliyah",
-          "text": "With whole family"
+          "text": "With whole family",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1961-62",
           "place": "Netanya",
           "type": "education",
-          "text": "Met Jacob Urbach at ulpan in Netanya"
+          "text": "Met Jacob Urbach at ulpan in Netanya",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1962-07",
           "place": "",
           "type": "marriage",
-          "text": "Married Jacob Urbach"
+          "text": "Married Jacob Urbach",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c. 2006",
           "place": "Petah Tikva",
           "type": "residence",
-          "text": "Lives in Petah Tikva"
+          "text": "Lives in Petah Tikva",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2311,7 +2563,9 @@
           "date": "c. 2006",
           "place": "Petah Tikva",
           "type": "residence",
-          "text": "Lives in Petah Tikva"
+          "text": "Lives in Petah Tikva",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2566,13 +2820,17 @@
           "date": "until 2005",
           "place": "Atzmona (Gush Katif)",
           "type": "residence",
-          "text": "Lived in Atzmona until the 2005 disengagement"
+          "text": "Lived in Atzmona until the 2005 disengagement",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "from 2005",
           "place": "Yated",
           "type": "residence",
-          "text": "Moved to Yated in the western Negev"
+          "text": "Moved to Yated in the western Negev",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2858,7 +3116,9 @@
           "date": "c. 2006",
           "place": "Jinan, China",
           "type": "residence",
-          "text": "Living temporarily in Jinan for work"
+          "text": "Living temporarily in Jinan for work",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2933,7 +3193,10 @@
           "date": "2004-07-08",
           "place": "Israel",
           "type": "birth",
-          "text": "Born (19 Tammuz 5764)"
+          "text": "Born (19 Tammuz 5764)",
+          "source_ref": 1,
+          "source": "Yizkor, Israel Ministry of Defense memorial site",
+          "link": "https://www.izkor.gov.il/%D7%99%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%D7%A8%D7%91%D7%9A/en_dd98f20c77894240d4293f67b7e84768"
         },
         {
           "date": "2023-11-12",
@@ -2951,14 +3214,19 @@
           "date": "2025-05",
           "place": "Zichron Ya'akov",
           "type": "burial",
-          "text": "Buried in the military section of the Zichron Ya'akov cemetery"
+          "text": "Buried in the military section of the Zichron Ya'akov cemetery",
+          "source_ref": 1,
+          "source": "Yizkor, Israel Ministry of Defense memorial site",
+          "link": "https://www.izkor.gov.il/%D7%99%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%D7%A8%D7%91%D7%9A/en_dd98f20c77894240d4293f67b7e84768"
         },
         {
           "date": "2025-05-08",
           "place": "Rafah",
           "type": "death",
           "text": "Fell in battle, aged 20 (10 Iyar 5785); promoted to sergeant posthumously",
-          "link": "https://www.izkor.gov.il/%D7%99%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%D7%A8%D7%91%D7%9A/en_dd98f20c77894240d4293f67b7e84768"
+          "link": "https://www.izkor.gov.il/%D7%99%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%D7%A8%D7%91%D7%9A/en_dd98f20c77894240d4293f67b7e84768",
+          "source_ref": 1,
+          "source": "Yizkor, Israel Ministry of Defense memorial site"
         }
       ],
       "sources": [
@@ -3050,13 +3318,18 @@
           "date": "1915",
           "place": "Pandėlys",
           "type": "residence",
-          "text": "Listed as Izrael, aged about 3, in his grandfather Sholom's household among deportees who returned to Pandėlys"
+          "text": "Listed as Izrael, aged about 3, in his grandfather Sholom's household among deportees who returned to Pandėlys",
+          "source_ref": 2,
+          "source": "LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1930s",
           "place": "Riga -> South Africa",
           "type": "emigration",
-          "text": "Emigrated with brothers Berni and Yudel"
+          "text": "Emigrated with brothers Berni and Yudel",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1937",
@@ -3074,31 +3347,42 @@
           "date": "1940",
           "place": "",
           "type": "marriage",
-          "text": "Married Rivka Ostroff"
+          "text": "Married Rivka Ostroff",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1945-08-26",
           "place": "Johannesburg",
           "type": "event",
-          "text": "As President of Sydenham Highlands North Hebrew Congregation laid the synagogue's foundation stone; presented with engraved silver trowel (heirloom)"
+          "text": "As President of Sydenham Highlands North Hebrew Congregation laid the synagogue's foundation stone; presented with engraved silver trowel (heirloom)",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1961",
           "place": "",
           "type": "aliyah",
-          "text": "Family immigrated to Israel"
+          "text": "Family immigrated to Israel",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1985-03-08",
           "place": "Netanya",
           "type": "death",
-          "text": "Died aged 72; buried in Netanya (Shikun Vatikim)"
+          "text": "Died aged 72; buried in Netanya (Shikun Vatikim)",
+          "source_ref": 3,
+          "source": "BillionGraves 20021316, Netanya Shikun Vatikim cemetery",
+          "link": "https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_bg0681410"
         },
         {
-          "date": "",
+          "date": "after 1939",
           "place": "Johannesburg",
           "type": "occupation",
-          "text": "Studied law; lawyer; active in and president of the local Jewish community"
+          "text": "Lawyer; active in and president of the local Jewish community",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -3171,52 +3455,79 @@
       "notes": "Father's mother's mother (great-grandmother).  [Shorashim p. 12, 22, 23, 24]",
       "events": [
         {
-          "date": "",
+          "date": "before 1961",
           "place": "Johannesburg",
           "type": "occupation",
-          "text": "Studied ballet; ballet teacher"
+          "text": "Studied ballet; ballet teacher",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "1941",
+          "date": "1940",
           "place": "",
           "type": "marriage",
-          "text": "Married Israel Katz"
+          "text": "Married Israel Katz",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "before 1965",
           "place": "",
           "type": "education",
-          "text": "Studied law"
+          "text": "Studied law",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1961",
           "place": "",
           "type": "aliyah",
-          "text": ""
+          "text": "",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "after 1961",
           "place": "Israel",
           "type": "occupation",
-          "text": "Lawyer; taught English in Bar-Ilan University law faculty; founded 'Tzedek Middot Musar' association (values education), ran school visits and teacher training; organised annual 'Ziv Prize' ceremony at the President's residence"
+          "text": "Taught English in Bar-Ilan University law faculty",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "c. 1979",
+          "place": "Israel",
+          "type": "occupation",
+          "text": "Founded 'Tzedek Middot Musar' association (values education), ran school visits and teacher training; organised annual 'Ziv Prize' ceremony at the President's residence",
+          "source_ref": 1,
+          "source": "National Library of Israel historical press (JPress) – Maariv, 10 Dec…",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mar19791210-01.2.55.1"
         },
         {
           "date": "1970s-1978",
           "place": "Savyon",
           "type": "residence",
-          "text": "Lived with her mother Rachel"
+          "text": "Lived with her mother Rachel",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1979-12-11",
           "place": "Ganei Barak, 21 Yerushalayim St. (Ziv Centre)",
           "type": "event",
-          "text": "Keynote lecture by Adv. Rivka Katz at the opening of the office of the Tzedek Middot Musar values-education association (P.O.B. 19, Savyon)"
+          "text": "Keynote lecture by Adv. Rivka Katz at the opening of the office of the Tzedek Middot Musar values-education association (P.O.B. 19, Savyon)",
+          "source_ref": 1,
+          "source": "National Library of Israel historical press (JPress) – Maariv, 10 Dec…",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mar19791210-01.2.55.1"
         },
         {
           "date": "1984-06-10",
           "place": "Bar-Ilan University, Ramat Gan",
           "type": "event",
-          "text": "Lectured as 'Mrs. Rivka Katz, Adv.' at a discussion held by the association Tzedek Middot Musar (צמ\"מ)"
+          "text": "Lectured as 'Mrs. Rivka Katz, Adv.' at a discussion held by the association Tzedek Middot Musar (צמ\"מ)",
+          "source_ref": 2,
+          "source": "National Library of Israel historical press (JPress) – Maariv, 5 Jun…",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mar19840605-01.2.156.4"
         },
         {
           "date": "c. 1960",
@@ -3234,7 +3545,10 @@
           "date": "2000-08-08",
           "place": "Ramat Tamir, Jerusalem",
           "type": "death",
-          "text": "Died aged 80; buried beside Israel in Netanya"
+          "text": "Died aged 80; buried beside Israel in Netanya",
+          "source_ref": 5,
+          "source": "JOWBR (JewishGen), Netanya Chevra Kadisha burial list,…",
+          "link": "https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_0132875"
         }
       ],
       "sources": [
@@ -3324,7 +3638,10 @@
           "date": "1965-11-24",
           "place": "Belfast",
           "type": "marriage",
-          "text": "Married Victor Shribman"
+          "text": "Married Victor Shribman",
+          "source_ref": 1,
+          "source": "Belfast Jewish Record, 24 Dec 1965 (NLI JPress)",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=belfastjr19651224-01.2.25"
         }
       ],
       "sources": [
@@ -3383,19 +3700,30 @@
           "date": "1986",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"Handbook for the family-purity instructor\" (חוברת עזר למדריכה לטהרת המשפחה)"
+          "text": "Published \"Handbook for the family-purity instructor\" (חוברת עזר למדריכה לטהרת המשפחה)",
+          "source_ref": 13,
+          "source": "National Library of Israel catalogue: Handbook for the family-purity…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1301839644&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "1988",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah\" (סוד הנשיות היהודית : היבטים על טהרת המשפחה)"
+          "text": "Published \"The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah\" (סוד הנשיות היהודית : היבטים על טהרת המשפחה)",
+          "source_ref": 4,
+          "source": "National Library of Israel catalogue: The Secret of Jewish…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21223845530005171&context=L&vid=NLI&lang=iw_IL",
+          "image": "https://covers.openlibrary.org/b/isbn/0944070043-L.jpg",
+          "image_caption": "Cover: The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah (Tehilla Abramov, 1988)"
         },
         {
           "date": "1990",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"Straight from the Heart: A Torah Perspective on Mothering through Nursing\" (ישר מן הלב : השקפת התורה על אימהות דרך הנקה)"
+          "text": "Published \"Straight from the Heart: A Torah Perspective on Mothering through Nursing\" (ישר מן הלב : השקפת התורה על אימהות דרך הנקה)",
+          "source_ref": 5,
+          "source": "National Library of Israel catalogue: Straight from the Heart: A…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21174804230005171&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "1993",
@@ -3407,55 +3735,86 @@
           "date": "1994",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"Two Halves of a Whole: Torah Guidelines for Marriage\" (שניים שהם אחד : הנחיות לחיי הנישואין על פי התורה)"
+          "text": "Published \"Two Halves of a Whole: Torah Guidelines for Marriage\" (שניים שהם אחד : הנחיות לחיי הנישואין על פי התורה)",
+          "source_ref": 6,
+          "source": "National Library of Israel catalogue: Two Halves of a Whole: Torah…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21179839190005171&context=L&vid=NLI&lang=iw_IL",
+          "image": "https://covers.openlibrary.org/b/isbn/1568710682-L.jpg",
+          "image_caption": "Cover: Two Halves of a Whole: Torah Guidelines for Marriage (Tehilla Abramov, 1994)"
         },
         {
           "date": "1995",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"(English edition exists; title not identified)\" (הלל חרישי : הנחיות לבלנית)"
+          "text": "Published \"(English edition exists; title not identified)\" (הלל חרישי : הנחיות לבלנית)",
+          "source_ref": 12,
+          "source": "National Library of Israel catalogue: הלל חרישי : הנחיות לבלנית",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21292462490005171&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "1996",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"Harmony in the Home: Educational Program for the Jewish Family\""
+          "text": "Published \"Harmony in the Home: Educational Program for the Jewish Family\"",
+          "source_ref": 15,
+          "source": "National Library of Israel catalogue: Harmony in the Home:…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21186647890005171&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "1997",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"Our Family, Our Strength: Creating a Jewish Home\" (משפחתנו - כוחנו : לבנות בית יהודי)"
+          "text": "Published \"Our Family, Our Strength: Creating a Jewish Home\" (משפחתנו - כוחנו : לבנות בית יהודי)",
+          "source_ref": 7,
+          "source": "National Library of Israel catalogue: Our Family, Our Strength:…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21277492200005171&context=L&vid=NLI&lang=iw_IL",
+          "image": "https://covers.openlibrary.org/b/isbn/1568711263-L.jpg",
+          "image_caption": "Cover: Our Family, Our Strength: Creating a Jewish Home (Tehilla Abramov, 1997)"
         },
         {
           "date": "1997",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"שלום, שלווה ושמחה בבית ובמשפחה : עשרים וחמישה עקרונות יסוד בחינוך יהודי\""
+          "text": "Published \"שלום, שלווה ושמחה בבית ובמשפחה : עשרים וחמישה עקרונות יסוד בחינוך יהודי\"",
+          "source_ref": 11,
+          "source": "National Library of Israel catalogue: שלום, שלווה ושמחה בבית ובמשפחה…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21252000280005171&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "2003",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"קיצור הלכות נידה לחתנים\""
+          "text": "Published \"קיצור הלכות נידה לחתנים\"",
+          "source_ref": 14,
+          "source": "National Library of Israel catalogue: קיצור הלכות נידה לחתנים",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21233978880005171&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "2019",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"The Eternal Bond\" (הקשר הנצחי : הנחיות תורניות ליחסי ילדים נשואים עם הוריהם)"
+          "text": "Published \"The Eternal Bond\" (הקשר הנצחי : הנחיות תורניות ליחסי ילדים נשואים עם הוריהם)",
+          "source_ref": 9,
+          "source": "National Library of Israel catalogue: The Eternal Bond / הקשר הנצחי :…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1291695311&context=L&vid=NLI&lang=iw_IL"
         },
         {
           "date": "2024",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"Living Responsibly: A Torah Perspective on Maximizing the Gift of Life\" (חיים באחריות : השקפה תורנית למיצוי מתנת החיים)"
+          "text": "Published \"Living Responsibly: A Torah Perspective on Maximizing the Gift of Life\" (חיים באחריות : השקפה תורנית למיצוי מתנת החיים)",
+          "source_ref": 10,
+          "source": "National Library of Israel catalogue: Living Responsibly: A Torah…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1296829442&context=L&vid=NLI&lang=iw_IL"
         },
         {
-          "date": "c.20",
+          "date": "c. 2011–12",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Published \"The Unique Princess\" (הנסיכה הייחודית : הבנת משמעות הצניעות בבנין הבית היהודי)"
+          "text": "Published \"The Unique Princess\" (הנסיכה הייחודית : הבנת משמעות הצניעות בבנין הבית היהודי)",
+          "source_ref": 8,
+          "source": "National Library of Israel catalogue: The Unique Princess / הנסיכה…",
+          "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1270541361&context=L&vid=NLI&lang=iw_IL"
         }
       ],
       "sources": [
@@ -3620,19 +3979,28 @@
           "date": "1906-11-07",
           "place": "Linkuva",
           "type": "marriage",
-          "text": "Married Glika Brets (Breshch), 24, of Linkuva; he is 'Bentsel Kats', 30, of Lygumai; Rabbi Girsh Levitas"
+          "text": "Married Glika Brets (Breshch), 24, of Linkuva; he is 'Bentsel Kats', 30, of Lygumai; Rabbi Girsh Levitas",
+          "source_ref": 0,
+          "source": "LitvakSIG Lithuania Marriages and Divorces: Linkuva rabbinate 1906",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1915",
           "place": "Pandėlys",
           "type": "residence",
-          "text": "Listed with Glika and sons Iudel, Izrael and Leyzer in his father Sholom's household, among deportees who returned to Pandėlys"
+          "text": "Listed with Glika and sons Iudel, Izrael and Leyzer in his father Sholom's household, among deportees who returned to Pandėlys",
+          "source_ref": 1,
+          "source": "LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1927–1941",
           "place": "Riga",
           "type": "residence",
-          "text": "Merchant in Riga; addresses Lāčplēša 52/54-34, Avotu 8, Kr. Barona 64, Dzirnavu 107"
+          "text": "Merchant in Riga; addresses Lāčplēša 52/54-34, Avotu 8, Kr. Barona 64, Dzirnavu 107",
+          "source_ref": 3,
+          "source": "Multiple sources: List of Jewish residents of Latvia (Univ. of…",
+          "link": "https://collections.yadvashem.org/en/names/12325080"
         }
       ],
       "sources": [
@@ -3728,7 +4096,10 @@
           "date": "1906-11-07",
           "place": "Linkuva",
           "type": "marriage",
-          "text": "Married Bentsel (Chaim Ben Zion) Katz of Lygumai; Rabbi Girsh Levitas"
+          "text": "Married Bentsel (Chaim Ben Zion) Katz of Lygumai; Rabbi Girsh Levitas",
+          "source_ref": 0,
+          "source": "LitvakSIG Lithuania Marriages and Divorces: Linkuva rabbinate 1906",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1915",
@@ -3820,7 +4191,10 @@
           "date": "1915",
           "place": "Pandėlys",
           "type": "residence",
-          "text": "Listed as Iudel with his parents among deportees who returned to Pandėlys"
+          "text": "Listed as Iudel with his parents among deportees who returned to Pandėlys",
+          "source_ref": 1,
+          "source": "LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -3871,13 +4245,19 @@
           "date": "1915",
           "place": "Pandėlys",
           "type": "residence",
-          "text": "Listed as Leyzer, aged about 1, with his parents among deportees who returned to Pandėlys"
+          "text": "Listed as Leyzer, aged about 1, with his parents among deportees who returned to Pandėlys",
+          "source_ref": 2,
+          "source": "LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "",
           "place": "Riga, Lāčplēša 52/54-34",
           "type": "residence",
-          "text": "Teacher, single, living with his parents' family address"
+          "text": "Teacher, single, living with his parents' family address",
+          "source_ref": 0,
+          "source": "Multiple sources (8): List of Jewish residents of Latvia, personal…",
+          "link": "https://collections.yadvashem.org/en/names/12325082"
         }
       ],
       "sources": [
@@ -3936,19 +4316,27 @@
           "date": "early 1900s",
           "place": "Russia -> South Africa",
           "type": "emigration",
-          "text": "Emigrated; met Rachel in South Africa"
+          "text": "Emigrated; met Rachel in South Africa",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1947",
           "place": "Transvaal",
           "type": "document",
-          "text": "Estate file 'Ostroff, Solomon' (TAB MHG 1057/47); surviving spouse Rachael Frieda Ostroff, born Jankelowitz"
+          "text": "Estate file 'Ostroff, Solomon' (TAB MHG 1057/47); surviving spouse Rachael Frieda Ostroff, born Jankelowitz",
+          "source_ref": 4,
+          "source": "Estate file TAB MHG 1057/47",
+          "link": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl"
         },
         {
           "date": "1903",
           "place": "Cape Colony",
           "type": "document",
-          "text": "Naturalisation application (KAB CO 8577 ref. 22), probably his"
+          "text": "Naturalisation application (KAB CO 8577 ref. 22), probably his",
+          "source_ref": 5,
+          "source": "Cape naturalisation 1903; Johannesburg court cases 1913, 1933",
+          "link": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl"
         }
       ],
       "sources": [
@@ -4035,25 +4423,35 @@
           "date": "early 1900s",
           "place": "Russia -> South Africa",
           "type": "emigration",
-          "text": ""
+          "text": "",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1970s",
           "place": "",
           "type": "aliyah",
-          "text": "Lived with daughter Rivka in Savyon until death"
+          "text": "Lived with daughter Rivka in Savyon until death",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1947",
           "place": "Transvaal (Johannesburg)",
           "type": "document",
-          "text": "Named surviving spouse ('Rachael Frieda Ostroff, born Jankelowitz') in Solomon Ostroff's estate file TAB MHG 1057/47"
+          "text": "Named surviving spouse ('Rachael Frieda Ostroff, born Jankelowitz') in Solomon Ostroff's estate file TAB MHG 1057/47",
+          "source_ref": 4,
+          "source": "Estate file TAB MHG 1057/47",
+          "link": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl"
         },
         {
           "date": "1954–1955",
           "place": "Johannesburg (Witwatersrand Local Division)",
           "type": "document",
-          "text": "As Rachel Frieda Leiman, in opposed court applications with Julius Ostroff and six others (WLD 1079/1954, 696/1955), probably over Solomon's estate"
+          "text": "As Rachel Frieda Leiman, in opposed court applications with Julius Ostroff and six others (WLD 1079/1954, 696/1955), probably over Solomon's estate",
+          "source_ref": 3,
+          "source": "Supreme Court, Witwatersrand, 1954 and 1955",
+          "link": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl"
         },
         {
           "date": "after Feb 1946",
@@ -4217,7 +4615,10 @@
           "date": "1954–1955",
           "place": "Johannesburg (Witwatersrand Local Division)",
           "type": "document",
-          "text": "Respondent with six others to Rachel Frieda Leiman's application (1954), then applicant against her (1955), probably over Solomon Ostroff's estate"
+          "text": "Respondent with six others to Rachel Frieda Leiman's application (1954), then applicant against her (1955), probably over Solomon Ostroff's estate",
+          "source_ref": 1,
+          "source": "Supreme Court, Witwatersrand, 1954 and 1955",
+          "link": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl"
         }
       ],
       "sources": [
@@ -4275,7 +4676,12 @@
           "date": "2002-08-07",
           "place": "Durban",
           "type": "death",
-          "text": "Died; buried Redhill Jewish Cemetery"
+          "text": "Died; buried Redhill Jewish Cemetery",
+          "source_ref": 2,
+          "source": "Gravestone, Redhill Jewish Orthodox Cemetery, Durban (eGGSA photo)",
+          "link": "https://www.natalgraves.eggsa.org/Dbn-NORTH/Redhill/2-jewish/O%20-%20Surnames%20__%20Vanne%20-%20O/redhill-jewish-orthodox-cemetery-629.jpg",
+          "image": "media/archives/simon_ostroff_grave_redhill_2002.jpg",
+          "image_caption": "Gravestone of Simon Ostroff, \"Shimon son of Shlomo\", 1913–2002, Redhill Cemetery, Durban"
         }
       ],
       "sources": [
@@ -4374,7 +4780,10 @@
           "date": "1948",
           "place": "Israel",
           "type": "event",
-          "text": "Machal volunteer; built and commanded Israel's first radar station"
+          "text": "Machal volunteer; built and commanded Israel's first radar station",
+          "source_ref": 1,
+          "source": "SA-SIG Southern Africa Jewish Genealogy Newsletter vol.14 no.4 –…",
+          "link": "https://www.jewishgen.org/SAfrica/newsletter/SA-SIG-NL-v14-04.pdf"
         },
         {
           "date": "1980",
@@ -4435,40 +4844,52 @@
       "notes": "Maternal grandfather.  [Shorashim p. 27, 34, 35, 42, 43, 44]",
       "events": [
         {
-          "date": "",
+          "date": "c. 1950s",
           "place": "Munkács",
           "type": "education",
-          "text": "Cheder; violin and accordion"
+          "text": "Cheder; violin and accordion",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "",
           "place": "Budapest",
           "type": "event",
-          "text": "Blessed by his uncle, the city's chief rabbi Rabbi Shapiro, from whom he received his tefillin"
+          "text": "Blessed by his uncle, the city's chief rabbi Rabbi Shapiro, from whom he received his tefillin",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1961",
           "place": "",
           "type": "occupation",
-          "text": "At 15 worked to support family due to father's illness; evening school, graduated with distinction"
+          "text": "At 15 worked to support family due to father's illness; evening school, graduated with distinction",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1967",
           "place": "Ungvár (Uzhhorod) University",
           "type": "education",
-          "text": "Economics"
+          "text": "Economics",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1968",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Married Leah Kessler in a secret kosher chuppah"
+          "text": "Married Leah Kessler in a secret kosher chuppah",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1972",
           "place": "",
           "type": "aliyah",
-          "text": "With wife, daughter and mother-in-law Yona"
+          "text": "With wife, daughter and mother-in-law Yona",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -4512,25 +4933,49 @@
           "date": "c.1968",
           "place": "Munkács",
           "type": "residence",
-          "text": "Moved with mother and stepfather Menachem Grinbaum"
+          "text": "Moved with mother and stepfather Menachem Grinbaum",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "c. 1952",
+          "place": "Munkács / Uzhhorod",
+          "type": "education",
+          "text": "Violin from age 6",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "c. 1964",
+          "place": "Munkács / Uzhhorod",
+          "type": "occupation",
+          "text": "Violin teacher at 17.5",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "",
-          "place": "Munkács / Uzhhorod",
+          "place": "Uzhhorod",
           "type": "education",
-          "text": "Violin from age 6; violin teacher at 17.5; graduation concert at Uzhhorod State Music School (poster 'A. Kesler')"
+          "text": "Graduation concert at Uzhhorod State Music School (poster 'A. Kesler')",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1968",
           "place": "",
           "type": "marriage",
-          "text": "Married Ephraim Friedman"
+          "text": "Married Ephraim Friedman",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1972",
           "place": "",
           "type": "aliyah",
-          "text": ""
+          "text": "",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -4577,7 +5022,9 @@
           "date": "2004 (summer)",
           "place": "",
           "type": "marriage",
-          "text": "Married Noa Goldberg"
+          "text": "Married Noa Goldberg",
+          "source_ref": 0,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -4682,34 +5129,48 @@
       "notes": "Mother's father's father (great-grandfather).  [Shorashim p. 27, 35, 36, 37, 38, 41, 42]",
       "events": [
         {
-          "date": "",
+          "date": "before 1944",
           "place": "Munkács",
           "type": "occupation",
-          "text": "Tailor"
+          "text": "Tailor",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1944",
           "place": "Hungary -> Auschwitz and other camps",
           "type": "holocaust",
-          "text": "Deported; separated from family; in a camp became tailor for German soldiers, ran a repair workshop, saved a shoemaker friend and sick prisoners by employing them; organised a small underground smuggling weapons"
+          "text": "Deported; separated from family; in a camp became tailor for German soldiers, ran a repair workshop, saved a shoemaker friend and sick prisoners by employing them; organised a small underground smuggling weapons",
+          "source_ref": 2,
+          "source": "Page of Testimony #547621 (submitted by Malka Zaks, sister)",
+          "link": "https://collections.yadvashem.org/en/names/547621",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/96.jpg",
+          "image_caption": "Page of Testimony for Malci (Amalia) Fridman née Feierberger, wife of Yosef, filed by her sister Malka Zaks"
         },
         {
           "date": "1945",
           "place": "",
           "type": "liberation",
-          "text": "Camp liberated by Allied army with help of Jewish underground; returned alone to Munkács - sole survivor of his family"
+          "text": "Camp liberated by Allied army with help of Jewish underground; returned alone to Munkács - sole survivor of his family",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1945",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to Charlotte Farkas; religious wedding 23 Nov 1945 (18 Kislev 5706)"
+          "text": "Civil marriage to Charlotte Farkas; religious wedding 23 Nov 1945 (18 Kislev 5706)",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1937-01-05",
           "place": "Munkács",
           "type": "marriage",
-          "text": "First (civil) marriage to Amalie (Malci) Feuerwerker, b. 14 Dec 1915 Aknaszlatina; witnesses Herman Berkovic and Lenke Kopolovic"
+          "text": "First (civil) marriage to Amalie (Malci) Feuerwerker, b. 14 Dec 1915 Aknaszlatina; witnesses Herman Berkovic and Lenke Kopolovic",
+          "source_ref": 0,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1937)",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -4783,34 +5244,44 @@
       "notes": "Mother's father's mother (great-grandmother). Alive at time of writing (c.2006); source of family photos (p49). Living great-grandmother interviewed. [Shorashim p. 27, 38, 39, 40, 41, 42, 49, 54]",
       "events": [
         {
-          "date": "1923",
+          "date": "1923-11-27",
           "place": "",
           "type": "family",
-          "text": "Mother died when she was 4"
+          "text": "Mother died when she was 4",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1944-05",
           "place": "Munkács ghetto (brick factory) -> Auschwitz",
           "type": "holocaust",
-          "text": "3 days in cattle car; Mengele selection; arrived alone aged 25"
+          "text": "3 days in cattle car; Mengele selection; arrived alone aged 25",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1944-09",
           "place": "Ravensbrück",
           "type": "holocaust",
-          "text": "Transferred; selected for work in an aircraft factory"
+          "text": "Transferred; selected for work in an aircraft factory",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1945-04-30",
           "place": "",
           "type": "liberation",
-          "text": "Liberated by the Soviets; returned to Munkács, found home taken; sheltered by a nun; found sister Piroska alive in Budapest"
+          "text": "Liberated by the Soviets; returned to Munkács, found home taken; sheltered by a nun; found sister Piroska alive in Budapest",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1945-11-23",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Jewish wedding to Yosef Friedman"
+          "text": "Jewish wedding to Yosef Friedman",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -4863,7 +5334,10 @@
           "date": "1916-10-08",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil registration of his marriage to Sifra Schwartz, long after their religious marriage"
+          "text": "Civil registration of his marriage to Sifra Schwartz, long after their religious marriage",
+          "source_ref": 0,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1916;…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -4997,7 +5471,10 @@
           "date": "1931-02-05",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to Farkas (Vlk) Moskovics of Danilovo, b. 29 Nov 1902, son of Jankel Moskovics and Zali Ilyas"
+          "text": "Civil marriage to Farkas (Vlk) Moskovics of Danilovo, b. 29 Nov 1902, son of Jankel Moskovics and Zali Ilyas",
+          "source_ref": 2,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1931…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -5102,7 +5579,10 @@
           "date": "1944-01-05",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to Jenő Wirtheim of Oroszvég, b. 11 Mar 1918, son of Ignác Wirtheim and Róza Schwimmer"
+          "text": "Civil marriage to Jenő Wirtheim of Oroszvég, b. 11 Mar 1918, son of Ignác Wirtheim and Róza Schwimmer",
+          "source_ref": 0,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1931…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -5170,25 +5650,40 @@
           "date": "1916-1918",
           "place": "",
           "type": "military",
-          "text": "Austro-Hungarian army in WWI"
+          "text": "Austro-Hungarian army in WWI",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1944-05",
           "place": "Munkács ghetto -> Auschwitz",
           "type": "holocaust",
-          "text": "Whole family deported"
+          "text": "Whole family deported",
+          "source_ref": 1,
+          "source": "Page of Testimony #1130616 (submitted by Sarolta Farkas Friedman,…",
+          "link": "https://collections.yadvashem.org/en/names/1130616",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/165.jpg",
+          "image_caption": "Page of Testimony for Ferenc (Ephraim) Farkas, filed by his daughter Sarolta (Charlotte) Friedman"
         },
         {
           "date": "1915-06-18",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to Roza Markovics"
+          "text": "Civil marriage to Roza Markovics",
+          "source_ref": 6,
+          "source": "State Archive of Zakarpattia Oblast (DAZO) f.1606 op.15 spr.143…",
+          "link": "https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20143.%201913-1920%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=62",
+          "image": "media/archives/munkacs_1915_marriage_38_farkas_ferenc_markovics_roza_detail.jpg",
+          "image_caption": "Civil marriage register, Munkács, 18 Jun 1915, entry no. 38: groom Farkas Ferenc and bride Markovics Róza (Reizel), with their parents and the signatures (detail, both names marked in red)"
         },
         {
           "date": "1924-02-26",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Second marriage, to Rezsi (Regina) Weisz"
+          "text": "Second marriage, to Rezsi (Regina) Weisz",
+          "source_ref": 4,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1924;…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -5285,7 +5780,12 @@
           "date": "1915-06-18",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to Ferenc Farkas (Munkács 1915 no. 38); witnesses Osias Juttrider and Vilmos Kaufman"
+          "text": "Civil marriage to Ferenc Farkas (Munkács 1915 no. 38); witnesses Osias Juttrider and Vilmos Kaufman",
+          "source_ref": 5,
+          "source": "State Archive of Zakarpattia Oblast (DAZO) f.1606 op.15 spr.143…",
+          "link": "https://commons.wikimedia.org/w/index.php?title=File%3A%D0%94%D0%90%D0%97%D0%9E%20%D0%A4.1606%2C%20%D0%BE%D0%BF.15%2C%20%D0%B4%D0%B5%D0%BB%D0%BE%20143.%201913-1920%20%D0%B3%D0%BE%D0%B4%D1%8B.%20%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2%20%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE.%20%D0%91%D1%80%D0%B0%D0%BA.pdf&page=62",
+          "image": "media/archives/munkacs_1915_marriage_38_farkas_ferenc_markovics_roza_detail.jpg",
+          "image_caption": "Civil marriage register, Munkács, 18 Jun 1915, entry no. 38: groom Farkas Ferenc and bride Markovics Róza (Reizel), with their parents and the signatures (detail, both names marked in red)"
         }
       ],
       "sources": [
@@ -5370,7 +5870,10 @@
           "date": "1924-02-26",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to the widower Ferenc Farkas; witnesses Ignác Karp and Mór Klein"
+          "text": "Civil marriage to the widower Ferenc Farkas; witnesses Ignác Karp and Mór Klein",
+          "source_ref": 0,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1924;…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -5527,7 +6030,12 @@
           "date": "1944",
           "place": "Auschwitz",
           "type": "holocaust",
-          "text": "Murdered in Auschwitz, aged 27"
+          "text": "Murdered in Auschwitz, aged 27",
+          "source_ref": 1,
+          "source": "Page of Testimony #1463228 (submitted by Sharolta Fridman, sister)",
+          "link": "https://collections.yadvashem.org/en/names/1463228",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/166.jpg",
+          "image_caption": "Page of Testimony for Etel (Etta) Farkas, filed by her sister Sarolta (Charlotte) Friedman"
         }
       ],
       "sources": [
@@ -5624,25 +6132,31 @@
       "spouse": "yona_yuta",
       "relation": "mother's mother's father (great-grandfather)",
       "confidence": "probable",
-      "notes": "Mother's mother's father (great-grandfather).  [Shorashim p. 28, 29, 32, 33] His 1903 Ungvár birth is not in the indexed registers; later Ungvár births are not indexed.",
+      "notes": "Mother's mother's father (great-grandfather).  [Shorashim p. 28, 29, 32, 33] His 1903 Ungvár birth is not in the indexed registers; later Ungvár births are not indexed. Hobbies: car racing, chemistry, inventions (Shorashim).",
       "events": [
         {
           "date": "",
           "place": "",
           "type": "occupation",
-          "text": "Academic; graduate of a higher school of economics and international trade; hobbies car racing, chemistry, inventions"
+          "text": "Academic; graduate of a higher school of economics and international trade",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "pre-1944",
           "place": "",
           "type": "marriage",
-          "text": "First wife and two daughters (one named Agi) perished in Holocaust"
+          "text": "First wife and two daughters (one named Agi) perished in Holocaust",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1945",
           "place": "",
           "type": "marriage",
-          "text": "Married Yona Yuta (whom he knew from before the war)"
+          "text": "Married Yona Yuta (whom he knew from before the war)",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -5704,55 +6218,87 @@
           "date": "c.1914",
           "place": "",
           "type": "childhood",
-          "text": "Left school at 8 in WWI to work in a weaving factory"
+          "text": "Left school at 8 in WWI to work in a weaving factory",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "before 1930",
           "place": "",
           "type": "marriage",
-          "text": "First marriage, to Jakab Keszler (d. 1939); four sons Shimon, Miklós, Ochi and Lajos/Zoltán, all murdered"
+          "text": "First marriage, to Jakab Keszler (d. 1939); four sons Shimon, Miklós, Ochi and Lajos/Zoltán, all murdered",
+          "source_ref": 1,
+          "source": "Page of Testimony #1480229 (submitted by Lea Friedman, sibling)",
+          "link": "https://collections.yadvashem.org/en/names/1480229",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+          "image_caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman"
         },
         {
           "date": "1944",
           "place": "Birkenau / Auschwitz",
           "type": "holocaust",
-          "text": "Worked in camp kitchen, smuggled food through tunnels under fences; exchanged notes with son Shimon across a fence"
+          "text": "Worked in camp kitchen, smuggled food through tunnels under fences; exchanged notes with son Shimon across a fence",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1945",
           "place": "Ungvár",
           "type": "return",
-          "text": "Returned home with 4 nieces, married them off and sent them to Israel; waited in vain for Shimon"
+          "text": "Returned home with 4 nieces, married them off and sent them to Israel; waited in vain for Shimon",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "c.1945",
           "place": "",
           "type": "marriage",
-          "text": "Second marriage at 39 to Hillel Kessler; Leah born when she was 40"
+          "text": "Second marriage at 39 to Hillel Kessler",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "1946-07-23",
+          "place": "Ungvár (Uzhhorod)",
+          "type": "family",
+          "text": "Daughter Leah born, when she was 40",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1968",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Third marriage to Menachem Grinbaum"
+          "text": "Third marriage to Menachem Grinbaum",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
-          "date": "",
+          "date": "after 1968",
           "place": "",
           "type": "marriage",
-          "text": "Fourth marriage to Moshe (Morris) Kessler"
+          "text": "Fourth marriage to Moshe (Morris) Kessler",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1972",
           "place": "",
           "type": "aliyah",
-          "text": "With Ephraim, Leah and Esti"
+          "text": "With Ephraim, Leah and Esti",
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1921-02",
           "place": "Ungvár, Kapos utca 27",
           "type": "residence",
-          "text": "In her parents' household in the 1921 census, as Antonia Jotová"
+          "text": "In her parents' household in the 1921 census, as Antonia Jotová",
+          "source_ref": 0,
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos…",
+          "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "image": "media/archives/ungvar_1921_census_kapos_27_jotta_household.jpg",
+          "image_caption": "1921 census of Ungvár, Kapos utca 27: the Jota household (Izrael, Léni, Hani, Antonia, Regina) with birth dates"
         }
       ],
       "sources": [
@@ -5877,7 +6423,12 @@
           "date": "1943",
           "place": "",
           "type": "holocaust",
-          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)",
+          "source_ref": 0,
+          "source": "Page of Testimony #1480229 (submitted by Lea Friedman, sibling)",
+          "link": "https://collections.yadvashem.org/en/names/1480229",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
+          "image_caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman"
         }
       ],
       "sources": [
@@ -5927,7 +6478,12 @@
           "date": "1943",
           "place": "",
           "type": "holocaust",
-          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)",
+          "source_ref": 0,
+          "source": "Page of Testimony #2040573 (submitted by Lea Friedman, (not stated))",
+          "link": "https://collections.yadvashem.org/en/names/2040573",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/272.jpg",
+          "image_caption": "Page of Testimony for Miklós Keszler, son of Antonia (Yona), filed by Lea Friedman"
         }
       ],
       "sources": [
@@ -5979,7 +6535,12 @@
           "date": "1943",
           "place": "",
           "type": "holocaust",
-          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)",
+          "source_ref": 0,
+          "source": "Page of Testimony #747680 (submitted by Lea Friedman, sister)",
+          "link": "https://collections.yadvashem.org/en/names/747680",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/270.jpg",
+          "image_caption": "Page of Testimony for Ochi Keszler, son of Antonia (Yona), filed by Lea Friedman"
         }
       ],
       "sources": [
@@ -6031,7 +6592,12 @@
           "date": "1943",
           "place": "",
           "type": "holocaust",
-          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)"
+          "text": "Murdered (Page of Testimony by his sister Lea Friedman gives 1943; the family account 1944–45)",
+          "source_ref": 0,
+          "source": "Page of Testimony #1411803 (submitted by Lea Friedman, sibling)",
+          "link": "https://collections.yadvashem.org/en/names/1411803",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/271.jpg",
+          "image_caption": "Page of Testimony for Zoltán Keszler (the family document calls the fourth son Lajos), filed by Lea Friedman"
         }
       ],
       "sources": [
@@ -6376,13 +6942,21 @@
           "date": "1921-02",
           "place": "Ungvár, Kapos utca 27",
           "type": "census",
-          "text": "Census: head of household with wife Léni and daughters Regina, Antonia (Yona) and Hani; market trader"
+          "text": "Census: head of household with wife Léni and daughters Regina, Antonia (Yona) and Hani; market trader",
+          "source_ref": 0,
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos…",
+          "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "image": "media/archives/ungvar_1921_census_kapos_27_jotta_household.jpg",
+          "image_caption": "1921 census of Ungvár, Kapos utca 27: the Jota household (Izrael, Léni, Hani, Antonia, Regina) with birth dates"
         },
         {
           "date": "1913-09",
           "place": "Ungvár",
           "type": "event",
-          "text": "Passed the city cholera-prevention nursing course (probably him)"
+          "text": "Passed the city cholera-prevention nursing course (probably him)",
+          "source_ref": 7,
+          "source": "\"Ung\" newspaper, 21 Sep 1913 (no. 39)",
+          "link": "https://library.hungaricana.hu/en/view/Beregszasz_Ung_1913_07-12/?query=%22Jotta%20Izr%C3%A1el%22&pg=91"
         }
       ],
       "sources": [
@@ -6486,7 +7060,12 @@
           "date": "1921-02",
           "place": "Ungvár, Kapos utca 27",
           "type": "residence",
-          "text": "Wife (Léni Jotová, housewife) in the 1921 census household"
+          "text": "Wife (Léni Jotová, housewife) in the 1921 census household",
+          "source_ref": 0,
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos…",
+          "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "image": "media/archives/ungvar_1921_census_kapos_27_jotta_household.jpg",
+          "image_caption": "1921 census of Ungvár, Kapos utca 27: the Jota household (Izrael, Léni, Hani, Antonia, Regina) with birth dates"
         }
       ],
       "sources": [
@@ -6573,7 +7152,10 @@
           "date": "1921-09-03",
           "place": "New York (Ellis Island)",
           "type": "migration",
-          "text": "Arrived on the S.S. Princess Matoika, aged 17, to join her uncle Abraham Mohr"
+          "text": "Arrived on the S.S. Princess Matoika, aged 17, to join her uncle Abraham Mohr",
+          "source_ref": 1,
+          "source": "S.S. Princess Matoika, arrived New York 3 Sep 1921 (NARA T715 roll…",
+          "link": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX"
         }
       ],
       "sources": [
@@ -6945,7 +7527,10 @@
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9",
           "type": "census",
-          "text": "In mother Rozalia Urbach's household"
+          "text": "In mother Rozalia Urbach's household",
+          "source_ref": 0,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         }
       ],
       "sources": [
@@ -6975,13 +7560,47 @@
       "mother": "reizel_urbach",
       "confidence": "probable",
       "relation": "Great-grand-aunt/uncle (sibling of Shlomo Reuven)",
-      "notes": "A sibling of Shlomo Reuven, born in Chrzanów in 1894 and listed in the 1910 Kraków census. Family account (his nephew Yaakov Urbach): known as Mottel-Mordechai, he was Shlomo Reuven's older brother and went with him to Belgium and Holland, but did not return to Poland. He spent the Second World War mainly in Belgium and France and was a member of the French Resistance; for this he and his wife received French citizenship and free university study in France. After their studies they settled in Belgium and joined the Communist Party, and after the Soviet party's 20th Congress (1956) became socialist Zionists. Records are being searched.",
+      "notes": "A sibling of Shlomo Reuven, born in Chrzanów in 1894 and listed in the 1910 Kraków census. Family account (his nephew Yaakov Urbach): known as Mottel-Mordechai, he was Shlomo Reuven's older brother and went with him to Belgium and Holland, but did not return to Poland. He spent the Second World War mainly in Belgium and France and was a member of the French Resistance; for this he and his wife received French citizenship and free university study in France. After their studies they settled in Belgium and joined the Communist Party, and after the Soviet party's 20th Congress (1956) became socialist Zionists. Records are being searched. Records in the Low Countries: in Amsterdam from 1 May 1915 to Nov 1917 as \"Fluhr Markus, 20, brother Salomon, 18, diamond cleavers\", arrived together from Antwerp; his own Antwerp foreigners' police file no. 208788 (1916–1930, \"born 1894, Chrzanów\"); and a Rotterdam family card (1927–29): shopkeeper at Goudscheweg 152a, born 15 Aug 1894 in Chrzanów (the 1910 census gives 20 Sep 1894), alone on the card. His wartime years, French citizenship and wife are not yet found in records.",
       "events": [
         {
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9",
           "type": "census",
-          "text": "In mother Rozalia Urbach's household"
+          "text": "In mother Rozalia Urbach's household",
+          "source_ref": 0,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
+        },
+        {
+          "date": "1915-05-01",
+          "place": "Amsterdam",
+          "type": "residence",
+          "text": "Arrived in Amsterdam from Antwerp with his brother Salomon; diamond cleavers, Weesperstraat 2",
+          "link": "https://archief.amsterdam/indexen/deeds/f5e111ef-b671-4058-b085-b28417792929",
+          "source": "Amsterdam temporary-residence register 1915–17, archive 5007, inv.…",
+          "source_ref": 1,
+          "image": "media/archives/amsterdam_1915_tijdelijk_verblijf_268_fol53_markus_fluhr_20_broeder_salomon_18_diamantklovers_from_antwerp.jpg",
+          "image_caption": "Amsterdam temporary-residence register 1915–17 (archive 5007, inv. 268, fol. 53): \"Fluhr Markus, 20, brother Salomon, 18, diamond cleavers\", Weesperstraat 2, from Antwerp 1 May 1915"
+        },
+        {
+          "date": "1916",
+          "place": "Antwerp",
+          "type": "document",
+          "text": "Antwerp foreigners' police file no. 208788 opened (to 1930)",
+          "link": "https://www.openarchieven.nl/far:b747cbeb-bd7e-f22b-8cdf-da54cd553b73",
+          "source": "Antwerp foreigners' police file no. 208788 (FelixArchief index)",
+          "source_ref": 2
+        },
+        {
+          "date": "1927-10-01",
+          "place": "Rotterdam",
+          "type": "residence",
+          "text": "Registered in Rotterdam from Belgium; shopkeeper, Goudscheweg 152a (to 1929)",
+          "link": "https://hdl.handle.net/21.12133/9440A542AC81495CABC7EBDF9CAFA925",
+          "source": "Rotterdam family card, Stadsarchief Rotterdam 494-03, inv. 851-481",
+          "source_ref": 3,
+          "image": "media/archives/rotterdam_gezinskaart_851-481_markus_feiwel_urbach_b15aug1894_chrzanow_front.jpg",
+          "image_caption": "Rotterdam family card (494-03, inv. 851-481): Markus Feiwel Urbach, b. 15 Aug 1894, Chrzanów, Galicia"
         }
       ],
       "sources": [
@@ -6994,13 +7613,38 @@
           "match": "strong",
           "claim": "Birth date and place; child of Rozalia Urbach in the same household as Salomon Ryven",
           "data": "Markus Feiwel URBACH · b. 1894-09-20 · Chrzanów · Berka Joselewicza 9 · 1910"
+        },
+        {
+          "source": "Amsterdam temporary-residence register 1915–17, archive 5007, inv. 268, fol. 53",
+          "url": "https://archief.amsterdam/indexen/deeds/f5e111ef-b671-4058-b085-b28417792929",
+          "match": "strong",
+          "claim": "In Amsterdam with his brother Salomon (Shlomo Reuven), 1915–17",
+          "data": "Fluhr Markus, 20 j., broeder Salomon, 18 j., diamantklovers · Weesperstraat 2 · from Antwerp 1-5-1915 · struck off 20-11-1917",
+          "reason": "Same pair of brothers and ages as Shlomo Reuven's own Amsterdam entries."
+        },
+        {
+          "source": "Antwerp foreigners' police file no. 208788 (FelixArchief index)",
+          "url": "https://www.openarchieven.nl/far:b747cbeb-bd7e-f22b-8cdf-da54cd553b73",
+          "match": "document",
+          "claim": "His own Antwerp file, 1916–1930",
+          "data": "Markus Feiwel Urbach, born 1894, Chrzanów",
+          "reason": "Name, year and town match. Scans are on FamilySearch."
+        },
+        {
+          "source": "Rotterdam family card, Stadsarchief Rotterdam 494-03, inv. 851-481",
+          "url": "https://hdl.handle.net/21.12133/9440A542AC81495CABC7EBDF9CAFA925",
+          "match": "document",
+          "claim": "In Rotterdam 1927–29",
+          "data": "Urbach, Markus Feiwel, b. 15/8 1894 Chrzanow, Galicia · Israelite · shopkeeper, Goudscheweg 152a · from Belgium 1-10-1927 · struck off 1929 (Polen)",
+          "reason": "Full name, birth year and town match."
         }
       ],
       "other_names": [
         "Mottel-Mordechai",
         "Mordechai Urbach",
         "Markus Fluhr"
-      ]
+      ],
+      "occupation": "Diamond cleaver (Amsterdam 1915); shopkeeper (Rotterdam 1927–29)"
     },
     {
       "id": "gitla_urbach",
@@ -7022,7 +7666,10 @@
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9",
           "type": "census",
-          "text": "In mother Rozalia Urbach's household"
+          "text": "In mother Rozalia Urbach's household",
+          "source_ref": 1,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         }
       ],
       "sources": [
@@ -7079,7 +7726,10 @@
           "date": "1910",
           "place": "Kraków, ul. Berka Joselewicza 9",
           "type": "census",
-          "text": "In mother Rozalia Urbach's household"
+          "text": "In mother Rozalia Urbach's household",
+          "source_ref": 2,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         }
       ],
       "sources": [
@@ -7215,7 +7865,12 @@
           "date": "1942",
           "place": "ghetto (Szczucin area)",
           "type": "holocaust",
-          "text": "Murdered in a ghetto, aged 80"
+          "text": "Murdered in a ghetto, aged 80",
+          "source_ref": 1,
+          "source": "Page of Testimony #1994849 (submitted by Shalom Yaakov Zinger, nephew)",
+          "link": "https://collections.yadvashem.org/en/names/1994849",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
+          "image_caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger"
         }
       ],
       "sources": [
@@ -7264,7 +7919,12 @@
           "date": "1942",
           "place": "Szczucin",
           "type": "holocaust",
-          "text": "Murdered, aged 77; she lived in Szczucin"
+          "text": "Murdered, aged 77; she lived in Szczucin",
+          "source_ref": 0,
+          "source": "Page of Testimony #734270 (submitted by Shalom Yaakov Zinger, nephew)",
+          "link": "https://collections.yadvashem.org/en/names/734270",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/147.jpg",
+          "image_caption": "Page of Testimony for Rifka Kampf, filed by Shalom Yaakov Zinger"
         }
       ],
       "sources": [
@@ -7305,7 +7965,12 @@
           "date": "1942",
           "place": "Mielec",
           "type": "holocaust",
-          "text": "Married, living in Mielec; murdered there"
+          "text": "Married, living in Mielec; murdered there",
+          "source_ref": 1,
+          "source": "Page of Testimony #835961 (submitted by Shalom Yaakov Zinger, brother)",
+          "link": "https://collections.yadvashem.org/en/names/835961",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020925_384_1473/52.jpg",
+          "image_caption": "Page of Testimony for Avraham Zinger of Mielec, filed by his brother Shalom Yaakov Zinger"
         }
       ],
       "sources": [
@@ -7358,7 +8023,10 @@
           "date": "1937-01-05",
           "place": "Munkács",
           "type": "marriage",
-          "text": "Civil marriage to Josef Friedman (b. 3 Jun 1913, son of Samuel Friedman and Sifra Swarc)"
+          "text": "Civil marriage to Josef Friedman (b. 3 Jun 1913, son of Samuel Friedman and Sifra Swarc)",
+          "source_ref": 0,
+          "source": "Subcarpathia and Vicinity Marriages (Mukacheve area marriages 1937)",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -7528,19 +8196,28 @@
           "date": "1906-11-20",
           "place": "Pašvitinys",
           "type": "document",
-          "text": "On the Duma voter list as 'Shloum Kats, son of Izrael'"
+          "text": "On the Duma voter list as 'Shloum Kats, son of Izrael'",
+          "source_ref": 4,
+          "source": "JewishGen / LitvakSIG - Lithuania Taxpayers and Voters (Duma voters…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1908",
           "place": "Lygumai",
           "type": "residence",
-          "text": "Registered in the Lygumai Jewish community, family no. 868"
+          "text": "Registered in the Lygumai Jewish community, family no. 868",
+          "source_ref": 0,
+          "source": "LitvakSIG Lithuania Taxpayers and Voters: Lygumai, Alphabetical index…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1915-02-01",
           "place": "Pašvitinys, Linkovskaya St.",
           "type": "residence",
-          "text": "Owns a house on Linkovskaya St. (real-estate taxpayers)"
+          "text": "Owns a house on Linkovskaya St. (real-estate taxpayers)",
+          "source_ref": 3,
+          "source": "JewishGen / LitvakSIG - Lithuania Taxpayers and Voters (Real Estate…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1915",
@@ -7665,7 +8342,10 @@
           "date": "1915-02-09",
           "place": "Linkuva",
           "type": "document",
-          "text": "Passport for one year, aged 62, sent to Riga"
+          "text": "Passport for one year, aged 62, sent to Riga",
+          "source_ref": 4,
+          "source": "JewishGen / LitvakSIG - Linkuva revision lists 1868, 1883 and 1908…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -7837,13 +8517,19 @@
           "date": "1900",
           "place": "Chrzanów",
           "type": "residence",
-          "text": "Merchant (kupiec) in Chrzanów, named in his granddaughter Chwula-Gitel's birth act"
+          "text": "Merchant (kupiec) in Chrzanów, named in his granddaughter Chwula-Gitel's birth act",
+          "source_ref": 4,
+          "source": "Kraków Jewish births 1900",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120"
         },
         {
           "date": "1912-07-01",
           "place": "Kraków, ul. Estery 10",
           "type": "death",
-          "text": "Probably his death: Samuel Urbach, no occupation, died in the Jewish hospital aged 66; no parents or wife named"
+          "text": "Probably his death: Samuel Urbach, no occupation, died in the Jewish hospital aged 66; no parents or wife named",
+          "source_ref": 0,
+          "source": "Kraków Jewish deaths 1912",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719883?_Jednostka_delta=1&_Jednostka_cur=34"
         }
       ],
       "sources": [
@@ -8033,13 +8719,21 @@
           "date": "1875",
           "place": "Pińczów",
           "type": "residence",
-          "text": "Son Mendel Gabriel born in Pińczów; she is 'Bajla Marja née Laks, 19'"
+          "text": "Son Mendel Gabriel born in Pińczów; she is 'Bajla Marja née Laks, 19'",
+          "source_ref": 1,
+          "source": "Pińczów Jewish births 1875",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739?_Jednostka_delta=1&_Jednostka_cur=12",
+          "image": "media/archives/pinczow_1875_birth_27_mendel_gawriel_zynger.jpg",
+          "image_caption": "Mendel Gabriel Zinger's birth act, Pińczów 1875, no. 27 (Russian): father Shimon Zynger, 21, living with his parents; mother Bajla Marja née Laks, 19"
         },
         {
           "date": "1892",
           "place": "Szczucin",
           "type": "residence",
-          "text": "Son Ezriel Eliasz born in Szczucin, registered under her surname Laks"
+          "text": "Son Ezriel Eliasz born in Szczucin, registered under her surname Laks",
+          "source_ref": 4,
+          "source": "JRI-Poland, Tarnów PSA Fond 276",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/276/0/-/114&jpgpage=29"
         }
       ],
       "sources": [
@@ -8308,7 +9002,10 @@
           "date": "1923",
           "place": "Tarnów",
           "type": "marriage",
-          "text": "Civil marriage (act 72) to Reizel Faust, daughter of Berl Faust and Sara Adler, under his mother's surname Laks"
+          "text": "Civil marriage (act 72) to Reizel Faust, daughter of Berl Faust and Sara Adler, under his mother's surname Laks",
+          "source_ref": 1,
+          "source": "JRI-Poland, Tarnów PSA Fond 276",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/276/0/-/114&jpgpage=29"
         }
       ],
       "sources": [
@@ -8547,7 +9244,10 @@
           "date": "1899",
           "place": "Szczucin",
           "type": "marriage",
-          "text": "Married Mindla Grüss, 34, of Delastowice, daughter of Naftali and Taube (1899 M 2)"
+          "text": "Married Mindla Grüss, 34, of Delastowice, daughter of Naftali and Taube (1899 M 2)",
+          "source_ref": 1,
+          "source": "JRI-Poland Szczucin PSA Fond 375",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/4&jpgpage=89"
         }
       ],
       "sources": [
@@ -8640,19 +9340,30 @@
           "date": "1932-07-22",
           "place": "Tarnów",
           "type": "death",
-          "text": "Died in hospital in Tarnów, aged 60"
+          "text": "Died in hospital in Tarnów, aged 60",
+          "source_ref": 0,
+          "source": "Tarnów civil deaths 1932",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832129?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=24",
+          "image": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+          "image_caption": "Tarnów deaths 1932 no. 123: Rojza Balsam, daughter of Eliasz and Laja Kampf, aged 60"
         },
         {
           "date": "1892-12-14",
           "place": "Szczucin, house no. 145",
           "type": "residence",
-          "text": "Daughter Feiga Reizel born; husband Majer Balsam a labourer in Szczucin"
+          "text": "Daughter Feiga Reizel born; husband Majer Balsam a labourer in Szczucin",
+          "source_ref": 2,
+          "source": "Szczucin Jewish births 1892",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845519?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=13"
         },
         {
           "date": "1902-06-24",
           "place": "Szczucin, house no. 147",
           "type": "residence",
-          "text": "Son Izak Józef born; husband Majer Balsam now a merchant in Mielec"
+          "text": "Son Izak Józef born; husband Majer Balsam now a merchant in Mielec",
+          "source_ref": 3,
+          "source": "Szczucin Jewish births 1902",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845499?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=19"
         }
       ],
       "sources": [
@@ -8721,7 +9432,10 @@
           "date": "1898-03-27",
           "place": "Tarnów",
           "type": "marriage",
-          "text": "Married Chana Mundel Kleinberger, 24, of Brzesko (Tarnów marriages 1898 no. 44)"
+          "text": "Married Chana Mundel Kleinberger, 24, of Brzesko (Tarnów marriages 1898 no. 44)",
+          "source_ref": 0,
+          "source": "JRI-Poland Szczucin PSA Fond 375",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/276/0/-/30&jpgpage=296"
         }
       ],
       "sources": [
@@ -8763,7 +9477,12 @@
           "date": "1885-01-09",
           "place": "Kis Szolyva",
           "type": "death",
-          "text": "Died of typhus, aged 35; buried next day at Alsó-Verecke"
+          "text": "Died of typhus, aged 35; buried next day at Alsó-Verecke",
+          "source_ref": 0,
+          "source": "Alsóverecke (Volovets) Jewish deaths 1885 no. 1 (DAZO 1606-16-6,…",
+          "link": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606,_%D0%BE%D0%BF._16,_%D1%81%D0%BF%D1%80_6._1871-1895._%D0%92%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD._%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C.pdf&page=36",
+          "image": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+          "image_caption": "Alsóverecke (Volovets) deaths 1885 no. 1: Friedman Hersch of Szvalyavka, 35, died 9 Jan 1885 of typhus; parents Chaim Ber and \"Kaz Freide\"; widow Rachel"
         }
       ],
       "sources": [
@@ -8849,7 +9568,10 @@
           "date": "1918-10-03",
           "place": "Kis Szolyva",
           "type": "death",
-          "text": "Died aged 70, a widow"
+          "text": "Died aged 70, a widow",
+          "source_ref": 0,
+          "source": "Volovets-area deaths 1918 (DAZO 1606/4/91 p.245 no.59; duplicate in…",
+          "link": "https://www.jewishgen.org/databases/Hungary/"
         }
       ],
       "sources": [
@@ -9696,7 +10418,10 @@
           "date": "1888-07-08",
           "place": "Linkuva",
           "type": "marriage",
-          "text": "Married Abram Itsek Sher, 24, son of Shmerel"
+          "text": "Married Abram Itsek Sher, 24, son of Shmerel",
+          "source_ref": 0,
+          "source": "LitvakSIG: Linkuva marriages 1888 no.5 and 1893 no.3…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -9736,7 +10461,10 @@
           "date": "1893-03-09",
           "place": "Linkuva",
           "type": "marriage",
-          "text": "Married Eliash Vigder Ligum, 25, of Lygumai, son of Girsh"
+          "text": "Married Eliash Vigder Ligum, 25, of Lygumai, son of Girsh",
+          "source_ref": 0,
+          "source": "LitvakSIG: Linkuva marriages 1888 no.5 and 1893 no.3…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -9776,7 +10504,10 @@
           "date": "1901-12-29",
           "place": "Subačius",
           "type": "residence",
-          "text": "Transferred from Linkuva to the Subačius community"
+          "text": "Transferred from Linkuva to the Subačius community",
+          "source_ref": 0,
+          "source": "Linkuva births 1883 M17 (LVIA/1226/1/2193); revision list 1883 note",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -9852,7 +10583,12 @@
           "date": "1906-04-09",
           "place": "Pińczów",
           "type": "death",
-          "text": "Died aged 76"
+          "text": "Died aged 76",
+          "source_ref": 1,
+          "source": "Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90,…",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
+          "image": "media/archives/pinczow_1906_death_10_abram_simcha_laks.jpg",
+          "image_caption": "Pińczów deaths 1906 no. 10 (Russian): Avraam-Simcha Laks, aged 76, son of Mendel and Frajdla-Estera"
         }
       ],
       "sources": [
@@ -9996,25 +10732,43 @@
           "date": "1885-07-30",
           "place": "Bochnia",
           "type": "event",
-          "text": "Daughter Dobe Niche born"
+          "text": "Daughter Dobe Niche born",
+          "source_ref": 1,
+          "source": "Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "image": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+          "image_caption": "Bochnia births 1885 no. 114: Dobe Niche Flühr, daughter of Jakob Flühr and Beile Frisch, daughter of Rubin (deceased) and Chaja Ester Frisch of Kopaliny"
         },
         {
           "date": "1889-11-05",
           "place": "Bochnia",
           "type": "event",
-          "text": "Son Isaak born; signs as father, \"unmarried, iron dealer\""
+          "text": "Son Isaak born; signs as father, \"unmarried, iron dealer\"",
+          "source_ref": 0,
+          "source": "Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "image": "media/archives/bochnia_births_1889_akt149_paternity_jakob_fluhr.jpg",
+          "image_caption": "Bochnia births 1889 no. 149: Jakób Flühr's signed acknowledgement of paternity"
         },
         {
           "date": "1881–1889",
           "place": "Bochnia",
           "type": "residence",
-          "text": "Iron dealer in Bochnia (houses no. 68 in 1881, 31 in 1883, 64 in 1885, 71 in 1889)"
+          "text": "Iron dealer in Bochnia (houses no. 68 in 1881, 31 in 1883, 64 in 1885, 71 in 1889)",
+          "source_ref": 5,
+          "source": "Bochnia Jewish deaths 1881, act 42 (29/4228/0/-/2)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058325?_Jednostka_delta=1&_Jednostka_cur=181",
+          "image": "media/archives/bochnia_deaths_1881_akt42_schulim_fluhr_parents_jakob_beile_fluhr_eisenhaendler.jpg",
+          "image_caption": "Bochnia deaths 1881 no. 42: Schulim Fluhr; parents Jakob & Beile Fluhr, iron dealer, Bochnia"
         },
         {
           "date": "1915",
           "place": "Kraków, ul. Starowiślna 36",
           "type": "residence",
-          "text": "Living at ul. Starowiślna 36 at his death, the house where Nuchem and Reizel lived in 1930"
+          "text": "Living at ul. Starowiślna 36 at his death, the house where Nuchem and Reizel lived in 1930",
+          "source_ref": 2,
+          "source": "Kraków Jewish deaths 1915",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374507?_Jednostka_delta=1&_Jednostka_cur=5"
         }
       ],
       "sources": [
@@ -10115,13 +10869,23 @@
           "date": "1885-07-30",
           "place": "Bochnia",
           "type": "event",
-          "text": "Daughter Dobe Niche born at Bochnia no. 64"
+          "text": "Daughter Dobe Niche born at Bochnia no. 64",
+          "source_ref": 1,
+          "source": "Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "image": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+          "image_caption": "Bochnia births 1885 no. 114: Dobe Niche Flühr, daughter of Jakob Flühr and Beile Frisch, daughter of Rubin (deceased) and Chaja Ester Frisch of Kopaliny"
         },
         {
           "date": "1889-11-05",
           "place": "Bochnia",
           "type": "event",
-          "text": "Son Isaak born; Jakób signs the paternity acknowledgement"
+          "text": "Son Isaak born; Jakób signs the paternity acknowledgement",
+          "source_ref": 0,
+          "source": "Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "image": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+          "image_caption": "Bochnia births 1889 no. 149, mother's column (Polish): Beila Frisch, unmarried, of Bochnia, daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny"
         }
       ],
       "sources": [
@@ -10185,7 +10949,10 @@
           "date": "1908-03-01",
           "place": "Kraków",
           "type": "marriage",
-          "text": "Married Hirsz-Kalman Glücklich, 64, widower, owner of real estate, of ul. Starowiślna 34 (akt 65)"
+          "text": "Married Hirsz-Kalman Glücklich, 64, widower, owner of real estate, of ul. Starowiślna 34 (akt 65)",
+          "source_ref": 0,
+          "source": "Kraków Jewish marriages 1908",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719870?_Jednostka_delta=1&_Jednostka_cur=13"
         }
       ],
       "sources": [
@@ -10550,7 +11317,12 @@
           "date": "1878-11-18",
           "place": "Pacanów",
           "type": "death",
-          "text": "Died aged 67, cantor of the synagogue"
+          "text": "Died aged 67, cantor of the synagogue",
+          "source_ref": 0,
+          "source": "Pacanów Jewish civil register 1878, death act 23 (21/2477/0/-/4, scan…",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15288283?_Jednostka_delta=1&_Jednostka_cur=26",
+          "image": "media/archives/pacanow_1878_death_23_ezryel_miodownik.jpg",
+          "image_caption": "Pacanów deaths 1878 no. 23 (Russian): Ezryel Miodownik, synagogue singer in Pacanów, aged 67, son of Icek and Maria; leaves his widow Mirla"
         }
       ],
       "sources": [
@@ -10677,7 +11449,10 @@
           "date": "1885",
           "place": "Kopaliny",
           "type": "residence",
-          "text": "Living in Kopaliny"
+          "text": "Living in Kopaliny",
+          "source_ref": 1,
+          "source": "Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357"
         }
       ],
       "sources": [
@@ -11063,7 +11838,10 @@
           "date": "1888-06-18",
           "place": "Tarnów",
           "type": "death",
-          "text": "Died at Zabłocie no. 40, aged 76"
+          "text": "Died at Zabłocie no. 40, aged 76",
+          "source_ref": 0,
+          "source": "ANK Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu…",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199?_Jednostka_delta=1&_Jednostka_cur=32"
         }
       ],
       "sources": [
@@ -11106,7 +11884,10 @@
           "date": "1880-07-24",
           "place": "Tarnów",
           "type": "death",
-          "text": "Died at Tarnów no. 65, aged 68"
+          "text": "Died at Tarnów no. 65, aged 68",
+          "source_ref": 0,
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu…",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832197?_Jednostka_delta=1&_Jednostka_cur=220"
         }
       ],
       "sources": [
@@ -13122,6 +13903,24 @@
         },
         {
           "text": "Shlomo Reuven",
+          "id": "shlomo_reuven"
+        },
+        {
+          "text": "Yaakov Urbach",
+          "id": "jacob"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T14:36:20Z",
+      "text": "Urbach: records confirm Yaakov Urbach's account of Mottel-Mordechai. Markus Fluhr, 20, and his brother Salomon, 18, diamond cleavers, came to Amsterdam from Antwerp together on 1 May 1915. Markus had his own Antwerp police file (1916–30) and was a shopkeeper in Rotterdam in 1927–29.",
+      "links": [
+        {
+          "text": "Markus",
+          "id": "markus_feiwel_urbach"
+        },
+        {
+          "text": "Salomon",
           "id": "shlomo_reuven"
         },
         {

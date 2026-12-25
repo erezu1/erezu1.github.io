@@ -291,7 +291,7 @@ button.status:focus-visible { outline: 2px solid var(--focus); outline-offset: 3
 body.panel-open .toolbar { right: var(--panel-w); }
 /* The panel covers the right of the masthead: keep the dek's width, and let the status
    take what is left beside it, shortening with an ellipsis. */
-body.panel-open .masthead { padding-right: calc(var(--panel-w) + 24px); grid-template-columns: minmax(0, 46rem) minmax(240px, 1fr); }
+body.panel-open .masthead { padding-right: calc(var(--panel-w) + 24px); }
 .tb-spacer { flex: 1; }
 .seg { display: inline-flex; }
 .seg button, .tb-btn, .zoom button {
@@ -903,7 +903,7 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
 
   .toolbar { padding: 8px 10px; gap: 6px; flex-wrap: nowrap; }
   body.panel-open .toolbar { right: 0; padding-right: 10px; }
-  body.panel-open .masthead { padding-right: 16px; grid-template-columns: 1fr; }
+  body.panel-open .masthead { padding-right: 16px; }
   body.search-open .toolbar { z-index: 12; }
   .seg button, .tb-btn, .zoom button { min-height: 44px; min-width: 44px; font-size: 13.5px; }
   .zoom #zoom-out, .zoom #zoom-in { display: none; }
@@ -1312,6 +1312,13 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 
 .timeline .t-thumb { display: block; margin: 6px 0 2px; padding: 0; border: 1px solid var(--line2); background: #fff; cursor: zoom-in; max-width: 220px; }
 .timeline .t-thumb img { display: block; width: 100%; height: auto; }
+/* An event's record link and "source" chip (research/link_events.py). */
+.timeline .t-refs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 2px 0 1px; font: 500 12px/1.4 var(--sans); }
+.timeline .t-rec { color: var(--link); text-decoration: none; }
+.timeline .t-rec:hover { text-decoration: underline; }
+.timeline .t-src { font: inherit; color: var(--ink2); background: none; border: 1px solid var(--line2); border-radius: 9px; padding: 0 7px; cursor: pointer; }
+.timeline .t-src:hover { color: var(--ink); border-color: var(--ink2); }
+.evidence li.flash { animation: fresh-bg 1.6s ease-out; }
 
 /* ---------------- Another person's tree (#root=…) and the family view ---------------- */
 
@@ -1385,3 +1392,27 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
 .lightbox .lb-frame { touch-action: none; }
 .lightbox .lb-meta { transition: opacity .2s ease; }
 .lightbox.zoomed .lb-meta { opacity: 0; pointer-events: none; }
+
+/* Masthead: the title block never shrinks below a readable width; the LIVE status sits
+   beside it when there is room and wraps under it when there is not (truncating with …). */
+.masthead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; }
+.mh-main { flex: 1 1 auto; min-width: min(100%, 22rem); max-width: 46rem; }
+.mh-status { flex: 1 1 240px; min-width: 0; max-width: 520px; overflow: hidden; }
+.masthead { min-width: 0; max-width: 100%; }
+@media (max-width: 640px) {
+  .mh-main, .mh-status { flex-basis: 100%; max-width: 100%; }
+}
+/* Panel open on a desktop narrower than ~1560px: the view buttons become their glyphs and the
+   −/+ buttons give way (Fit stays), so search, Relatives and Fit are not hidden under the panel. */
+@media (max-width: 1560px) and (min-width: 641px) {
+  body.panel-open #view-full, body.panel-open #view-pedigree, body.panel-open #view-family, body.panel-open #view-highlights:not([hidden]) { display: grid; place-items: center; padding: 4px 8px; }
+  body.panel-open .full-ico, body.panel-open .ped-ico, body.panel-open .fam-ico, body.panel-open .hl-ico { display: block; }
+  body.panel-open .full-lbl, body.panel-open .ped-lbl, body.panel-open .fam-lbl, body.panel-open .hl-lbl { display: none; }
+  body.panel-open #zoom-in, body.panel-open #zoom-out { display: none; }
+  body.panel-open .zoom .fit { border-radius: 3px; }
+}
+@media (max-width: 1240px) and (min-width: 641px) {
+  body.panel-open .line-legend { display: none; }
+  body.panel-open .toolbar { gap: 6px; padding-left: 12px; padding-right: 12px; }
+  body.panel-open #relatives { padding-left: 7px; padding-right: 7px; }
+}

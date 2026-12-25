@@ -107,6 +107,14 @@
      "evidence_source_contains": "Temporary-residence register 1914–18"
     },
     {
+     "src": "media/archives/amsterdam_1915_tijdelijk_verblijf_268_fol53_markus_fluhr_20_broeder_salomon_18_diamantklovers_from_antwerp.jpg",
+     "thumb": "media/archives/amsterdam_1915_tijdelijk_verblijf_268_fol53_markus_fluhr_20_broeder_salomon_18_diamantklovers_from_antwerp.jpg",
+     "link": "https://archief.amsterdam/indexen/deeds/f5e111ef-b671-4058-b085-b28417792929",
+     "caption": "Amsterdam temporary-residence register 1915–17 (archive 5007, inv. 268, fol. 53): \"Fluhr Markus, 20, brother Salomon, 18, diamond cleavers\", Weesperstraat 2, from Antwerp 1 May 1915",
+     "source": "Stadsarchief Amsterdam",
+     "evidence_source_contains": "Amsterdam temporary-residence register 1915"
+    },
+    {
      "src": "media/archives/amsterdam_1916_foreigners_register_urbach_recte_fluhr_detail.jpg",
      "thumb": "media/archives/amsterdam_1916_foreigners_register_urbach_recte_fluhr_detail.jpg",
      "link": "https://archief.amsterdam/indexen/deeds/880b69e1-2c22-4c70-8df5-5a68f9d4e23d",
@@ -2254,6 +2262,30 @@
      "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
      "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:935"
+    },
+    {
+     "src": "media/archives/amsterdam_1915_tijdelijk_verblijf_268_fol53_markus_fluhr_20_broeder_salomon_18_diamantklovers_from_antwerp.jpg",
+     "thumb": "media/archives/amsterdam_1915_tijdelijk_verblijf_268_fol53_markus_fluhr_20_broeder_salomon_18_diamantklovers_from_antwerp.jpg",
+     "link": "https://archief.amsterdam/indexen/deeds/f5e111ef-b671-4058-b085-b28417792929",
+     "caption": "Amsterdam temporary-residence register 1915–17 (archive 5007, inv. 268, fol. 53): \"Fluhr Markus, 20, brother Salomon, 18, diamond cleavers\", Weesperstraat 2, from Antwerp 1 May 1915",
+     "source": "Stadsarchief Amsterdam",
+     "evidence_source_contains": "Amsterdam temporary-residence register 1915"
+    },
+    {
+     "src": "media/archives/rotterdam_gezinskaart_851-481_markus_feiwel_urbach_b15aug1894_chrzanow_front.jpg",
+     "thumb": "media/archives/rotterdam_gezinskaart_851-481_markus_feiwel_urbach_b15aug1894_chrzanow_front.jpg",
+     "link": "https://hdl.handle.net/21.12133/9440A542AC81495CABC7EBDF9CAFA925",
+     "caption": "Rotterdam family card (494-03, inv. 851-481): Markus Feiwel Urbach, b. 15 Aug 1894, Chrzanów, Galicia",
+     "source": "Stadsarchief Rotterdam",
+     "evidence_source_contains": "Rotterdam family card"
+    },
+    {
+     "src": "media/archives/rotterdam_gezinskaart_851-481_markus_feiwel_urbach_winkelier_goudscheweg_1927_29_back.jpg",
+     "thumb": "media/archives/rotterdam_gezinskaart_851-481_markus_feiwel_urbach_winkelier_goudscheweg_1927_29_back.jpg",
+     "link": "https://hdl.handle.net/21.12133/9440A542AC81495CABC7EBDF9CAFA925",
+     "caption": "Rotterdam family card, reverse: shopkeeper, Goudscheweg 152a, from Belgium 1 Oct 1927; struck off 1929 (\"Polen\")",
+     "source": "Stadsarchief Rotterdam",
+     "evidence_source_contains": "Rotterdam family card"
     }
    ]
   },

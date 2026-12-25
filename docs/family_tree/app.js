@@ -1721,7 +1721,10 @@
     const up = meta.updated;
     const upEl = $('updated');
     upEl.textContent = '';
-    put(upEl, up ? H('span', { class: 'up-time' }, `Updated ${relTime(up)}`) : null);
+    // the LIVE line already says how long ago the latest entry was: no second time line then
+    const timed = state.online !== false && latest && !isNaN(Date.parse(latest.time));
+    put(upEl, up && !timed ? H('span', { class: 'up-time' }, `Updated ${relTime(up)}`) : null);
+    upEl.hidden = !up || !!timed;
     $('updated').title = absTime(up);
   }
 
@@ -2104,7 +2107,7 @@
       const src = str(e.source) || 'Record';
       const match = str(e.match).toLowerCase();
       const s = MATCH_RANK[match] || 0;
-      return H('li', { class: `ev ev-${match || 'unrated'}` },
+      return H('li', { class: `ev ev-${match || 'unrated'}`, 'data-ev': String(p.evidence.indexOf(e)) },
         H('div', { class: 'ev-head' },
           safe ? H('a', { class: 'ev-src', href: url, target: '_blank', rel: 'noopener noreferrer' }, src, H('span', { class: 'ext' }, ' ↗')) : H('span', { class: 'ev-src' }, src),
           match ? H('span', { class: `ev-match ev-m-${match}`, title: `Match: ${match}` },
@@ -2430,6 +2433,37 @@
   }
   const lightboxOpen = () => !!(lb.el && !lb.el.hidden);
 
+  // A timeline event's way back to its record (research/link_events.py): `link` opens the
+  // record itself, `source_ref` (an index into p.evidence) jumps to that evidence card.
+  function timelineRefs(e) {
+    const url = str(e.link), ref = e.source_ref;
+    const hasRef = Number.isInteger(ref) && ref >= 0;
+    if (!/^https?:\/\//i.test(url) && !hasRef) return null;
+    return H('span', { class: 't-refs' },
+      /^https?:\/\//i.test(url) ? H('a', { class: 't-rec', href: url, target: '_blank', rel: 'noopener noreferrer',
+        title: str(e.source) || 'Open the record' }, 'record ↗') : null,
+      hasRef ? H('button', { class: 't-src', type: 'button', title: str(e.source) ? `Source: ${str(e.source)}` : 'Go to the evidence',
+        'aria-label': `Go to the source${str(e.source) ? `: ${str(e.source)}` : ''}`, onclick: () => goToEvidence(ref) }, 'source') : null);
+  }
+  // Scroll the panel to one evidence card and flash it (as the "N records" pill does for the section).
+  function goToEvidence(i) {
+    const body = $('panel-body'), panel = $('panel');
+    const card = body.querySelector(`.evidence li[data-ev="${i}"]`);
+    if (!card) { goToSection('Evidence'); return; }
+    const go = () => {
+      const top = body.scrollTop + card.getBoundingClientRect().top - body.getBoundingClientRect().top - 10;
+      body.scrollTo({ top, behavior: REDUCED ? 'auto' : 'smooth' });
+      card.classList.remove('flash');
+      void card.offsetWidth;
+      card.classList.add('flash');
+      setTimeout(() => card.classList.remove('flash'), 1700);
+    };
+    if (isPhone() && !panel.classList.contains('sheet-full')) {
+      setSheetSnap('full');
+      setTimeout(go, 340);
+    } else go();
+  }
+
   function timelineFor(p) {
     const items = [];
     const evs = Array.isArray(p.events) ? p.events.filter((e) => e && typeof e === 'object') : [];
@@ -2459,6 +2493,7 @@
       H('div', null,
         e.type ? H('span', { class: 't-type' }, str(e.type)) : null,
         str(e.text) ? H('span', { class: 't-text' }, linkedText(str(e.text))) : null,
+        timelineRefs(e),
         str(e.place) ? H('span', { class: 't-place' }, placeText(e.place)) : null,
         str(e.date) && str(e.date) !== shortDate(e.date) ? H('span', { class: 't-place' }, str(e.date)) : null,
         str(e.image) ? H('button', { class: 't-thumb', type: 'button', title: str(e.image_caption) || 'Open document',
