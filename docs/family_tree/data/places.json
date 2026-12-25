@@ -109,6 +109,54 @@
    ],
    "used": true
   },
+  "zichron": {
+   "id": "zichron",
+   "name": "Zichron Ya'akov",
+   "local_names": [
+    "Zichron Ya'akov",
+    "Zikhron Ya'akov",
+    "Zichron Yaakov"
+   ],
+   "modern_name": "Zichron Ya'akov",
+   "country": "Israel",
+   "lat": 32.571,
+   "lon": 34.952,
+   "aliases": [
+    "zichron"
+   ],
+   "used": true
+  },
+  "rafah": {
+   "id": "rafah",
+   "name": "Rafah",
+   "local_names": [
+    "Rafah"
+   ],
+   "modern_name": "Rafah",
+   "country": "Gaza Strip",
+   "lat": 31.287,
+   "lon": 34.254,
+   "aliases": [
+    "rafah"
+   ],
+   "used": true
+  },
+  "pardes_hanna": {
+   "id": "pardes_hanna",
+   "name": "Pardes Hanna",
+   "local_names": [
+    "Pardes Hanna",
+    "Pardes Hana"
+   ],
+   "modern_name": "Pardes Hanna",
+   "country": "Israel",
+   "lat": 32.472,
+   "lon": 34.97,
+   "aliases": [
+    "pardes_hanna"
+   ],
+   "used": true
+  },
   "kopaliny": {
    "id": "kopaliny",
    "name": "Kopaliny",
@@ -1072,6 +1120,7 @@
    ],
    "detail": ""
   },
+  "Belfast": null,
   "Birkenau / Auschwitz": {
    "ids": [
     "auschwitz"
@@ -1255,6 +1304,18 @@
     "raanana"
    ],
    "detail": "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana"
+  },
+  "Israel; grew up in Pardes Hanna": {
+   "ids": [
+    "pardes_hanna"
+   ],
+   "detail": "Israel; grew up in Pardes Hanna"
+  },
+  "Jerusalem": {
+   "ids": [
+    "jerusalem"
+   ],
+   "detail": ""
   },
   "Jinan, China": null,
   "Johannesburg": {
@@ -1603,11 +1664,37 @@
    ],
    "detail": "Ung county"
   },
+  "Rafah": {
+   "ids": [
+    "rafah"
+   ],
+   "detail": ""
+  },
+  "Rafah, Gaza Strip; buried Zichron Ya'akov military cemetery": {
+   "ids": [
+    "rafah",
+    "zichron"
+   ],
+   "detail": "Gaza Strip; buried Zichron Ya'akov military cemetery"
+  },
   "Ramat Chen": {
    "ids": [
     "ramat_chen"
    ],
    "detail": ""
+  },
+  "Ramat Tamir, Jerusalem": {
+   "ids": [
+    "jerusalem"
+   ],
+   "detail": "Ramat Tamir, Jerusalem"
+  },
+  "Ramat Tamir, Jerusalem; buried Netanya": {
+   "ids": [
+    "jerusalem",
+    "netanya"
+   ],
+   "detail": "Ramat Tamir, Jerusalem; buried Netanya"
   },
   "Ravensbrück": {
    "ids": [
@@ -1821,6 +1908,12 @@
    "detail": ""
   },
   "Yated": null,
+  "Zichron Ya'akov": {
+   "ids": [
+    "zichron"
+   ],
+   "detail": ""
+  },
   "Ząbkowice": {
    "ids": [
     "zabkowice"
@@ -1832,6 +1925,12 @@
     "zabkowice"
    ],
    "detail": ""
+  },
+  "buried Netanya": {
+   "ids": [
+    "netanya"
+   ],
+   "detail": "buried Netanya"
   },
   "ghetto (Szczucin area)": {
    "ids": [
