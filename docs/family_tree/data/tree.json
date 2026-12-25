@@ -121,7 +121,8 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "brother (triplet), deceased · b. 1993-04-08 (17 Nisan 5753), Shaare Zedek Hospital, Jerusalem · d. c. July 1993 (aged 3 months)"
         }
-      ]
+      ],
+      "quiet": true
     },
     {
       "id": "roi",
@@ -9529,7 +9530,8 @@
           "data": "SINGER (stillborn daughter) 1903 B 5 | 33/375/24 | father Mendel | mother Doba KAMPF",
           "reason": "Same parents Mendel Singer + Dobra/Doba/Debora Kampf in Szczucin."
         }
-      ]
+      ],
+      "quiet": true
     },
     {
       "id": "kampf_joske",

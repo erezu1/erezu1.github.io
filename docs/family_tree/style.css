@@ -1428,3 +1428,11 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
 .chart.overview .node.card .bg { fill: color-mix(in srgb, var(--lc, var(--ink3)) 32%, var(--bg)); stroke: none; }
 .chart.overview .node.card.selected .bg { fill: var(--ink); }
 .chart.overview .link { stroke-opacity: 0.22; }
+
+/* Children who died at birth or in infancy: always shown grey and faded, like a relative chip */
+.node.quiet .bg { fill: var(--paper); stroke: var(--line); stroke-dasharray: none; }
+.node.quiet .lbar { fill: var(--line); opacity: 1; }
+.node.quiet .content, .node.quiet text { opacity: 0.55; }
+.node.quiet text { fill: var(--ink3) !important; }
+.node.quiet .n-media, .node.quiet .n-str { display: none; }
+.node.quiet:hover .bg { stroke: var(--ink3); }

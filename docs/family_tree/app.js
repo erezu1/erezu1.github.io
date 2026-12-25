@@ -794,7 +794,7 @@
   }
 
   function cardClass(n) {
-    return `node card conf-${conf(n.p)} ln-${n.line || (n.gen > 0 ? 'side' : 'none')}${n.isRoot ? ' root' : ''}${n.dup ? ' dup' : ''}`;
+    return `node card conf-${conf(n.p)} ln-${n.line || (n.gen > 0 ? 'side' : 'none')}${n.isRoot ? ' root' : ''}${n.dup ? ' dup' : ''}${n.p && n.p.quiet ? ' quiet' : ''}`;
   }
 
   function drawCard(g, n) {
@@ -888,7 +888,7 @@
   function drawChip(g, c) {
     g.textContent = '';
     const p = c.p;
-    g.setAttribute('class', `node chip conf-${conf(p)} sex-${sexKey(p)}`);
+    g.setAttribute('class', `node chip conf-${conf(p)} sex-${sexKey(p)}${p.quiet ? ' quiet' : ''}`);
     const W = C.chipW, Hh = C.chipH;
     S('rect', { class: 'ring', x: -2, y: -2, width: W + 4, height: Hh + 4, rx: 4 }, g);
     S('rect', { class: 'bg', x: 0, y: 0, width: W, height: Hh, rx: 2 }, g);
