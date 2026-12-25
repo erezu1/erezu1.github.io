@@ -91,6 +91,24 @@
    ],
    "used": true
   },
+  "podkamien": {
+   "id": "podkamien",
+   "name": "Podkamień",
+   "local_names": [
+    "Podkamień",
+    "Pidkamin",
+    "Galicia (probably Podkamień"
+   ],
+   "modern_name": "Podkamień (Pidkamin), Brody district",
+   "country": "Ukraine",
+   "lat": 49.9425,
+   "lon": 25.3236,
+   "aliases": [
+    "podkamie",
+    "pidkamin"
+   ],
+   "used": true
+  },
   "kopaliny": {
    "id": "kopaliny",
    "name": "Kopaliny",
@@ -1188,6 +1206,12 @@
   },
   "Galicia": null,
   "Galicia (\"Kopi…\"; her daughter's 1905 birth record says Lemberg)": null,
+  "Galicia (probably Podkamień, Brody district)": {
+   "ids": [
+    "podkamien"
+   ],
+   "detail": "Brody district)"
+  },
   "Galicia, Poland": null,
   "Ganei Barak, 21 Yerushalayim St. (Ziv Centre)": null,
   "HaSharon Hospital (Petah Tikva)": {
@@ -1792,6 +1816,12 @@
     "ungvar"
    ],
    "detail": "civil spelling Jotta"
+  },
+  "Ungvár, Kapos utca 27": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": "Kapos utca 27"
   },
   "Ungvár, Kapus utca 27": {
    "ids": [

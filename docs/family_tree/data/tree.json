@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T00:27:14Z",
-    "status": "Research in progress: 193 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "updated": "2026-12-25T00:39:29Z",
+    "status": "Research in progress: 195 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -5061,7 +5061,7 @@
       "spouse": "hillel_k",
       "relation": "mother's mother's mother (great-grandmother)",
       "confidence": "probable",
-      "notes": "Mother's mother's mother (great-grandmother). Married four times. Heirlooms: candlesticks and Havdalah spice box (>100 years in family), Nazi-police-marked camp forks, cheder primer of her murdered sons (pp46-51). [Shorashim p. 10, 28, 29, 30, 31, 32, 33, 44, 46, 47, 51, 53]",
+      "notes": "Mother's mother's mother (great-grandmother). Married four times. Heirlooms: candlesticks and Havdalah spice box (>100 years in family), Nazi-police-marked camp forks, cheder primer of her murdered sons (pp46-51). [Shorashim p. 10, 28, 29, 30, 31, 32, 33, 44, 46, 47, 51, 53] The 1921 census gives her birth as 18 Sep 1906; family sources say 19 Feb 1906. Kept the family date; her Ungvár birth entry would settle it.",
       "events": [
         {
           "date": "c.1914",
@@ -5117,6 +5117,14 @@
         "jg_hungary"
       ],
       "evidence": [
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 27, sheet fol. 157, household 5 (Hungaricana, image 239)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "match": "document",
+          "claim": "Antonia Jotová, daughter: born 18 Sep 1906 in Užhorod (the tree had 19 Feb 1906 from family sources)",
+          "data": "Jotová Antonia, daughter, single, born 18 Sept 1906 in Užhorod (the day '18', 'sept' and '1906' are clear).",
+          "reason": "Antonia is Yona's civil name (her 1939 husband's death record names his wife as Antonia Jotta). CONFLICT: the tree gives 19 Feb 1906; the census says 18 Sept 1906. Check the source of the tree's date."
+        },
         {
           "source": "Yad Vashem · Page of Testimony #1480229 (submitted by Lea Friedman, sibling)",
           "url": "https://collections.yadvashem.org/en/names/1480229",
@@ -5701,12 +5709,14 @@
       "name": "Azriel Yuta",
       "hebrew": "עזריאל יוטה",
       "other_names": [
-        "Izráel Jotta (1906 birth notice)"
+        "Izrael Jotta",
+        "Izráel Jotta (1906 birth notice)",
+        "Izrael Jota"
       ],
       "sex": "M",
       "birth": {
-        "date": "",
-        "place": ""
+        "date": "1866-05",
+        "place": "Galicia (probably Podkamień, Brody district)"
       },
       "death": {
         "date": "1944",
@@ -5717,13 +5727,19 @@
       "spouse": "leah_klein",
       "relation": "2nd-great-grandfather (Yona's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images.",
+      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images. The 1921 census gives his birth as May 1866 in Galicia, so he was a Galician immigrant to Ungvár. The village is faint; the best reading is Podkamień (Brody district), possibly Biały Kamień. Look there for Juta/Jotta births in the 1860s.",
       "events": [
         {
           "date": "1921",
           "place": "Ungvár, Kapus utca 27",
           "type": "residence",
           "text": "Family address, from his daughter Regina's passenger list"
+        },
+        {
+          "date": "1921-02",
+          "place": "Ungvár, Kapos utca 27",
+          "type": "census",
+          "text": "Census: head of household with wife Léni and daughters Regina, Antonia (Yona) and Hani; market trader"
         }
       ],
       "sources": [
@@ -5732,6 +5748,14 @@
         "jg_hungary"
       ],
       "evidence": [
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 27, sheet fol. 157, household 5 (Hungaricana, image 239)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "match": "document",
+          "claim": "Izrael Jota, head of household at Kapos utca 27: born May 1866 in Galicia, Jewish, market trader (vegetables). I checked the name and year on the scan; the village (Podkamień, Brody district?) is faint and only \"likely\".",
+          "data": "Row 3: JOTA Izrael, head of household ('majiteľ bytu', code 10), male, married ('ženatý'); born (day not legible/blank) MÁJ 1866 (red coder's year '66'); birthplace a) [faint pencil, read as 'Podkamien' (letters ?-o-?-k-a-m-i-e-n; the first letters are faint)] b) [district, 3-4 letters, best read 'Brod' = Brody] c) GALICIA (red birthplace code 6320); nationality žid, religion žid, can read & write; occupation 'obchodník na trhu' (market trader), detail 'predáva zeleninu' (sells vegetables). Row 4: JOTOVÁ Léni, wife ('manželka', code 22), female, married ('vydatá'); born 28 JAN 1869 (year reading partly obscured by red code '69'); birthplace a) UŽHOROD c) Podk. Rus (red code 1831); domicile Užhorod; žid/žid; occupation 'domácnosť' (housewife). Row 5: JOTOVÁ Hani (Chani), daughter ('dcera'), single; born 3 JÚN 1910 (red '10'; year partly obscured); born Užhorod. Row 6: JOTOVÁ Antonia (= Yona), daughter, single; born 18 SEPT 1906 (red '06'); born Užhorod. Row 7: JOTOVÁ Regina, daughter, single; born ?4 MÁJ 1903 (red '03'; day and year partly obscured); born Užhorod. All have domicile (príslušnosť) Užhorod, Podk. Rus. The next row (8, Lesko ...) starts household 6. Dov, Vilmos and Mina are not in this household.",
+          "reason": "Address matches Regina Jotta's Sept 1921 manifest (father Izrael Jotta, Kapus utca 27, Ungvár); daughters Antonia (Yona) and Regina are named; Antonia's 1906 birth year matches Yona. Izrael's birthplace reading 'Podkamień, Brody district, Galicia' is LIKELY, not certain: 'Galicia' is clear, the village name is faint and partly covered by the red coding; '-kamien' and the Brody-like district fit Podkamień (Pidkamin), a Jewish shtetl in Brody district. Leah (Léni) was born in Užhorod itself, which means her Klein family were local Ungvár Jews."
+        },
         {
           "source": "Ellis Island passenger list · S.S. Princess Matoika, arrived New York 3 Sep 1921 (NARA T715 roll 3017, images 761–762, line 17)",
           "url": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
@@ -5787,20 +5811,22 @@
           "data": "Report on the cholera-prevention nursing course run by the Ungvár city physician Dr. Ország at the town hall: 19 professional and volunteer nurses passed the practical exam; the first listed participant is 'Jotta Izráel' (others: Klein József, Braun Márk, Herskovits Jenő, ... Friedman Efraim ...). · Ref: Ung, 1913. július-december, viewer page 91 (issue 1913-09-21 / 39. szám)",
           "reason": "Same rare surname spelling and given name as Yona's father in the 1906 birth notice, same town, seven years later; no other Izráel Jotta found in the Ungvár papers. Not proven to be the same man (no age or wife given). Page scan: https://library.hungaricana.hu/en/view/Beregszasz_Ung_1913_07-12/?pg=91"
         }
-      ]
+      ],
+      "occupation": "Market trader in vegetables (1921)"
     },
     {
       "id": "leah_klein",
       "name": "Leah Yuta née Klein",
       "hebrew": "לאה יוטה לבית קליין",
       "other_names": [
-        "Leni Klein (1906 birth notice)",
-        "Lea Juta (Yad Vashem)"
+        "Lea Juta (Yad Vashem)",
+        "Léni Jotová",
+        "Leni Klein (1906 birth notice)"
       ],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": ""
+        "date": "1869-01-28",
+        "place": "Ungvár (Uzhhorod)"
       },
       "death": {
         "date": "1944",
@@ -5811,13 +5837,21 @@
       "spouse": "azriel_yuta",
       "relation": "2nd-great-grandmother (Yona's mother)",
       "confidence": "probable",
-      "notes": "2nd-great-grandmother (yona's mother). Her sisters lived in the USA from the late 19th century. [Shorashim p. 28, 29, 30] Probable American sister: Jennie (Jeny) Mohr née Klein (c. 1883–1935), wife of Abraham Mohr, the \"uncle\" Regina went to in 1921. Jenny's 1904 Manhattan marriage names her parents as Josef [Klein] and Mary Lebowics; her 1935 death certificate gives \"Sam Falk\" and \"Mary Klein\". If she is Leah's sister, Leah's mother was Mary (Mari, Miriam) and her father Josef or Shmuel (Leah named sons Jozsef, 1891, and Samuel, 1894). Unproven: the house number on Regina's manifest is hard to read, and Jennie's gravestone (Mount Hebron, Queens), whose Hebrew patronymic would settle it, has not been photographed. The manifest's uncle's address reads 3781 3rd Ave, which supports the link to Jenny Klein's husband. Abraham and Jenny named their first son Samuel (b. 4 Mar 1905), suggesting her father Sam (Shmuel) had died by then.",
+      "notes": "2nd-great-grandmother (yona's mother). Her sisters lived in the USA from the late 19th century. [Shorashim p. 28, 29, 30] Probable American sister: Jennie (Jeny) Mohr née Klein (c. 1883–1935), wife of Abraham Mohr, the \"uncle\" Regina went to in 1921. Jenny's 1904 Manhattan marriage names her parents as Josef [Klein] and Mary Lebowics; her 1935 death certificate gives \"Sam Falk\" and \"Mary Klein\". If she is Leah's sister, Leah's mother was Mary (Mari, Miriam) and her father Josef or Shmuel (Leah named sons Jozsef, 1891, and Samuel, 1894). Unproven: the house number on Regina's manifest is hard to read, and Jennie's gravestone (Mount Hebron, Queens), whose Hebrew patronymic would settle it, has not been photographed. The manifest's uncle's address reads 3781 3rd Ave, which supports the link to Jenny Klein's husband. Abraham and Jenny named their first son Samuel (b. 4 Mar 1905), suggesting her father Sam (Shmuel) had died by then. Born in Ungvár itself (1921 census), so the Kleins were local Ungvár Jews; her 1869 birth in the Ungvár register would name her parents.",
       "events": [],
       "sources": [
         "shorashim",
         "yadvashem"
       ],
       "evidence": [
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 27, sheet fol. 157, household 5 (Hungaricana, image 239)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "match": "document",
+          "claim": "Léni Jotová, wife: born 28 Jan 1869 in Užhorod (Ungvár)",
+          "data": "Jotová Léni (Leah), wife, b. 28 Jan 1869 (the year is partly hidden by the red coder's '69'), born Užhorod (Ungvár), Podk. Rus; domicile Užhorod; Jewish; housewife.",
+          "reason": "Wife of Izrael Jotta at Kapos u. 27, mother of Antonia (Yona) and Regina. 'Léni' is the usual Hungarian/Slovak pet form of Leah/Helena. Note: if Jenny Mohr née Klein (b. c.1883) is her sister, Leah was about 14 years older; the 1904 NYC marriage gives Jenny's parents as Josef and Mary Lebowics, so they may be half-sisters or cousins rather than full sisters."
+        },
         {
           "source": "Yad Vashem · Page of Testimony #354047 (submitted by Moshe Iuta, relative (nephew; son of bernard/dov))",
           "url": "https://collections.yadvashem.org/en/names/354047",
@@ -5866,8 +5900,8 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "1905",
-        "place": ""
+        "date": "c. 1903-05-04",
+        "place": "Ungvár (Uzhhorod)"
       },
       "death": null,
       "father": "azriel_yuta",
@@ -5888,6 +5922,14 @@
         "shorashim"
       ],
       "evidence": [
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 27, sheet fol. 157, household 5 (Hungaricana, image 239)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "match": "document",
+          "claim": "Regina Jotová, daughter: born about 4 May 1903 in Užhorod (the 1921 manifest age of 16–17 had suggested 1904–05)",
+          "data": "Jotová Regina, daughter, single, born ?4 May 1903 (the red coder's year reads '03'; the handwritten year is partly hidden) in Užhorod.",
+          "reason": "Regina emigrated in Sept 1921 'aged 16' (which would mean b. c.1905); the census points to 1903. The tree's 1905 comes from the manifest age; the year should be marked uncertain (1903 or 1905)."
+        },
         {
           "source": "Ellis Island passenger list · S.S. Princess Matoika, arrived New York 3 Sep 1921 (NARA T715 roll 3017, images 761–762, line 17)",
           "url": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
@@ -6080,8 +6122,8 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": ""
+        "date": "1910-06-03",
+        "place": "Ungvár (Uzhhorod)"
       },
       "death": {
         "date": "1944",
@@ -6098,6 +6140,14 @@
         "shorashim"
       ],
       "evidence": [
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 27, sheet fol. 157, household 5 (Hungaricana, image 239)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=238&layout=s",
+          "match": "document",
+          "claim": "Hani Jotová, daughter: born 3 Jun 1910 in Užhorod",
+          "data": "Jotová Hani, daughter, single, b. 3 June 1910 (the year is partly hidden by the red '10'), born Užhorod.",
+          "reason": "Daughter in Izrael Jotta's 1921 household; 'Hani' = Chana/Chani."
+        },
         {
           "source": "Shorashim roots project, p. 28, 29, 30, 32",
           "url": "",
@@ -8958,22 +9008,40 @@
       "other_names": [],
       "sex": "M",
       "birth": {
-        "date": "c. 1828–30",
+        "date": "c. 1830",
         "place": "Pińczów?"
       },
-      "death": null,
-      "father": null,
-      "mother": null,
+      "death": {
+        "date": "1906-04-09",
+        "place": "Pińczów"
+      },
+      "father": "mendel_laks",
+      "mother": "frajdla_estera_laks",
       "spouse": "gitla_miodownik",
       "relation": "",
       "confidence": "probable",
       "occupation": "Trader (1853)",
-      "notes": "Beila's father. In 1853, aged 25, he registered the birth of his daughter Maryem Bajla (Pińczów births act 72); in 1875, aged 45, as \"Simcha Abram Laks\", the birth of his son Hersz Lemel (act 26), at the same hour and with the same witnesses as his grandson Mendel Zinger's act 27. Candidate father (unproven): Mendel Lax, d. Pińczów 1849; Beila named her first son Mendel.",
-      "events": [],
+      "notes": "Beila's father. In 1853, aged 25, he registered the birth of his daughter Maryem Bajla (Pińczów births act 72); in 1875, aged 45, as \"Simcha Abram Laks\", the birth of his son Hersz Lemel (act 26), at the same hour and with the same witnesses as his grandson Mendel Zinger's act 27. Candidate father (unproven): Mendel Lax, d. Pińczów 1849; Beila named her first son Mendel. His 1906 death act names his parents Mendel and Frajdla-Estera, and no wife, so Gitla had probably died earlier, likely in 1876–77, 1887, 1891 or 1903, the years whose Pińczów death books are not online. A Naftula Miodownik married a Ruchla Laks in Pińczów in 1889 (index only), possibly a cousin marriage.",
+      "events": [
+        {
+          "date": "1906-04-09",
+          "place": "Pińczów",
+          "type": "death",
+          "text": "Died aged 76"
+        }
+      ],
       "sources": [
         "apkielce_pinczow"
       ],
       "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90, scan 201)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
+          "match": "document",
+          "claim": "Avraam-Simcha \"of two names\" Laks died in Pińczów on 27 Mar / 9 Apr 1906 aged 76, son of Mendel and Frajdla-Estera, maiden name unknown (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian), right-hand page, lower act, margin 'No. 10, Pinczow'. Pińczów, 28 March / 10 April 1906, 10 a.m. Appeared Szyja Kapitański(?), school-man (szkolnik), 46, and Eliasz Korn(?), synagogue servant, 49, both of Pińczów, and declared that yesterday [27 March / 9 April 1906] at 10 p.m. died in Pińczów AVRAAM-SIMCHA ('of two names') LAKS, aged 76, son of MENDEL and FRAJDLA-ESTERA (maiden name unknown). No spouse is named: the act neither leaves a widow nor names a late wife. Signed by the witnesses and the registrar (burmistrz).",
+          "reason": "Name 'Abram Simcha/Szymcha Laks' (double name stated explicitly), Pińczów, age 76 gives birth c.1829-30, matching Abram Szymcha Lax aged 25 in Oct 1853 (Beila's birth) and Simcha Abram Laks aged 45 in March 1875 (Hersz Lemel's birth). NEW GENERATION: his parents are MENDEL and FRAJDLA-ESTERA LAKS. Mendel is very probably Mendel LAX who died in Pińczów in 1849 (JRI 1849 D 77, not yet read), and Beila named her first son Mendel (1875) after this grandfather, who was dead by then. The 1817 Pińczów birth of Maria Rayzel Lax, daughter of Mendel and Frayda Leyzer (Geneteka), points to the same couple, which would make Frajdla's maiden name LEYZER (likely, not proven). The act's silence on a spouse suggests that Gitla had died before April 1906 (she is not indexed among Pińczów deaths 1878-85, 18"
+        },
         {
           "source": "AP Kielce · Pińczów Jewish births 1853, akt 72 (21/2341/0/-/34, scan 16)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276712?_Jednostka_delta=1&_Jednostka_cur=16",
@@ -9785,6 +9853,71 @@
           "claim": "Isaak, son of Jakób Flühr, iron dealer of Bochnia (paternity signed in the register), and Beila Frisch of Bochnia, \"daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny\" (I checked the scan)",
           "data": "Read from the full-size scans, all columns (Polish). Akt 149: born 5 Nov (listopada) 1889, Bochnia, house no. 71 [or 77]; circumcised 12 Nov 1889, Bochnia; Isaak, male; nieślubne (illegitimate); father: 'Jakób Flühr, wolny [unmarried], handlarz żelaza [iron dealer], zamieszkały w Bochni'; mother: 'Beila Frisch, wolna, zamieszkała w Bochni, córka zmarłego Rubina Frischa, byłego propinatora, i Chai Estery z Wohlmuthów w Kopalinach' (Beila Frisch, unmarried, living in Bochnia, daughter of the late Rubin Frisch, former propinator [holder of a liquor-propination lease], and of Chaja Estera née Wohlmuth, of Kopaliny); sandek: Jakób Flühr, Bochnia [reading of col. 8: 'Jakób Flühr, Bochnia'], mohel Mendel Matzner [?], Bochnia; midwife Amalia Bromberger; remark: 'Przyznaję się do ojcowstwa. Jakób Flühr' (I acknowledge paternity), witness Israel Goldstein. Crops: ..._isaak_fluhr_left.jpg, ..._paternity_jakob_fluhr.jpg.",
           "reason": "Second, independent act naming Beile's parents, and giving more detail than 1885: Rubin Frisch (deceased, a former propinator, i.e. leaseholder of the manorial liquor monopoly, a typical rural Jewish occupation) and Chaja Estera née WOHLMUTH, living in Kopaliny (village in Bochnia county). This adds the Wohlmuth surname, a further generation back on Nuchem's maternal side (probable, inheriting the Nuchem-Beile link). It also shows Jakób and Beile were still civilly unmarried in 1889 and that Jakób formally acknowledged paternity."
+        }
+      ]
+    },
+    {
+      "id": "mendel_laks",
+      "name": "Mendel Laks (Lax)",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1790s",
+        "place": ""
+      },
+      "death": {
+        "date": "probably 1849",
+        "place": "Pińczów"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "frajdla_estera_laks",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Father of Abram Simcha Laks, named in his 1906 death act. Very probably the Mendel Lax who died in Pińczów in 1849 (JRI index, death 77, not yet read). Beila named her first son Mendel in 1875.",
+      "events": [],
+      "sources": [],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90, scan 201)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
+          "match": "document",
+          "claim": "Named as father of Abram Simcha Laks",
+          "data": "READ FROM THE SCAN (Russian), right-hand page, lower act, margin 'No. 10, Pinczow'. Pińczów, 28 March / 10 April 1906, 10 a.m. Appeared Szyja Kapitański(?), school-man (szkolnik), 46, and Eliasz Korn(?), synagogue servant, 49, both of Pińczów, and declared that yesterday [27 March / 9 April 1906] at 10 p.m. died in Pińczów AVRAAM-SIMCHA ('of two names') LAKS, aged 76, son of MENDEL and FRAJDLA-ESTERA (maiden name unknown). No spouse is named: the act neither leaves a widow nor names a late wife. Signed by the witnesses and the registrar (burmistrz).",
+          "reason": "Name 'Abram Simcha/Szymcha Laks' (double name stated explicitly), Pińczów, age 76 gives birth c.1829-30, matching Abram Szymcha Lax aged 25 in Oct 1853 (Beila's birth) and Simcha Abram Laks aged 45 in March 1875 (Hersz Lemel's birth). NEW GENERATION: his parents are MENDEL and FRAJDLA-ESTERA LAKS. Mendel is very probably Mendel LAX who died in Pińczów in 1849 (JRI 1849 D 77, not yet read), and Beila named her first son Mendel (1875) after this grandfather, who was dead by then. The 1817 Pińczów birth of Maria Rayzel Lax, daughter of Mendel and Frayda Leyzer (Geneteka), points to the same couple, which would make Frajdla's maiden name LEYZER (likely, not proven). The act's silence on a spouse suggests that Gitla had died before April 1906 (she is not indexed among Pińczów deaths 1878-85, 18"
+        }
+      ]
+    },
+    {
+      "id": "frajdla_estera_laks",
+      "name": "Frajdla-Estera Laks",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1800",
+        "place": ""
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "mendel_laks",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Mother of Abram Simcha Laks; her maiden name is \"unknown\" in his 1906 death act. A weak lead (an 1817 Pińczów birth index entry) gives a Mendel Lax and Frayda Leyzer.",
+      "events": [],
+      "sources": [],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pińczów Jewish civil register 1906, death act 10 (21/2341/0/-/90, scan 201)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276774?_Jednostka_delta=1&_Jednostka_cur=201",
+          "match": "document",
+          "claim": "Named as mother of Abram Simcha Laks, maiden name unknown",
+          "data": "READ FROM THE SCAN (Russian), right-hand page, lower act, margin 'No. 10, Pinczow'. Pińczów, 28 March / 10 April 1906, 10 a.m. Appeared Szyja Kapitański(?), school-man (szkolnik), 46, and Eliasz Korn(?), synagogue servant, 49, both of Pińczów, and declared that yesterday [27 March / 9 April 1906] at 10 p.m. died in Pińczów AVRAAM-SIMCHA ('of two names') LAKS, aged 76, son of MENDEL and FRAJDLA-ESTERA (maiden name unknown). No spouse is named: the act neither leaves a widow nor names a late wife. Signed by the witnesses and the registrar (burmistrz).",
+          "reason": "Name 'Abram Simcha/Szymcha Laks' (double name stated explicitly), Pińczów, age 76 gives birth c.1829-30, matching Abram Szymcha Lax aged 25 in Oct 1853 (Beila's birth) and Simcha Abram Laks aged 45 in March 1875 (Hersz Lemel's birth). NEW GENERATION: his parents are MENDEL and FRAJDLA-ESTERA LAKS. Mendel is very probably Mendel LAX who died in Pińczów in 1849 (JRI 1849 D 77, not yet read), and Beila named her first son Mendel (1875) after this grandfather, who was dead by then. The 1817 Pińczów birth of Maria Rayzel Lax, daughter of Mendel and Frayda Leyzer (Geneteka), points to the same couple, which would make Frajdla's maiden name LEYZER (likely, not proven). The act's silence on a spouse suggests that Gitla had died before April 1906 (she is not indexed among Pińczów deaths 1878-85, 18"
         }
       ]
     }
@@ -10973,6 +11106,50 @@
         {
           "text": "Shlomo Reuven",
           "id": "shlomo_reuven"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:39:29Z",
+      "text": "Yuta: the family found in the 1921 census of Ungvár at Kapos utca 27 (scan checked). Izrael Jota was born in May 1866 in Galicia (probably Podkamień, Brody district) and sold vegetables at the market; Léni (Leah) was born in Ungvár on 28 Jan 1869; daughters Regina (1903), Antonia/Yona (18 Sep 1906) and Hani (1910) were born in Ungvár.",
+      "links": [
+        {
+          "text": "Izrael Jota",
+          "id": "azriel_yuta"
+        },
+        {
+          "text": "Léni (Leah)",
+          "id": "leah_klein"
+        },
+        {
+          "text": "Regina",
+          "id": "yuta_regina"
+        },
+        {
+          "text": "Antonia/Yona",
+          "id": "yona_yuta"
+        },
+        {
+          "text": "Hani",
+          "id": "yuta_chana"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:39:29Z",
+      "text": "Laks: Abram Simcha Laks's death act found (Pińczów 1906, scan checked). He died aged 76, son of Mendel and Frajdla-Estera Laks, a new generation on the Zinger line. Mendel is probably the Mendel Lax who died in Pińczów in 1849.",
+      "links": [
+        {
+          "text": "Abram Simcha Laks",
+          "id": "abram_simcha_laks"
+        },
+        {
+          "text": "Mendel",
+          "id": "mendel_laks"
+        },
+        {
+          "text": "Frajdla-Estera Laks",
+          "id": "frajdla_estera_laks"
         }
       ]
     }
