@@ -14,7 +14,8 @@
       "sex": "M",
       "birth": {
         "date": "1993-04-08 (17 Nisan 5753, Chol HaMoed Pesach)",
-        "place": "Shaare Zedek Hospital, Jerusalem"
+        "place": "Shaare Zedek Hospital, Jerusalem",
+        "source_ref": 0
       },
       "death": null,
       "father": "shlomo",
@@ -62,7 +63,8 @@
       "sex": "F",
       "birth": {
         "date": "1993-04-08 (17 Nisan 5753)",
-        "place": "Shaare Zedek Hospital, Jerusalem"
+        "place": "Shaare Zedek Hospital, Jerusalem",
+        "source_ref": 0
       },
       "death": null,
       "father": "shlomo",
@@ -93,11 +95,13 @@
       "sex": "M",
       "birth": {
         "date": "1993-04-08 (17 Nisan 5753)",
-        "place": "Shaare Zedek Hospital, Jerusalem"
+        "place": "Shaare Zedek Hospital, Jerusalem",
+        "source_ref": 0
       },
       "death": {
         "date": "c. July 1993 (aged 3 months)",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "father": "shlomo",
       "mother": "esti",
@@ -127,7 +131,8 @@
       "sex": "M",
       "birth": {
         "date": "1997-09-30 (29 Elul 5757, Erev Rosh Hashana)",
-        "place": "Beilinson Hospital, Petah Tikva"
+        "place": "Beilinson Hospital, Petah Tikva",
+        "source_ref": 0
       },
       "death": null,
       "father": "shlomo",
@@ -158,7 +163,8 @@
       "sex": "M",
       "birth": {
         "date": "2001-08-27 (8 Elul 5761)",
-        "place": "Beilinson Hospital, Petah Tikva"
+        "place": "Beilinson Hospital, Petah Tikva",
+        "source_ref": 0
       },
       "death": null,
       "father": "shlomo",
@@ -189,7 +195,8 @@
       "sex": "M",
       "birth": {
         "date": "1963-11-29 (13 Kislev 5724)",
-        "place": "HaSharon Hospital (Petah Tikva)"
+        "place": "HaSharon Hospital (Petah Tikva)",
+        "source_ref": 0
       },
       "death": null,
       "father": "jacob",
@@ -289,7 +296,8 @@
       "sex": "F",
       "birth": {
         "date": "1969-08-10 (26 Av 5729)",
-        "place": "Munkács (Mukachevo), USSR (formerly Hungary, now Ukraine)"
+        "place": "Munkács (Mukachevo), USSR (formerly Hungary, now Ukraine)",
+        "source_ref": 0
       },
       "death": null,
       "father": "ephraim_f",
@@ -381,7 +389,8 @@
       "sex": "M",
       "birth": {
         "date": "1937-02-12 (1 Adar 5697)",
-        "place": "Bolechów (Bolekhiv), near Stanisławów, Galicia, Poland (now Ukraine)"
+        "place": "Bolechów (Bolekhiv), near Stanisławów, Galicia, Poland (now Ukraine)",
+        "source_ref": 2
       },
       "death": null,
       "father": "shlomo_reuven",
@@ -638,11 +647,13 @@
       "sex": "M",
       "birth": {
         "date": "1938",
-        "place": "Bolechów (presumably)"
+        "place": "Bolechów (presumably)",
+        "source_ref": 0
       },
       "death": {
         "date": "1943",
-        "place": "hospital, Kyzylorda oblast, Kazakhstan"
+        "place": "hospital, Kyzylorda oblast, Kazakhstan",
+        "source_ref": 0
       },
       "father": "shlomo_reuven",
       "mother": "frida",
@@ -680,11 +691,13 @@
       "sex": "F",
       "birth": {
         "date": "early 1940",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1940 (aged six weeks), shortly after 21 Mar 1940",
-        "place": "Bolechów area"
+        "place": "Bolechów area",
+        "source_ref": 0
       },
       "father": "shlomo_reuven",
       "mother": "frida",
@@ -722,11 +735,13 @@
       "sex": "M",
       "birth": {
         "date": "1895-12-30",
-        "place": "Podgórze (Kraków), house no. 16"
+        "place": "Podgórze (Kraków), house no. 16",
+        "source_ref": 0
       },
       "death": {
         "date": "1940-03-21 (13 Nisan 5700, day before Erev Pesach)",
-        "place": "Bolechów (Soviet-occupied), probably"
+        "place": "Bolechów (Soviet-occupied), probably",
+        "source_ref": 4
       },
       "father": "chaim_nachum_flor",
       "mother": "reizel_urbach",
@@ -958,11 +973,13 @@
       "sex": "F",
       "birth": {
         "date": "1904-02-29",
-        "place": "Szczucin, house no. 145"
+        "place": "Szczucin, house no. 145",
+        "source_ref": 9
       },
       "death": {
         "date": "1984-07-14",
-        "place": "Petah Tikva (buried at Segula, plot י, row קח, spot 38)"
+        "place": "Petah Tikva (buried at Segula, plot י, row קח, spot 38)",
+        "source_ref": 1
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -1016,13 +1033,29 @@
           "date": "1904-03-06",
           "place": "Szczucin",
           "type": "naming",
-          "text": "Named Freida in Szczucin; witness/sandek Mozes Singer"
+          "text": "Named Freida in Szczucin; witness/sandek Mozes Singer",
+          "source_ref": 9,
+          "source": "Szczucin Jewish births 1904",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501?_Jednostka_delta=1&_Jednostka_cur=7",
+          "image": "media/archives/szczucin_1904_birth_book_scan7_full.jpg",
+          "image_caption": "The full page of the 1904 Szczucin birth register with Frida's entry (no. 4)"
         },
         {
           "date": "c. 1936",
           "place": "",
           "type": "marriage",
-          "text": "Married Shlomo Reuven Urbach (family account); civil registration in Bolechów, 1939 (p. 89, no. 22)"
+          "text": "Married Shlomo Reuven Urbach (family account)",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
+        },
+        {
+          "date": "1939",
+          "place": "Bolechów",
+          "type": "marriage",
+          "text": "Civil registration of the marriage in Bolechów, 1939 (p. 89, no. 22)",
+          "source_ref": 8,
+          "source": "Bolechów Jewish Marriages index book 1938–1942",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1&locality_id=178"
         }
       ],
       "sources": [
@@ -1093,6 +1126,22 @@
           "claim": "Frieda Oksenfeld, formerly Urbach, née Singer, Israeli citizen; parents Mendel and Deborah née Kampf",
           "data": "Frieda Singer / Urbach / Oksenfeld · b. 29 Feb 1906, Szczucin · Israeli / Polish · father Mendel · mother Deborah née Kampf",
           "reason": "Names and parents match. The year 1906 is an error: 1906 was not a leap year, and her Szczucin birth act gives 29 Feb 1904."
+        },
+        {
+          "source": "Gesher Galicia AGD · Bolechów Jewish Marriages index book 1938–1942 (Przemyśl State Archive), record 722:147",
+          "url": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1&locality_id=178",
+          "match": "strong",
+          "claim": "Civil registration of her husband Salomon Urbach's marriage in Bolechów, 1939 (the index does not name brides for 1939)",
+          "data": "Salomon Riwen URBACH · marriage 1939 · Bolechów · register p. 89, no. 22",
+          "reason": "(Card copied from Shlomo Reuven Urbach.)"
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie · Szczucin Jewish births 1904, akt 4 (sygn. 33/375/0/-/25, scan 7)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501?_Jednostka_delta=1&_Jednostka_cur=7",
+          "match": "strong",
+          "claim": "Birth of Freida (Frida), 29 Feb 1904, Szczucin no. 145; named 6 Mar 1904; father Mendel Singer, merchant",
+          "data": "Read from the full-size scan: akt 4. Born 29 lutego 1904 (29 Feb 1904), Szczucin, house no. 145. Named 6 marca 1904 (6 Mar 1904), Szczucin, in the synagogue (bóżnica). Child: Freida, female, legitimate (ślubne). Father: Mendel Singer, kupiec (merchant) w Szczucinie. Mother: Dobra Singer, córka Eliasza i Lei Kampf, kupcy (merchants) w Szczucinie. Kum/witness: [Mojżesz? written Mores] Singer. Midwife: [Józefowa?]. No remarks.",
+          "reason": "Same akt number and sygnatura as the JRI-Poland index (SINGER Freida 1904 B 4, 33/375/25, father Mendel, mother Dobra KAMPF); parents Menachem Mendel Zinger and Dvora Kamp match the family record. (research/regional_archives.json)"
         }
       ]
     },
@@ -1108,11 +1157,13 @@
       "sex": "M",
       "birth": {
         "date": "1904-08-20",
-        "place": "Długosiodło, Poland"
+        "place": "Długosiodło, Poland",
+        "source_ref": 4
       },
       "death": {
         "date": "1992-03-23",
-        "place": "Petah Tikva (buried next to Frida at Segula)"
+        "place": "Petah Tikva (buried next to Frida at Segula)",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -1230,7 +1281,8 @@
       "sex": "M",
       "birth": {
         "date": "1870-04-16",
-        "place": "Bochnia, Galicia"
+        "place": "Bochnia, Galicia",
+        "source_ref": 0
       },
       "death": null,
       "father": "jakob_fluhr",
@@ -1282,7 +1334,10 @@
           "date": "1903-05",
           "place": "Kraków, Plac Wolnica 6",
           "type": "document",
-          "text": "Acknowledged paternity of his son Wolf Leib (Zeev); still a tea dealer"
+          "text": "Acknowledged paternity of his son Wolf Leib (Zeev); still a tea dealer",
+          "source_ref": 12,
+          "source": "Kraków Jewish births 1903",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61"
         },
         {
           "date": "1930",
@@ -1394,6 +1449,14 @@
           "claim": "Birth act of his daughter Chwula-Gitel (14 Aug 1900, Kraków): he is \"Nachem Flühr of Kopaliny [reading uncertain], Bochnia district, tea dealer in Kraków\", and he signed an acknowledgement of paternity on 23 Aug 1900",
           "data": "Read from the scan (Polish): akt 617. Born czternastego sierpnia 1900 (14 Aug 1900), Kraków, 6 Plac Wolnica; named osiemnastego sierpnia 1900 (18 Aug) in Kraków. Child: Chwula-Gitel, daughter (córka), illegitimate (nieślubna). Father: Nachem Flühr z Kopalin pt. [pow.] Bochnia, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha kupca (merchant) w Chrzanowie i żony jego Sprynzy. Person performing the naming: Löbel Schreiber w Krakowie jako kantor. Witness: Jaube [?] Rapaport w Krakowie. Remarks column: Oświadczam, że jestem ojcem tego dziecka, Kraków 23/8 1900, Nachem Flühr ojciec m.p., Wolf Friedman świadek m.p. (father acknowledges paternity). · Ref: fond 29/1472/0 (ASC Izraelickiego Okręgu Metrykalnego w Krakowie), sygn. 29/1472/0/1/476 (births 1900), page 206, akt 617; scan 120 of 188",
           "reason": "Same akt number (617) as the JRI/JewishGen index; parents Nachem Flühr and Reizel Urbach of Chrzanów match the 1910 census household (Nuchem Flur b. Bochnia, Rozalia Urbach b. Chrzanów, daughter Gitla 1900). The link opens scan 120 of the 1900 birth book on Szukaj w Archiwach (unit page: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844)."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie · Kraków Jewish births 1903, akt 337 (scan 61)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+          "match": "strong",
+          "claim": "Birth act of his son Wolf Leib (27 Apr 1903): he is \"Nachem Flühr of Bochnia, tea dealer in Kraków\" and signs the paternity declaration (Kraków, [3]/5 1903)",
+          "data": "Read from the full-size scan: akt 337. Born dwudziestego siódmego kwietnia 1903 (27 Apr 1903), Kraków, 6 Plac Wolnica. Circumcised czwartego maja 1903 (4 May 1903), Kraków, 6 Plac Wolnica. Child: Wolf Leib, son, illegitimate (nieślubny). Father: Nachem Flühr z Bochni, handlarz herbaty (tea dealer) w Krakowie. Mother: Reizel Urbach z Chrzanowa, córka Samuela Urbacha, kupca w Krakowie, i żony jego Sprynzy (re-read: \"w Krakowie\"). Sandek: Izrael Schönfeld, kupiec w Krakowie. Mohel: Löbel Kornitzer w Krakowie. Midwife: Taube Rapaport w Krakowie. Remarks: Oświadczam, że jestem ojcem tego dziecka, Kraków [3/5] 1903, Nuchem Flühr ojciec m.p.; witnesses Meilech Eisenberg and Salomon Rosbach(?) m.p. · Ref: fond 29/1472/0, sygn. 29/1472/0/1/494 (births 1903), page 113, akt 337; scan 61",
+          "reason": "Akt number 337 matches the JRI/JewishGen index; child Wolf Leib with parents Nachem Flühr of Bochnia and Reizel Urbach of Chrzanów, daughter of Samuel and Sprynca, matches the 1910 census and the sibling acts. (Card copied from Zeev Yehuda Flor (Fluhr).)"
         }
       ],
       "occupation": "Lubricant manufacturer in Podgórze (1895); tea dealer in Kraków (1900, 1903); merchant (1930)"
@@ -1410,7 +1473,8 @@
       "sex": "F",
       "birth": {
         "date": "1870-05-20",
-        "place": "Chrzanów, Galicia"
+        "place": "Chrzanów, Galicia",
+        "source_ref": 0
       },
       "death": null,
       "father": "samuel_urbach",
@@ -1424,7 +1488,10 @@
           "date": "1892–1894",
           "place": "Chrzanów",
           "type": "residence",
-          "text": "Her first two children were born in Chrzanów"
+          "text": "Her first two children were born in Chrzanów",
+          "source_ref": 3,
+          "source": "Kraków (Kazimierz) Jewish Residents 1910",
+          "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1"
         },
         {
           "date": "1895",
@@ -1459,7 +1526,10 @@
           "date": "1900–1903",
           "place": "Kraków, Plac Wolnica 6",
           "type": "residence",
-          "text": "Her children Chwula-Gitel (1900), Chaja Ester (1901) and Wolf Leib (1903) were born at this address"
+          "text": "Her children Chwula-Gitel (1900), Chaja Ester (1901) and Wolf Leib (1903) were born at this address",
+          "source_ref": 11,
+          "source": "Kraków Jewish births 1900",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719844?_Jednostka_delta=1&_Jednostka_cur=120"
         },
         {
           "date": "1930",
@@ -1588,11 +1658,13 @@
       "sex": "M",
       "birth": {
         "date": "1903-04-27",
-        "place": "Kraków, Plac Wolnica 6"
+        "place": "Kraków, Plac Wolnica 6",
+        "source_ref": 0
       },
       "death": {
         "date": "1963-10-04",
-        "place": "Haifa; buried Hof HaCarmel cemetery"
+        "place": "Haifa; buried Hof HaCarmel cemetery",
+        "source_ref": 4
       },
       "father": "chaim_nachum_flor",
       "mother": "reizel_urbach",
@@ -1622,7 +1694,12 @@
           "date": "1963-10-04",
           "place": "Haifa",
           "type": "death",
-          "text": "Died (16 Tishrei 5724); buried at Hof HaCarmel"
+          "text": "Died (16 Tishrei 5724); buried at Hof HaCarmel",
+          "source_ref": 4,
+          "source": "GRAVEZ, Hof HaCarmel cemetery, Haifa, plot ה row 48 no. 53",
+          "link": "https://gravez.me/en/deceased/61F069E3-E029-491E-9D45-5C9AC62A2F13",
+          "image": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/61/61F069E3-E029-491E-9D45-5C9AC62A2F13.jpg",
+          "image_caption": "Headstone of Rabbi Zeev Yehuda Fluhr, son of Nachum HaLevi, d. 16 Tishrei 5724 (1963), Hof HaCarmel, Haifa"
         }
       ],
       "sources": [
@@ -1745,11 +1822,13 @@
       "sex": "M",
       "birth": {
         "date": "1875-03-28",
-        "place": "Pińczów, Kielce gubernia (Russian Poland)"
+        "place": "Pińczów, Kielce gubernia (Russian Poland)",
+        "source_ref": 0
       },
       "death": {
         "date": "1936-12-16",
-        "place": "Dąbrowa Tarnowska, ul. Jagiellońska 19"
+        "place": "Dąbrowa Tarnowska, ul. Jagiellońska 19",
+        "source_ref": 5
       },
       "father": "shimon_zinger",
       "mother": "beila_laks",
@@ -1763,23 +1842,33 @@
           "place": "Szczucin",
           "type": "marriage",
           "text": "Civil marriage to Dobra Kampf, registrar Rabbi Isak Horowitz (1902 no. 3)",
-          "source_ref": 1,
-          "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe…",
-          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
-          "image": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
-          "image_caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea (detail, names marked in red)"
+          "source_ref": 8,
+          "source": "Szczucin Jewish marriages 1902",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503?_Jednostka_delta=1&_Jednostka_cur=6",
+          "image": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
+          "image_caption": "The full page of the 1902 Szczucin marriage register (entry no. 3)"
         },
         {
           "date": "1902",
           "place": "Szczucin, house no. 80",
           "type": "residence",
-          "text": "Living at Szczucin no. 80 at his marriage"
+          "text": "Living at Szczucin no. 80 at his marriage",
+          "source_ref": 8,
+          "source": "Szczucin Jewish marriages 1902",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503?_Jednostka_delta=1&_Jednostka_cur=6",
+          "image": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
+          "image_caption": "The full page of the 1902 Szczucin marriage register (entry no. 3)"
         },
         {
           "date": "1904-02-29",
           "place": "Szczucin, house no. 145",
           "type": "residence",
-          "text": "Daughter Frida born at Szczucin no. 145; he is a merchant (kupiec)"
+          "text": "Daughter Frida born at Szczucin no. 145; he is a merchant (kupiec)",
+          "source_ref": 9,
+          "source": "Szczucin Jewish births 1904",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501?_Jednostka_delta=1&_Jednostka_cur=7",
+          "image": "media/archives/szczucin_1902_marriage_book_scan6_full.jpg",
+          "image_caption": "The full page of the 1902 Szczucin marriage register (entry no. 3)"
         }
       ],
       "sources": [
@@ -1849,6 +1938,22 @@
           "claim": "Death",
           "data": "Mendel Singer, husband of Debora Singer of Szczucin · aged 60 · cerebral haemorrhage · died 16 Dec 1936 at 9 o'clock, ul. Jagiellońska 19 · buried 17 Dec 1936",
           "reason": "Read from the scan; directly after his father's act 35."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie · Szczucin Jewish marriages 1902, akt 3 (sygn. 33/375/0/-/27, scan 6)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503?_Jednostka_delta=1&_Jednostka_cur=6",
+          "match": "strong",
+          "claim": "Civil marriage of Mendel Singer and Dobra Kampf, Szczucin, 16 Sep 1902, both living at house no. 80",
+          "data": "Read from the full-size scan: akt 3. Groom: Mendel Singer z Pińczowa, Polska Rosyjska (Russian Poland), living at house no. 80 in Szczucin, son of Simon and Beile Marjem [Mirjam] née Laks (z rodu Laks, za męża Singer), wyrobnicy (craftsmen/labourers) w Szczucinie; born April 1875 (1875 kwiecień); single. Bride: Dobra Kampf, daughter of Eliasz and Lea Kampf, living at house no. 80, kupcy (merchants) w Szczucinie; born January 1877 (1877 styczeń); single. Married 16 września 1902 (16 Sep 1902) in Szczucin by rabbi Isak Horowitz. Witnesses: Simon [Jolowicz?] and Chaim [Bürg?].",
+          "reason": "Same akt and sygnatura as the JRI-Poland index (SINGER Mendel 1902 M 3, 33/375/27, Pińczów, Simon/Beile; KAMPF Dobra, Eliasz/Lea); couple named as Fryda's parents in her 1904 birth act. (research/regional_archives.json)"
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie · Szczucin Jewish births 1904, akt 4 (sygn. 33/375/0/-/25, scan 7)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845501?_Jednostka_delta=1&_Jednostka_cur=7",
+          "match": "strong",
+          "claim": "Birth of Freida (Frida), 29 Feb 1904, Szczucin no. 145; named 6 Mar 1904; father Mendel Singer, merchant",
+          "data": "Read from the full-size scan: akt 4. Born 29 lutego 1904 (29 Feb 1904), Szczucin, house no. 145. Named 6 marca 1904 (6 Mar 1904), Szczucin, in the synagogue (bóżnica). Child: Freida, female, legitimate (ślubne). Father: Mendel Singer, kupiec (merchant) w Szczucinie. Mother: Dobra Singer, córka Eliasza i Lei Kampf, kupcy (merchants) w Szczucinie. Kum/witness: [Mojżesz? written Mores] Singer. Midwife: [Józefowa?]. No remarks.",
+          "reason": "Same akt number and sygnatura as the JRI-Poland index (SINGER Freida 1904 B 4, 33/375/25, father Mendel, mother Dobra KAMPF); parents Menachem Mendel Zinger and Dvora Kamp match the family record. (research/regional_archives.json)"
         }
       ],
       "occupation": "Merchant (kupiec) in Szczucin"
@@ -1863,11 +1968,13 @@
       "sex": "F",
       "birth": {
         "date": "Jan 1877",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 7
       },
       "death": {
         "date": "1942",
-        "place": "Tarnów (murdered)"
+        "place": "Tarnów (murdered)",
+        "source_ref": 3
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -1881,11 +1988,9 @@
           "place": "Szczucin",
           "type": "marriage",
           "text": "Civil marriage to Mendel Singer (1902 no. 3), registrar Rabbi Isak Horowitz; both living at Szczucin no. 80",
-          "source_ref": 1,
-          "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe…",
-          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
-          "image": "media/archives/szczucin_1902_marriage_3_mendel_singer_dobra_kampf_marked.jpg",
-          "image_caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea (detail, names marked in red)"
+          "source_ref": 7,
+          "source": "Szczucin Jewish marriages 1902",
+          "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503?_Jednostka_delta=1&_Jednostka_cur=6"
         },
         {
           "date": "1942",
@@ -1968,6 +2073,14 @@
           "claim": "Context: many Kampf victims from Szczucin have Pages of Testimony (e.g. Jozef Kampf b. 1868), supporting a Kampf family of Szczucin. None names Eliyahu or Dvora",
           "data": "Kampf victims from Szczucin (Pages of Testimony): Jozef Kampf b. 1868, Avigdor 1908, Shahne 1910, Pola Peshie 1912, Izak 1909, Cyla 1903, Baila, Rifka, Fajwel, Feibel 1936.",
           "reason": "Surname and town match; no record names Eliyahu Kamp or Dvora. The link is a saved search: last name Kamp (synonyms), permanent place Szczucin (synonyms)."
+        },
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie · Szczucin Jewish marriages 1902, akt 3 (sygn. 33/375/0/-/27, scan 6)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845503?_Jednostka_delta=1&_Jednostka_cur=6",
+          "match": "strong",
+          "claim": "Civil marriage of Mendel Singer and Dobra Kampf, Szczucin, 16 Sep 1902, both living at house no. 80",
+          "data": "Read from the full-size scan: akt 3. Groom: Mendel Singer z Pińczowa, Polska Rosyjska (Russian Poland), living at house no. 80 in Szczucin, son of Simon and Beile Marjem [Mirjam] née Laks (z rodu Laks, za męża Singer), wyrobnicy (craftsmen/labourers) w Szczucinie; born April 1875 (1875 kwiecień); single. Bride: Dobra Kampf, daughter of Eliasz and Lea Kampf, living at house no. 80, kupcy (merchants) w Szczucinie; born January 1877 (1877 styczeń); single. Married 16 września 1902 (16 Sep 1902) in Szczucin by rabbi Isak Horowitz. Witnesses: Simon [Jolowicz?] and Chaim [Bürg?].",
+          "reason": "Same akt and sygnatura as the JRI-Poland index (SINGER Mendel 1902 M 3, 33/375/27, Pińczów, Simon/Beile; KAMPF Dobra, Eliasz/Lea); couple named as Fryda's parents in her 1904 birth act. (research/regional_archives.json)"
         }
       ]
     },
@@ -1982,11 +2095,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1854",
-        "place": "probably Pińczów"
+        "place": "probably Pińczów",
+        "source_ref": 0
       },
       "death": {
         "date": "1936-12-14?",
-        "place": "Dąbrowa Tarnowska, ul. Jagiellońska 19"
+        "place": "Dąbrowa Tarnowska, ul. Jagiellońska 19",
+        "source_ref": 1
       },
       "father": null,
       "mother": null,
@@ -2010,7 +2125,10 @@
           "date": "1892",
           "place": "Szczucin",
           "type": "residence",
-          "text": "Son Ezriel Eliasz born in Szczucin"
+          "text": "Son Ezriel Eliasz born in Szczucin",
+          "source_ref": 5,
+          "source": "Szczucin Jewish births 1892",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/9&jpgpage=8"
         }
       ],
       "sources": [
@@ -2056,6 +2174,14 @@
           "claim": "Death",
           "data": "Szymon Singer · widower · aged 82 · heart attack · died c. 14 Dec 1936 at ul. Jagiellońska 19 · registered and buried 15 Dec 1936 · parents not named",
           "reason": "Read from the scan; the next act is his son Mendel."
+        },
+        {
+          "source": "JRI-Poland (legacy search) · Szczucin Jewish births 1892, no. 6 (ANK Tarnów 33/375/9)",
+          "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/9&jpgpage=8",
+          "match": "likely",
+          "claim": "Birth of their son Ezriel Eliasz in Szczucin, 1892, to Szymon Singer and Beila Maria née Laks",
+          "data": "SINGER Ezriel Eliasz 1892 B 6 | 33/375/9 | M | Szymon | Beila Maria LAKS",
+          "reason": "Parents' names Szymon + Beila Laks are exactly those of Mendel's parents on the 1902 marriage; same town. Ezriel Eliasz's 1923 Tarnów marriage (under the surname Laks) gives the same parents and a matching age. (research/jg_zinger_kamp.json)"
         }
       ],
       "occupation": "Labourer/craftsman (wyrobnik) in Szczucin, 1902; 'Rabbi' in the family account only"
@@ -2070,7 +2196,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1837",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 3
       },
       "death": null,
       "father": "jozef_kampf",
@@ -2084,7 +2211,12 @@
           "date": "1899-02-18",
           "place": "Szczucin",
           "type": "marriage",
-          "text": "Civil registration of their (long-standing religious) marriage, both aged 62 (1899 no. 1) (date from the margin of the 1863 birth entry of their son)"
+          "text": "Civil registration of their (long-standing religious) marriage, both aged 62 (1899 no. 1) (date from the margin of the 1863 birth entry of their son)",
+          "source_ref": 0,
+          "source": "JRI-Poland Szczucin PSA Fond 375",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/19&jpgpage=7",
+          "image": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
+          "image_caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, son of Józef and Beile, and Leja Süsskind of Wólka Mędrzechowska, daughter of Izak and Freida (detail, names marked in red)"
         },
         {
           "date": "1863",
@@ -2173,7 +2305,8 @@
       },
       "death": {
         "date": "c.1940-41",
-        "place": "Soviet labor camp"
+        "place": "Soviet labor camp",
+        "source_ref": 0
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -2232,11 +2365,13 @@
       "sex": "M",
       "birth": {
         "date": "1916",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 1
       },
       "death": {
         "date": "1996-08-31",
-        "place": "Petah Tikva (buried at Segula)"
+        "place": "Petah Tikva (buried at Segula)",
+        "source_ref": 2
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -2329,7 +2464,8 @@
       },
       "death": {
         "date": "1990-02-05",
-        "place": "Petah Tikva (buried at Segula)"
+        "place": "Petah Tikva (buried at Segula)",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -2342,7 +2478,9 @@
           "date": "1949",
           "place": "",
           "type": "aliyah",
-          "text": "Immigrated to Israel with her husband Yaakov and her mother"
+          "text": "Immigrated to Israel with her husband Yaakov and her mother",
+          "source_ref": 1,
+          "source": "Shorashim roots project"
         }
       ],
       "sources": [
@@ -2375,11 +2513,13 @@
       "sex": "F",
       "birth": {
         "date": "1905",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1942",
-        "place": "Tarnów ghetto (murdered)"
+        "place": "Tarnów ghetto (murdered)",
+        "source_ref": 1
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -2442,11 +2582,13 @@
       "sex": "M",
       "birth": {
         "date": "1913",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1939 (probably 1939-09-12)",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 1
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -2509,7 +2651,8 @@
       "sex": "F",
       "birth": {
         "date": "1942",
-        "place": "Johannesburg, South Africa (implied)"
+        "place": "Johannesburg, South Africa (implied)",
+        "source_ref": 0
       },
       "death": null,
       "father": "israel_katz",
@@ -2573,7 +2716,8 @@
       "sex": "F",
       "birth": {
         "date": "1967",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": "jacob",
@@ -2830,7 +2974,8 @@
       "sex": "F",
       "birth": {
         "date": "1970",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": "jacob",
@@ -3126,7 +3271,8 @@
       "sex": "M",
       "birth": {
         "date": "1972",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": "jacob",
@@ -3200,11 +3346,13 @@
       "sex": "M",
       "birth": {
         "date": "2004-07-08",
-        "place": "Israel; grew up in Pardes Hanna"
+        "place": "Israel; grew up in Pardes Hanna",
+        "source_ref": 1
       },
       "death": {
         "date": "2025-05-08",
-        "place": "Rafah, Gaza Strip; buried Zichron Ya'akov military cemetery"
+        "place": "Rafah, Gaza Strip; buried Zichron Ya'akov military cemetery",
+        "source_ref": 1
       },
       "father": "noam",
       "mother": "efrat_sharem",
@@ -3226,13 +3374,19 @@
           "date": "2023-11-12",
           "place": "",
           "type": "military",
-          "text": "Enlisted; Combat Engineering Corps, 605th Battalion, 188th Brigade"
+          "text": "Enlisted; Combat Engineering Corps, 605th Battalion, 188th Brigade",
+          "source_ref": 1,
+          "source": "Yizkor, Israel Ministry of Defense memorial site",
+          "link": "https://www.izkor.gov.il/%D7%99%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%D7%A8%D7%91%D7%9A/en_dd98f20c77894240d4293f67b7e84768"
         },
         {
           "date": "2025-03",
           "place": "",
           "type": "marriage",
-          "text": "Married Yuval"
+          "text": "Married Yuval",
+          "source_ref": 3,
+          "source": "Kan News, 14 May 2025",
+          "link": "https://www.kan.org.il/content/kan-news/defense/900670/"
         },
         {
           "date": "2025-05",
@@ -3325,11 +3479,13 @@
       "sex": "M",
       "birth": {
         "date": "1912",
-        "place": "Pašvitinys, Lithuania"
+        "place": "Pašvitinys, Lithuania",
+        "source_ref": 4
       },
       "death": {
         "date": "1985-03-08",
-        "place": "buried Netanya"
+        "place": "buried Netanya",
+        "source_ref": 3
       },
       "father": "ben_zion_katz",
       "mother": "gelika_katz",
@@ -3359,21 +3515,34 @@
           "date": "1937",
           "place": "Johannesburg",
           "type": "education",
-          "text": "B.A., University of the Witwatersrand"
+          "text": "B.A., University of the Witwatersrand",
+          "source_ref": 4,
+          "source": "\"The Jew in South Africa\" (1945 South African Jewish yearbook)",
+          "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+          "image": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+          "image_caption": "Israel Katz's entry in \"The Jew in South Africa\" (1945): born 1912 in Pasvityn, Lithuania; married Rebecca Ostroff in 1940"
         },
         {
           "date": "1939",
           "place": "Johannesburg",
           "type": "education",
-          "text": "LL.B., University of the Witwatersrand"
+          "text": "LL.B., University of the Witwatersrand",
+          "source_ref": 4,
+          "source": "\"The Jew in South Africa\" (1945 South African Jewish yearbook)",
+          "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+          "image": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+          "image_caption": "Israel Katz's entry in \"The Jew in South Africa\" (1945): born 1912 in Pasvityn, Lithuania; married Rebecca Ostroff in 1940"
         },
         {
           "date": "1940",
           "place": "",
           "type": "marriage",
           "text": "Married Rivka Ostroff",
-          "source_ref": 0,
-          "source": "Shorashim roots project"
+          "source_ref": 4,
+          "source": "\"The Jew in South Africa\" (1945 South African Jewish yearbook)",
+          "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+          "image": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+          "image_caption": "Israel Katz's entry in \"The Jew in South Africa\" (1945): born 1912 in Pasvityn, Lithuania; married Rebecca Ostroff in 1940"
         },
         {
           "date": "1945-08-26",
@@ -3465,11 +3634,13 @@
       "sex": "F",
       "birth": {
         "date": "1920",
-        "place": "South Africa"
+        "place": "South Africa",
+        "source_ref": 5
       },
       "death": {
         "date": "2000-08-08",
-        "place": "Ramat Tamir, Jerusalem; buried Netanya"
+        "place": "Ramat Tamir, Jerusalem; buried Netanya",
+        "source_ref": 5
       },
       "father": "shalom_ostroff",
       "mother": "rachel_yankelovich",
@@ -3491,8 +3662,11 @@
           "place": "",
           "type": "marriage",
           "text": "Married Israel Katz",
-          "source_ref": 3,
-          "source": "Shorashim roots project"
+          "source_ref": 7,
+          "source": "\"The Jew in South Africa\" (1945 South African Jewish yearbook)",
+          "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+          "image": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+          "image_caption": "Israel Katz's entry in \"The Jew in South Africa\" (1945): born 1912 in Pasvityn, Lithuania; married Rebecca Ostroff in 1940"
         },
         {
           "date": "before 1965",
@@ -3557,13 +3731,19 @@
           "date": "c. 1960",
           "place": "Savyon",
           "type": "residence",
-          "text": "The family lives in Savyon (in 1965 \"for five years\")"
+          "text": "The family lives in Savyon (in 1965 \"for five years\")",
+          "source_ref": 8,
+          "source": "Belfast Jewish Record, 24 Dec 1965 (NLI JPress)",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=belfastjr19651224-01.2.25"
         },
         {
           "date": "1965",
           "place": "Savyon",
           "type": "occupation",
-          "text": "Both she and Israel are lawyers (\"parents are both lawyers\", Belfast Jewish Record)"
+          "text": "Both she and Israel are lawyers (\"parents are both lawyers\", Belfast Jewish Record)",
+          "source_ref": 8,
+          "source": "Belfast Jewish Record, 24 Dec 1965 (NLI JPress)",
+          "link": "https://www.nli.org.il/he/newspapers/?a=d&d=belfastjr19651224-01.2.25"
         },
         {
           "date": "2000-08-08",
@@ -3634,6 +3814,22 @@
           "claim": "Shared gravestone with her husband",
           "data": "רבקה כץ בת שלום · d. 7 Av 5760 · epitaph \"אשה יראת ה' היא תתהלל\" · husband Israel Alexander Katz buried here",
           "reason": "Double stone with Israel Alexander Katz son of Chaim Ben Zion."
+        },
+        {
+          "source": "\"The Jew in South Africa\" (1945 South African Jewish yearbook), p. 47, via JewishGen South African Jewish Year Books",
+          "url": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+          "match": "document",
+          "claim": "Her marriage to Israel Katz in 1940 ('Rebecca Ostross [Ostroff]'), in his biographical entry",
+          "data": "KATZ, Israel, B.A., LL.B. Attorney-at-law. Sworn translator in English, Hebrew and Yiddish. Born in 1912 in Pasvityn, Lithuania. Educated at Hebrew Gymnasium in Riga … B.A. 1937, LL.B. 1939 (Witwatersrand). Married in 1940 to Rebecca Ostross [Ostroff].",
+          "reason": "His own biographical entry, with portrait. (Card copied from Israel (Alexander) Katz.)"
+        },
+        {
+          "source": "Belfast Jewish Record, 24 Dec 1965 (NLI JPress)",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=belfastjr19651224-01.2.25",
+          "match": "strong",
+          "claim": "Her daughter Myra's wedding report: the family of Savyon, Israel, 'in Savyon five years'; 'parents are both lawyers'",
+          "data": "\"Miss Myra Katz, of Savyon, Israel\" married Victor Shribman in Belfast, 24 Nov 1965; born in South Africa, in Savyon five years, studying psychology at Queen's University Belfast; \"parents are both lawyers\"",
+          "reason": "Savyon, South African birth and lawyer parents fit Israel and Rivka Katz. (Card copied from Mira (Myra) Katz.)"
         }
       ],
       "occupation": "Lawyer (advocate, עו\"ד) in Israel; earlier a ballet teacher in Johannesburg"
@@ -3648,7 +3844,8 @@
       "sex": "F",
       "birth": {
         "date": "1945",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": "israel_katz",
@@ -3710,7 +3907,8 @@
       "sex": "F",
       "birth": {
         "date": "1949",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": "israel_katz",
@@ -3753,7 +3951,10 @@
           "date": "1993",
           "place": "Jerusalem",
           "type": "occupation",
-          "text": "Founded Jewish Marriage Education (JME) with her husband, Rabbi Yirmiyohu Abramov"
+          "text": "Founded Jewish Marriage Education (JME) with her husband, Rabbi Yirmiyohu Abramov",
+          "source_ref": 16,
+          "source": "Jewish Marriage Education (JME), official site, About page",
+          "link": "https://jewishfamily.org/about"
         },
         {
           "date": "1994",
@@ -3971,6 +4172,14 @@
           "claim": "Book by Tehilla Abramov",
           "data": "Harmony in the Home: Educational Program for the Jewish Family · 1996 · JME, Jerusalem / Targum Press, Southfield MI",
           "reason": "Published under her married name."
+        },
+        {
+          "source": "Jewish Marriage Education (JME), official site, About page",
+          "url": "https://jewishfamily.org/about",
+          "match": "strong",
+          "claim": "Co-founded Jewish Marriage Education with her husband, Rabbi Yirmiyohu Abramov, in 1993",
+          "data": "Says Rabbi Yirmiyohu and Rebbetzin Tehilla Abramov founded Jewish Marriage Education in 1993 with the guidance of Rav Shlomo Zalman Auerbach and Rav Elyashiv. A volunteer organization in Jerusalem (Hebrew חינוך לחיי המשפחה) that trains kallah and chatan teachers.",
+          "reason": "Tehila Katz = Tehilla Abramov (her Pages of Testimony for her Katz grandparents are signed 'Tehila Abramov Katz'). (research/tehila_katz.json)"
         }
       ],
       "occupation": "Author and teacher on Jewish marriage and family life; co-founder of Jewish Marriage Education (JME), Jerusalem, 1993"
@@ -3986,11 +4195,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1876",
-        "place": "Lygumai / Pašvitinys area, Lithuania"
+        "place": "Lygumai / Pašvitinys area, Lithuania",
+        "source_ref": 2
       },
       "death": {
         "date": "c. 1941",
-        "place": "Riga ghetto (murdered)"
+        "place": "Riga ghetto (murdered)",
+        "source_ref": 4
       },
       "father": "shalom_katz",
       "mother": "bluma_katz",
@@ -4103,11 +4314,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1882",
-        "place": "Linkuva, Lithuania"
+        "place": "Linkuva, Lithuania",
+        "source_ref": 1
       },
       "death": {
         "date": "c.1941",
-        "place": "Riga, murdered by Nazis"
+        "place": "Riga, murdered by Nazis",
+        "source_ref": 2
       },
       "father": "shmuel_breshtz",
       "mother": "golda_breshtz",
@@ -4129,7 +4342,10 @@
           "date": "1915",
           "place": "Pandėlys",
           "type": "residence",
-          "text": "Listed as 'Glinke(?)' with her husband Bentsel and sons among deportees who returned to Pandėlys"
+          "text": "Listed as 'Glinke(?)' with her husband Bentsel and sons among deportees who returned to Pandėlys",
+          "source_ref": 3,
+          "source": "LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -4159,6 +4375,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "2nd-great-grandmother (Shoshana's paternal grandmother) · b. late 19th century · d. c.1941, Riga, murdered by Nazis"
+        },
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who Returned to Pandelys', 1915, KRA/I-6/1/57, page 7, registration 33",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Listed in 1915 as 'Glinke(?)', wife, in Sholom Kats's household with Bentsel and their sons, among deportees who returned to Pandėlys",
+          "data": "KATS, Sholom, Head of Household, 'from Pašvitinys com.; returned from Pašvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
+          "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pašvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pašvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name). (Card copied from Chaim Ben Zion Katz.)"
         }
       ]
     },
@@ -4252,11 +4476,13 @@
       "sex": "M",
       "birth": {
         "date": "1913-12-05",
-        "place": "Pašvitinys, Lithuania"
+        "place": "Pašvitinys, Lithuania",
+        "source_ref": 0
       },
       "death": {
         "date": "c. 1941–44",
-        "place": "Riga ghetto / Olaine camp"
+        "place": "Riga ghetto / Olaine camp",
+        "source_ref": 1
       },
       "father": "ben_zion_katz",
       "mother": "gelika_katz",
@@ -4327,7 +4553,8 @@
       },
       "death": {
         "date": "1946-02-13",
-        "place": "Johannesburg (West Park Cemetery)"
+        "place": "Johannesburg (West Park Cemetery)",
+        "source_ref": 2
       },
       "father": null,
       "mother": null,
@@ -4430,11 +4657,13 @@
       "sex": "F",
       "birth": {
         "date": "1892-03-15",
-        "place": "Žagarė (Zager), Lithuania"
+        "place": "Žagarė (Zager), Lithuania",
+        "source_ref": 0
       },
       "death": {
         "date": "1978-05-05",
-        "place": "Israel (lived in Savyon); buried Holon cemetery, block 26, area 3, row 4, plot 29"
+        "place": "Israel (lived in Savyon); buried Holon cemetery, block 26, area 3, row 4, plot 29",
+        "source_ref": 1
       },
       "father": "abba_natan_yankelovich",
       "mother": "bessie_jankelowitz",
@@ -4481,7 +4710,10 @@
           "date": "after Feb 1946",
           "place": "Johannesburg",
           "type": "marriage",
-          "text": "Second marriage, to David Leiman (called Harry in the family account)"
+          "text": "Second marriage, to David Leiman (called Harry in the family account)",
+          "source_ref": 0,
+          "source": "JewishGen - South African Jewry 1967-68 (biographical directory)",
+          "link": "https://www.jewishgen.org/databases/SAfrica/"
         }
       ],
       "sources": [
@@ -4547,7 +4779,8 @@
       },
       "death": {
         "date": "1969-02-11",
-        "place": "Johannesburg (West Park Cemetery)"
+        "place": "Johannesburg (West Park Cemetery)",
+        "source_ref": 2
       },
       "father": null,
       "mother": null,
@@ -4683,11 +4916,13 @@
       "sex": "M",
       "birth": {
         "date": "1913-05-27",
-        "place": "South Africa"
+        "place": "South Africa",
+        "source_ref": 2
       },
       "death": {
         "date": "2002-08-07",
-        "place": "Durban; buried Redhill Jewish Cemetery"
+        "place": "Durban; buried Redhill Jewish Cemetery",
+        "source_ref": 2
       },
       "father": "shalom_ostroff",
       "mother": "rachel_yankelovich",
@@ -4787,11 +5022,13 @@
       "sex": "M",
       "birth": {
         "date": "1925-02-22",
-        "place": "Johannesburg"
+        "place": "Johannesburg",
+        "source_ref": 0
       },
       "death": {
         "date": "2015-11",
-        "place": "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana"
+        "place": "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana",
+        "source_ref": 0
       },
       "father": "shalom_ostroff",
       "mother": "rachel_yankelovich",
@@ -4813,7 +5050,10 @@
           "date": "1980",
           "place": "Israel",
           "type": "immigration",
-          "text": "Made aliyah; later lived in Herzliya"
+          "text": "Made aliyah; later lived in Herzliya",
+          "source_ref": 1,
+          "source": "SA-SIG Southern Africa Jewish Genealogy Newsletter vol.14 no.4 –…",
+          "link": "https://www.jewishgen.org/SAfrica/newsletter/SA-SIG-NL-v14-04.pdf"
         }
       ],
       "sources": [
@@ -4857,7 +5097,8 @@
       "sex": "M",
       "birth": {
         "date": "1946-09-09 (4 Tishrei 5707)",
-        "place": "Munkács (Mukachevo)"
+        "place": "Munkács (Mukachevo)",
+        "source_ref": 0
       },
       "death": null,
       "father": "yosef_f",
@@ -4943,7 +5184,8 @@
       "sex": "F",
       "birth": {
         "date": "1946-07-23",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 1
       },
       "death": null,
       "father": "hillel_k",
@@ -5032,7 +5274,8 @@
       "sex": "M",
       "birth": {
         "date": "1976-11-12",
-        "place": "(Israel)"
+        "place": "(Israel)",
+        "source_ref": 0
       },
       "death": null,
       "father": "ephraim_f",
@@ -5072,7 +5315,8 @@
       "sex": "F",
       "birth": {
         "date": "1980",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -5105,7 +5349,8 @@
       "sex": "F",
       "birth": {
         "date": "1950",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": null,
       "father": "yosef_f",
@@ -5139,11 +5384,13 @@
       "sex": "M",
       "birth": {
         "date": "1913-06-03",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1987",
-        "place": ""
+        "place": "",
+        "source_ref": 3
       },
       "father": "shmiel_f",
       "mother": "shifra_schwimmer",
@@ -5165,11 +5412,8 @@
           "place": "Hungary -> Auschwitz and other camps",
           "type": "holocaust",
           "text": "Deported; separated from family; in a camp became tailor for German soldiers, ran a repair workshop, saved a shoemaker friend and sick prisoners by employing them; organised a small underground smuggling weapons",
-          "source_ref": 2,
-          "source": "Page of Testimony #547621 (submitted by Malka Zaks, sister)",
-          "link": "https://collections.yadvashem.org/en/names/547621",
-          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031908_334_6091/96.jpg",
-          "image_caption": "Page of Testimony for Malci (Amalia) Fridman née Feierberger, wife of Yosef, filed by her sister Malka Zaks"
+          "source_ref": 3,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1945",
@@ -5257,7 +5501,8 @@
       "sex": "F",
       "birth": {
         "date": "1919-12-12",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": null,
       "father": "ephraim_farkas",
@@ -5341,11 +5586,13 @@
       "sex": "M",
       "birth": {
         "date": "Jul 1875 (or Feb 1876)",
-        "place": "Kis Szolyva (Skotars'ke), Bereg county"
+        "place": "Kis Szolyva (Skotars'ke), Bereg county",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 2
       },
       "father": "leib_hersch_friedman",
       "mother": "ruchel_friedman",
@@ -5417,11 +5664,13 @@
       "sex": "F",
       "birth": {
         "date": "1880-03-10",
-        "place": "Galicia (\"Kopi…\"; her daughter's 1905 birth record says Lemberg)"
+        "place": "Galicia (\"Kopi…\"; her daughter's 1905 birth record says Lemberg)",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 1
       },
       "father": "jozsef_schwartz",
       "mother": "golde_rifke",
@@ -5478,11 +5727,13 @@
       "sex": "F",
       "birth": {
         "date": "1905-02-24",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 1
       },
       "father": "shmiel_f",
       "mother": "shifra_schwimmer",
@@ -5541,11 +5792,13 @@
       "sex": "F",
       "birth": {
         "date": "1910-04-24",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 1
       },
       "father": "shmiel_f",
       "mother": "shifra_schwimmer",
@@ -5586,11 +5839,13 @@
       "sex": "F",
       "birth": {
         "date": "1920-06-23",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 1
       },
       "father": "shmiel_f",
       "mother": "shifra_schwimmer",
@@ -5651,11 +5906,13 @@
       "sex": "M",
       "birth": {
         "date": "1890-09-14",
-        "place": "Mezőkaszony (Koson'), Bereg county"
+        "place": "Mezőkaszony (Koson'), Bereg county",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust (Auschwitz)"
+        "place": "Holocaust (Auschwitz)",
+        "source_ref": 1
       },
       "father": null,
       "mother": "julianna_farkas",
@@ -5668,7 +5925,9 @@
           "date": "1907",
           "place": "",
           "type": "marriage",
-          "text": "Religious marriage to Reizel/Roza Markovich (year from the family account; civil marriage registered 18 Jun 1915)"
+          "text": "Religious marriage to Reizel/Roza Markovich (year from the family account; civil marriage registered 18 Jun 1915)",
+          "source_ref": 2,
+          "source": "Shorashim roots project"
         },
         {
           "date": "1916-1918",
@@ -5787,11 +6046,13 @@
       "sex": "F",
       "birth": {
         "date": "1889-05-04",
-        "place": "Kuzmino (Beregszilvás), Bereg county"
+        "place": "Kuzmino (Beregszilvás), Bereg county",
+        "source_ref": 0
       },
       "death": {
         "date": "1923-11-27",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 3
       },
       "father": "leba_szachin",
       "mother": "eszter_markovics",
@@ -5877,11 +6138,13 @@
       "sex": "F",
       "birth": {
         "date": "1889-10-02",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944 (presumed)",
-        "place": "Auschwitz (presumed)"
+        "place": "Auschwitz (presumed)",
+        "source_ref": 1
       },
       "father": null,
       "mother": null,
@@ -5933,11 +6196,13 @@
       "sex": "M",
       "birth": {
         "date": "1911",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Hungarian forced-labour service, Ukraine"
+        "place": "Hungarian forced-labour service, Ukraine",
+        "source_ref": 1
       },
       "father": "ephraim_farkas",
       "mother": "roza_markovich",
@@ -5950,7 +6215,12 @@
           "date": "1944",
           "place": "Ukraine",
           "type": "holocaust",
-          "text": "Died in a Hungarian forced-labour battalion (MUSZ) in Ukraine"
+          "text": "Died in a Hungarian forced-labour battalion (MUSZ) in Ukraine",
+          "source_ref": 0,
+          "source": "Page of Testimony #1828506 (submitted by Sharolta Fridman, sister)",
+          "link": "https://collections.yadvashem.org/en/names/1828506",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/167.jpg",
+          "image_caption": "Page of Testimony for Lajos Farkas, filed by his sister Sarolta (Charlotte) Friedman"
         }
       ],
       "sources": [
@@ -5983,11 +6253,13 @@
       "sex": "M",
       "birth": {
         "date": "1914",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Hungarian forced-labour service, Ukraine"
+        "place": "Hungarian forced-labour service, Ukraine",
+        "source_ref": 1
       },
       "father": "ephraim_farkas",
       "mother": "roza_markovich",
@@ -6000,7 +6272,12 @@
           "date": "1944",
           "place": "Ukraine",
           "type": "holocaust",
-          "text": "Died in a Hungarian forced-labour battalion (MUSZ) in Ukraine"
+          "text": "Died in a Hungarian forced-labour battalion (MUSZ) in Ukraine",
+          "source_ref": 0,
+          "source": "Page of Testimony #1796588 (submitted by Sharolta Fridman, sister)",
+          "link": "https://collections.yadvashem.org/en/names/1796588",
+          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/28031204_250_5978/168.jpg",
+          "image_caption": "Page of Testimony for Ignác Farkas, filed by his sister Sarolta (Charlotte) Friedman"
         }
       ],
       "sources": [
@@ -6037,11 +6314,13 @@
       "sex": "F",
       "birth": {
         "date": "1917-04-01",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Auschwitz"
+        "place": "Auschwitz",
+        "source_ref": 1
       },
       "father": "ephraim_farkas",
       "mother": "roza_markovich",
@@ -6101,11 +6380,13 @@
       "sex": "F",
       "birth": {
         "date": "1922-12-09",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1995",
-        "place": "Budapest (buried in Hod HaSharon)"
+        "place": "Budapest (buried in Hod HaSharon)",
+        "source_ref": 1
       },
       "father": "ephraim_farkas",
       "mother": "roza_markovich",
@@ -6145,11 +6426,13 @@
       "sex": "M",
       "birth": {
         "date": "1903-11-30",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 2
       },
       "death": {
         "date": "1966",
-        "place": "Munkács or Ungvár"
+        "place": "Munkács or Ungvár",
+        "source_ref": 2
       },
       "father": "yehoshua_kessler",
       "mother": "etel_klein",
@@ -6225,11 +6508,13 @@
       "sex": "F",
       "birth": {
         "date": "1906-02-19",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0
       },
       "death": {
         "date": "1982",
-        "place": "(Israel)"
+        "place": "(Israel)",
+        "source_ref": 3
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
@@ -6251,11 +6536,9 @@
           "place": "",
           "type": "marriage",
           "text": "First marriage, to Jakab Keszler (d. 1939); four sons Shimon, Miklós, Ochi and Lajos/Zoltán, all murdered",
-          "source_ref": 1,
-          "source": "Page of Testimony #1480229 (submitted by Lea Friedman, sibling)",
-          "link": "https://collections.yadvashem.org/en/names/1480229",
-          "image": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/22031900_315_6089/269.jpg",
-          "image_caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman"
+          "source_ref": 4,
+          "source": "Subcarpathia and Vicinity Deaths (Mukacheve area deaths 1938-1941;…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         },
         {
           "date": "1944",
@@ -6387,11 +6670,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1906",
-        "place": ""
+        "place": "",
+        "source_ref": 1
       },
       "death": {
         "date": "1939-11-13",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "father": "herman_keszler",
       "mother": "gizella_keszler",
@@ -6430,11 +6715,13 @@
       "sex": "M",
       "birth": {
         "date": "1930",
-        "place": "Ungvár"
+        "place": "Ungvár",
+        "source_ref": 0
       },
       "death": {
         "date": "1945?",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "father": "yona_husband1",
       "mother": "yona_yuta",
@@ -6485,11 +6772,13 @@
       "sex": "M",
       "birth": {
         "date": "1934",
-        "place": "Ungvár"
+        "place": "Ungvár",
+        "source_ref": 0
       },
       "death": {
         "date": "1943–44",
-        "place": "murdered in the Shoah"
+        "place": "murdered in the Shoah",
+        "source_ref": 0
       },
       "father": "yona_husband1",
       "mother": "yona_yuta",
@@ -6542,11 +6831,13 @@
       "sex": "M",
       "birth": {
         "date": "1932",
-        "place": "Ungvár"
+        "place": "Ungvár",
+        "source_ref": 0
       },
       "death": {
         "date": "1943–44",
-        "place": "murdered in the Shoah"
+        "place": "murdered in the Shoah",
+        "source_ref": 0
       },
       "father": "yona_husband1",
       "mother": "yona_yuta",
@@ -6599,11 +6890,13 @@
       "sex": "M",
       "birth": {
         "date": "1936",
-        "place": "Ungvár"
+        "place": "Ungvár",
+        "source_ref": 0
       },
       "death": {
         "date": "1943–44",
-        "place": "murdered in the Shoah"
+        "place": "murdered in the Shoah",
+        "source_ref": 0
       },
       "father": "yona_husband1",
       "mother": "yona_yuta",
@@ -6813,7 +7106,8 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -6847,7 +7141,8 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 0
       },
       "father": "yehoshua_kessler",
       "mother": "etel_klein",
@@ -6881,7 +7176,8 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 0
       },
       "father": "yehoshua_kessler",
       "mother": "etel_klein",
@@ -6915,7 +7211,8 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 0
       },
       "father": "yehoshua_kessler",
       "mother": "etel_klein",
@@ -6949,11 +7246,13 @@
       "sex": "M",
       "birth": {
         "date": "1866-05",
-        "place": "Galicia (probably Podkamień, Brody district)"
+        "place": "Galicia (probably Podkamień, Brody district)",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 2
       },
       "father": null,
       "mother": null,
@@ -7067,11 +7366,13 @@
       "sex": "F",
       "birth": {
         "date": "1869-01-28",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 2
       },
       "father": null,
       "mother": null,
@@ -7162,7 +7463,8 @@
       "sex": "F",
       "birth": {
         "date": "1903-05-04?",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0
       },
       "death": null,
       "father": "azriel_yuta",
@@ -7247,7 +7549,8 @@
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 0
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
@@ -7279,11 +7582,13 @@
       "sex": "M",
       "birth": {
         "date": "1902",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 1
       },
       "death": {
         "date": "1944",
-        "place": "Auschwitz"
+        "place": "Auschwitz",
+        "source_ref": 1
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
@@ -7334,11 +7639,13 @@
       "sex": "M",
       "birth": {
         "date": "1893",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Ungvár ghetto or Auschwitz (Pages of Testimony differ)"
+        "place": "Ungvár ghetto or Auschwitz (Pages of Testimony differ)",
+        "source_ref": 1
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
@@ -7351,7 +7658,10 @@
           "date": "c. 1915",
           "place": "Munkács area",
           "type": "marriage",
-          "text": "Married Roza (Regina Rivka) Katz of Munkács; their son Lajos died at Oroszvég in Jan 1917 aged 7 months"
+          "text": "Married Roza (Regina Rivka) Katz of Munkács; their son Lajos died at Oroszvég in Jan 1917 aged 7 months",
+          "source_ref": 4,
+          "source": "Subcarpathia and Vicinity Deaths: Oroszvég (Munkács) deaths…",
+          "link": "https://www.jewishgen.org/search/Global_Search.php"
         }
       ],
       "sources": [
@@ -7390,6 +7700,14 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-uncle/aunt (Yona's sibling) · d. 1944, Holocaust"
+        },
+        {
+          "source": "JewishGen Hungary · Subcarpathia and Vicinity Deaths: Oroszvég (Munkács) deaths 1907-1921, Fund 1606 Opus 15 Delo 131, 1917 no. 7",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
+          "match": "likely",
+          "claim": "Death of his infant son Lajos at Oroszvég, 29 Jan 1917, aged 7 months; parents Vilmos Jotta and Roza Katz",
+          "data": "JOTTA Lajos, aged 7 months, died 29 Jan 1917 in Oroszvég (Munkács). Father JOTTA Vilmos, mother KATZ Roza.",
+          "reason": "Vilmos Jotta (b. 1893 Ungvár) is Yona's brother. This gives his wife, Roza Katz, and an infant son Lajos (b. c. June 1916), and places the couple in Munkács-Oroszvég in 1916-17. Search: surname JOTTA (phonetic), Hungary/Slovakia, Subcarpathia and Vicinity Deaths. (research/deep6/subcarpathia.json)"
         }
       ],
       "occupation": "Waggoner"
@@ -7402,11 +7720,13 @@
       "sex": "F",
       "birth": {
         "date": "1910-06-03",
-        "place": "Ungvár (Uzhhorod)"
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "Holocaust"
+        "place": "Holocaust",
+        "source_ref": 1
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
@@ -7538,7 +7858,8 @@
       "sex": "F",
       "birth": {
         "date": "1892-05-15",
-        "place": "Chrzanów"
+        "place": "Chrzanów",
+        "source_ref": 0
       },
       "death": null,
       "father": "chaim_nachum_flor",
@@ -7577,7 +7898,8 @@
       "sex": "M",
       "birth": {
         "date": "1894-09-20",
-        "place": "Chrzanów"
+        "place": "Chrzanów",
+        "source_ref": 0
       },
       "death": null,
       "father": "chaim_nachum_flor",
@@ -7677,7 +7999,8 @@
       "sex": "F",
       "birth": {
         "date": "1900-08-14",
-        "place": "Kraków, Plac Wolnica 6"
+        "place": "Kraków, Plac Wolnica 6",
+        "source_ref": 0
       },
       "death": null,
       "father": "chaim_nachum_flor",
@@ -7737,7 +8060,8 @@
       "sex": "F",
       "birth": {
         "date": "1901-08-15",
-        "place": "Kraków, Plac Wolnica 6"
+        "place": "Kraków, Plac Wolnica 6",
+        "source_ref": 0
       },
       "death": null,
       "father": "chaim_nachum_flor",
@@ -7796,11 +8120,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1837",
-        "place": "Wólka Mędrzechowska"
+        "place": "Wólka Mędrzechowska",
+        "source_ref": 1
       },
       "death": {
         "date": "before Sep 1918",
-        "place": ""
+        "place": "",
+        "source_ref": 1
       },
       "father": "izak_susskind",
       "mother": "freida_susskind",
@@ -7811,7 +8137,12 @@
           "date": "1899-02-18",
           "place": "Szczucin",
           "type": "marriage",
-          "text": "Civil registration of their (long-standing religious) marriage, both aged 62 (1899 no. 1)"
+          "text": "Civil registration of their (long-standing religious) marriage, both aged 62 (1899 no. 1)",
+          "source_ref": 0,
+          "source": "JRI-Poland Szczucin PSA Fond 375",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/19&jpgpage=7",
+          "image": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
+          "image_caption": "Marriage register, Szczucin 1899 no. 1: Eliasz Kampf, son of Józef and Beile, and Leja Süsskind of Wólka Mędrzechowska, daughter of Izak and Freida (detail, names marked in red)"
         }
       ],
       "sources": [
@@ -7874,11 +8205,13 @@
       "sex": "M",
       "birth": {
         "date": "1863-04-25",
-        "place": "Odmęt, near Szczucin"
+        "place": "Odmęt, near Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1942",
-        "place": "ghetto, Szczucin area (murdered)"
+        "place": "ghetto, Szczucin area (murdered)",
+        "source_ref": 1
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -7928,11 +8261,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1865",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1942",
-        "place": "murdered in the Shoah"
+        "place": "murdered in the Shoah",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -7974,11 +8309,13 @@
       "sex": "M",
       "birth": {
         "date": "1907",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1942",
-        "place": "Mielec (murdered)"
+        "place": "Mielec (murdered)",
+        "source_ref": 1
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -8032,11 +8369,13 @@
       "sex": "F",
       "birth": {
         "date": "1915-12-14",
-        "place": "Aknaszlatina (Solotvyno)"
+        "place": "Aknaszlatina (Solotvyno)",
+        "source_ref": 0
       },
       "death": {
         "date": "1944-05-20",
-        "place": "Auschwitz"
+        "place": "Auschwitz",
+        "source_ref": 1
       },
       "father": null,
       "mother": null,
@@ -8106,11 +8445,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1936",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944-05-20",
-        "place": "Auschwitz"
+        "place": "Auschwitz",
+        "source_ref": 0
       },
       "father": "yosef_f",
       "mother": "malci_feierberger",
@@ -8139,11 +8480,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1939–40",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944-05-20",
-        "place": "Auschwitz"
+        "place": "Auschwitz",
+        "source_ref": 0
       },
       "father": "yosef_f",
       "mother": "malci_feierberger",
@@ -8172,11 +8515,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1943–44",
-        "place": "Munkács"
+        "place": "Munkács",
+        "source_ref": 0
       },
       "death": {
         "date": "1944-05-20",
-        "place": "Auschwitz"
+        "place": "Auschwitz",
+        "source_ref": 0
       },
       "father": "yosef_f",
       "mother": "malci_feierberger",
@@ -8205,11 +8550,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1843",
-        "place": "Pašvitinys, Lithuania"
+        "place": "Pašvitinys, Lithuania",
+        "source_ref": 2
       },
       "death": {
         "date": "1929-07-16",
-        "place": "Pašvitinys, Lithuania"
+        "place": "Pašvitinys, Lithuania",
+        "source_ref": 1
       },
       "father": "israel_katz_sr",
       "mother": null,
@@ -8247,7 +8594,10 @@
           "date": "1915",
           "place": "Pandėlys",
           "type": "residence",
-          "text": "Head of a household of deportees who returned to Pandėlys from Pašvitinys, with Bentsel, Glika and their sons"
+          "text": "Head of a household of deportees who returned to Pandėlys from Pašvitinys, with Bentsel, Glika and their sons",
+          "source_ref": 5,
+          "source": "LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         }
       ],
       "sources": [
@@ -8294,6 +8644,14 @@
           "claim": "Duma voter list 1906: Shloum Kats, son of Izrael",
           "data": "KATS, Shloum | Izrael | Duma voter / 20-Nov-1906 | Poshvityn [Pašvitinys] / Siauliai / Kaunas | Kovno Gubernia Gazette, 1906 No. 85 (supplement) / 2290",
           "reason": "Same person as above."
+        },
+        {
+          "source": "LitvakSIG · LitvakSIG Lithuania Revision Lists: 'Deported Town Dwellers Who Returned to Pandelys', 1915, KRA/I-6/1/57, page 7, registration 33",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "strong",
+          "claim": "Head of the household (Sholom Kats) with Bentsel, Glika and their sons, among deportees who returned to Pandėlys from Pašvitinys, 1915",
+          "data": "KATS, Sholom, Head of Household, 'from Pašvitinys com.; returned from Pašvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
+          "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pašvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pašvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name). (Card copied from Chaim Ben Zion Katz.)"
         }
       ],
       "spouse": "bluma_katz",
@@ -8342,7 +8700,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1847–53",
-        "place": "Linkuva, Lithuania"
+        "place": "Linkuva, Lithuania",
+        "source_ref": 0
       },
       "death": null,
       "father": "izrael_breshch",
@@ -8354,13 +8713,19 @@
           "date": "1868",
           "place": "Linkuva",
           "type": "residence",
-          "text": "In the revision list, aged 21, in the household of his uncle Abram Wulf son of Movsha, with his parents Izrael and Bassia and wife Golde"
+          "text": "In the revision list, aged 21, in the household of his uncle Abram Wulf son of Movsha, with his parents Izrael and Bassia and wife Golde",
+          "source_ref": 1,
+          "source": "Linkuva revision lists 1868, 1883; family list 1908 (KRA/I-214/1/9…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1908",
           "place": "Linkuva",
           "type": "residence",
-          "text": "Family list: Shmuel 55, wife Golda 61 and daughter Gena 23, in his father Izrail's household"
+          "text": "Family list: Shmuel 55, wife Golda 61 and daughter Gena 23, in his father Izrail's household",
+          "source_ref": 1,
+          "source": "Linkuva revision lists 1868, 1883; family list 1908 (KRA/I-214/1/9…",
+          "link": "https://www.jewishgen.org/databases/Lithuania/"
         },
         {
           "date": "1915-02-09",
@@ -8430,7 +8795,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1847",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -8461,11 +8827,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1860s",
-        "place": "probably Žagarė, Lithuania"
+        "place": "probably Žagarė, Lithuania",
+        "source_ref": 0
       },
       "death": {
         "date": "1944-07-27",
-        "place": "Johannesburg (buried West Park)"
+        "place": "Johannesburg (buried West Park)",
+        "source_ref": 2
       },
       "father": null,
       "mother": null,
@@ -8524,11 +8892,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1846?",
-        "place": "probably Chrzanów"
+        "place": "probably Chrzanów",
+        "source_ref": 0
       },
       "death": {
         "date": "1912-07-01?",
-        "place": "Kraków (probable)"
+        "place": "Kraków (probable)",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -8650,7 +9020,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1840s",
-        "place": "probably Chrzanów"
+        "place": "probably Chrzanów",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -8725,11 +9096,13 @@
       "sex": "F",
       "birth": {
         "date": "1853-10-20",
-        "place": "Pińczów"
+        "place": "Pińczów",
+        "source_ref": 0
       },
       "death": {
         "date": "1935-06-14",
-        "place": "Dąbrowa Tarnowska"
+        "place": "Dąbrowa Tarnowska",
+        "source_ref": 3
       },
       "father": "abram_simcha_laks",
       "mother": "gitla_miodownik",
@@ -8755,9 +9128,9 @@
           "place": "Szczucin",
           "type": "residence",
           "text": "Son Ezriel Eliasz born in Szczucin, registered under her surname Laks",
-          "source_ref": 4,
-          "source": "JRI-Poland, Tarnów PSA Fond 276",
-          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/276/0/-/114&jpgpage=29"
+          "source_ref": 5,
+          "source": "Szczucin Jewish births 1892",
+          "link": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/9&jpgpage=8"
         }
       ],
       "sources": [
@@ -8803,6 +9176,14 @@
           "claim": "Ezriel Eliasz LAKS/SINGER (brother of Mendel) - marriage",
           "data": "LAKS Ezriel Eliasz 1923 M 72 | 33/276/114 | M 31y 4m | Tarnów | Szymon SINGER Beila Marie LAKS ++ FAUST Reizel | F 25y 6½m | Tarnów | Berl FAUST Sara ADLER",
           "reason": "Same parents and birth year as the 1892 Szczucin birth."
+        },
+        {
+          "source": "JRI-Poland (legacy search) · Szczucin Jewish births 1892, no. 6 (ANK Tarnów 33/375/9)",
+          "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/9&jpgpage=8",
+          "match": "likely",
+          "claim": "Birth of their son Ezriel Eliasz in Szczucin, 1892, to Szymon Singer and Beila Maria née Laks",
+          "data": "SINGER Ezriel Eliasz 1892 B 6 | 33/375/9 | M | Szymon | Beila Maria LAKS",
+          "reason": "Parents' names Szymon + Beila Laks are exactly those of Mendel's parents on the 1902 marriage; same town. Ezriel Eliasz's 1923 Tarnów marriage (under the surname Laks) gives the same parents and a matching age. (research/jg_zinger_kamp.json)"
         }
       ],
       "other_names": [
@@ -8819,11 +9200,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1800–1815",
-        "place": ""
+        "place": "",
+        "source_ref": 1
       },
       "death": {
         "date": "before Nov 1861",
-        "place": "probably Szczucin"
+        "place": "probably Szczucin",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -8891,7 +9274,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1810s",
-        "place": ""
+        "place": "",
+        "source_ref": 1
       },
       "death": null,
       "father": null,
@@ -8931,7 +9315,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1800–1815",
-        "place": ""
+        "place": "",
+        "source_ref": 1
       },
       "death": null,
       "father": null,
@@ -8971,7 +9356,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1810s",
-        "place": ""
+        "place": "",
+        "source_ref": 1
       },
       "death": null,
       "father": null,
@@ -9011,7 +9397,8 @@
       "sex": "M",
       "birth": {
         "date": "1892",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": null,
       "father": "shimon_zinger",
@@ -9065,7 +9452,8 @@
       "sex": "M",
       "birth": {
         "date": "1910",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": null,
       "father": "menachem_mendel_zinger",
@@ -9097,11 +9485,13 @@
       "sex": "F",
       "birth": {
         "date": "1903",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1903",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
@@ -9132,11 +9522,13 @@
       "sex": "M",
       "birth": {
         "date": "1861-11-08",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1863",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -9175,11 +9567,13 @@
       "sex": "M",
       "birth": {
         "date": "1863",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1863",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -9210,11 +9604,13 @@
       "sex": "M",
       "birth": {
         "date": "1864-11-30",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1866",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 1
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -9253,7 +9649,8 @@
       "sex": "M",
       "birth": {
         "date": "1866",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": null,
       "father": "eliyahu_kamp",
@@ -9303,11 +9700,13 @@
       "sex": "F",
       "birth": {
         "date": "1868",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1891-11-14",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 1
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -9346,11 +9745,13 @@
       "sex": "F",
       "birth": {
         "date": "1870",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 1
       },
       "death": {
         "date": "1932-07-22",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 0
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -9438,11 +9839,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1873",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "death": {
         "date": "1900",
-        "place": "Szczucin"
+        "place": "Szczucin",
+        "source_ref": 0
       },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
@@ -9483,11 +9886,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1850",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1885-01-09",
-        "place": "Kis Szolyva (Szvalyavka); buried Alsó-Verecke (Volovets)"
+        "place": "Kis Szolyva (Szvalyavka); buried Alsó-Verecke (Volovets)",
+        "source_ref": 0
       },
       "father": "chaim_ber_friedman_sr",
       "mother": "freide_friedman",
@@ -9574,11 +9979,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1848",
-        "place": "Stryj, Galicia"
+        "place": "Stryj, Galicia",
+        "source_ref": 2
       },
       "death": {
         "date": "1918-10-03",
-        "place": "Kis Szolyva"
+        "place": "Kis Szolyva",
+        "source_ref": 0
       },
       "father": "jozsef_roth",
       "mother": "freide_grosz",
@@ -9647,7 +10054,8 @@
       "sex": "M",
       "birth": {
         "date": "1872-02-10",
-        "place": "Kis Szolyva (Skotars'ke)"
+        "place": "Kis Szolyva (Skotars'ke)",
+        "source_ref": 0
       },
       "death": null,
       "father": "leib_hersch_friedman",
@@ -9679,7 +10087,8 @@
       "sex": "M",
       "birth": {
         "date": "Aug 1878",
-        "place": "Kis Szolyva (Skotars'ke)"
+        "place": "Kis Szolyva (Skotars'ke)",
+        "source_ref": 0
       },
       "death": null,
       "father": "leib_hersch_friedman",
@@ -9711,11 +10120,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1850",
-        "place": "Galicia"
+        "place": "Galicia",
+        "source_ref": 0
       },
       "death": {
         "date": "before 1916",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -9746,11 +10157,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1850",
-        "place": "Galicia"
+        "place": "Galicia",
+        "source_ref": 0
       },
       "death": {
         "date": "before 1916",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -9792,7 +10205,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1840s",
-        "place": "Kuzmino (Beregszilvás), Bereg county"
+        "place": "Kuzmino (Beregszilvás), Bereg county",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -9848,11 +10262,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1850",
-        "place": "Prikopa (Prekopa), Ung county"
+        "place": "Prikopa (Prekopa), Ung county",
+        "source_ref": 0
       },
       "death": {
         "date": "before Jun 1915",
-        "place": "(\"the late\", in her child's 1915 marriage entry)"
+        "place": "(\"the late\", in her child's 1915 marriage entry)",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -9907,7 +10323,8 @@
       "sex": "F",
       "birth": {
         "date": "1871-04-05",
-        "place": "Kuzmino"
+        "place": "Kuzmino",
+        "source_ref": 0
       },
       "death": null,
       "father": "leba_szachin",
@@ -9939,7 +10356,8 @@
       "sex": "M",
       "birth": {
         "date": "1876-01-15",
-        "place": "Kuzmino"
+        "place": "Kuzmino",
+        "source_ref": 0
       },
       "death": null,
       "father": "leba_szachin",
@@ -9971,7 +10389,8 @@
       "sex": "M",
       "birth": {
         "date": "1879-01-18",
-        "place": "Kuzmino"
+        "place": "Kuzmino",
+        "source_ref": 0
       },
       "death": null,
       "father": "leba_szachin",
@@ -10003,11 +10422,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1886",
-        "place": "Kuzmino"
+        "place": "Kuzmino",
+        "source_ref": 0
       },
       "death": {
         "date": "1888-09-11",
-        "place": "Kuzmino"
+        "place": "Kuzmino",
+        "source_ref": 0
       },
       "father": "leba_szachin",
       "mother": "eszter_markovics",
@@ -10038,11 +10459,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1860s",
-        "place": "Botrágy (Batrad'), Bereg county"
+        "place": "Botrágy (Batrad'), Bereg county",
+        "source_ref": 0
       },
       "death": {
         "date": "before Jun 1915",
-        "place": "(\"the late\", in her child's 1915 marriage entry)"
+        "place": "(\"the late\", in her child's 1915 marriage entry)",
+        "source_ref": 1
       },
       "father": null,
       "mother": null,
@@ -10089,7 +10512,8 @@
       "sex": "F",
       "birth": {
         "date": "1888-05-10",
-        "place": "Botrágy"
+        "place": "Botrágy",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -10121,7 +10545,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1880",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -10153,7 +10578,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1880",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -10185,7 +10611,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1815–1820",
-        "place": "Pašvitinys area, Lithuania"
+        "place": "Pašvitinys area, Lithuania",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -10233,11 +10660,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1860s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1945-06-14",
-        "place": "Johannesburg (buried West Park)"
+        "place": "Johannesburg (buried West Park)",
+        "source_ref": 1
       },
       "father": null,
       "mother": null,
@@ -10285,7 +10714,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1804",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "death": null,
       "father": "ovsei_breshch",
@@ -10358,7 +10788,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1830",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "death": null,
       "father": "movsha_breshch",
@@ -10391,11 +10822,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1831",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "after 1883",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -10427,7 +10860,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1868",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "death": null,
       "father": "shmuel_breshtz",
@@ -10470,7 +10904,8 @@
       "sex": "F",
       "birth": {
         "date": "1872-02-02",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "death": null,
       "father": "shmuel_breshtz",
@@ -10513,7 +10948,8 @@
       "sex": "M",
       "birth": {
         "date": "1883",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "death": null,
       "father": "shmuel_breshtz",
@@ -10556,7 +10992,8 @@
       "sex": "F",
       "birth": {
         "date": "1886",
-        "place": "Linkuva"
+        "place": "Linkuva",
+        "source_ref": 0
       },
       "death": null,
       "father": "shmuel_breshtz",
@@ -10589,11 +11026,13 @@
       "sex": "M",
       "birth": {
         "date": "1829-10-21",
-        "place": "Pińczów"
+        "place": "Pińczów",
+        "source_ref": 0
       },
       "death": {
         "date": "1906-04-09",
-        "place": "Pińczów"
+        "place": "Pińczów",
+        "source_ref": 1
       },
       "father": "mendel_laks",
       "mother": "frajdla_estera_laks",
@@ -10661,7 +11100,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1829–35",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": "ezryel_miodownik",
@@ -10702,7 +11142,8 @@
       "sex": "M",
       "birth": {
         "date": "1875-03-24",
-        "place": "Pińczów"
+        "place": "Pińczów",
+        "source_ref": 0
       },
       "death": null,
       "father": "abram_simcha_laks",
@@ -10738,11 +11179,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1845",
-        "place": "Bochnia area?"
+        "place": "Bochnia area?",
+        "source_ref": 0
       },
       "death": {
         "date": "1915-01-13",
-        "place": "Kraków, ul. Starowiślna 36"
+        "place": "Kraków, ul. Starowiślna 36",
+        "source_ref": 2
       },
       "father": "mojzesz_flur",
       "mother": "neche_fingerhut",
@@ -10875,11 +11318,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1846",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1916-11-29",
-        "place": "Kraków, ul. Starowiślna 36"
+        "place": "Kraków, ul. Starowiślna 36",
+        "source_ref": 2
       },
       "father": "rubin_frisch",
       "mother": "chaja_estera_wohlmuth",
@@ -10958,7 +11403,8 @@
       "sex": "F",
       "birth": {
         "date": "1879",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 1
       },
       "death": null,
       "father": "jakob_fluhr",
@@ -11009,11 +11455,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1932",
-        "place": "Ungvár"
+        "place": "Ungvár",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "murdered in the Shoah"
+        "place": "murdered in the Shoah",
+        "source_ref": 0
       },
       "father": "yuta_vilmos",
       "mother": null,
@@ -11045,11 +11493,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1935",
-        "place": "Ungvár"
+        "place": "Ungvár",
+        "source_ref": 0
       },
       "death": {
         "date": "1944",
-        "place": "murdered in the Shoah"
+        "place": "murdered in the Shoah",
+        "source_ref": 0
       },
       "father": "yuta_vilmos",
       "mother": null,
@@ -11084,7 +11534,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1784",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11117,7 +11568,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1779",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11150,7 +11602,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1803",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11183,11 +11636,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1820s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "before Aug 1878",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -11221,7 +11676,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1820s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11254,7 +11710,8 @@
       "sex": "M",
       "birth": {
         "date": "c. 1820s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11287,7 +11744,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1820s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11323,11 +11781,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1811",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1878-11-18",
-        "place": "Pacanów"
+        "place": "Pacanów",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -11371,7 +11831,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1815",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11404,11 +11865,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1820s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "before Sep 1883 (probably before 1877)",
-        "place": ""
+        "place": "",
+        "source_ref": 2
       },
       "father": null,
       "mother": null,
@@ -11458,7 +11921,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1830s",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11509,7 +11973,8 @@
       "sex": "F",
       "birth": {
         "date": "1885-07-30",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "death": null,
       "father": "jakob_fluhr",
@@ -11540,7 +12005,8 @@
       "sex": "M",
       "birth": {
         "date": "1889-11-05",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "death": null,
       "father": "jakob_fluhr",
@@ -11571,11 +12037,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1786",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "probably 1849",
-        "place": "Pińczów"
+        "place": "Pińczów",
+        "source_ref": 1
       },
       "father": null,
       "mother": null,
@@ -11613,7 +12081,8 @@
       "sex": "F",
       "birth": {
         "date": "c. 1788",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": null,
       "father": null,
@@ -11652,11 +12121,13 @@
       "sex": "M",
       "birth": {
         "date": "1877",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 1
       },
       "death": {
         "date": "1893-05-23",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "father": "jakob_fluhr",
       "mother": "beile_frisch",
@@ -11694,11 +12165,13 @@
       "sex": "M",
       "birth": {
         "date": "1880",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "death": {
         "date": "1881",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "father": "jakob_fluhr",
       "mother": "beile_frisch",
@@ -11728,11 +12201,13 @@
       "sex": "M",
       "birth": {
         "date": "1881",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 1
       },
       "death": {
         "date": "1881-05-20",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "father": "jakob_fluhr",
       "mother": "beile_frisch",
@@ -11770,11 +12245,13 @@
       "sex": "M",
       "birth": {
         "date": "1883-09-15",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "death": {
         "date": "1884",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "father": "jakob_fluhr",
       "mother": "beile_frisch",
@@ -11804,11 +12281,13 @@
       "sex": "M",
       "birth": {
         "date": "1883-09-15",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "death": {
         "date": "1885",
-        "place": "Bochnia"
+        "place": "Bochnia",
+        "source_ref": 0
       },
       "father": "jakob_fluhr",
       "mother": "beile_frisch",
@@ -11838,11 +12317,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1812",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 1
       },
       "death": {
         "date": "1888-06-18",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 0
       },
       "father": "markus_flur",
       "mother": "lea_flur",
@@ -11856,7 +12337,10 @@
           "date": "1837-03-20",
           "place": "Tarnów",
           "type": "event",
-          "text": "Son Süskind born (godfather Salomon Fingerhut)"
+          "text": "Son Süskind born (godfather Salomon Fingerhut)",
+          "source_ref": 1,
+          "source": "Tarnów Jewish births 1837 no. 3153 (Fond 33/276; scan via…",
+          "link": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
         },
         {
           "date": "1888-06-18",
@@ -11879,6 +12363,14 @@
           "claim": "Mojżesz Flur, former iron-goods merchant, died in Tarnów 18 Jun 1888 aged 76, widower, \"son of Markus Flur, iron-goods merchant, and Lea Flur\" (I checked the scan)",
           "data": "Read from the full-size scan, all columns. Akt 147: inspection card Tarnów 18 June (czerwca) 1888, no. 399, Dr Metzger; died at 2 at night (w nocy), 18 June 1888, Tarnów, przedmieście Zabłocie no. 40; buried 20 June 1888, Tarnów, Jewish cemetery; 'Mojżesz Flur, były kupiec towarów żelaznych, syn Markusa Flura kupca towarów żelaznych i Ley Flur w Tarnowie' (Mojżesz Flur, former merchant in iron goods, son of Markus Flur, merchant in iron goods, and Lea Flur, of Tarnów); residence Tarnów, Zabłocie no. 40; male; aged 76; widower (wdowiec); cause wiąd starczy (senile decay). Full-row crop: tarnow_deaths_1888_akt147_mojzesz_flur_full_row_age76_widower.jpg.",
           "reason": "This is the husband of Neche née Fingerhut (d. 1880; he is a widower in 1888, she was 'wife of Mojżesz Flur, dealer in old iron') and the father of Süsskind (b. 1837, 'Moses Flor and Neche'). His parents, Markus Flur (d. Tarnów 7 May 1848, aged 76) and Lea (d. Tarnów 2 Jan 1860, aged 75, 'Markus'), are the oldest Flurs in the Tarnów registers, so the act ties the round-1 'Marcus Flur' to this family by document. The trade runs through three generations: Markus, merchant in iron goods; Mojżesz, former merchant in iron goods (also 'dealer in old iron'); and in Bochnia, Jakób, 'iron dealer', and Józef, owner of an iron shop. With Neche's death in 1880 matching the daughters Dobe Niche (Jakób, 1"
+        },
+        {
+          "source": "JRI-Poland · Tarnów Jewish births 1837 no. 3153 (Fond 33/276; scan via szukajwarchiwach.gov.pl)",
+          "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm",
+          "match": "strong",
+          "claim": "Birth of his son Süsskind, 20 Mar 1837, to Moses and Neche Flur; godfather Salomon Fingerhut",
+          "data": "JRI-Poland index (surname FLUR, Tarnów): Moses & Neche FLUR: son Süsskind b. 20 Mar 1837 (witness Salomon Fingerhut). Scan detail: Tarnów births 1837 no. 3153: Süskind, son of Moses Flor and Neche; godfather Salomon Fingerhut.",
+          "reason": "Parents Moses and Neche match his 1888 death and Neche Fingerhut's 1880 death (daughter of Salomon Fingerhut, the godfather here). (research/deep/flur.json, research/archive_crops.json)"
         }
       ]
     },
@@ -11890,11 +12382,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1812",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 0
       },
       "death": {
         "date": "1880-07-24",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 0
       },
       "father": "salomon_fingerhut",
       "mother": "mala_fingerhut",
@@ -11936,11 +12430,13 @@
       "sex": "M",
       "birth": {
         "date": "c. 1772",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1848",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -11984,7 +12480,8 @@
       },
       "death": {
         "date": "1860",
-        "place": "Tarnów"
+        "place": "Tarnów",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -12087,11 +12584,13 @@
       "sex": "F",
       "birth": {
         "date": "c. 1902",
-        "place": ""
+        "place": "",
+        "source_ref": 0
       },
       "death": {
         "date": "1992-03-07",
-        "place": "Haifa; buried Hof HaCarmel cemetery"
+        "place": "Haifa; buried Hof HaCarmel cemetery",
+        "source_ref": 0
       },
       "father": null,
       "mother": null,
@@ -12115,7 +12614,12 @@
           "date": "1992-03-07",
           "place": "Haifa",
           "type": "death",
-          "text": "Died (2 Adar II 5752); buried beside her husband"
+          "text": "Died (2 Adar II 5752); buried beside her husband",
+          "source_ref": 0,
+          "source": "GRAVEZ, Hof HaCarmel cemetery, Haifa, plot ה row 48 no. 54",
+          "link": "https://gravez.me/en/deceased/BA38EE9C-B068-40A1-A121-473468CA928B",
+          "image": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/BA/BA38EE9C-B068-40A1-A121-473468CA928B.jpg",
+          "image_caption": "Headstone of Chana Fluhr, daughter of Yehuda, d. 2 Adar II 5752 (1992), Hof HaCarmel, Haifa"
         }
       ]
     }
