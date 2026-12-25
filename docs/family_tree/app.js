@@ -3229,7 +3229,20 @@
     }
     return isFinite(x0) ? [x0, y0, x1, y1] : null;
   }
+  // Keep the world on screen: no dragging or zooming out past the map's edges.
+  function clampMapView(v) {
+    const r = mapSvg.getBoundingClientRect();
+    const w = r.width || 1, h = r.height || 1;
+    const Y0 = projY(84), Y1 = projY(-58);
+    const k = Math.max(v.k, w / MAP_W, h / (Y1 - Y0));
+    const cl = (pos, size, lo, hi) => {
+      const a = size - hi * k, b = -lo * k;           // allowed range of the offset
+      return a > b ? (a + b) / 2 : clamp(pos, a, b);
+    };
+    return { k, x: cl(v.x, w, 0, MAP_W), y: cl(v.y, h, Y0, Y1) };
+  }
   function setMapView(v) {
+    v = clampMapView(v);
     map.view = v;
     mapLand.setAttribute('transform', `translate(${v.x.toFixed(2)},${v.y.toFixed(2)}) scale(${v.k.toFixed(5)})`);
     if (map.detailState === 'ready') updateDetailVis(v);
