@@ -2810,6 +2810,14 @@
      "evidence_source_contains": "deaths 1907, no. 91"
     },
     {
+     "src": "media/archives/krakow_address_book_1907_p216_samuel_urbach_prywatny_ciemna_10.jpg",
+     "thumb": "media/archives/krakow_address_book_1907_p216_samuel_urbach_prywatny_ciemna_10.jpg",
+     "link": "https://www.mtg-malopolska.org.pl/images/skany/ksiegaadresowa1907djvu/ksiegaadresowa1907.pdf",
+     "caption": "Kraków address book 1907, p. 216: \"Urbach … Samuel, prywatny, Ciemna 10\" (Kazimierz)",
+     "source": "Księga adresowa miasta Krakowa 1907",
+     "evidence_source_contains": "address book 1907"
+    },
+    {
      "src": "media/archives/krakow_deaths_1912_scan34_act297_Samuel_Urbach.jpg",
      "thumb": "media/archives/krakow_deaths_1912_scan34_act297_Samuel_Urbach.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719883?_Jednostka_delta=1&_Jednostka_cur=34",
@@ -2836,6 +2844,14 @@
      "caption": "Kraków Jewish births 1903 no. 337 (rotated for reading): Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6; mother \"Reizel Urbach z Chrzanowa, córka Samuela Urbacha … i żony jego Sprynzy\"; remarks: \"Oświadczam, że jestem ojcem tego dziecka\", signed Nuchem Flühr, father (scan 61)",
      "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": ""
+    },
+    {
+     "src": "media/archives/zentralkataster_1903_chrzanow_gemischtwarenhandler_urbach_sprinze.jpg",
+     "thumb": "media/archives/zentralkataster_1903_chrzanow_gemischtwarenhandler_urbach_sprinze.jpg",
+     "link": "https://viewer.onb.ac.at/10B841EB/",
+     "caption": "Austrian Zentralkataster 1903, vol. 10, Chrzanów: mixed-goods dealers (\"Gemwhdr\") include \"Urbach Sprinze\"",
+     "source": "Österreichischer Zentralkataster, Bd. 10 (Austrian National Library)",
+     "evidence_source_contains": "Zentralkataster"
     }
    ]
   },
