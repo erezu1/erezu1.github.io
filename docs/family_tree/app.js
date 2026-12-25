@@ -2050,28 +2050,98 @@
     q.count.textContent = many ? `${lb.i + 1} / ${lb.items.length}` : '';
     q.prev.hidden = q.next.hidden = !many;
   }
-  function openLightbox(items, i = 0) {
+  // Picture mode is a history entry: opening pushes `&img=<key>` onto the address, stepping
+  // between pictures rewrites it in place, and Back (or ×, Escape, swipe down) closes it.
+  // The key resolves again on reload or from a shared link: on a person's card, `img=N` is
+  // the Nth picture of their portrait + gallery and `img=tK` the image of their event K; on
+  // the Highlights page, `img=N` is the page's Nth picture. The entry's state also keeps the
+  // exact list the viewer was opened with (e.g. one record's scans), so Forward restores it.
+  function personPics(id) {
+    const { portrait, images } = mediaFor(id);
+    const out = [];
+    for (const it of [portrait, ...images]) if (it && it.src && !out.some((x) => x.src === it.src)) out.push(it);
+    return out;
+  }
+  function lbKeyFor(it) {
+    if (!it || !it.src) return null;
+    if (state.hl) {
+      const k = highlightPics().findIndex((x) => x.src === it.src);
+      return k >= 0 ? String(k + 1) : null;
+    }
+    if (state.panelMode !== 'person' || !state.selected) return null;
+    const k = personPics(state.selected).findIndex((x) => x.src === it.src);
+    if (k >= 0) return String(k + 1);
+    const p = state.model && state.model.byId.get(state.selected);
+    const evs = p && Array.isArray(p.events) ? p.events : [];
+    const t = evs.findIndex((e) => e && typeof e === 'object' && str(e.image) === it.src);
+    return t >= 0 ? 't' + t : null;
+  }
+  // The pictures an address (and its history state) names: { items, i } or null.
+  function lbResolve(hp, hs) {
+    const saved = hs && hs.lb;
+    if (saved && Array.isArray(saved.items) && saved.items.length && saved.items.every((x) => x && typeof x.src === 'string')) {
+      return { items: saved.items, i: Math.max(0, Math.min(saved.i | 0, saved.items.length - 1)) };
+    }
+    const key = hp.img;
+    if (!key) return null;
+    const n = /^\d+$/.test(key) ? parseInt(key, 10) - 1 : -1;
+    if (hp.view === 'highlights') { const pics = highlightPics(); return n >= 0 && n < pics.length ? { items: pics, i: n } : null; }
+    const pid = hp.person;
+    if (!pid || !state.model || !state.model.byId.has(pid)) return null;
+    const t = /^t(\d+)$/.exec(key);
+    if (t) {
+      const p = state.model.byId.get(pid);
+      const e = Array.isArray(p.events) ? p.events[+t[1]] : null;
+      return e && typeof e === 'object' && str(e.image) ? { items: [{ src: str(e.image), caption: str(e.image_caption), link: str(e.link) }], i: 0 } : null;
+    }
+    const pics = personPics(pid);
+    return n >= 0 && n < pics.length ? { items: pics, i: n } : null;
+  }
+  const lbHash = (key) => (location.hash || hashFor({})).replace(/&img=[^&]*/g, '') + (key ? '&img=' + encodeURIComponent(key) : '');
+  // Write the viewer's entry: push a new one on opening, rewrite it in place when stepping.
+  function lbWriteEntry(push) {
+    const it = lb.items[lb.i];
+    const base = { ...(history.state || {}) };
+    const url = lbHash(lbKeyFor(it));
+    try { history[push ? 'pushState' : 'replaceState']({ ...base, lb: { items: lb.items, i: lb.i } }, '', url); }
+    catch (_) { history[push ? 'pushState' : 'replaceState']({ ...base, lb: { i: lb.i } }, '', url); }
+    lb.pushed = true;
+  }
+  function openLightbox(items, i = 0, opts = {}) {
     if (!items || !items.length) return;
     if (!lb.el) buildLightbox();
     lb.items = items; lb.i = Math.max(0, Math.min(i, items.length - 1));
-    lb.last = document.activeElement;
+    if (!opts.fromHistory || !lightboxOpen()) lb.last = document.activeElement;
     showLightboxItem();
     lb.el.hidden = false;
     requestAnimationFrame(() => lb.el.classList.add('open'));
     lb.parts.close.focus({ preventScroll: true });
+    if (opts.fromHistory) lb.pushed = true;     // the current entry is the viewer's
+    else lbWriteEntry(true);
   }
-  function closeLightbox() {
+  // Closing from the viewer goes Back, so the address loses `img=` and Forward reopens it;
+  // the popstate that follows is expected and leaves the card as it is.
+  function closeLightbox(opts = {}) {
     if (!lb.el || lb.el.hidden) return;
     lb.el.classList.remove('open');
     lbResetZoom();
     lb.el.hidden = true;
     lb.parts.img.removeAttribute('src');
     if (lb.last && lb.last.focus) lb.last.focus({ preventScroll: true });
+    const ours = lb.pushed && history.state && history.state.lb;
+    lb.pushed = false;
+    if (opts.fromHistory) return;
+    if (ours) { lb.expectPop = true; history.back(); }
+    else if (/&img=/.test(location.hash)) {
+      const { lb: _drop, ...rest } = history.state || {};
+      history.replaceState(rest, '', lbHash(null));
+    }
   }
   function stepLightbox(d) {
     if (lb.items.length < 2) return;
     lb.i = (lb.i + d + lb.items.length) % lb.items.length;
     showLightboxItem();
+    if (lb.pushed) lbWriteEntry(false);
   }
   const lightboxOpen = () => !!(lb.el && !lb.el.hidden);
 
@@ -2351,9 +2421,9 @@
   function parseHash(h = location.hash) {
     const VIEWS = ['pedigree', 'fan', 'map', 'highlights'];
     const q = new URLSearchParams(String(h).replace(/^#/, ''));
-    const v = q.get('view'), place = q.get('place') || null, person = q.get('person') || null;
+    const v = q.get('view'), place = q.get('place') || null, person = q.get('person') || null, img = q.get('img') || null;
     // old links: a place implies the map, anything else the pedigree
-    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person ? 'pedigree' : null), place, person, explicit: VIEWS.includes(v) };
+    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person ? 'pedigree' : null), place, person, img, explicit: VIEWS.includes(v) };
   }
   function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null } = {}) {
     // a person or place link always leads to a chart view, never to the Highlights page
@@ -2560,6 +2630,7 @@
       fitView(false, true);
       // restore the view from the address, then the person or place
       const hp = parseHash();
+      const hs0 = history.state;
       const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
       if (hp.place) openPlace(hp.place, { replace: true });
       else if (hp.view === 'highlights' && state.highlights) openHighlights({ fromHistory: true });
@@ -2568,6 +2639,11 @@
         if (pid) select(pid);
         history.replaceState({ mode: state.mode }, '', hashFor({ person: pid }));
       }
+      // `&img=`: reopen that picture. A reload keeps its own entry (Back already leads to the
+      // page under the picture); a shared link gets the page as an entry first, so Back
+      // closes the picture instead of leaving the site.
+      const r = hp.img || (hs0 && hs0.lb) ? lbResolve(hp, hs0) : null;
+      if (r) { openLightbox(r.items, r.i, { fromHistory: true }); lbWriteEntry(!(hs0 && hs0.lb)); }
     } else if (!state.userMoved && state.mode !== 'map') {
       fitView(true, !state.fitAll);
     }
@@ -4288,6 +4364,21 @@
     return null;
   }
 
+  // A highlight's picture, with its media.json caption, source and record link.
+  function hlImage(it) {
+    const s = it && safeMediaUrl(it.image);
+    if (!s) return null;
+    const img = mediaBySrc(s) || { src: s, link: '', caption: str(it.caption), source: str(it.credit), credit: '' };
+    return str(it.caption) ? { ...img, caption: str(it.caption) } : { ...img };
+  }
+  // The Highlights page's pictures in page order (the list its viewer steps through).
+  function highlightPics() {
+    const hd = state.highlights;
+    const pics = [];
+    if (hd && Array.isArray(hd.items)) for (const it of hd.items) { const img = hlImage(it); if (img) img.n = pics.push(img) - 1; }
+    return pics;
+  }
+
   function renderHighlights() {
     const box = $('hl');
     const hd = state.highlights;
@@ -4296,13 +4387,8 @@
     const m = state.model;
     const pics = [];
     const cards = hd.items.map((it, i) => {
-      let img = null;
-      const s = safeMediaUrl(it.image);
-      if (s) {
-        img = mediaBySrc(s) || { src: s, link: '', caption: str(it.caption), source: str(it.credit), credit: '' };
-        if (str(it.caption)) img = { ...img, caption: str(it.caption) };
-        img.n = pics.push(img) - 1;
-      }
+      const img = hlImage(it);
+      if (img) img.n = pics.push(img) - 1;
       return { it, img, lead: i === 0 };
     });
 
@@ -4373,10 +4459,39 @@
 
   // ------------------------------------------------------------------ history (#person= / #place=)
 
+  // Does an address name what is on screen now (view, and the open card's person or place)?
+  function hashMatchesState(hp) {
+    if (state.hl) return hp.view === 'highlights';
+    if (hp.view === 'highlights') return false;
+    if ((hp.view || 'pedigree') !== state.mode) return false;
+    const open = document.body.classList.contains('panel-open');
+    const place = open && state.panelMode === 'place' ? state.placeSel : null;
+    const person = open && state.panelMode === 'person' ? state.selected : null;
+    return (hp.place || null) === place && (hp.place ? true : (hp.person || null) === person);
+  }
+
   window.addEventListener('popstate', (e) => {
     if (!state.model) return;
     const hs = e.state || {};
     const hp = parseHash();
+    // Picture mode: Back closes the viewer and Forward reopens it, over the card as it was
+    // (same person, same scroll); only a different page underneath is routed again.
+    const wantLb = !!(hp.img || hs.lb);
+    const expected = lb.expectPop; lb.expectPop = false;
+    const wasLb = lightboxOpen();
+    if (wasLb) closeLightbox({ fromHistory: true });
+    if ((wasLb || wantLb || expected) && hashMatchesState(hp)) { if (wantLb) lbReopen(hp, hs); return; }
+    route(hs, hp);
+    if (wantLb) lbReopen(hp, hs);
+  });
+  // Reopen the picture an entry names; a key that no longer resolves is dropped from the address.
+  function lbReopen(hp, hs) {
+    const r = lbResolve(hp, hs);
+    if (r) { openLightbox(r.items, r.i, { fromHistory: true }); return; }
+    const { lb: _drop, ...rest } = history.state || {};
+    history.replaceState(rest, '', lbHash(null));
+  }
+  function route(hs, hp) {
     if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true }); return; }
     closeHighlights();
     if (hp.place) { openPlace(hp.place, { fromHistory: true }); return; }
@@ -4385,7 +4500,7 @@
     if (!pid && document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
     if (view !== state.mode) setMode(view, { fromHistory: true });
     if (pid) select(pid, { center: true, fromHistory: true });
-  });
+  }
 
   window.addEventListener('resize', () => { if (mapShown()) scheduleMapOverlay(); });
 
