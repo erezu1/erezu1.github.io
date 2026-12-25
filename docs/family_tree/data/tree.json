@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T09:53:31Z",
+    "updated": "2026-12-25T09:54:34Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -936,11 +936,15 @@
       "id": "yehoshua_oksenfeld",
       "name": "Yehoshua Oksenfeld",
       "hebrew": "יהושע אוקסנפלד",
-      "other_names": [],
+      "other_names": [
+        "Szyja Oksenfeld",
+        "Shaia Oksenfeld",
+        "Yaakov Yeshayahu Oksenfeld"
+      ],
       "sex": "M",
       "birth": {
-        "date": "",
-        "place": ""
+        "date": "1904-08-20",
+        "place": "Długosiodło, Poland"
       },
       "death": {
         "date": "1992-03-23",
@@ -951,8 +955,14 @@
       "spouse": "frida",
       "relation": "step-great-grandfather (second husband of Frida)",
       "confidence": "probable",
-      "notes": "Step-great-grandfather (second husband of frida). Was married before the war with three children; his wife and children, left in an area later conquered by the Germans, perished. Photo p19. [Shorashim p. 19, 20] Son of Ephraim (per his headstone).",
+      "notes": "Step-great-grandfather (second husband of frida). Was married before the war with three children; his wife and children, left in an area later conquered by the Germans, perished. Photo p19. [Shorashim p. 19, 20] Son of Ephraim (per his headstone). Before the war he lived in Długosiodło (north-east of Warsaw), the son of Efraim and Fruma (Frimet) née Grinberg. His first wife Mala (Malya Gitl) née Baldyga (b. 1906, Golystok) and their son Noach (b. 1939) were murdered in Mogilev, Belarus; he filed their Pages of Testimony as Shaia Oksenfeld, giving his Hebrew name as Yaakov Yeshayahu. Pages filed by his brother Yosef name the parents Froim son of Shaya and Blyuma, and Frimet née Grimberg, murdered at Belynichi near Mogilev (the birth years given there, 1894/1896, cannot be right).",
       "events": [
+        {
+          "date": "1904-08-20",
+          "place": "Długosiodło",
+          "type": "birth",
+          "text": "Born to Efraim and Fruma Oksenfeld"
+        },
         {
           "date": "1939-41",
           "place": "",
@@ -1013,6 +1023,30 @@
           "claim": "The Galila docked at Haifa on 6 Jul 1950 with the Polish transport; the next convoy left Warsaw only on 4 Jul, after the family had crossed Austria",
           "data": "'עולים מפולין' – 'Galila' arrived yesterday in Haifa with 580 [OCR; HaDor says 680] immigrants from Poland and 50 tourists. On Tuesday 4.7.50 the 21st immigrant convoy (500 people) left Warsaw; another convoy of 820 will leave on 10.7.50. (Same item: Machane Yisrael B camp, where many Polish immigrants were concentrated, was being emptied.)",
           "reason": "Same as above: the dates on the family's travel documents match the Galila voyage exactly; the next convoy left Warsaw after the family had already crossed Austria."
+        },
+        {
+          "source": "Arolsen Archives, inquiry card (\"Red Line Cards\"), doc. 103224804, via JewishGen index",
+          "url": "https://collections.arolsen-archives.org/en/document/103224804",
+          "match": "strong",
+          "claim": "Birth date and place, parents",
+          "data": "OKSENFELD Szyja · b. 20 Aug 1904, Długosiodło · father Efraim · mother Fruma Grinberg",
+          "reason": "Father Efraim matches \"son of Ephraim\" on his Segula headstone."
+        },
+        {
+          "source": "Yad Vashem Pages of Testimony 1835976 and 1750231, filed by Shaia Oksenfeld",
+          "url": "https://collections.yadvashem.org/en/names/1835976",
+          "match": "strong",
+          "claim": "First wife and son, murdered",
+          "data": "Malya Gitl (Mala) née Baldyga, b. 1906 Golystok, daughter of Nakhum and Sara; son Noach, b. 1939 Długosiodło; murdered in Mogilev",
+          "reason": "Submitter Shaia (Yaakov Yeshayahu) Oksenfeld of Długosiodło."
+        },
+        {
+          "source": "Yad Vashem Pages of Testimony 1280623 and 1280627, filed by his brother Yosef Oksenfeld",
+          "url": "https://collections.yadvashem.org/en/names/1280623",
+          "match": "likely",
+          "claim": "Parents",
+          "data": "Froim (Efraim) son of Shaya and Blyuma; Frimet née Grimberg, daughter of Zalmen and Gitl Dora; of Długosiodło; murdered at Belynichi",
+          "reason": "Names match the Arolsen card; the birth years on these Pages conflict."
         }
       ]
     },
@@ -2983,7 +3017,7 @@
       "sex": "M",
       "birth": {
         "date": "1912",
-        "place": "Riga, Latvia (family lived in Riga)"
+        "place": "Pašvitinys, Lithuania"
       },
       "death": {
         "date": "1985-03-08",
@@ -2994,8 +3028,14 @@
       "spouse": "rivka_ostroff",
       "relation": "father's mother's father (great-grandfather)",
       "confidence": "probable",
-      "notes": "Father's mother's father (great-grandfather).  [Shorashim p. 12, 22, 23, 48] His gravestone confirms his father as Chaim Ben Zion, the full Hebrew name of Ben Zion Katz.",
+      "notes": "Father's mother's father (great-grandfather).  [Shorashim p. 12, 22, 23, 48] His gravestone confirms his father as Chaim Ben Zion, the full Hebrew name of Ben Zion Katz. His own entry in \"The Jew in South Africa\" (1945), p. 47, gives his birth as 1912 in Pašvitinys (\"Pasvityn\"), Lithuania; he grew up in Riga, studied at the Hebrew Gymnasium there, held a Hebrew Teachers' Diploma from the Riga Pedagogical Institute and led the Orthodox youth movement in Riga. At the University of the Witwatersrand he took a B.A. (1937) and LL.B. (1939). He married Rebecca Ostroff in 1940. Treasurer of the Talmudical and Cultural Society, Johannesburg; hobbies chess and light athletics.",
       "events": [
+        {
+          "date": "1915",
+          "place": "Pandėlys",
+          "type": "residence",
+          "text": "Listed as Izrael, aged about 3, in his grandfather Sholom's household among deportees who returned to Pandėlys"
+        },
         {
           "date": "1930s",
           "place": "Riga -> South Africa",
@@ -3003,13 +3043,19 @@
           "text": "Emigrated with brothers Berni and Yudel"
         },
         {
-          "date": "",
+          "date": "1937",
           "place": "Johannesburg",
-          "type": "occupation",
-          "text": "Studied law; lawyer; active in and president of the local Jewish community"
+          "type": "education",
+          "text": "B.A., University of the Witwatersrand"
         },
         {
-          "date": "1941",
+          "date": "1939",
+          "place": "Johannesburg",
+          "type": "education",
+          "text": "LL.B., University of the Witwatersrand"
+        },
+        {
+          "date": "1940",
           "place": "",
           "type": "marriage",
           "text": "Married Rivka Ostroff"
@@ -3027,16 +3073,16 @@
           "text": "Family immigrated to Israel"
         },
         {
-          "date": "1915",
-          "place": "Pandėlys",
-          "type": "residence",
-          "text": "Listed as Izrael, aged about 3, in his grandfather Sholom's household among deportees who returned to Pandėlys"
-        },
-        {
           "date": "1985-03-08",
           "place": "Netanya",
           "type": "death",
           "text": "Died aged 72; buried in Netanya (Shikun Vatikim)"
+        },
+        {
+          "date": "",
+          "place": "Johannesburg",
+          "type": "occupation",
+          "text": "Studied law; lawyer; active in and president of the local Jewish community"
         }
       ],
       "sources": [
@@ -3073,9 +3119,17 @@
           "claim": "Death date, full name, his father's name",
           "data": "ישראל אלכסנדר כץ בן חיים בן ציון · d. 15 Adar 5745 (8 Mar 1985), aged 72 · epitaph \"אוהב שלום ורודף שלום, אהב את הבריות ומקרבן לתורה\"",
           "reason": "Double name Israel Alexander, father Chaim Ben Zion, and the shared stone with Rivka daughter of Shalom."
+        },
+        {
+          "source": "\"The Jew in South Africa\" (1945 South African Jewish yearbook), p. 47, via JewishGen South African Jewish Year Books",
+          "url": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+          "match": "document",
+          "claim": "Birth year and place, education, marriage, profession",
+          "data": "KATZ, Israel, B.A., LL.B. Attorney-at-law. Sworn translator in English, Hebrew and Yiddish. Born in 1912 in Pasvityn, Lithuania. Educated at Hebrew Gymnasium in Riga … B.A. 1937, LL.B. 1939 (Witwatersrand). Married in 1940 to Rebecca Ostross [Ostroff].",
+          "reason": "His own biographical entry, with portrait."
         }
       ],
-      "occupation": "Lawyer (B.A., LL.B.), Johannesburg; president of the Sydenham Highlands North Hebrew Congregation"
+      "occupation": "Attorney-at-law and sworn translator (English, Hebrew, Yiddish), Johannesburg; later lawyer in Israel"
     },
     {
       "id": "rivka_ostroff",
@@ -12899,6 +12953,30 @@
         {
           "text": "Chana",
           "id": "chana_fluhr"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T09:54:00Z",
+      "text": "Oksenfeld: Yaakov's stepfather Yehoshua (Szyja) Oksenfeld was born on 20 Aug 1904 in Długosiodło, son of Efraim and Fruma née Grinberg (Arolsen tracing card). His first wife Mala née Baldyga and their son Noach (b. 1939) were murdered in Mogilev; he filed their Pages of Testimony.",
+      "links": [
+        {
+          "text": "Yehoshua (Szyja) Oksenfeld",
+          "id": "yehoshua_oksenfeld"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T09:54:34Z",
+      "text": "Katz: Israel Katz's own entry in the 1945 South African Jewish yearbook, with his portrait, gives his birth as 1912 in Pašvitinys, Lithuania (not Riga, where he grew up and studied). He took his B.A. and LL.B. at Witwatersrand in 1937 and 1939, worked as an attorney and sworn translator, and married Rebecca Ostroff in 1940.",
+      "links": [
+        {
+          "text": "Israel Katz",
+          "id": "israel_katz"
+        },
+        {
+          "text": "Rebecca Ostroff",
+          "id": "rivka_ostroff"
         }
       ]
     }

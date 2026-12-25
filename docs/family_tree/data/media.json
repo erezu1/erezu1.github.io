@@ -272,6 +272,14 @@
    },
    "images": [
     {
+     "src": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+     "thumb": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+     "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+     "caption": "Israel Katz's entry in \"The Jew in South Africa\" (1945): born 1912 in Pasvityn, Lithuania; married Rebecca Ostroff in 1940",
+     "source": "The Jew in South Africa (1945), via JewishGen",
+     "evidence_source_contains": "The Jew in South Africa"
+    },
+    {
      "src": "media/shorashim/p23_rivka.jpg",
      "caption": "Rivka Katz née Ostroff (captioned \"Rivka\") (Shorashim p. 23)",
      "source": "Shorashim roots project (family document), p. 23",
@@ -328,6 +336,22 @@
   },
   "israel_katz": {
    "images": [
+    {
+     "src": "media/archives/israel_katz_sayb1945_portrait.jpg",
+     "thumb": "media/archives/israel_katz_sayb1945_portrait.jpg",
+     "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+     "caption": "Israel Katz, portrait from \"The Jew in South Africa\" (1945), p. 47",
+     "source": "The Jew in South Africa (1945), via JewishGen",
+     "evidence_source_contains": ""
+    },
+    {
+     "src": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+     "thumb": "media/archives/israel_katz_sayb1945_p47_entry.jpg",
+     "link": "https://www.jewishgen.org/databases/SAfrica/sayb.htm",
+     "caption": "Israel Katz's entry in \"The Jew in South Africa\" (1945): born 1912 in Pasvityn, Lithuania; married Rebecca Ostroff in 1940",
+     "source": "The Jew in South Africa (1945), via JewishGen",
+     "evidence_source_contains": "The Jew in South Africa"
+    },
     {
      "src": "media/shorashim/p48_israel_katz_trowel.jpg",
      "caption": "Engraved silver trowel presented to Israel Katz, president of the Sydenham Highlands North Hebrew Congregation, on laying the foundation stone, 26.8.45 (Shorashim p. 48)",

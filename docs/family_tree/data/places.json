@@ -157,6 +157,39 @@
    ],
    "used": true
   },
+  "dlugosiodlo": {
+   "id": "dlugosiodlo",
+   "name": "Długosiodło",
+   "local_names": [
+    "Długosiodło",
+    "Dlugosiodlo"
+   ],
+   "modern_name": "Długosiodło",
+   "country": "Poland",
+   "lat": 52.764,
+   "lon": 21.588,
+   "aliases": [
+    "dlugosiod",
+    "długosiod"
+   ],
+   "used": true
+  },
+  "mogilev": {
+   "id": "mogilev",
+   "name": "Mogilev",
+   "local_names": [
+    "Mogilev",
+    "Mohylew"
+   ],
+   "modern_name": "Mogilev",
+   "country": "Belarus",
+   "lat": 53.9,
+   "lon": 30.333,
+   "aliases": [
+    "mogilev"
+   ],
+   "used": false
+  },
   "kopaliny": {
    "id": "kopaliny",
    "name": "Kopaliny",
@@ -1249,6 +1282,18 @@
    ],
    "detail": ""
   },
+  "Długosiodło": {
+   "ids": [
+    "dlugosiodlo"
+   ],
+   "detail": ""
+  },
+  "Długosiodło, Poland": {
+   "ids": [
+    "dlugosiodlo"
+   ],
+   "detail": ""
+  },
   "Galicia": null,
   "Galicia (\"Kopi…\"; her daughter's 1905 birth record says Lemberg)": null,
   "Galicia (probably Podkamień, Brody district)": {
@@ -1270,6 +1315,12 @@
     "haifa"
    ],
    "detail": ""
+  },
+  "Haifa; buried Hof HaCarmel cemetery": {
+   "ids": [
+    "haifa"
+   ],
+   "detail": "; buried Hof HaCarmel cemetery"
   },
   "Hod HaSharon": {
    "ids": [
