@@ -861,6 +861,11 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
     border: 1px solid var(--line2); border-radius: 3px; background: var(--bg); color: var(--ink); cursor: pointer;
   }
 }
+/* four view buttons and four line names need about 1180px; below that, swatches only */
+@container (max-width: 1180px) {
+  .line-legend .ll span { display: none; }
+  .line-legend .ll { padding: 3px 6px; }
+}
 @container (max-width: 760px) {
   .line-legend .ll span { display: none; }
   .line-legend .ll { padding: 3px 6px; }
@@ -1307,3 +1312,59 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 
 .timeline .t-thumb { display: block; margin: 6px 0 2px; padding: 0; border: 1px solid var(--line2); background: #fff; cursor: zoom-in; max-width: 220px; }
 .timeline .t-thumb img { display: block; width: 100%; height: auto; }
+
+/* ---------------- Another person's tree (#root=…) and the family view ---------------- */
+
+.pill-root .pill-ico, .pill-fam .pill-ico { width: 12px; height: 12px; fill: none; stroke: var(--ink2); stroke-width: 1.2; stroke-linejoin: round; flex: none; }
+
+/* "Tree of Yishai Urbach · Back to Erez": a small chip under the generation labels */
+.root-chip {
+  position: absolute; left: 18px; top: 86px; z-index: 3;
+  display: flex; align-items: center; gap: 2px;
+  max-width: calc(100% - 36px);
+  padding: 2px 4px 2px 11px;
+  font: 400 12.5px var(--sans); color: var(--ink2);
+  background: var(--bg);
+  border: 1px solid var(--line2); border-left: 3px solid var(--ink);
+  border-radius: 3px;
+  box-shadow: 0 4px 14px -8px rgba(0,0,0,.25);
+  white-space: nowrap;
+}
+.root-chip[hidden] { display: none; }
+body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
+.mode-fan .root-chip { top: 60px; }
+.mode-map .root-chip, .mode-hl .root-chip { display: none !important; }
+.rc-k { font: 700 10.5px var(--sans); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink2); margin-right: 4px; flex: none; }
+.root-chip button {
+  border: 0; background: none; cursor: pointer; padding: 5px 6px; border-radius: 2px;
+  font: 600 13px var(--sans); color: var(--ink);
+  overflow: hidden; text-overflow: ellipsis; min-width: 0;
+}
+.root-chip .rc-name { flex: 0 1 auto; }
+.root-chip .rc-act { font-weight: 500; color: var(--ink2); flex: none; }
+.root-chip .rc-act::before { content: '·'; color: var(--ink3); margin-right: 8px; }
+.root-chip button:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.root-chip button:focus-visible { outline: 2px solid var(--focus); outline-offset: 0; }
+.root-chip .rc-back { color: var(--ink); }
+
+@media (max-width: 640px) {
+  .root-chip { left: 8px; top: 92px; max-width: calc(100% - 16px); padding-left: 9px; }
+  body.panel-open .root-chip { max-width: calc(100% - 16px); }
+  .mode-fan .root-chip { top: 66px; }
+  .root-chip button { min-height: 34px; padding: 4px 6px; }
+  .rc-k, .rc-long { display: none; }
+}
+
+/* On a phone the Family button is a small glyph, like Highlights' star, so the toolbar fits. */
+.fam-ico { display: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; }
+@media (max-width: 640px) {
+  #view-family { display: grid; place-items: center; padding: 4px 0; min-width: 34px; }
+  #view-family .fam-ico { display: block; }
+  #view-family .fam-lbl { display: none; }
+  /* five view buttons: a little narrower than 44px each (still 44px tall) */
+  .seg button { min-width: 40px; font-size: 12.5px; }
+  #view-highlights { min-width: 34px; }
+  #relatives { font-size: 12.5px; padding-left: 4px; padding-right: 4px; flex-shrink: 0; }
+  .search-btn { min-width: 40px; }
+  .toolbar { gap: 2px; padding-left: 5px; padding-right: 5px; }
+}

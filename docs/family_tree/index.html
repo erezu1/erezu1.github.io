@@ -51,6 +51,7 @@
         <div class="seg" role="group" aria-label="View">
           <button type="button" id="view-pedigree" aria-pressed="true" title="Pedigree chart (V)">Pedigree</button>
           <button type="button" id="view-fan" aria-pressed="false" title="Fan chart of direct ancestors (V)">Fan</button>
+          <button type="button" id="view-family" aria-pressed="false" title="Family: a person's parents, siblings and descendants (D)" aria-label="Family"><svg class="fam-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 1.8h4v3H6zM1.5 11.2h4v3h-4zM10.5 11.2h4v3h-4zM8 4.8v3M3.5 11.2V7.8h9v3.4"/></svg><span class="fam-lbl">Family</span></button>
           <button type="button" id="view-map" aria-pressed="false" title="Map of the places in the family's records (M)">Map</button>
           <button type="button" id="view-highlights" aria-pressed="false" title="Highlights: the most striking records and discoveries (H)" aria-label="Highlights" hidden><svg class="hl-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8l1.85 3.95 4.3.5-3.18 2.95.85 4.25L8 11.3l-3.82 2.15.85-4.25L1.85 6.25l4.3-.5z"/></svg><span class="hl-lbl">Highlights</span></button>
         </div>
@@ -77,6 +78,7 @@
       </div>
 
       <div class="gen-labels" id="gen-labels" aria-hidden="true"></div>
+      <div class="root-chip" id="root-chip" role="group" aria-label="Whose tree is shown" hidden></div>
 
       <svg id="chart" class="chart" role="img" aria-label="Family tree chart">
         <defs>
