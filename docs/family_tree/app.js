@@ -2212,7 +2212,8 @@
       dy = clamp(dy, -120, 120);
       lbZoomTo(lb.z.s * Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.003)), { x: e.clientX, y: e.clientY });
     }, { passive: false });
-    frame.addEventListener('dblclick', (e) => { e.preventDefault(); e.stopPropagation(); lbToggleZoom(e.clientX, e.clientY); });
+    frame.addEventListener('dblclick', (e) => { e.preventDefault(); e.stopPropagation(); if (lb.lastPtr && lb.lastPtr !== 'mouse') return; if (Date.now() - (lb.lastToggle || 0) < 450) return; lbToggleZoom(e.clientX, e.clientY); });
+    el.addEventListener('dblclick', (e) => { e.preventDefault(); e.stopPropagation(); });
     frame.addEventListener('click', (e) => e.stopPropagation());
     const ptrs = new Map();
     let g = null, lastTap = null;   // g: the gesture in progress
@@ -2231,6 +2232,7 @@
     frame.addEventListener('pointerdown', (e) => {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
       if (el.classList.contains('failed')) return;
+      lb.lastPtr = e.pointerType;
       if (ptrs.size === 0) { g = null; lb.pinched = false; }
       ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
       try { frame.setPointerCapture(e.pointerId); } catch (_) {}
@@ -2317,7 +2319,7 @@
     lbSet({ s, tx: p.x - bl - s * u, ty: p.y - bt - s * v }, animate);
   }
   function lbZoomBy(f) { lbZoomTo(lb.z.s * f, null, true); }
-  function lbToggleZoom(x, y) { if (lb.z.s > 1.05) lbZoomTo(1, null, true); else lbZoomTo(2.5, { x, y }, true); }
+  function lbToggleZoom(x, y) { lb.lastToggle = Date.now(); if (lb.z.s > 1.05) lbZoomTo(1, null, true); else lbZoomTo(2.5, { x, y }, true); }
   function lbResetZoom() { lb.z = { s: 1, tx: 0, ty: 0 }; if (lb.parts) lbSet(lb.z); }
   function showLightboxItem() {
     const it = lb.items[lb.i]; const q = lb.parts;

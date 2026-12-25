@@ -1379,3 +1379,9 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
   #view-full .full-lbl, #view-pedigree .ped-lbl { display: none; }
 }
 #view-full { white-space: nowrap; }
+
+/* image viewer: no text selection on double-click; caption hides while zoomed */
+.lightbox, .lightbox .lb-frame, .lightbox .lb-img { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.lightbox .lb-frame { touch-action: none; }
+.lightbox .lb-meta { transition: opacity .2s ease; }
+.lightbox.zoomed .lb-meta { opacity: 0; pointer-events: none; }
