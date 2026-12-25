@@ -862,7 +862,7 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   }
 }
 /* four view buttons and four line names need about 1180px; below that, swatches only */
-@container (max-width: 1180px) {
+@container (max-width: 1300px) {
   .line-legend .ll span { display: none; }
   .line-legend .ll { padding: 3px 6px; }
 }
@@ -1368,3 +1368,14 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
   .search-btn { min-width: 40px; }
   .toolbar { gap: 2px; padding-left: 5px; padding-right: 5px; }
 }
+
+/* Full tree (#view=full): couple joins and links to a child who sits with their spouse's family */
+.link.link-couple { stroke: var(--ink3); stroke-width: 1.5; }
+.link.far { stroke-opacity: 0.35; stroke-dasharray: 2 3; }
+.full-ico, .ped-ico { display: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; }
+@media (max-width: 640px) {
+  #view-full, #view-pedigree { display: grid; place-items: center; padding: 4px 0; min-width: 34px; }
+  #view-full .full-ico, #view-pedigree .ped-ico { display: block; }
+  #view-full .full-lbl, #view-pedigree .ped-lbl { display: none; }
+}
+#view-full { white-space: nowrap; }

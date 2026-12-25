@@ -33,7 +33,7 @@
   const K_MIN = 0.12, K_MAX = 2.5;
   // the toolbar (and, in the pedigree, the generation labels) float over the canvas top
   // (plus the "Tree of …" chip under it when the tree is drawn from someone other than the default root)
-  const isCards = () => state.mode === 'pedigree' || state.mode === 'family';
+  const isCards = () => state.mode === 'pedigree' || state.mode === 'family' || state.mode === 'full';
   const topInset = () => (isCards() ? 90 : 62) + rootChipH();
   const PANEL_W = 430;
   const MAX_ANC_GEN = 40;
@@ -282,6 +282,7 @@
   // unless the root is the default one; in the family view, the focus person's generation.
   function genText(g, short) {
     const ch = state.chart;
+    if (ch && ch.full) return short ? `Gen. ${g + 1}` : `Generation ${g + 1}`;
     if (g === 0 && ch) {
       const fp = ch.family ? state.model.byId.get(ch.focus) : ch.root.p;
       if (ch.family) return ch.root.id !== ch.focus && ch.root.children.length > 1 ? `${givenName(fp)} & siblings` : givenName(fp);
@@ -576,16 +577,113 @@
     return { root: h, nodes, firstKey, family: true, focus, anchor: firstKey.get(focus), xOfGen: (g) => (h.gen - g) * COLW() };
   }
 
+  // Full tree: everyone, with no root, as equal cards. One column per generation (oldest on
+  // the left), worked out from parent links and pulled so that spouses share a generation and
+  // parents sit just before their children. Couples are stacked together and joined by a short
+  // line; each couple's children are grouped beside them.
+  function buildFullChart(m) {
+    const ids = [...m.byId.keys()];
+    const g = new Map(ids.map((id) => [id, 0]));
+    const par = (id) => { const { f, mo } = parentsOf(m, id); return [f, mo].filter(Boolean); };
+    const linked = (id) => par(id).length || (m.children.get(id) || []).length || spousesOf(m, id).length;
+    for (let it = 0; it < 200; it++) {
+      let changed = false;
+      const bump = (id, v) => { if (v > g.get(id)) { g.set(id, v); changed = true; } };
+      for (const id of ids) {
+        for (const p of par(id)) bump(id, g.get(p) + 1);
+        for (const sp of spousesOf(m, id)) bump(id, g.get(sp));
+        const kids = m.children.get(id) || [];
+        if (kids.length) bump(id, Math.min(...kids.map((c) => g.get(c))) - 1);
+      }
+      if (!changed) break;
+    }
+    // people with no links: the generation whose births are closest to theirs
+    const yrs = new Map();
+    for (const id of ids) {
+      const y = yearOf(lifeObj(m.byId.get(id).birth).date);
+      if (y && linked(id)) { if (!yrs.has(g.get(id))) yrs.set(g.get(id), []); yrs.get(g.get(id)).push(y); }
+    }
+    const med = [...yrs].map(([gen, ys]) => [gen, ys.sort((a, b) => a - b)[ys.length >> 1]]);
+    for (const id of ids) {
+      if (linked(id)) continue;
+      const y = yearOf(lifeObj(m.byId.get(id).birth).date);
+      if (y && med.length) g.set(id, med.reduce((b, x) => (Math.abs(x[1] - y) < Math.abs(b[1] - y) ? x : b))[0]);
+    }
+    const g0 = Math.min(...g.values());
+    for (const id of ids) g.set(id, g.get(id) - g0);
+
+    const keyOf = (id) => 'n:' + String(id).replace(/[.~]/g, '_');
+    const nodes = new Map(), firstKey = new Map();
+    for (const id of ids) {
+      const n = { key: keyOf(id), id, gen: g.get(id), p: m.byId.get(id), parents: [], children: [], chips: [], dup: false, relCount: 0, line: homeLine(id), isRoot: false, x: 0, y: 0 };
+      nodes.set(n.key, n); firstKey.set(id, n.key);
+    }
+    // family units, depth-first from the earliest people, so descendants stay together
+    const placed = new Set(), roots = [], links = [], linkedPairs = new Set();
+    function unit(id) {
+      if (placed.has(id)) return null;
+      placed.add(id);
+      const u = { members: [id], kids: [], gen: g.get(id) };
+      for (const sp of spousesOf(m, id)) if (!placed.has(sp) && g.get(sp) === u.gen) { placed.add(sp); u.members.push(sp); }
+      const kids = [];
+      for (const mem of u.members) for (const c of m.children.get(mem) || []) if (!kids.includes(c)) kids.push(c);
+      kids.sort(m.byBirth);
+      for (const c of kids) {
+        const cu = unit(c);
+        if (!cu) continue;
+        u.kids.push(cu);
+        const ps = u.members.filter((x) => par(c).includes(x));
+        if (!ps.length) continue;
+        const mid = ps[1] && Math.abs(u.members.indexOf(ps[1]) - u.members.indexOf(ps[0])) === 1 ? keyOf(ps[1]) : null;
+        links.push({ a: keyOf(ps[0]), b: keyOf(c), kind: 'desc', mid, c: conf(m.byId.get(c)), ln: homeLine(c) || 'none' });
+        for (const x of ps) linkedPairs.add(x + '|' + c);
+      }
+      for (let i = 1; i < u.members.length; i++) links.push({ a: keyOf(u.members[i - 1]), b: keyOf(u.members[i]), kind: 'couple', c: 'confirmed', ln: 'none' });
+      return u;
+    }
+    const order = ids.filter((id) => !par(id).length)
+      .sort((a, b) => (!linked(a) - !linked(b)) || g.get(a) - g.get(b) || m.byBirth(a, b));
+    for (const id of order) { const u = unit(id); if (u) roots.push(u); }
+    for (const id of ids) { const u = unit(id); if (u) roots.push(u); }
+    // parent links not drawn within a unit (a child who sits with their spouse's family)
+    for (const id of ids) for (const p of par(id)) {
+      if (!linkedPairs.has(p + '|' + id)) links.push({ a: keyOf(p), b: keyOf(id), kind: 'desc', far: true, c: conf(m.byId.get(id)), ln: 'none' });
+    }
+    return { root: null, nodes, firstKey, full: true, anchor: null, units: roots, fullLinks: links, gens: Math.max(...g.values()) + 1, xOfGen: (gen) => gen * COLW() };
+  }
+  function layoutFull(ch) {
+    const cursor = new Map();
+    const GAP = C.rowGap, UG = Math.round(C.rowGap * 2.2);
+    const hOf = (u) => u.members.length * (C.cardH + GAP) - GAP;
+    const at = (gen) => cursor.get(gen) ?? 0;
+    function lay(u) {
+      // children start no higher than where their parents can go
+      for (const k of u.kids) cursor.set(k.gen, Math.max(at(k.gen), at(u.gen)));
+      const centers = u.kids.map(lay);
+      const h = hOf(u);
+      let top = at(u.gen);
+      if (centers.length) top = Math.max(top, (centers[0] + centers[centers.length - 1]) / 2 - h / 2);
+      u.members.forEach((id, i) => {
+        const n = ch.nodes.get(ch.firstKey.get(id));
+        n.x = ch.xOfGen(u.gen); n.y = top + i * (C.cardH + GAP) + C.cardH / 2;
+      });
+      cursor.set(u.gen, top + h + UG);
+      return top + h / 2;
+    }
+    for (const u of ch.units) lay(u);
+  }
+
   // The chart the current view draws: the family view, or the pedigree from the current root
   // (with cards coloured by the default root's lines, so the colours keep their meaning).
   function buildCurrent(m) {
+    if (state.mode === 'full') return buildFullChart(m);
     if (state.mode === 'family') return buildFamilyChart(m, rootId());
     const ch = buildChart(m, rootId());
     if (ch && rerooted()) for (const n of ch.nodes.values()) n.line = homeLine(n.id);
     return ch;
   }
   // Which chart that is (a change rebuilds the cards instead of morphing them).
-  function chartSig() { return (state.mode === 'family' ? 'fam:' : 'ped:') + rootId(); }
+  function chartSig() { return state.mode === 'full' ? 'full' : (state.mode === 'family' ? 'fam:' : 'ped:') + rootId(); }
 
   function blockH(n) {
     return C.cardH + (n.chips.length ? C.chipTop + n.chips.length * (C.chipH + C.chipGap) - C.chipGap : 0);
@@ -605,6 +703,7 @@
 
   function layoutChart(ch) {
     const r = ch.root;
+    if (ch.full) { layoutFull(ch); return; }
     if (ch.family) { layoutBand(r, 0, 'children', ch.xOfGen); return; }
     layoutBand(r, 0, 'parents');
     if (r.children.length) {
@@ -850,6 +949,7 @@
   }
   // In focus: the path from the root to the selected person, everything above them, and their own chips.
   function focusKey() {
+    if (state.mode === 'full') return null;   // everyone on equal footing: no dimming
     const k = state.panelMode === 'person' ? state.selectedKey : null;
     return k && k !== 'r' && !(state.chart && k === state.chart.anchor) ? k : null;
   }
@@ -875,6 +975,7 @@
   // ------------------------------------------------------------------ rendering: links
 
   function chartLinks(chart) {
+    if (chart.full) return chart.fullLinks;
     const out = [];
     for (const n of chart.nodes.values()) {
       for (const p of n.parents) out.push({ a: n.key, b: p.key, kind: 'anc', c: conf(p.p), ln: p.line || 'side' });
@@ -916,13 +1017,19 @@
         const x0 = ca.x + 9, y0 = ca.y + da.h, xc = cb.x, yc = cb.y + db.h / 2;
         const r = Math.min(5, Math.max(0, yc - y0));
         d = `M${x0},${y0}V${yc - r}Q${x0},${yc} ${x0 + r},${yc}H${xc}`;
+      } else if (L.kind === 'couple') {
+        const x = ca.x + 14;
+        d = `M${x},${ca.y + da.h}V${cb.y}`;
       } else {
-        d = elbow(ca.x + da.w, ca.y + da.h / 2, cb.x, cb.y + db.h / 2);
+        let x1 = ca.x + da.w, y1 = ca.y + da.h / 2;
+        const cm = L.mid && state.cur.get(L.mid), dm = L.mid && state.dims.get(L.mid);
+        if (cm && dm) { y1 = (y1 + cm.y + dm.h / 2) / 2; x1 = Math.max(x1, cm.x + dm.w); }
+        d = elbow(x1, y1, cb.x, cb.y + db.h / 2);
       }
       el.setAttribute('d', d);
       const both = fk && inFocus(L.a, fk) && inFocus(L.b, fk);
       const onPath = both && L.kind !== 'chip';
-      const cls = `link link-${L.kind} lc-${L.c} ln-${L.ln}${onPath ? ' on-path' : ''}${fk && !both ? ' dim' : ''}`;
+      const cls = `link link-${L.kind} lc-${L.c} ln-${L.ln}${L.far ? ' far' : ''}${onPath ? ' on-path' : ''}${fk && !both ? ' dim' : ''}`;
       if (el._cls !== cls) { el.setAttribute('class', cls); el._cls = cls; }
       el.style.opacity = Math.min(ca.o, cb.o).toFixed(3);
     }
@@ -1133,7 +1240,8 @@
     const b = state.mode === 'fan' ? plan.b : (contentBounds() || plan.b);
     const F = plan.F;
     // compact names are 20px; at 0.5 they read at 10px. The fan is allowed to go smaller.
-    const minK = state.mode === 'fan' ? (auto ? 0.5 : 0.3) : (isPhone() ? 0.45 : 0.5);
+    // the full tree fits whole on load (names come back as you zoom in)
+    const minK = state.mode === 'full' ? 0.02 : state.mode === 'fan' ? (auto ? 0.5 : 0.3) : (isPhone() ? 0.45 : 0.5);
     const k = clamp(plan.k, minK, K_MAX);
     const to = viewFor(b, k, F);
     if (plan.k < minK) {
@@ -1264,14 +1372,10 @@
     for (const el of existing.values()) el.remove();
   }
 
-  // Clicking a card in the pedigree or fan draws that person's tree (a history entry, so Back
-  // returns); in the family view it selects.
+  // Clicking a card selects that person and opens the panel; re-rooting is done from the
+  // panel's "Their tree" and "Family" buttons.
   function openCard(el) {
-    const id = el.dataset.id, key = el.dataset.key.includes('~') ? null : el.dataset.key;
-    select(id, { key, snap: 'peek', fromHistory: (state.mode === 'pedigree' || state.mode === 'fan') && id !== rootId() });
-    if ((state.mode === 'pedigree' || state.mode === 'fan') && id !== rootId()) {
-      setRoot(id, state.mode);
-    }
+    select(el.dataset.id, { key: el.dataset.key.includes('~') ? null : el.dataset.key, snap: 'peek' });
   }
   // pointer handling: one finger / mouse pans, two fingers pinch, a tap selects
   const pointers = new Map();
@@ -1559,7 +1663,7 @@
     const a = e.target.closest && e.target.closest('#home-link');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
     e.preventDefault();
-    history.pushState(null, '', location.pathname + '#view=pedigree');
+    history.pushState(null, '', location.pathname + '#view=full');
     location.reload();
   });
 
@@ -1655,7 +1759,8 @@
   // the overview's counts, lines and earliest ancestor are about whoever the tree is drawn from.
   function statChart() {
     const ch = state.chart;
-    if (ch && !ch.family) return ch;
+    if (state.mode === 'full') return state.home;
+    if (ch && !ch.family && !ch.full) return ch;
     return state.model ? buildChart(state.model, rootId()) : null;
   }
   function chartStats() {
@@ -1691,6 +1796,24 @@
     st.ch = ch;
     const nPeople = m.byId.size, nSources = m.sources.size;
     const tile = (v, l) => H('div', { class: 'tile' }, H('div', { class: 'v' }, v), H('div', { class: 'l' }, l));
+    if (state.mode === 'full' && state.chart && state.chart.full) {
+      // no root: the whole family, counted on equal footing
+      let first = null;
+      for (const p of m.byId.values()) {
+        const y = yearOf(lifeObj(p.birth).date);
+        if (y && (!first || y < first.y)) first = { y, p };
+      }
+      put(tiles,
+        tile(String(nPeople), 'people'),
+        tile(String(state.chart.gens), 'generations'),
+        tile(first ? String(first.y) : '—', first
+          ? H('span', null, 'earliest birth, ', H('button', { class: 'linkish', type: 'button', onclick: () => select(String(first.p.id), { center: true, push: true }) }, shortName(first.p)))
+          : 'earliest birth'),
+        tile(String(st.records), H('span', null, 'records cited, from ',
+          H('button', { class: 'linkish', type: 'button', onclick: () => openSources() }, `${nSources} ${nSources === 1 ? 'source' : 'sources'}`))));
+      renderLines(st);
+      return;
+    }
     put(tiles, 
       tile(String(nPeople), `people, ${st.anc.size} of them ${givenName(ch.root.p)}’s direct ancestors`),
       tile(String(st.gens), st.hi > 0 ? `generations, back to ${genLabel(st.hi).toLowerCase()}` : 'generations'),
@@ -2394,6 +2517,7 @@
     const m = state.model;
     const last = localStorage.getItem('tree.mode');
     const tm = state.mode === 'map' ? (['pedigree', 'fan', 'family'].includes(last) ? last : 'pedigree') : state.mode;
+    if (tm === 'full') return { mode: 'full', root: null };
     if (tm === 'family') {
       const fc = buildFamilyChart(m, rootId());
       if (fc && fc.firstKey.has(id)) return { mode: 'family', root: state.root };
@@ -2477,7 +2601,7 @@
     if (!box) return;
     const m = state.model;
     const fam = state.mode === 'family';
-    const show = !!m && (fam || rerooted());
+    const show = !!m && (state.mode === 'pedigree' || state.mode === 'fan' || fam);
     const wasShown = !box.hidden;
     box.hidden = !show;
     if (!show) { if (wasShown) updateGenLabels(); return; }
@@ -2488,13 +2612,12 @@
     box.textContent = '';
     const head = familyHead(m, rid);
     const up = fam && head !== rid && familyHead(m, head) !== head;
-    const homeName = hp ? givenName(hp) : 'the start';
     put(box,
       H('span', { class: 'rc-k' }, fam ? 'Family of' : 'Tree of'),
       H('button', { type: 'button', class: 'rc-name', title: `Open ${displayName(rp)}`, onclick: () => select(rid, { center: true, push: true }) }, shortName(rp)),
       up ? H('button', { type: 'button', class: 'rc-act', title: `The family of ${shortName(m.byId.get(head))}'s parents`, onclick: () => setRoot(head, 'family') }, '↑ Up', H('span', { class: 'rc-long' }, ' a generation')) : null,
-      H('button', { type: 'button', class: 'rc-act rc-back', title: `Back to ${hp ? displayName(hp) : 'the main'} pedigree`,
-        onclick: () => setRoot(null, fam ? 'pedigree' : state.mode) }, rerooted() ? 'Back to start' : 'Back to the pedigree'));
+      H('button', { type: 'button', class: 'rc-act rc-back', title: 'Back to the full tree, with everyone',
+        onclick: () => setRoot(null, 'full') }, 'Back to full tree'));
     if (!wasShown) updateGenLabels();
   }
 
@@ -2511,6 +2634,7 @@
 
     const rel = relInfo(id, state.selectedKey);
     const line = rel.line;
+    const relTitle = rel.title || (state.mode === 'full' ? '' : 'Relative');
     const { f, mo } = parentsOf(m, id);
     const sibs = siblingsOf(m, id).map((s) => ({ id: s.id, extra: s.half ? 'half' : '' }));
     const sps = spousesOf(m, id).map((s) => ({ id: s }));
@@ -2529,7 +2653,7 @@
     const head = H('div', { class: 'p-head-text' },
       H('div', { class: 'p-kicker', style: line ? `--lc: var(--l-${line})` : null },
         line ? H('span', { class: 'p-line' }, `${lineLabel(line)} line`) : null,
-        H('span', null, rel.title || 'Relative')),
+        H('span', null, relTitle)),
       H('h2', { class: 'p-name' }, displayName(p)),
       str(p.hebrew) ? H('div', { class: 'p-heb', dir: 'rtl', lang: 'he' }, str(p.hebrew)) : null,
       lifespan(p) ? H('div', { class: 'p-life' }, lifespan(p)) : null,
@@ -2542,7 +2666,7 @@
         thumb({ ...pt, caption: pt.caption || displayName(p) }, () => openLightbox(all, 0), 'p-portrait-btn', true),
         pt.credit ? H('figcaption', null, pt.credit) : null);
     }
-    setSheetTitle(line ? `${lineLabel(line)} line · ${rel.title || 'Relative'}` : rel.title || 'Relative', displayName(p), line);
+    setSheetTitle([line ? `${lineLabel(line)} line` : '', relTitle].filter(Boolean).join(' · '), displayName(p), line);
     put(body, 
       H('div', { class: 'p-head' }, head, portraitEl),
       H('div', { class: 'p-pills' },
@@ -2605,6 +2729,7 @@
   function relInfo(id, key) {
     const h = state.home;
     if (!h) return { title: '', lineage: '', line: null };
+    if (state.mode === 'full') return { title: '', lineage: '', line: homeLine(id) };   // no root: no relation
     if (rerooted() || state.mode === 'family') {
       // relative to whoever the tree is drawn from: known for the people on its pedigree
       const ch = state.chart;
@@ -2735,7 +2860,7 @@
   // ------------------------------------------------------------------ address: #view=…&person=… / &place=…
   // (a function declaration, and no outer consts: it runs while `state` is being built)
   function parseHash(h = location.hash) {
-    const VIEWS = ['pedigree', 'fan', 'family', 'map', 'highlights'];
+    const VIEWS = ['full', 'pedigree', 'fan', 'family', 'map', 'highlights'];
     const q = new URLSearchParams(String(h).replace(/^#/, ''));
     const v = q.get('view'), place = q.get('place') || null, person = q.get('person') || null, img = q.get('img') || null;
     const root = q.get('root') || null;
@@ -2753,10 +2878,9 @@
   }
   function initialMode() {
     const v = parseHash().view;
-    if (v === 'fan' || v === 'pedigree' || v === 'family') return v;
-    if (v === 'map') return 'pedigree';      // the map opens once the data is in
-    const last = localStorage.getItem('tree.mode');
-    return last === 'fan' || last === 'family' ? last : 'pedigree';
+    if (v === 'full' || v === 'fan' || v === 'pedigree' || v === 'family') return v;
+    if (v === 'map') return 'full';          // the map opens once the data is in
+    return 'full';                           // a bare address opens the full tree
   }
 
   function select(id, opts = {}) {
@@ -2919,7 +3043,7 @@
     state.home = buildChart(m, homeId());
     if (!state.home) { state.chart = null; return false; }
     const sig = chartSig();
-    state.chart = state.mode !== 'family' && !rerooted() ? state.home : buildCurrent(m);
+    state.chart = state.mode !== 'family' && state.mode !== 'full' && !rerooted() ? state.home : buildCurrent(m);
     if (!state.chart) return false;
     if (state.chartSig && state.chartSig !== sig) resetCards();
     state.chartSig = sig;
@@ -3063,14 +3187,14 @@
   const relBtn = $('relatives');
   function syncRelBtn() {
     relBtn.setAttribute('aria-pressed', String(state.showRelatives));
-    relBtn.disabled = !isCards();
+    relBtn.disabled = !isCards() || state.mode === 'full';
     relBtn.classList.toggle('latent', isCards() && state.lod === 'compact');
     const what = state.mode === 'family' ? 'spouses' : 'siblings and spouses';
     relBtn.title = state.mode === 'fan' ? 'Siblings and spouses appear in the pedigree view'
       : state.lod === 'compact' ? `Show ${what} (R): they appear when you zoom in` : `Show ${what} (R)`;
   }
   function toggleRelatives() {
-    if (!isCards()) return;
+    if (!isCards() || state.mode === 'full') return;
     state.showRelatives = !state.showRelatives;
     localStorage.setItem('tree.relatives', state.showRelatives ? '1' : '0');
     syncRelBtn();
@@ -3079,6 +3203,7 @@
   relBtn.addEventListener('click', toggleRelatives);
 
   function setMode(mode, opts = {}) {
+    if (mode === 'full' && mode !== state.mode) state.root = null;   // the full tree has no root
     if (mode === state.mode) return;
     const prev = state.mode;
     state.mode = mode;
@@ -3137,6 +3262,7 @@
   $('view-pedigree').addEventListener('click', () => chooseView('pedigree'));
   $('view-fan').addEventListener('click', () => chooseView('fan'));
   $('view-family').addEventListener('click', () => chooseView('family'));
+  $('view-full').addEventListener('click', () => chooseView('full'));
   $('view-map').addEventListener('click', () => chooseView('map'));
   $('view-highlights').addEventListener('click', () => chooseView('highlights'));
   document.body.classList.toggle('mode-fan', state.mode === 'fan');
@@ -3341,6 +3467,7 @@
 
   // Relation and line colour for a person: drawn as a card, or a relative of one.
   function searchRelation(r) {
+    if (state.mode === 'full') return { rel: '', line: homeLine(r.id) };   // no root: life dates only
     // relative to the current root, like the panel
     if (rerooted() || state.mode === 'family') { const ri = relInfo(r.id, r.key); return { rel: ri.title, line: ri.line }; }
     if (r.key) return { rel: relationLabel(r.key).title, line: lineOfKey(r.key) };
@@ -4668,7 +4795,7 @@
   }
 
   function syncViewBtns() {
-    for (const m of ['pedigree', 'fan', 'family', 'map']) $('view-' + m).setAttribute('aria-pressed', String(!state.hl && state.mode === m));
+    for (const m of ['full', 'pedigree', 'fan', 'family', 'map']) $('view-' + m).setAttribute('aria-pressed', String(!state.hl && state.mode === m));
     $('view-highlights').setAttribute('aria-pressed', String(state.hl));
   }
 
