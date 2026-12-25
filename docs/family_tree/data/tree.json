@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T00:00:41Z",
-    "status": "Research in progress: 185 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "updated": "2026-12-25T00:19:09Z",
+    "status": "Research in progress: 189 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -1169,7 +1169,7 @@
       "spouse": "chaim_nachum_flor",
       "relation": "father's father's father's mother (2nd-great-grandmother)",
       "confidence": "confirmed",
-      "notes": "Father's father's father's mother (2nd-great-grandmother). Only in tree (p12), dates '????'. Likely source of the Urbach surname. [Shorashim p. 12] Her parents, Samuel and Sprynca (Sprince), are named in her children's birth records of 1895 and 1900. Ruled out as her father: Józef Urbach (b. 1846), whose 1880 census household has no Reisel. A different Rozalia Urbach (b. 3 Jun 1870, daughter of Berek and Gitel Danglowitz) is not her. The 1930 marriage act gives her birth as 18 Apr 1871, Chrzanów. Possible younger sister: Tauba Gitla Urbach, b. 1879 in Chrzanów (Yad Vashem index), not yet checked.",
+      "notes": "Father's father's father's mother (2nd-great-grandmother). Only in tree (p12), dates '????'. Likely source of the Urbach surname. [Shorashim p. 12] Her parents, Samuel and Sprynca (Sprince), are named in her children's birth records of 1895 and 1900. Ruled out as her father: Józef Urbach (b. 1846), whose 1880 census household has no Reisel. A different Rozalia Urbach (b. 3 Jun 1870, daughter of Berek and Gitel Danglowitz) is not her. The 1930 marriage act gives her birth as 18 Apr 1871, Chrzanów. Not in the Kraków death indexes for 1915–36 (read for 1930–36 from the scans); the 1937–42 volumes are not online.",
       "events": [
         {
           "date": "1892–1894",
@@ -1596,14 +1596,6 @@
           "reason": "Name Doba is the form used in her children's birth records; in Szczucin, 1940."
         },
         {
-          "source": "Yad Vashem Central Database of Shoah Victims' Names (Page of Testimony, submitter Shalom Yaakov Zinger)",
-          "url": "https://collections.yadvashem.org/en/names/330036",
-          "match": "strong",
-          "claim": "Dvora (Debora Dobra) SINGER - Holocaust",
-          "data": "Singer/Zinger Debora Dobra Dvora, age 59, born Szczuczyn, father Eliahu, mother Lea, married, spouse Menakhem Gabriel, murdered Tarnów 1942; submitter Shalom Yaakov Zinger, son. Item 330036",
-          "reason": "Her parents Eliahu & Lea and husband Menachem Gabriel match the civil records; submitter is her son Yaakov Shalom (= Jakób Schulem b. 1916)."
-        },
-        {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
           "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/27&jpgpage=6",
           "match": "strong",
@@ -1625,7 +1617,7 @@
           "match": "strong",
           "claim": "RESOLVES HER FATE: Dvora was murdered in Tarnow in 1942, aged 59 (so b. c.1883). NEW GENERATION: her mother was Lea (father Eliahu Kamp, as in the family document).",
           "data": "Last Name: Singer / Zinger · First Name: Debora / Dobra / Dvora · Gender: Female · Age: 59 · Place of Birth: Szczuczyn (sic - Yad Vashem geocoded to Szczuczyn, Nowogrodek; the family town is Szczucin) · Father's First Name: Eliahu · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Menakhem / Gabriel · Residence: Szczucin · Place of Death: Tarnow · Date of Death: 1942 · Status: murdered",
-          "reason": "Husband Menachem Gabriel, father Eliahu, submitter = her son (Shalom) Yaakov Zinger; companion Pages for children Ester, Eliyahu, Avraham by the same submitter, and for her brother Berish Kampf (son of Eliahu and Lea)."
+          "reason": "Husband Menachem Gabriel, father Eliahu, submitter = her son (Shalom) Yaakov Zinger; companion Pages for children Ester, Eliyahu, Avraham by the same submitter, and for her brother Berish Kampf (son of Eliahu and Lea). The submitter is her son Jakób Schulem (Shalom Yaakov) Zinger, b. 1916."
         },
         {
           "source": "Shorashim roots project, p. 12, 15",
@@ -1732,7 +1724,7 @@
       "spouse": "lea_kamp",
       "relation": "3rd-great-grandfather (father of Dvora Kamp)",
       "confidence": "confirmed",
-      "notes": "3rd-great-grandfather (father of dvora kamp). Only in tree, dates '????'. [Shorashim p. 12] His mother is \"Beile\" in 1863, 1866 and 1899 but \"Reisel\" in 1864; he named daughters both Beile Niessel (1868) and Raize (1870), so his father Józef may have had two wives. The Szczucin innkeeper Chaim Kampf (d. 1872 aged 71) was sandek in 1863, perhaps a relative.",
+      "notes": "3rd-great-grandfather (father of dvora kamp). Only in tree, dates '????'. [Shorashim p. 12] His mother is \"Beile\" in 1863, 1866 and 1899 but \"Reisel\" in 1864; he named daughters both Beile Niessel (1868) and Raize (1870), so his father Józef may have had two wives. The Szczucin innkeeper Chaim Kampf (d. 1872 aged 71), sandek in 1863, was the community's regular sandek, so this does not suggest a relationship.",
       "events": [
         {
           "date": "1899-02",
@@ -2031,14 +2023,6 @@
       ],
       "evidence": [
         {
-          "source": "Yad Vashem Central Database of Shoah Victims' Names (Page of Testimony, submitter Shalom Yaakov Zinger)",
-          "url": "https://collections.yadvashem.org/en/names/337879",
-          "match": "strong",
-          "claim": "Esther SINGER - Holocaust",
-          "data": "Singer/Zinger Ester, age 28, born Szczuczyn, father Menakhem Gabriel, mother Dobra, murdered Tarnów ghetto 1942; submitter Shalom Yaakov Zinger, brother. Item 337879",
-          "reason": "Parents match exactly; submitter is her brother."
-        },
-        {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
           "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/26&jpgpage=15",
           "match": "strong",
@@ -2100,14 +2084,6 @@
         "jri_szczucin"
       ],
       "evidence": [
-        {
-          "source": "Yad Vashem Central Database of Shoah Victims' Names (Page of Testimony, submitter Shalom Yaakov Zinger)",
-          "url": "https://collections.yadvashem.org/en/names/671759",
-          "match": "strong",
-          "claim": "Eli (Elijahu) SINGER - Holocaust",
-          "data": "Singer/Zinger Elijahu/Eliahu, age 26, born Szczuczyn, father Menakh, profession brushes, murdered Szczuczyn 1939; submitter Shalom Yaakov Zinger, brother. Item 671759",
-          "reason": "Age, father's name and submitter (brother) match."
-        },
         {
           "source": "JRI-Poland (legacy search), Szczucin PSA Fond 375, Archiwum Narodowe w Krakowie Oddz. Tarnow",
           "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=33/375/0/-/35&jpgpage=10",
@@ -5747,7 +5723,7 @@
       "spouse": "leah_klein",
       "relation": "2nd-great-grandfather (Yona's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side).",
+      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images.",
       "events": [
         {
           "date": "1921",
@@ -7082,7 +7058,7 @@
       "spouse": "sprynca_urbach",
       "confidence": "probable",
       "relation": "3rd-great-grandfather (father of Reizel Urbach)",
-      "notes": "Named in two independent birth records of Reizel's children (Podgórze 1895, Kraków 1900). This is how the Urbach surname reaches Erez: Samuel → Reizel → Shlomo Reuven → Jacob → Shlomo → Erez. Searched (Dec 2026): JRI-Poland indexes the Chrzanów Jewish registers only for some years (births 1902; marriages 1883–1904 in part; deaths 1882–83, 1897–98, 1900, 1902–03), and none names Samuel or Sprynca, so they did not die in those years and no child of theirs married there then. Leads, unproven: an older Samuel Urbach and his wife Chana of Chrzanów, whose daughters Sara Frymet Friediger (d. 1902, aged 90) and Debora Jachet Reicher (d. 1903, aged 85) died there; he was born c. 1785–95 and could be our Samuel's grandfather, for whom he was named. A Chava Urbach buried in Chrzanów in 1939, daughter of \"Shmuel Juda\", could be Reizel's sister if that is our Samuel (gravestone not checked). Round 2: not in the 1914 Kraków death index (read from the scan); the 1899–1913 Kraków death books are scanned but their name indexes are not online. Weak lead: a grave of \"Smiel\" (Shmuel) Urbach in the Kraków New Jewish Cemetery, section 4, row 24, grave 29 (JRI cemetery register, no date or patronymic), the only adult Samuel Urbach buried in Kraków in any index. Context: a Sprinca Urbach married in Kraków in 1846/47, so the name ran in a Kraków Urbach family a generation earlier.",
+      "notes": "Named in two independent birth records of Reizel's children (Podgórze 1895, Kraków 1900). This is how the Urbach surname reaches Erez: Samuel → Reizel → Shlomo Reuven → Jacob → Shlomo → Erez. Searched (Dec 2026): JRI-Poland indexes the Chrzanów Jewish registers only for some years (births 1902; marriages 1883–1904 in part; deaths 1882–83, 1897–98, 1900, 1902–03), and none names Samuel or Sprynca, so they did not die in those years and no child of theirs married there then. Leads, unproven: an older Samuel Urbach and his wife Chana of Chrzanów, whose daughters Sara Frymet Friediger (d. 1902, aged 90) and Debora Jachet Reicher (d. 1903, aged 85) died there; he was born c. 1785–95 and could be our Samuel's grandfather, for whom he was named. A Chava Urbach buried in Chrzanów in 1939, daughter of \"Shmuel Juda\", could be Reizel's sister if that is our Samuel (gravestone not checked). Round 2: not in the 1914 Kraków death index (read from the scan); the 1899–1913 Kraków death books are scanned but their name indexes are not online. Weak lead: a grave of \"Smiel\" (Shmuel) Urbach in the Kraków New Jewish Cemetery, section 4, row 24, grave 29 (JRI cemetery register, no date or patronymic), the only adult Samuel Urbach buried in Kraków in any index. Context: a Sprinca Urbach married in Kraków in 1846/47, so the name ran in a Kraków Urbach family a generation earlier. Round 3: alive and a merchant in Chrzanów in April 1903, so his death is more likely in the Chrzanów registers after 1903 (AP Katowice, not online). Searched as Urbach, Auerbach and Orbach in the Kraków indexes 1930–33 and part of the 1903 death book, without result. Ruled out: Tauba Gitla Urbach (b. 1879, Chrzanów) was née Maltzer, a daughter-in-law of another Urbach family.",
       "events": [],
       "sources": [
         "jri_krakow"
@@ -7290,7 +7266,7 @@
       "relation": "4th-great-grandfather (father of Eliyahu Kamp)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Named as Eliasz Kampf's father in the 1899 Szczucin marriage registration. Named as Eliasz's father (Josel/Josek/Joseph) in four Szczucin birth entries, 1861–66. He had died by Nov 1861, when a grandson was named Josek after him. Weak candidate: Abraham Josel Kampf, died Szczucin 18 Oct 1857 aged 48 (house no. 45). No other child of Josel appears in the Szczucin births of 1858–67.",
+      "notes": "Named as Eliasz Kampf's father in the 1899 Szczucin marriage registration. Named as Eliasz's father (Josel/Josek/Joseph) in four Szczucin birth entries, 1861–66. He had died by Nov 1861, when a grandson was named Josek after him. Weak candidate: Abraham Josel Kampf, died Szczucin 18 Oct 1857 aged 48 (house no. 45). No other child of Josel appears in the Szczucin births of 1858–67. Round 3: the Szczucin births 1849–57 and marriages 1850–62, read page by page, are incomplete fair copies that give no grandparents before 1858, and no child of Josel appears in them.",
       "events": [],
       "sources": [
         "jri_szczucin"
@@ -7391,7 +7367,7 @@
       "relation": "4th-great-grandfather (father of Lea Kamp)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Named as Leja Süsskind's father in the 1899 Szczucin marriage registration; of Wólka Mędrzechowska. Of Wólka (Wola) Mędrzechowska in every record; probably still alive in 1877, judging by his grandchildren's names.",
+      "notes": "Named as Leja Süsskind's father in the 1899 Szczucin marriage registration; of Wólka Mędrzechowska. Of Wólka (Wola) Mędrzechowska in every record; probably still alive in 1877, judging by his grandchildren's names. The other Süsskind family of the district, Israel (d. 1856 aged 58) and Mirel of Zabrnie, with children Hersch, Gürtel and Pinches, may be related (Israel could be Izaak's brother), but no record links them.",
       "events": [],
       "sources": [
         "jri_szczucin"
@@ -7875,11 +7851,11 @@
         },
         {
           "source": "JewishGen Hungary - Subcarpathia and Vicinity Births: Volovets area births 1886-1895; Fund 1606, Opus 16, Delo 4, p.105 no.39",
-          "url": "https://www.jewishgen.org/search/Global_Search.php (surname FRIEDMAN phonetic + town starts SKOTARS, region Hungary -> Subcarpathia and Vicinity Births)",
+          "url": "https://www.jewishgen.org/search/Global_Search.php",
           "match": "strong",
           "claim": "Died before 13 Jun 1894: his grandson was named Leibish Hersch after him on that date",
           "data": "Leibish Hersch | 13-Jun-1894 M | father FRIEDMAN Joszef, Kis Szolyva; mother ERMIL Marjem, Vozslow, Galicia | born Kis Szolyva (Skotars'ke) | sandek ERMIL Joszef, Zugo | extensive comment dated 1940 re legitimacy, reference to Abraham FRIEDMAN",
-          "reason": "The father is Abraham Josef Friedman (b. 10 Feb 1872), Leib Hersch's eldest known son, whose 1931 civil marriage names his wife Marjem ARMEL (=Ermil) of Wyzlovo and his parents Leibis Hersch and Ruchel Friedman. Ashkenazi custom names a child only after a dead relative, so naming this grandson Leibish Hersch in June 1894 implies that Leib Hersch Friedman had died before 13 Jun 1894 (narrowing 'before 1899'). His death is not in the indexed Volovets deaths 1871-1885 or 1895-1939; the 1886-1895 Volovets deaths are apparently not indexed, so he probably died c.1886-1894."
+          "reason": "The father is Abraham Josef Friedman (b. 10 Feb 1872), Leib Hersch's eldest known son, whose 1931 civil marriage names his wife Marjem ARMEL (=Ermil) of Wyzlovo and his parents Leibis Hersch and Ruchel Friedman. Ashkenazi custom names a child only after a dead relative, so naming this grandson Leibish Hersch in June 1894 implies that Leib Hersch Friedman had died before 13 Jun 1894 (narrowing 'before 1899'). His death is not in the indexed Volovets deaths 1871-1885 or 1895-1939; the 1886-1895 Volovets deaths are apparently not indexed, so he probably died c.1886-1894. (JewishGen record lists have no permalinks: run a Global Search for surname FRIEDMAN, phonetic, town starts with SKOTARS, region Hungary, and open Subcarpathia and Vicinity Births.)"
         },
         {
           "source": "JewishGen Hungary · Subcarpathia and Vicinity Births (Volovets area births 1898-1901, Fund 1606, Opus 4, Delo 81 no.167; Volovets area births 1914-1924, Delo 86 p.59 no.124)",
@@ -7921,29 +7897,44 @@
     },
     {
       "id": "ruchel_friedman",
-      "name": "Ruchel (Ruchlya) Friedman",
+      "name": "Ruchel (Rachel) Friedman née Roth",
       "hebrew": "רחל פרידמן",
       "sex": "F",
       "birth": {
-        "date": "c. 1840s",
+        "date": "c. 1848",
         "place": "Stryj, Galicia"
       },
       "death": {
-        "date": "after Oct 1916",
-        "place": ""
+        "date": "1918-10-03",
+        "place": "Kis Szolyva"
       },
-      "father": null,
-      "mother": null,
+      "father": "jozsef_roth",
+      "mother": "freide_grosz",
       "spouse": "leib_hersch_friedman",
       "relation": "3rd-great-grandmother (mother of Shmiel Friedman)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Maiden name not given (the records write Friedman). Still alive on 8 Oct 1916: in her son Samuel's marriage entry only the father is marked \"néh.\" (the late). A witness, \"Fridman Bernátné\", probably her daughter-in-law (wife of Chaim Ber). Death not found in the Munkács death index 1917–24 as Ruchel; best candidate \"Friedman Rózsi\", Munkács 1919 no. 360 (book not online).",
-      "events": [],
+      "notes": "Still alive on 8 Oct 1916: in her son Samuel's marriage entry only the father is marked \"néh.\" (the late). A witness, \"Fridman Bernátné\", probably her daughter-in-law (wife of Chaim Ber). Death not found in the Munkács death index 1917–24 as Ruchel; best candidate \"Friedman Rózsi\", Munkács 1919 no. 360 (book not online). Her maiden name was Roth: her 1918 death entry (JewishGen index of the Volovets-area deaths) names her husband Hers Friedman, deceased, and her parents Jozsef Roth and Freide Grosz. Her birthplace (Stryj in the family records) cannot be checked until the scan is online. The Munkács 1919 \"Friedman Rózsi\" is therefore probably someone else.",
+      "events": [
+        {
+          "date": "1918-10-03",
+          "place": "Kis Szolyva",
+          "type": "death",
+          "text": "Died aged 70, a widow"
+        }
+      ],
       "sources": [
         "jg_hungary"
       ],
       "evidence": [
+        {
+          "source": "JewishGen Hungary · Volovets-area deaths 1918 (DAZO 1606/4/91 p.245 no.59; duplicate in delo 85)",
+          "url": "https://www.jewishgen.org/databases/Hungary/",
+          "match": "strong",
+          "claim": "Death of Rachel ROTH, 70, in Kis Szolyva on 3 Oct 1918, \"spouse Hers FRIEDMAN, deceased\"; parents Jozsef ROTH and Freide GROSZ (index entry; the scan is not online)",
+          "data": "ROTH Rachel | age 70 | died 03-Oct-1918 | father ROTH Jozsef, mother GROSZ Freide | died Kis Szolyva (Skotars'ke), Volovets district, Bereg | comment: 'Spouse Hers FRIEDMAN, deceased'. (Two index lines, from the two copies of the register, identical.)",
+          "reason": "Ruchel Friedman, widow of Hersch Friedman of Kis Szolyva, was alive on 8 Oct 1916 and not found later. This is a widow of a 'Hers Friedman' dying in Kis Szolyva itself, the village where Leib Hersch kept the inn and died (1885, widow 'Rachel'), aged 70, i.e. born c.1848, which fits a mother of Abraham Josef (b. 1872). Rachel is the civil form of Ruchel. So her maiden name is ROTH and her parents are Jozsef ROTH and Freide GROSZ (proposed new persons). Caveats: (1) the index only, the scan (DAZO 1606/4/91) is not online free; (2) the tree has her born in Stryj, Galicia, which the index does not show (no birthplace column filled); (3) Kis Szolyva had more than one Friedman family, but no other Hers/Hersch Friedman husband of a Rachel is known there. This also makes 'Friedman Rózsi', Munkács 1919 no.360, unlikely to be her. Naming check: her eldest son is Abraham JOSEF (b. 1872), which fits her father Jozsef Roth if he had died by 1872."
+        },
         {
           "source": "Munkács civil marriage register 1916 no. 96 (DAZO f.1606 op.15 spr.143, Commons image 113) - see above",
           "url": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4.1606,_%D0%BE%D0%BF.15,_%D0%B4%D0%B5%D0%BB%D0%BE_143._1913-1920_%D0%B3%D0%BE%D0%B4%D1%8B._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%B5%D0%B2%D1%80%D0%B5%D0%B5%D0%B2_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D0%B5%D0%B2%D0%BE._%D0%91%D1%80%D0%B0%D0%BA.pdf&page=113",
@@ -7968,6 +7959,10 @@
           "data": "Abraham Joszef | 10-FEB-1872 / M | FRIEDMAN Leibish Hersch / FRIEDMAN Ruchel | Szkatarszka, Skotars'ke | Delo 5 / 43-5;  Chajem Ber | Aug-1878 / M | FRIEDMANN Leib Hers, Kis Szolyva / FRIEDMANN Ruchel, Stryj | Delo 82 / 421;  marriage FRIEDMAN Chajem Hers (b. Aug 1878) / RUP Freide: groom's parents Leib Hersch, FRIEDMAN Ruchel, father 'korcsmaros' [innkeeper] of Kis Szolyva;  marriage 29-Jan-1931 FRIEDMAN Abraham Josef (b. 10-Feb-1872) / ARMEL Marjem: parents Leibis Hersch, FRIEDMAN Ruchel",
           "reason": "Identical parents' names (Leib/Leibish Hersch + Ruchel Friedman) in the same village Kis Szolyva. To find it again: surname FRIEDMAN + town SKOTARSKE -> Subcarpathia births / marriages"
         }
+      ],
+      "other_names": [
+        "Ruchlya Friedman",
+        "Rachel Roth"
       ]
     },
     {
@@ -8688,7 +8683,7 @@
       "evidence": [
         {
           "source": "National Archives of South Africa (NAAIRS) · TAB MHG 3800/44 and 3203/45",
-          "url": "http://www.national.archsrch.gov.za/",
+          "url": "http://www.national.archsrch.gov.za/sm300cv/smws/sm300dl",
           "match": "strong",
           "claim": "Her husband Abel's estate file (TAB MHG 3800/44, 1944) names his widow as Pesse, born Isahowitz; her own estate is MHG 3203/45",
           "data": "MHG 3800/44, 1944: JANKELOWITZ, ABEL. Remarks: SURVIVING SPOUSE PESSE JANKELOWITZ (BORN ISAHOWITZ). -- MHG 3203/45, 1945: JANKELOWITZ, PESSE. Remarks: PREDECEASED SPOUSE ABEL JANKELOWITZ.",
@@ -9014,13 +9009,13 @@
         "place": ""
       },
       "death": null,
-      "father": null,
-      "mother": null,
+      "father": "ezryel_miodownik",
+      "mother": "mirla_miodownik",
       "spouse": "abram_simcha_laks",
       "relation": "",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Beila's mother: \"Giela/Gitla\", 24, in 1853; \"Gitla née Miodownik\", 40, in 1875. Lead to Pacanów: the only early Miodownik in Pińczów, Abram Icek (married there 1859), was a son of Izrael and Mirla Miodownik of Pacanów. An Ezryel Miodownik died in Pacanów in 1878, and Beila named a son Ezriel in 1892, so he may be Gitla's father or brother. Unproven.",
+      "notes": "Beila's mother: \"Giela/Gitla\", 24, in 1853; \"Gitla née Miodownik\", 40, in 1875. Lead to Pacanów: the only early Miodownik in Pińczów, Abram Icek (married there 1859), was a son of Izrael and Mirla Miodownik of Pacanów. An Ezryel Miodownik died in Pacanów in 1878, and Beila named a son Ezriel in 1892, so he may be Gitla's father or brother. Unproven. Round 3: Ezryel Miodownik, cantor of Pacanów (d. 1878, scan checked), and his wife Mirla are her probable parents; linked as possible until a record names her as their daughter.",
       "events": [],
       "sources": [
         "apkielce_pinczow"
@@ -9298,8 +9293,8 @@
           "url": "https://www.jewishgen.org/databases/Lithuania/",
           "match": "likely",
           "claim": "Household of Ovsei son of Abram, b. c.1784, with wife Toube and sons including Movsha",
-          "data": "Toube, wife of the head Ovsei son of Abram, 55.",
-          "reason": "Wife of Ovsei in the household where Movsha is listed as his son. She is 25 years older than Movsha, so she is probably his mother, though a second wife cannot be ruled out. Do not confuse her with Toube, wife of Shymel son of Abram (48) in the next household, reg. 12."
+          "data": "Ovsei son of Abram, head, 50 (32 in 1816); wife Toube 55; sons Movsha 30 (wife Ryvke 31) and Leizer 17 (wife Rokhel 18); grandsons Shmuel son of Movsha 8, Beitselel son of Movsha 1. A son Itzek son of Ovsei is listed separately in 1834 (with the Chait family) and appears in 1874 (Itsik Yankel son of Ovsey, 55) and 1883 ('Leyzer's brother').",
+          "reason": "Ovsei is the father of Movsha son of Ovsei, documented in 1818 and 1834. That this Movsha is the father of Izrael and Wulf Abram rests on the 1883 Linkuva list (they are entered as nephews of Leyzer son of Ovsey, in one household with Leyzer and his brother Itsik) and on the 1908 family list (consecutive registrations 17-20, all from household no. 8 of 1887). Confidence 'likely' rather than 'strong', because the 1883 relationships carry the indexer's '?'. Ovsei = Yiddish form of Yehoshua (Shiye/Ovshey); the Hebrew name is an inference from the Russian form."
         }
       ]
     },
@@ -9331,8 +9326,8 @@
           "url": "https://www.jewishgen.org/databases/Lithuania/",
           "match": "likely",
           "claim": "Wife of Ovsei, b. c.1779",
-          "data": "Ryvke, daughter-in-law, 31, 'Wife of Movsha'. Children listed: Shmuel son of Movsha 8 (b. c.1826) and Beitselel son of Movsha 1 (b. c.1833). Beitselel appears to be the Bentsalel son of Movsha who heads Linkuva household 6 in 1858 (aged 17) and is marked died in 1883.",
-          "reason": "Wife of Movsha son of Ovsei in 1834. Whether she was also the mother of Izrael (b. c.1825-30) and Wulf Abram (b. c.1825) is not shown: they are not in the 1834 household as indexed. Her maiden name is not given."
+          "data": "Toube, wife of the head Ovsei son of Abram, 55.",
+          "reason": "Wife of Ovsei in the household where Movsha is listed as his son. She is 25 years older than Movsha, so she is probably his mother, though a second wife cannot be ruled out. Do not confuse her with Toube, wife of Shymel son of Abram (48) in the next household, reg. 12."
         }
       ]
     },
@@ -9364,8 +9359,8 @@
           "url": "https://www.jewishgen.org/databases/Lithuania/",
           "match": "likely",
           "claim": "Wife of Movsha, b. c.1803",
-          "data": "Ovsei son of Abram, head, 50 (32 in 1816); wife Toube 55; sons Movsha 30 (wife Ryvke 31) and Leizer 17 (wife Rokhel 18); grandsons Shmuel son of Movsha 8, Beitselel son of Movsha 1. A son Itzek son of Ovsei is listed separately in 1834 (with the Chait family) and appears in 1874 (Itsik Yankel son of Ovsey, 55) and 1883 ('Leyzer's brother').",
-          "reason": "Ovsei is the father of Movsha son of Ovsei, documented in 1818 and 1834. That this Movsha is the father of Izrael and Wulf Abram rests on the 1883 Linkuva list (they are entered as nephews of Leyzer son of Ovsey, in one household with Leyzer and his brother Itsik) and on the 1908 family list (consecutive registrations 17-20, all from household no. 8 of 1887). Confidence 'likely' rather than 'strong', because the 1883 relationships carry the indexer's '?'. Ovsei = Yiddish form of Yehoshua (Shiye/Ovshey); the Hebrew name is an inference from the Russian form."
+          "data": "Ryvke, daughter-in-law, 31, 'Wife of Movsha'. Children listed: Shmuel son of Movsha 8 (b. c.1826) and Beitselel son of Movsha 1 (b. c.1833). Beitselel appears to be the Bentsalel son of Movsha who heads Linkuva household 6 in 1858 (aged 17) and is marked died in 1883.",
+          "reason": "Wife of Movsha son of Ovsei in 1834. Whether she was also the mother of Izrael (b. c.1825-30) and Wulf Abram (b. c.1825) is not shown: they are not in the 1834 household as indexed. Her maiden name is not given."
         }
       ]
     },
@@ -9424,7 +9419,7 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Mother of Leib Hersch Friedman, written \"Kaz Freide\" in his 1885 death record, probably née Katz. A Freide indexed as Neuman is the mother of Ruchla Weisz (c.1856–1927), probably Leib Hersch's sister; the two surnames are unresolved.",
+      "notes": "Mother of Leib Hersch Friedman, written \"Kaz Freide\" in his 1885 death record, probably née Katz. A Freide indexed as Neuman is the mother of Ruchla Weisz (c.1856–1927), probably Leib Hersch's sister; Round 3 explains the conflict: Kis Szolyva had a Freide Neuman née Friedman (wife of Zalman Neuman), probably Chaim Ber's sister, whom the 1927 informant likely confused with her. Katz stays the likelier reading (\"KACZ\" in the JewishGen index too).",
       "events": [],
       "sources": [
         "jg_hungary"
@@ -9437,6 +9432,151 @@
           "claim": "Named as mother (\"Kaz Freide\") of Hersch Friedman in his 1885 death record",
           "data": "My reading, every column: no. 1 | died 1885 január 9 | Friedman Hersch | male, married | age 35 | born and living in 'Szvalyavka' [= Kis-Szolyva, now Skotars'ke; Rusyn Svaliavka, 'little Szolyva'] | parents: 'Chaim Ber' and 'Ka?z Freide' [prob. Katz/Kacz; the dash under the father's name] | surviving spouse: 'Friedman Rachel' | place of death: Szvalyavka | cause: hagymáz [typhus] | buried Alsó-Verecke, 1885 január 10 | remarks: none.",
           "reason": "Same man as the tree's Leib Hersch Friedman: (1) same village, Kis-Szolyva ('Szvalyavka' is the Slavic name of Kis-Szolyva, Szolyva being Svaliava); (2) the widow is Rachel Friedman, and Leib Hersch's wife was Ruchel Friedman (Ruchel = Rachel), who as a widow appears with 'néh. Fridman Herszly' in 1916; (3) his age, 35 (b. c.1849/50), fits a father of Abraham Josef b. 1872; (4) he died long before Jun 1894, which fits the grandson Leibish Hersch named after him that June; (5) his father is named Chaim Ber, which confirms the round-1 guess that Leib Hersch named his son Chaim Ber (b. Aug 1878) after a dead father. The only differences: the entry says just 'Hersch' (no 'Leib'), and the mother's surname reads Ka?z (Katz?), while round 1 found 'NEUMAN Freide' as the mother of Ruchla Weisz née Friedman (c.1856-1927) of Kis Szolyva, daughter of Chaim Ber. Either Ruchla is his sister with the indexer/informant giving a different maiden name, or Freide had two surnames. So: Leib Hersch Friedman, c.1850 - 9 Jan 1885, Kis-Szolyva, son of Chaim Ber Friedman and Freide (Katz?), who are proposed as NEW PERSONS (Chaim Ber Friedman, d. before Aug 1878; Freide Katz?/Neuman?), strong confidence on the father's given name. The death date in the tree should change from 'before 13 Jun 1894' to 9 Jan 1885 (typhus)."
+        }
+      ]
+    },
+    {
+      "id": "jozsef_roth",
+      "name": "Jozsef Roth",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1820s",
+        "place": ""
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "freide_grosz",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Father of Ruchel Friedman née Roth, named in her 1918 death entry. Possibly related to the Roth family of Kis Szolyva (Rifke Roth married Jozsef Neuman there).",
+      "events": [],
+      "sources": [
+        "jg_hungary"
+      ],
+      "evidence": [
+        {
+          "source": "JewishGen Hungary · Volovets-area deaths 1918 (DAZO 1606/4/91 p.245 no.59; duplicate in delo 85)",
+          "url": "https://www.jewishgen.org/databases/Hungary/",
+          "match": "strong",
+          "claim": "Named as father of Rachel Roth (Friedman) in her 1918 death entry",
+          "data": "ROTH Rachel | age 70 | died 03-Oct-1918 | father ROTH Jozsef, mother GROSZ Freide | died Kis Szolyva (Skotars'ke), Volovets district, Bereg | comment: 'Spouse Hers FRIEDMAN, deceased'. (Two index lines, from the two copies of the register, identical.)",
+          "reason": "Ruchel Friedman, widow of Hersch Friedman of Kis Szolyva, was alive on 8 Oct 1916 and not found later. This is a widow of a 'Hers Friedman' dying in Kis Szolyva itself, the village where Leib Hersch kept the inn and died (1885, widow 'Rachel'), aged 70, i.e. born c.1848, which fits a mother of Abraham Josef (b. 1872). Rachel is the civil form of Ruchel. So her maiden name is ROTH and her parents are Jozsef ROTH and Freide GROSZ (proposed new persons). Caveats: (1) the index only, the scan (DAZO 1606/4/91) is not online free; (2) the tree has her born in Stryj, Galicia, which the index does not show (no birthplace column filled); (3) Kis Szolyva had more than one Friedman family, but no other Hers/Hersch Friedman husband of a Rachel is known there. This also makes 'Friedman Rózsi', Munkács 1919 no.360, unlikely to be her. Naming check: her eldest son is Abraham JOSEF (b. 1872), which fits her father Jozsef Roth if he had died by 1872."
+        }
+      ]
+    },
+    {
+      "id": "freide_grosz",
+      "name": "Freide Roth née Grosz",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1820s",
+        "place": ""
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "jozsef_roth",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Mother of Ruchel Friedman née Roth, named in her 1918 death entry.",
+      "events": [],
+      "sources": [
+        "jg_hungary"
+      ],
+      "evidence": [
+        {
+          "source": "JewishGen Hungary · Volovets-area deaths 1918 (DAZO 1606/4/91 p.245 no.59; duplicate in delo 85)",
+          "url": "https://www.jewishgen.org/databases/Hungary/",
+          "match": "strong",
+          "claim": "Named as mother of Rachel Roth (Friedman) in her 1918 death entry",
+          "data": "ROTH Rachel | age 70 | died 03-Oct-1918 | father ROTH Jozsef, mother GROSZ Freide | died Kis Szolyva (Skotars'ke), Volovets district, Bereg | comment: 'Spouse Hers FRIEDMAN, deceased'. (Two index lines, from the two copies of the register, identical.)",
+          "reason": "Ruchel Friedman, widow of Hersch Friedman of Kis Szolyva, was alive on 8 Oct 1916 and not found later. This is a widow of a 'Hers Friedman' dying in Kis Szolyva itself, the village where Leib Hersch kept the inn and died (1885, widow 'Rachel'), aged 70, i.e. born c.1848, which fits a mother of Abraham Josef (b. 1872). Rachel is the civil form of Ruchel. So her maiden name is ROTH and her parents are Jozsef ROTH and Freide GROSZ (proposed new persons). Caveats: (1) the index only, the scan (DAZO 1606/4/91) is not online free; (2) the tree has her born in Stryj, Galicia, which the index does not show (no birthplace column filled); (3) Kis Szolyva had more than one Friedman family, but no other Hers/Hersch Friedman husband of a Rachel is known there. This also makes 'Friedman Rózsi', Munkács 1919 no.360, unlikely to be her. Naming check: her eldest son is Abraham JOSEF (b. 1872), which fits her father Jozsef Roth if he had died by 1872."
+        }
+      ]
+    },
+    {
+      "id": "ezryel_miodownik",
+      "name": "Ezryel (Izrael) Miodownik",
+      "hebrew": "",
+      "other_names": [
+        "Эзрыель Мiодовникъ",
+        "Izrael Miodownik"
+      ],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1811",
+        "place": ""
+      },
+      "death": {
+        "date": "1878-11-18",
+        "place": "Pacanów"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "mirla_miodownik",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "Synagogue singer (cantor) in Pacanów",
+      "notes": "Probably the father of Gitla Laks née Miodownik (likely, not proven). He is the \"Izrael and Mirla Miodownik of Pacanów\" whose son Abram Icek married in Pińczów in 1859, the only early Miodowniks there. Beila named a son Ezriel in 1892, after his death, and Mendel named a daughter Estera Mirla in 1905. His death act names his parents as Icek and Maria. No record yet names Gitla as his daughter; her own death act would settle it. A cantor in the family may explain the family's memory of \"Rabbi\" Shimon and the surname Zinger (\"singer\").",
+      "events": [
+        {
+          "date": "1878-11-18",
+          "place": "Pacanów",
+          "type": "death",
+          "text": "Died aged 67, cantor of the synagogue"
+        }
+      ],
+      "sources": [
+        "apkielce_pinczow"
+      ],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pacanów Jewish civil register 1878, death act 23 (21/2477/0/-/4, scan 26)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15288283?_Jednostka_delta=1&_Jednostka_cur=26",
+          "match": "document",
+          "claim": "Ezryel Miodownik, synagogue singer (cantor) of Pacanów, died 18 Nov 1878 aged 67, son of Icek and Maria, leaving a widow Mirla (I checked the scan)",
+          "data": "READ FROM THE SCAN (Russian): Pacanów, 7/19 November 1878, 2 p.m. Appeared the witnesses Icek Grinbaum, school-man (szkolnik), and Josek Mordkowicz, labourer, both 58, of Pacanów, and declared that yesterday at 4 p.m. died in Pacanów EZRYEL MIODOWNIK (Эзрыель Мiодовникъ), SINGER OF THE SYNAGOGUE in Pacanów (пѣвецъ Синагоги, i.e. cantor/chazzan), aged 67, son of ICEK (Ицько) and MARIA, surname unknown, leaving a widow MIRLA, born of unknown parents. Signed by both witnesses and the registrar (Krzyżowski?). No children are named in the act (Russian-Polish death acts of this period do not list children).",
+          "reason": "Identity with the 1859 Pińczów marriage: Abram Icek Miodownik of Pacanów was the son of 'Izrael and Mirla', both living in 1859; here Ezryel Miodownik of Pacanów dies in 1878 leaving widow MIRLA, so 'Izrael' 1859 = Ezryel 1878 (same couple, strong). Grandson Abram ICEK bears the name of Ezryel's father Icek, consistent with Ashkenazi naming. As Gitla's father: born c.1811, he is of the right age to be the father of Gitla (b. c.1829-35); Miodownik is a rare surname (in Pińczów only Abram Icek's family appears, and he married there in 1859, the same years Gitla lived there as Laks's wife); Beila named her son EZRIEL (b. 1892 Szczucin) after Ezryel's death in 1878. Mendel Zinger's daughter Estera MIRLA (b. 1905) also echoes Mirla. No record yet names Gitla as Ezryel's daughter, so for Gitla this is LIKELY, not document. New generation (Gitla's grandparents, if the link holds): Icek Miodownik and Maria. Note the occupation: Ezryel was the synagogue singer (cantor) of Pacanów; a musical/religious family could bear on the 'Rabbi' Shimon Zinger tradition."
+        }
+      ]
+    },
+    {
+      "id": "mirla_miodownik",
+      "name": "Mirla Miodownik",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1815",
+        "place": ""
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "ezryel_miodownik",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "",
+      "notes": "Widow of Ezryel Miodownik (1878); mother of Abram Icek Miodownik (married Pińczów 1859). Probably Gitla's mother.",
+      "events": [],
+      "sources": [
+        "apkielce_pinczow"
+      ],
+      "evidence": [
+        {
+          "source": "AP Kielce · Pacanów Jewish civil register 1878, death act 23 (21/2477/0/-/4, scan 26)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15288283?_Jednostka_delta=1&_Jednostka_cur=26",
+          "match": "document",
+          "claim": "Named as Ezryel's widow in his 1878 death act",
+          "data": "READ FROM THE SCAN (Russian): Pacanów, 7/19 November 1878, 2 p.m. Appeared the witnesses Icek Grinbaum, school-man (szkolnik), and Josek Mordkowicz, labourer, both 58, of Pacanów, and declared that yesterday at 4 p.m. died in Pacanów EZRYEL MIODOWNIK (Эзрыель Мiодовникъ), SINGER OF THE SYNAGOGUE in Pacanów (пѣвецъ Синагоги, i.e. cantor/chazzan), aged 67, son of ICEK (Ицько) and MARIA, surname unknown, leaving a widow MIRLA, born of unknown parents. Signed by both witnesses and the registrar (Krzyżowski?). No children are named in the act (Russian-Polish death acts of this period do not list children).",
+          "reason": "Identity with the 1859 Pińczów marriage: Abram Icek Miodownik of Pacanów was the son of 'Izrael and Mirla', both living in 1859; here Ezryel Miodownik of Pacanów dies in 1878 leaving widow MIRLA, so 'Izrael' 1859 = Ezryel 1878 (same couple, strong). Grandson Abram ICEK bears the name of Ezryel's father Icek, consistent with Ashkenazi naming. As Gitla's father: born c.1811, he is of the right age to be the father of Gitla (b. c.1829-35); Miodownik is a rare surname (in Pińczów only Abram Icek's family appears, and he married there in 1859, the same years Gitla lived there as Laks's wife); Beila named her son EZRIEL (b. 1892 Szczucin) after Ezryel's death in 1878. Mendel Zinger's daughter Estera MIRLA (b. 1905) also echoes Mirla. No record yet names Gitla as Ezryel's daughter, so for Gitla this is LIKELY, not document. New generation (Gitla's grandparents, if the link holds): Icek Miodownik and Maria. Note the occupation: Ezryel was the synagogue singer (cantor) of Pacanów; a musical/religious family could bear on the 'Rabbi' Shimon Zinger tradition."
         }
       ]
     }
@@ -10565,6 +10705,68 @@
       "time": "2026-12-25T00:04:30Z",
       "text": "Website: a Places map. Each town has a bubble that opens everyone born, married, living, dying or buried there. \"Show on map\" draws a person's life path, and every place name opens the map. Names in this log now open their cards, and the records chip jumps to the evidence.",
       "links": []
+    },
+    {
+      "time": "2026-12-25T00:13:35Z",
+      "text": "Szczucin, round 3: every page of the 1849–57 births and 1850–62 marriages was read. They are incomplete later copies without grandparents, so Józef and Beile Kampf and Izaak and Freida Süsskind stay the earliest on this line. The other Süsskind family of the district (Israel and Mirel of Zabrnie) may be kin of Izaak; that is unproven.",
+      "links": [
+        {
+          "text": "Józef and Beile Kampf",
+          "id": "jozef_kampf"
+        },
+        {
+          "text": "Izaak and Freida Süsskind",
+          "id": "izak_susskind"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:15:58Z",
+      "text": "Urbach, round 3: searched under Urbach, Auerbach and Orbach. Samuel and Sprynca are not in the Kraków death indexes for 1930–33 or the part of the 1903 death book read by hand, and Reizel did not die in Kraków in 1915–36. Tauba Gitla Urbach (b. 1879) turned out to be née Maltzer, so not Reizel's sister. Samuel was still a Chrzanów merchant in 1903, so his death is most likely in the Chrzanów books, which are not online.",
+      "links": [
+        {
+          "text": "Samuel",
+          "id": "samuel_urbach"
+        },
+        {
+          "text": "Sprynca",
+          "id": "sprynca_urbach"
+        },
+        {
+          "text": "Reizel",
+          "id": "reizel_urbach"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:19:09Z",
+      "text": "Round 3: Ruchel Friedman was née Roth. Her 1918 death entry (index) names her parents Jozsef Roth and Freide Grosz, a new generation on the Friedman line. On the Zinger line, Ezryel Miodownik, cantor of the Pacanów synagogue (d. 1878, scan checked), and his wife Mirla are probably Gitla Miodownik's parents; possible until a record names her.",
+      "links": [
+        {
+          "text": "Ruchel Friedman",
+          "id": "ruchel_friedman"
+        },
+        {
+          "text": "Jozsef Roth",
+          "id": "jozsef_roth"
+        },
+        {
+          "text": "Freide Grosz",
+          "id": "freide_grosz"
+        },
+        {
+          "text": "Ezryel Miodownik",
+          "id": "ezryel_miodownik"
+        },
+        {
+          "text": "Mirla",
+          "id": "mirla_miodownik"
+        },
+        {
+          "text": "Gitla Miodownik",
+          "id": "gitla_miodownik"
+        }
+      ]
     }
   ]
 }
