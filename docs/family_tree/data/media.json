@@ -1802,7 +1802,42 @@
    ]
   },
   "mira_katz": {},
-  "tehila_katz": {},
+  "tehila_katz": {
+   "images": [
+    {
+     "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/200003271144_233_4460/207.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4326565",
+     "caption": "Page of Testimony for Chaim Ben Zion Katz, filed by Tehila Abramov Katz; names his parents Shalom and Bluma",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4326565 (scan hotlinked from Yad Vashem)",
+     "evidence_source_contains": "Yad Vashem Pages of Testimony 4326565 and 5252958, filed by \"Tehila Abramov Katz\", granddaughter"
+    },
+    {
+     "src": "https://covers.openlibrary.org/b/isbn/0944070043-L.jpg",
+     "thumb": "https://covers.openlibrary.org/b/isbn/0944070043-M.jpg",
+     "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21223845530005171&context=L&vid=NLI&lang=iw_IL",
+     "caption": "Cover: The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah (Tehilla Abramov, 1988)",
+     "source": "Cover via Open Library",
+     "evidence_source_contains": "National Library of Israel catalogue: The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah / סוד הנשיות היהודית : היבטים על טהרת המשפחה"
+    },
+    {
+     "src": "https://covers.openlibrary.org/b/isbn/1568710682-L.jpg",
+     "thumb": "https://covers.openlibrary.org/b/isbn/1568710682-M.jpg",
+     "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21179839190005171&context=L&vid=NLI&lang=iw_IL",
+     "caption": "Cover: Two Halves of a Whole: Torah Guidelines for Marriage (Tehilla Abramov, 1994)",
+     "source": "Cover via Open Library",
+     "evidence_source_contains": "National Library of Israel catalogue: Two Halves of a Whole: Torah Guidelines for Marriage / שניים שהם אחד : הנחיות לחיי הנישואין על פי התורה"
+    },
+    {
+     "src": "https://covers.openlibrary.org/b/isbn/1568711263-L.jpg",
+     "thumb": "https://covers.openlibrary.org/b/isbn/1568711263-M.jpg",
+     "link": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21277492200005171&context=L&vid=NLI&lang=iw_IL",
+     "caption": "Cover: Our Family, Our Strength: Creating a Jewish Home (Tehilla Abramov, 1997)",
+     "source": "Cover via Open Library",
+     "evidence_source_contains": "National Library of Israel catalogue: Our Family, Our Strength: Creating a Jewish Home / משפחתנו - כוחנו : לבנות בית יהודי"
+    }
+   ]
+  },
   "ben_zion_katz": {
    "images": [
     {

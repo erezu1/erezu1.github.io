@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T08:50:37Z",
+    "updated": "2026-12-25T08:57:50Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -3172,10 +3172,13 @@
     },
     {
       "id": "tehila_katz",
-      "name": "Tehila (Gloria) Katz",
-      "hebrew": "תהילה (גלוריה) קאץ",
+      "name": "Tehila (Gloria) Abramov née Katz",
+      "hebrew": "תהילה (גלוריה) אברמוב לבית קאץ",
       "other_names": [
-        "Gloria"
+        "Gloria",
+        "Tehilla Abramov",
+        "תהילה אברמוב",
+        "Rebbetzin Tehilla Abramov"
       ],
       "sex": "F",
       "birth": {
@@ -3187,9 +3190,88 @@
       "mother": "rivka_ostroff",
       "spouse": null,
       "relation": "great-aunt (Shoshana's sister)",
-      "confidence": "probable",
-      "notes": "Great-aunt (shoshana's sister).  [Shorashim p. 12, 23]",
-      "events": [],
+      "confidence": "confirmed",
+      "notes": "Great-aunt (shoshana's sister).  [Shorashim p. 12, 23] She publishes under her married name, Tehilla Abramov. With her husband, Rabbi Yirmiyohu Abramov, she founded Jewish Marriage Education (חינוך לחיי המשפחה) in Jerusalem in 1993. The National Library of Israel holds 36 records of her works (1986–2024), in Hebrew, English, Spanish, Russian, Portuguese and Yiddish. In a 2013 interview she described her father as a Lithuanian yeshiva student who reached South Africa before the Holocaust, whose parents were murdered, who founded a Shabbat fund there; and her mother hosting weekly Shabbat gatherings for about a hundred girls. She filed the Yad Vashem Pages for her grandparents Chaim Ben Zion and Glika Katz.",
+      "events": [
+        {
+          "date": "1986",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"Handbook for the family-purity instructor\" (חוברת עזר למדריכה לטהרת המשפחה)"
+        },
+        {
+          "date": "1988",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah\" (סוד הנשיות היהודית : היבטים על טהרת המשפחה)"
+        },
+        {
+          "date": "1990",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"Straight from the Heart: A Torah Perspective on Mothering through Nursing\" (ישר מן הלב : השקפת התורה על אימהות דרך הנקה)"
+        },
+        {
+          "date": "1993",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Founded Jewish Marriage Education (JME) with her husband, Rabbi Yirmiyohu Abramov"
+        },
+        {
+          "date": "1994",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"Two Halves of a Whole: Torah Guidelines for Marriage\" (שניים שהם אחד : הנחיות לחיי הנישואין על פי התורה)"
+        },
+        {
+          "date": "1995",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"(English edition exists; title not identified)\" (הלל חרישי : הנחיות לבלנית)"
+        },
+        {
+          "date": "1996",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"Harmony in the Home: Educational Program for the Jewish Family\""
+        },
+        {
+          "date": "1997",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"Our Family, Our Strength: Creating a Jewish Home\" (משפחתנו - כוחנו : לבנות בית יהודי)"
+        },
+        {
+          "date": "1997",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"שלום, שלווה ושמחה בבית ובמשפחה : עשרים וחמישה עקרונות יסוד בחינוך יהודי\""
+        },
+        {
+          "date": "2003",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"קיצור הלכות נידה לחתנים\""
+        },
+        {
+          "date": "2019",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"The Eternal Bond\" (הקשר הנצחי : הנחיות תורניות ליחסי ילדים נשואים עם הוריהם)"
+        },
+        {
+          "date": "2024",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"Living Responsibly: A Torah Perspective on Maximizing the Gift of Life\" (חיים באחריות : השקפה תורנית למיצוי מתנת החיים)"
+        },
+        {
+          "date": "c.20",
+          "place": "Jerusalem",
+          "type": "occupation",
+          "text": "Published \"The Unique Princess\" (הנסיכה הייחודית : הבנת משמעות הצניעות בבנין הבית היהודי)"
+        }
+      ],
       "sources": [
         "shorashim"
       ],
@@ -3200,8 +3282,129 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-aunt (Shoshana's sister) · b. 1949"
+        },
+        {
+          "source": "Yad Vashem Pages of Testimony 4326565 and 5252958, filed by \"Tehila Abramov Katz\", granddaughter",
+          "url": "https://collections.yadvashem.org/en/names/4326565",
+          "match": "document",
+          "claim": "Identity: Tehila Katz = Tehilla Abramov",
+          "data": "Submitter: Tehila Abramov Katz, granddaughter of Chaim Ben Zion and Glika Katz",
+          "reason": "Ties her married name to the Katz family."
+        },
+        {
+          "source": "Hidabroot interview with Rebbetzin Tehilla Abramov, 3 Nov 2013",
+          "url": "https://www.hidabroot.org/article/2593",
+          "match": "strong",
+          "claim": "Her family background in her own words",
+          "data": "Father a Lithuanian yeshiva student who reached South Africa before the war; his parents murdered; he founded a Shabbat fund and died suddenly; her mother hosted weekly Shabbat gatherings for about 100 girls",
+          "reason": "Matches Israel Katz (parents murdered in Riga, sudden death 1985) and Rivka."
+        },
+        {
+          "source": "Yeshiva World News article on JME",
+          "url": "https://theyeshivaworld.com/?p=485822",
+          "match": "strong",
+          "claim": "Father named",
+          "data": "South African native who moved to Israel as a child; father Rav Yisroel Alexander Katz",
+          "reason": "Father's double name matches his gravestone."
+        },
+        {
+          "source": "National Library of Israel catalogue: The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah / סוד הנשיות היהודית : היבטים על טהרת המשפחה",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21223845530005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "The Secret of Jewish Femininity: Insights into the Practice of Taharat HaMishpachah / סוד הנשיות היהודית : היבטים על טהרת המשפחה · 1988 (English first edition); Hebrew 1990 · Targum Press / Feldheim, Southfield MI (English, written with Malka Touger); Hebrew: ספרי נוף, Jerusalem 1990 (translated by Tzipora Rapaport); later Feldheim and JME (2003) Hebrew printings; English re-edition Targum/Feldheim 2005",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: Straight from the Heart: A Torah Perspective on Mothering through Nursing / ישר מן הלב : השקפת התורה על אימהות דרך הנקה",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21174804230005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "Straight from the Heart: A Torah Perspective on Mothering through Nursing / ישר מן הלב : השקפת התורה על אימהות דרך הנקה · 1990 (English); Hebrew 1991; Hebrew re-edition c.2004 (תשס\"ד) · Targum Press, Southfield MI (English, written with Malka Touger); Hebrew: self-published (ת' אברמוב) 1991, translated by Orit Rubin; later חינוך לחיי המשפחה",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: Two Halves of a Whole: Torah Guidelines for Marriage / שניים שהם אחד : הנחיות לחיי הנישואין על פי התורה",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21179839190005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "Two Halves of a Whole: Torah Guidelines for Marriage / שניים שהם אחד : הנחיות לחיי הנישואין על פי התורה · 1994 (English); Hebrew 1996 (תשנ\"ו); English re-edition 2006 · Targum Press, Southfield MI (English); Hebrew: Feldheim 1996 (translated by M. Yaakobi), later חינוך לחיי משפחה 2003",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: Our Family, Our Strength: Creating a Jewish Home / משפחתנו - כוחנו : לבנות בית יהודי",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21277492200005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "Our Family, Our Strength: Creating a Jewish Home / משפחתנו - כוחנו : לבנות בית יהודי · 1997 (English); Hebrew 1999; English re-edition 2007 · Targum Press / Feldheim (English, with Linda Beltz Glaser); Hebrew: Feldheim and חינוך לחיי המשפחה 1999 (translated by Rina Sayer)",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: The Unique Princess / הנסיכה הייחודית : הבנת משמעות הצניעות בבנין הבית היהודי",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1270541361&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "The Unique Princess / הנסיכה הייחודית : הבנת משמעות הצניעות בבנין הבית היהודי · c.2011/12 (תשע\"ב) · חינוך לחיי המשפחה (JME), Jerusalem",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: The Eternal Bond / הקשר הנצחי : הנחיות תורניות ליחסי ילדים נשואים עם הוריהם",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1291695311&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "The Eternal Bond / הקשר הנצחי : הנחיות תורניות ליחסי ילדים נשואים עם הוריהם · 2019 (תשע\"ט) · חינוך לחיי המשפחה (JME), Jerusalem",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: Living Responsibly: A Torah Perspective on Maximizing the Gift of Life / חיים באחריות : השקפה תורנית למיצוי מתנת החיים",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1296829442&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "Living Responsibly: A Torah Perspective on Maximizing the Gift of Life / חיים באחריות : השקפה תורנית למיצוי מתנת החיים · 2024 (תשפ\"ד) · חינוך לחיי המשפחה (JME), Jerusalem",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: שלום, שלווה ושמחה בבית ובמשפחה : עשרים וחמישה עקרונות יסוד בחינוך יהודי",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21252000280005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "שלום, שלווה ושמחה בבית ובמשפחה : עשרים וחמישה עקרונות יסוד בחינוך יהודי · 1997 (תשנ\"ח) · חינוך לחיי המשפחה (JME), Jerusalem (translated into Hebrew by Rina Sayer)",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: הלל חרישי : הנחיות לבלנית",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21292462490005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "הלל חרישי : הנחיות לבלנית · 1995 · חינוך לחיי המשפחה (JME), Jerusalem (translated into Hebrew by Hena Weber; English edition written with Devorah Leah Adler)",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: Handbook for the family-purity instructor / חוברת עזר למדריכה לטהרת המשפחה",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=dedupmrg1301839644&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "Handbook for the family-purity instructor / חוברת עזר למדריכה לטהרת המשפחה · 1986 (תשמ\"ז); supplement on setting a wedding date, 1999 · המרכז הארצי למען טהרת המשפחה (National Center for Family Purity), Jerusalem; supplement by JME",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: קיצור הלכות נידה לחתנים",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21233978880005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "קיצור הלכות נידה לחתנים · 2003 (תשס\"ג) · חינוך לחיי המשפחה (JME), Jerusalem",
+          "reason": "Published under her married name."
+        },
+        {
+          "source": "National Library of Israel catalogue: Harmony in the Home: Educational Program for the Jewish Family",
+          "url": "https://merhav.nli.org.il/primo-explore/fulldisplay?docid=NNL_ALEPH21186647890005171&context=L&vid=NLI&lang=iw_IL",
+          "match": "document",
+          "claim": "Book by Tehilla Abramov",
+          "data": "Harmony in the Home: Educational Program for the Jewish Family · 1996 · JME, Jerusalem / Targum Press, Southfield MI",
+          "reason": "Published under her married name."
         }
-      ]
+      ],
+      "occupation": "Author and teacher on Jewish marriage and family life; co-founder of Jewish Marriage Education (JME), Jerusalem, 1993"
     },
     {
       "id": "ben_zion_katz",
@@ -12435,6 +12638,20 @@
         {
           "text": "Myra's",
           "id": "mira_katz"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T08:57:50Z",
+      "text": "Katz: Tehila (Gloria) Katz writes as Tehilla Abramov. With her husband she founded Jewish Marriage Education in Jerusalem in 1993, and she is the author of The Secret of Jewish Femininity (1988), Two Halves of a Whole (1994), Our Family, Our Strength (1997) and other books on marriage and family life; the National Library holds 36 records of her work. She also filed the Yad Vashem Pages for her grandparents Chaim Ben Zion and Glika Katz.",
+      "links": [
+        {
+          "text": "Tehila (Gloria) Katz",
+          "id": "tehila_katz"
+        },
+        {
+          "text": "Chaim Ben Zion",
+          "id": "ben_zion_katz"
         }
       ]
     }
