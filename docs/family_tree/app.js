@@ -1898,21 +1898,55 @@
   function timelineFor(p) {
     const items = [];
     const evs = Array.isArray(p.events) ? p.events.filter((e) => e && typeof e === 'object') : [];
-    const hasType = (t) => evs.some((e) => str(e.type).toLowerCase() === t);
     const b = lifeObj(p.birth), d = lifeObj(p.death);
-    if ((b.date || b.place) && !hasType('birth')) items.push({ date: b.date, place: b.place, type: 'birth', text: '' });
-    for (const e of evs) items.push({ ...e });
-    if (p.death != null && (d.date || d.place) && !hasType('death')) items.push({ date: d.date, place: d.place, type: 'death', text: '' });
-    items.forEach((e, i) => { e._i = i; e._y = yearOf(e.date); });
-    items.sort((a, z) => (a._y ?? 1e9) - (z._y ?? 1e9) || a._i - z._i);
+    // A birth or death event fills in what it lacks from the vital record (and vice versa).
+    const vital = (t, rec) => {
+      const ev = evs.find((e) => str(e.type).toLowerCase() === t);
+      if (ev) return { ...ev, date: str(ev.date) || rec.date, place: str(ev.place) || rec.place, _ev: ev };
+      return rec.date || rec.place ? { date: rec.date, place: rec.place, type: t, text: '' } : null;
+    };
+    const vb = vital('birth', b), vd = p.death != null ? vital('death', d) : null;
+    if (vb) items.push(vb);
+    for (const e of evs) if (e !== (vb && vb._ev) && e !== (vd && vd._ev)) items.push({ ...e });
+    if (vd) items.push(vd);
+    // Order by the loose dates ("before 1916", "c. 1930", "1916–1930", "1914-05"); birth
+    // first and death last when undated; other undated events go under their own heading.
+    items.forEach((e, i) => {
+      e._i = i;
+      const t = str(e.type).toLowerCase();
+      e._k = dateKey(e.date) ?? (t === 'birth' ? -1e9 : t === 'death' ? 1e9 - 1 : null);
+    });
+    const dated = items.filter((e) => e._k != null).sort((a, z) => a._k - z._k || a._i - z._i);
+    const undated = items.filter((e) => e._k == null);
     if (!items.length) return null;
-    return H('ol', { class: 'timeline' }, items.map((e) => H('li', null,
+    const row = (e) => H('li', null,
       H('span', { class: 't-year' }, shortDate(e.date) || '—'),
       H('div', null,
         e.type ? H('span', { class: 't-type' }, str(e.type)) : null,
         str(e.text) ? H('span', { class: 't-text' }, linkedText(str(e.text))) : null,
         str(e.place) ? H('span', { class: 't-place' }, placeText(e.place)) : null,
-        str(e.date) && str(e.date) !== shortDate(e.date) ? H('span', { class: 't-place' }, str(e.date)) : null))));
+        str(e.date) && str(e.date) !== shortDate(e.date) ? H('span', { class: 't-place' }, str(e.date)) : null));
+    return H('ol', { class: 'timeline' }, dated.map(row),
+      undated.length ? H('li', { class: 't-sub', 'aria-hidden': 'true' }, 'Undated') : null,
+      undated.map(row));
+  }
+
+  // "Show on map" in the tree views; "Show in tree" on the map.
+  function mapPill(id) {
+    if (state.mode === 'map') {
+      const ico = S('svg', { viewBox: '0 0 12 12', class: 'pill-ico', 'aria-hidden': 'true' });
+      S('path', { d: 'M1.5 2.5h3v2h-3zM7.5 2.5h3v2h-3zM4.5 8h3v2h-3zM3 4.5v1.75h6V4.5M6 6.25V8' }, ico);
+      return H('button', { type: 'button', class: 'pill pill-tree', onclick: () => showInTree(id) }, ico, 'Show in tree');
+    }
+    return H('button', { type: 'button', class: 'pill pill-map', onclick: () => showOnMap(id) }, H('i', { 'aria-hidden': 'true' }), 'Show on map');
+  }
+  function syncMapPill() {
+    const el = document.querySelector('#panel-body .pill-map, #panel-body .pill-tree');
+    if (el && state.panelMode === 'person' && state.selected) el.replaceWith(mapPill(state.selected));
+  }
+  function showInTree(id) {
+    setMode('pedigree');
+    select(id, { center: true, push: true });
   }
 
   function renderPanel() {
@@ -1970,8 +2004,7 @@
           onclick: hasEv ? () => goToSection('Evidence') : null },
           H('span', { class: 'ev-bars', 'aria-hidden': 'true' }, [0, 1, 2].map((i) => H('i', { class: i < strength ? 'on' : '' }))),
           `${nev} ${nev === 1 ? 'record' : 'records'}`) : null,
-        mapped ? H('button', { type: 'button', class: 'pill pill-map', onclick: () => { if (state.mode === 'map') { setPeek(true); setJourney(id, { fit: true }); } else showOnMap(id); } },
-          H('i', { 'aria-hidden': 'true' }), 'Show on map') : null,
+        mapped || state.mode === 'map' ? mapPill(id) : null,
         fresh ? H('span', { class: 'pill fresh-pill' }, 'Just updated') : null),
 
       section('Vital records', H('dl', { class: 'p-dl' },
@@ -1980,6 +2013,8 @@
         occ ? [H('dt', null, 'Occupation'), H('dd', null, occ)] : null,
         H('dt', null, 'Sex'), H('dd', null, sexKey(p) === 'm' ? 'Male' : sexKey(p) === 'f' ? 'Female' : (str(p.sex) || H('span', { class: 'muted' }, 'unknown'))),
         H('dt', null, 'Record id'), H('dd', null, H('span', { class: 'muted mono' }, String(p.id))))),
+
+      section('Timeline', timelineFor(p)),
 
       section('Family', H('dl', { class: 'p-dl' },
         H('dt', null, 'Father'), H('dd', null, f ? personLink(f) : H('span', { class: 'muted' }, ref(p.father) ? `unresolved (${ref(p.father)})` : 'not yet found')),
@@ -1990,7 +2025,6 @@
 
       section('Documents & photos', galleryFor(String(p.id))),
       section('Evidence', evidenceFor(p)),
-      section('Timeline', timelineFor(p)),
       section('Notes', str(p.notes) ? H('p', { class: 'p-notes' }, linkedText(str(p.notes))) : null),
       section('Sources', sources.length ? H('ol', { class: 'sources' }, sources.map((s) =>
         s && typeof s === 'object' ? sourceItem(s) : sourceItem(m.sources.get(String(s)), s))) : null),
@@ -2375,6 +2409,7 @@
     $('view-map').setAttribute('aria-pressed', String(mode === 'map'));
     syncRelBtn();
     hideTip();
+    syncMapPill();
     if (mode === 'map') {
       fanLayer.textContent = '';
       showMap();
@@ -3020,6 +3055,10 @@
         if (!ids.length) return;
         const it = { pid, raw: str(raw), type, date: str(date), y: yearOf(date), k: dateKey(date), text: str(text), ids, ord };
         list.push(it);
+        // A place lists only what happened there: not notes or relatives' events, and not
+        // records of another village that is only located by it ("Odmęt, near Szczucin").
+        const S2 = state.places.strings, ent = hasOwn(S2, it.raw) ? S2[it.raw] : null;
+        if (type === 'note' || type === 'family' || (ent && ent.near)) return;
         for (const id of ids) {
           if (!byPlace.has(id)) byPlace.set(id, { items: [], people: new Set() });
           const b = byPlace.get(id);
@@ -3098,7 +3137,7 @@
   const MK_MIN = 0.9, MK_MAX = 2400;
   const EUROPE = [-1.5, 30.5, 42, 58.6];  // opening extent: Europe and Israel (lon0, lat0, lon1, lat1)
   const mapSvg = $('map'), mapLand = $('map-land'), mapOver = $('map-over');
-  const map = { view: { x: 0, y: 0, k: 6 }, anim: null, world: null, worldState: 'none', fitted: false, els: new Map(), raf: 0, extent: 'europe' };
+  const map = { view: { x: 0, y: 0, k: 6 }, anim: null, world: null, worldState: 'none', fitted: false, els: new Map(), raf: 0, extent: 'europe', detail: null, detailState: '' };
   const projX = (lon) => (lon + 180) / 360 * MAP_W;
   const projY = (lat) => {
     const f = clamp(lat, -85, 85) * Math.PI / 180;
@@ -3145,6 +3184,7 @@
   function setMapView(v) {
     map.view = v;
     mapLand.setAttribute('transform', `translate(${v.x.toFixed(2)},${v.y.toFixed(2)}) scale(${v.k.toFixed(5)})`);
+    if (map.detailState === 'ready') updateDetailVis(v);
     scheduleMapOverlay();
   }
   function animateMap(to, dur = 650) {
@@ -3238,18 +3278,99 @@
     mapLand.textContent = '';
     const pt = (c) => `${projX(c[0]).toFixed(2)},${projY(c[1]).toFixed(2)}`;
     const land = S('g', { class: 'm-land' }, mapLand);
-    let borders = '';
+    // Land is fill only (no strokes, so clip edges never show); coasts and borders are
+    // separate line layers.
+    const lines = { _borders: '', _coast: '' };
     for (const f of world.features || []) {
       const g = f.geometry;
       if (!g) continue;
+      const name = (f.properties && f.properties.name) || '';
       if (g.type === 'MultiPolygon') {
         const d = g.coordinates.map((poly) => poly.map((r) => 'M' + r.map(pt).join('L') + 'Z').join('')).join('');
-        S('path', { d, class: f.properties && f.properties.name === '_land110' ? 'm-land110' : 'm-country' }, land);
+        S('path', { d, class: name === '_land110' ? 'm-land110' : 'm-country' }, land);
       } else if (g.type === 'MultiLineString') {
-        borders += g.coordinates.map((l) => 'M' + l.map(pt).join('L')).join('');
+        lines[name in lines ? name : '_borders'] += g.coordinates.map((l) => 'M' + l.map(pt).join('L')).join('');
       }
     }
-    S('path', { d: borders, class: 'm-border' }, mapLand);
+    S('path', { d: lines._coast, class: 'm-coast' }, mapLand);
+    S('path', { d: lines._borders, class: 'm-border' }, mapLand);
+  }
+
+  // ------------------------------------------------------------------ map: zoomed-in detail (1:10m)
+  // Rivers, lakes, 1:10m coasts and borders, and reference towns, loaded on the first zoom-in.
+  const DETAIL_URL = 'data/detail.json';
+  const DETAIL_K = 9;                                   // load, and show the main rivers, from here
+  const HI_K = 24;                                      // swap 1:50m land for 1:10m inside the detail region
+  const RIVER_K = [[9, 6, 'r1'], [16, 9, 'r2'], [32, 99, 'r3']];   // [min k, max scalerank, class]
+  const TOWN_STEPS = [[10, 4], [18, 6], [32, 8], [60, 10]];       // [min k, max scalerank]
+  const townRank = (k) => { let r = -1; for (const [k0, rk] of TOWN_STEPS) if (k >= k0) r = rk; return r; };
+  // Historical regions, hand-placed, italic: [label, lon, lat, minK, maxK]
+  const REGION_LABELS = [
+    ['Galicia', 22.6, 49.72, 7, 45], ['Subcarpathia', 23.45, 48.33, 9, 70], ['Samogitia', 22.3, 55.78, 9, 70],
+    ['Courland', 22.4, 56.86, 9, 70], ['Transvaal', 28.6, -25.0, 6, 60],
+  ];
+  async function loadDetail() {
+    if (map.detailState) return;
+    map.detailState = 'loading';
+    try {
+      const res = await fetch(DETAIL_URL);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      map.detail = await res.json();
+      map.detailState = 'ready';
+      buildDetail(map.detail);
+      updateDetailVis(map.view);
+      scheduleMapOverlay();
+    } catch (e) {
+      map.detailState = '';
+      console.warn('Map detail unavailable', e);
+    }
+  }
+  function buildDetail(d) {
+    const old = mapLand.querySelector('.m-detail');
+    if (old) old.remove();
+    const pt = (c) => `${projX(c[0]).toFixed(3)},${projY(c[1]).toFixed(3)}`;
+    const ring = (r) => 'M' + r.map(pt).join('L') + 'Z';
+    const line = (l) => 'M' + l.map(pt).join('L');
+    const g = S('g', { class: 'm-detail' });
+    mapLand.insertBefore(g, mapLand.querySelector('.m-coast'));
+    S('path', { class: 'm-land10', d: d.land.map(ring).join('') }, g);
+    const bucket = (rank) => (RIVER_K.find(([, r]) => rank <= r) || RIVER_K[RIVER_K.length - 1])[2];
+    for (const [, , cls] of RIVER_K) {
+      S('path', { class: 'm-lake ' + cls, d: d.lakes.filter(([rk]) => bucket(rk) === cls).map(([, r]) => ring(r)).join('') }, g);
+    }
+    for (const [, , cls] of RIVER_K) {
+      S('path', { class: 'm-river ' + cls, d: d.rivers.filter(([rk]) => bucket(rk) === cls).map(([, l]) => line(l)).join('') }, g);
+    }
+    S('path', { class: 'm-coast10', d: d.coast.map(line).join('') }, g);
+    S('path', { class: 'm-border10', d: d.borders.map(line).join('') }, g);
+  }
+  const unprojX = (x) => x / MAP_W * 360 - 180;
+  const unprojY = (y) => (2 * Math.atan(Math.exp(Math.PI - y * 2 * Math.PI / MAP_W)) - Math.PI / 2) * 180 / Math.PI;
+  // Zoom classes on the svg pick which detail layers show; the 1:10m land replaces the
+  // 1:50m only when the whole view lies inside the detail region (so no edge can show).
+  function updateDetailVis(v) {
+    const cl = mapSvg.classList;
+    const ready = map.detailState === 'ready';
+    for (const [k0, , cls] of RIVER_K) cl.toggle('z' + cls, ready && v.k >= k0);
+    let hi = false;
+    if (ready && v.k >= HI_K) {
+      const r = mapSvg.getBoundingClientRect();
+      const lon0 = unprojX(-v.x / v.k), lon1 = unprojX((r.width - v.x) / v.k);
+      const lat1 = unprojY(-v.y / v.k), lat0 = unprojY((r.height - v.y) / v.k);
+      hi = map.detail.boxes.some((b) => lon0 >= b[0] && lon1 <= b[2] && lat0 >= b[1] && lat1 <= b[3]);
+    }
+    cl.toggle('hi', hi);
+  }
+  // Names of the family's places, so a reference town never doubles one.
+  function famPlaceNames() {
+    if (map.famNamesFor === state.places) return map.famNames;
+    const set = new Set();
+    for (const pl of Object.values((state.places && state.places.places) || {})) {
+      for (const n of [pl.name, pl.modern_name, ...(pl.local_names || []), ...(pl.aliases || [])]) if (n) set.add(fold(String(n)));
+    }
+    map.famNamesFor = state.places;
+    map.famNames = set;
+    return set;
   }
 
   // Country names, hand-placed: [label, lon, lat, minK, maxK]
@@ -3307,6 +3428,7 @@
     const box = mapSvg.getBoundingClientRect();
     if (!idx) { over.textContent = ''; return; }
     const v = map.view;
+    if (v.k >= DETAIL_K && !map.detailState && map.worldState === 'ready') loadDetail();
     const clusters = mapClusters(idx);
     const journey = state.journey ? journeyOf(state.journey) : null;
     const jset = new Set(journey ? journey.map((s) => s.id) : []);
@@ -3318,6 +3440,7 @@
       over.textContent = '';
       gLab = null;
       S('g', { class: 'm-clabels' }, over);
+      S('g', { class: 'm-towns' }, over);
       gMk = S('g', { class: 'm-marks' }, over);
       gArcs = S('g', { class: 'm-arcs' }, over);
       gLab = S('g', { class: 'm-labels' }, over);
@@ -3440,8 +3563,48 @@
       if (!ok) placeLabel(c);
     }
     for (const c of order) if (!done.has(c.id)) placeLabel(c);
-    // country names last, only where nothing else sits
+    // historical regions, then reference towns: always after the family's places
     gC.textContent = '';
+    for (const [name, lon, lat, k0, k1] of REGION_LABELS) {
+      if (v.k < k0 || v.k > k1) continue;
+      const [x, y] = scr(projX(lon), projY(lat));
+      const txt = name.toUpperCase();
+      const w = textW(txt, `italic 400 11px Georgia, serif`) + txt.length * 2.4;
+      const bx = [x - w / 2, y - 10, x + w / 2, y + 3, '_r' + name];
+      if (!inView(bx) || hits(bx)) continue;
+      S('text', { class: 'm-region', x: x.toFixed(1), y: y.toFixed(1) }, gC).textContent = txt;
+      boxes.push(bx);
+    }
+    const gT = over.querySelector('.m-towns');
+    gT.textContent = '';
+    if (map.detailState === 'ready' && v.k >= TOWN_STEPS[0][0]) {
+      const maxR = townRank(v.k), fam = famPlaceNames();
+      let count = 0;
+      for (const [name, lon, lat, rk] of map.detail.towns) {
+        if (rk > maxR || count >= 140) break;                 // sorted by rank, biggest first
+        const [x, y] = scr(projX(lon), projY(lat));
+        if (x < 4 || y < 52 || x > box.width - 4 || y > box.height - 4) continue;
+        if (fam.has(fold(name)) || clusters.some((c) => Math.hypot(c.x - x, c.y - y) < c.r + 6)) continue;
+        const w = textW(name, `400 10.5px ${SANS}`);
+        const dot = [x - 3, y - 3, x + 3, y + 3, '_t' + name];
+        if (hits(dot)) continue;
+        let at = null;
+        for (const [tx, ty] of [[x + 5, y + 3.5], [x - 5 - w, y + 3.5], [x - w / 2, y - 6], [x - w / 2, y + 14]]) {
+          const bx = [tx - 1, ty - 9, tx + w + 1, ty + 2.5, '_t' + name];
+          if (inView(bx) && !hits(bx)) { at = [tx, ty, bx]; break; }
+        }
+        if (!at) continue;
+        // fades in: faint just past its zoom step, full a little further in
+        const kThr = (TOWN_STEPS.find(([, r]) => r >= rk) || TOWN_STEPS[0])[0];
+        const op = clamp(0.4 + (v.k / kThr - 1) * 1.5, 0.4, 1);
+        const g = S('g', { class: 'm-town', opacity: op.toFixed(2) }, gT);
+        S('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: 1.9 }, g);
+        S('text', { x: at[0].toFixed(1), y: at[1].toFixed(1) }, g).textContent = name;
+        boxes.push(at[2], dot);
+        count++;
+      }
+    }
+    // country names last, only where nothing else sits
     for (const [name, lon, lat, k0, k1] of COUNTRY_LABELS) {
       if (v.k < k0 || v.k > k1) continue;
       const [x, y] = scr(projX(lon), projY(lat));
@@ -3523,7 +3686,7 @@
     const body = $('panel-body');
     const id = state.placeSel, pl = placeById(id), idx = placeIndex();
     if (!pl) { closePanel(); return; }
-    const b = (idx && idx.byPlace.get(id)) || { items: [], people: new Set(), y0: null, y1: null, line: null };
+    const b = placeBucket(id, idx);
     const scroll = body.scrollTop;
     body.textContent = '';
     const local = (pl.local_names || []).filter((n) => fold(n) !== fold(pl.name));
@@ -3569,6 +3732,21 @@
     body.scrollTop = scroll;
   }
 
+  // A place's records, with its quarters folded in (Kazimierz and Podgórze into Kraków).
+  function placeBucket(id, idx) {
+    const own = idx && idx.byPlace.get(id);
+    const kids = idx ? [...idx.byPlace.keys()].filter((o) => o !== id && (placeById(o) || {}).parent === id) : [];
+    if (!kids.length) return own || { items: [], people: new Set(), y0: null, y1: null, line: null };
+    const items = [], people = new Set(), seen = new Set();
+    for (const bb of [own, ...kids.map((k) => idx.byPlace.get(k))]) {
+      if (!bb) continue;
+      for (const it of bb.items) if (!seen.has(it)) { seen.add(it); items.push(it); people.add(it.pid); }
+    }
+    const ys = items.map((i) => i.y).filter(Boolean);
+    return { items, people, y0: ys.length ? Math.min(...ys) : null, y1: ys.length ? Math.max(...ys) : null,
+      line: (own && own.line) || dominantLine(people, idx.lineOf) };
+  }
+
   function fillPlaceList(list, b) {
     list.textContent = '';
     const q = fold(placeFilter.q.trim());
@@ -3582,8 +3760,8 @@
       if (!byP.has(it.pid)) byP.set(it.pid, []);
       byP.get(it.pid).push(it);
     }
-    const rows = [...byP.entries()].map(([pid, its]) => ({ pid, its: its.sort((a, z) => (a.y ?? 1e9) - (z.y ?? 1e9) || a.ord - z.ord) }));
-    rows.sort((a, z) => (a.its[0].y ?? 1e9) - (z.its[0].y ?? 1e9) || displayName(m.byId.get(a.pid)).localeCompare(displayName(m.byId.get(z.pid))));
+    const rows = [...byP.entries()].map(([pid, its]) => ({ pid, its: its.sort((a, z) => (a.k ?? 1e9) - (z.k ?? 1e9) || a.ord - z.ord) }));
+    rows.sort((a, z) => (a.its[0].k ?? 1e9) - (z.its[0].k ?? 1e9) || displayName(m.byId.get(a.pid)).localeCompare(displayName(m.byId.get(z.pid))));
     if (!rows.length) { put(list, H('p', { class: 'muted' }, b.items.length ? 'Nothing matches the filter.' : 'No one is linked to this place yet.')); return; }
     put(list, H('ul', { class: 'pl-people' }, rows.map(({ pid, its }) => {
       const p = m.byId.get(pid);

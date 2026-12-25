@@ -994,6 +994,8 @@ button.pill:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px
   --map-coast: #dcd9d2;
   --map-halo: rgba(255,255,255,.92);
   --map-country: #a3a19b;
+  --map-river: #a8bccb;
+  --map-town: #8f8d88;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -1003,6 +1005,8 @@ button.pill:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px
     --map-coast: #33322f;
     --map-halo: rgba(20,20,20,.9);
     --map-country: #6e6d69;
+    --map-river: #3f5566;
+    --map-town: #85837e;
   }
 }
 .map, .map-ui { display: none; }
@@ -1015,7 +1019,8 @@ button.pill:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px
   cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
 }
 .map.dragging { cursor: grabbing; }
-.m-country { fill: var(--map-land); stroke: var(--map-coast); stroke-width: 0.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.m-country { fill: var(--map-land); stroke: none; fill-rule: nonzero; }
+.m-coast { fill: none; stroke: var(--map-coast); stroke-width: 0.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .m-border { fill: none; stroke: var(--map-border); stroke-width: 0.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .m-country-l { font: 500 10px var(--sans); letter-spacing: 0.16em; fill: var(--map-country); text-anchor: middle; pointer-events: none; }
 
@@ -1135,3 +1140,26 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
   .panel.sheet-peek .sheet-title { opacity: 1; transform: none; }
   .panel.sheet-peek .sheet-head { cursor: pointer; }
 }
+
+/* ---- Map detail (1:10m, zoomed in): rivers, lakes, coasts, borders, towns, regions ---- */
+.m-land10 { fill: var(--map-land); stroke: none; display: none; }
+.m-coast10 { fill: none; stroke: var(--map-coast); stroke-width: 0.7; vector-effect: non-scaling-stroke; stroke-linejoin: round; display: none; }
+.m-border10 { fill: none; stroke: var(--map-border); stroke-width: 0.7; vector-effect: non-scaling-stroke; stroke-linejoin: round; display: none; }
+.map.hi .m-land10, .map.hi .m-coast10, .map.hi .m-border10 { display: inline; }
+.map.hi .m-country, .map.hi .m-land110, .map.hi .m-coast, .map.hi .m-border { display: none; }
+.m-lake { fill: var(--map-water); stroke: var(--map-river); stroke-width: 0.5; vector-effect: non-scaling-stroke; display: none; }
+.m-river { fill: none; stroke: var(--map-river); stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; display: none; }
+.m-river.r1 { stroke-width: 1.1; }
+.m-river.r2 { stroke-width: 0.8; }
+.m-river.r3 { stroke-width: 0.6; }
+.map.zr1 .r1, .map.zr2 .r2, .map.zr3 .r3 { display: inline; }
+.m-town { pointer-events: none; }
+.m-town circle { fill: var(--map-town); }
+.m-town text { font: 400 10.5px var(--sans); fill: var(--map-town); paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round; }
+.m-region { font: italic 400 11px var(--serif); letter-spacing: 0.24em; fill: var(--map-country); text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round; }
+
+/* Timeline: undated events under their own heading */
+.timeline li.t-sub { display: block; padding: 10px 0 6px 76px; font: 700 10px var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink3); }
+.timeline li.t-sub::before { display: none; }
+/* "Show in tree" (on the map): a tiny pedigree glyph */
+.pill-tree .pill-ico { width: 12px; height: 12px; fill: none; stroke: var(--ink2); stroke-width: 1.2; stroke-linejoin: round; flex: none; }

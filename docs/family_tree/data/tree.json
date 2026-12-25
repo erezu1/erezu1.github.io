@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T00:19:09Z",
+    "updated": "2026-12-25T00:21:19Z",
     "status": "Research in progress: 189 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -6794,7 +6794,7 @@
       "father": "israel_katz_sr",
       "mother": null,
       "confidence": "probable",
-      "notes": "Named as father on a Page of Testimony for Chaim Ben Zion Katz filed by a grandchild. Son of Israel. Owned a house on Linkovskaya St., Pasvitinys (1915); voter there in 1906. Lead: Peshe Kats, daughter of Mortkhel, of Pasvitinys (married in Pakruojis in 1907), probably a granddaughter through Shalom's brother Mortkhel.",
+      "notes": "Named as father on a Page of Testimony for Chaim Ben Zion Katz filed by a grandchild. Son of Israel. Owned a house on Linkovskaya St., Pasvitinys (1915); voter there in 1906. Peshe Kats, daughter of Mortkhel (married in Pakruojis in 1907), turned out to be of Anykščiai, so the link to Shalom's brother Mortkhel is now weak. Bluma's maiden name is in no indexed record.",
       "events": [],
       "sources": [
         "yadvashem",
@@ -6894,7 +6894,7 @@
       "father": "izrael_breshch",
       "mother": "bassia_breshch",
       "confidence": "probable",
-      "notes": "Glika's father. The Linkuva family lists of 1868, 1883 and 1908 show him as the son of Izrael son of Movsha and Bassia; he was 21 in 1868, and his wife was Golde. Earlier versions of this tree made him the son of Itsik son of Shimel; the revision lists show that Itsik had a different family, so that line has been detached (kept below as possible relatives). Daughters married in Linkuva in 1888 and 1893 are also recorded as daughters of Shmuel.",
+      "notes": "Glika's father. The Linkuva family lists of 1868, 1883 and 1908 show him as the son of Izrael son of Movsha and Bassia; he was 21 in 1868, and his wife was Golde. Earlier versions of this tree made him the son of Itsik son of Shimel; the revision lists show that Itsik had a different family, so that line has been detached (kept below as possible relatives). Daughters married in Linkuva in 1888 and 1893 are also recorded as daughters of Shmuel. Children from the Linkuva births and deaths: Dvara (Dveire Rashe), b. 2 Feb 1872; Movsha, b. 22 Mar 1874, d. 7 May 1874; Tuibe Leia, d. 1882 aged 1. He received a passport in Feb 1915, aged 62. Golde's father is left blank in every birth entry.",
       "events": [],
       "sources": [
         "yadvashem",
@@ -6991,12 +6991,12 @@
       },
       "death": {
         "date": "1944-07-27",
-        "place": "Johannesburg (West Park Cemetery)"
+        "place": "Johannesburg (buried West Park)"
       },
       "father": null,
       "mother": null,
       "confidence": "probable",
-      "notes": "Named as her father on Rachel's headstone. An Abel Jankelowitz was sued in Cape Town in 1904 (KAB CSC 2/2/1/260/93); if he is ours, the family reached South Africa between 1892 and 1904.",
+      "notes": "Named as her father on Rachel's headstone. An Abel Jankelowitz was sued in Cape Town in 1904 (KAB CSC 2/2/1/260/93); if he is ours, the family reached South Africa between 1892 and 1904. Lead: a Transvaal naturalisation file for \"A. Jankelowitz\", 1905 (TAB CS 577/2564), probably his, which would give his birthplace and arrival. Nathan Jankelowitz (d. 1949, West Park) may be a brother or son.",
       "events": [],
       "sources": [
         "gravez",
@@ -8667,7 +8667,7 @@
       },
       "death": {
         "date": "1945-06-14",
-        "place": "Johannesburg (West Park Cemetery)"
+        "place": "Johannesburg (buried West Park)"
       },
       "father": null,
       "mother": null,
@@ -8773,7 +8773,7 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Recorded in Linkuva in 1868 (aged 38, brother of the head, Abram Wulf son of Movsha), 1883 (aged 58) and 1908 as \"Izrael son of Movsha\". His son Shmuel was 21 in 1868.",
+      "notes": "Recorded in Linkuva in 1868 (aged 38, brother of the head, Abram Wulf son of Movsha), 1883 (aged 58) and 1908 as \"Izrael son of Movsha\". His son Shmuel was 21 in 1868. Alive in 1893 (Linkuva box-tax list).",
       "events": [],
       "sources": [
         "litvaksig"
@@ -8865,7 +8865,7 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "c. 1873",
+        "date": "1872-02-02",
         "place": "Linkuva"
       },
       "death": null,
@@ -9282,7 +9282,7 @@
       "relation": "",
       "confidence": "possible",
       "occupation": "",
-      "notes": "Head of Linkuva household 293/11 in the 1834 revision list, son of Abram (b. c.1750s–60s), with sons Movsha, Leyzer (b. c.1817–19) and Itsik. His brothers Shymel and Iosel are also sons of Abram (Shymel's wife Sora Ryva née Goldfus). Probable father of Movsha.",
+      "notes": "Head of Linkuva household 293/11 in the 1834 revision list, son of Abram (b. c.1750s–60s), with sons Movsha, Leyzer (b. c.1817–19) and Itsik. His brothers Shymel and Iosel are also sons of Abram (Shymel's wife Sora Ryva née Goldfus). Probable father of Movsha. An \"Ovsei son of Abram\" died in Linkuva on 4 Feb 1892 aged 90, but a second, younger Ovsei (aged 40 in 1859) lived there too, so that death cannot safely be assigned to him. Elka daughter of Ovsei (d. 1884, aged 63) was probably Movsha's sister.",
       "events": [],
       "sources": [
         "litvaksig"
@@ -10506,38 +10506,8 @@
       ]
     },
     {
-      "time": "2026-12-24T23:44:21Z",
-      "text": "Round 2 of the research started: six agents are reading the original registers for Nuchem's Bochnia birth and the Fluhr/Frisch line, Shimon Zinger's Pińczów birth, the Kampf and Süsskind families of Szczucin, Samuel and Sprynca Urbach's deaths, the Breshch, Katz and Jankelowitz lines in Lithuania, and Leah Klein's and Azriel Yuta's parents.",
-      "links": [
-        {
-          "text": "Nuchem's",
-          "id": "chaim_nachum_flor"
-        },
-        {
-          "text": "Shimon Zinger",
-          "id": "shimon_zinger"
-        },
-        {
-          "text": "Samuel",
-          "id": "samuel_urbach"
-        },
-        {
-          "text": "Sprynca",
-          "id": "sprynca_urbach"
-        },
-        {
-          "text": "Leah Klein",
-          "id": "leah_klein"
-        },
-        {
-          "text": "Azriel Yuta",
-          "id": "azriel_yuta"
-        }
-      ]
-    },
-    {
       "time": "2026-12-24T23:46:18Z",
-      "text": "Flur, round 2: Jakób Fluhr's and Beile's death acts were re-read column by column and name no parents, and Nuchem's 1870 Bochnia birth is not online, so the link stays probable. New: a Yad Vashem Page (scan checked) for Yosef Flor of Bochnia, b. 1855, an iron-shop owner killed in 1940 struggling with two Germans. Same trade and family names as Jakób, so probably his brother and Nuchem's uncle.",
+      "text": "Flur: Jakób Fluhr's and Beile's death acts were re-read column by column and name no parents, and Nuchem's 1870 Bochnia birth is not online, so the link stays probable. New: a Yad Vashem Page (scan checked) for Yosef Flor of Bochnia, b. 1855, an iron-shop owner killed in 1940 struggling with two Germans. Same trade and family names as Jakób, so probably his brother and Nuchem's uncle.",
       "links": [
         {
           "text": "Jakób Fluhr",
@@ -10555,7 +10525,7 @@
     },
     {
       "time": "2026-12-24T23:47:31Z",
-      "text": "Urbach, round 2: Samuel and Sprynca are not in the Kraków death index for 1914 or the indexed years 1915–36, and the 1899–1913 books have no online index. Two weak leads recorded: a Kraków grave of \"Smiel\" Urbach (New Cemetery 4/24/29), and Tauba Gitla Urbach, b. 1879 in Chrzanów, possibly Reizel's younger sister.",
+      "text": "Urbach: Samuel and Sprynca are not in the Kraków death index for 1914 or the indexed years 1915–36, and the 1899–1913 books have no online index. Two weak leads recorded: a Kraków grave of \"Smiel\" Urbach (New Cemetery 4/24/29), and Tauba Gitla Urbach, b. 1879 in Chrzanów, possibly Reizel's younger sister.",
       "links": [
         {
           "text": "Samuel",
@@ -10573,7 +10543,7 @@
     },
     {
       "time": "2026-12-24T23:50:15Z",
-      "text": "Lithuania, round 2: Movsha Breshch found in the 1818 Linkuva list as \"Movsha son of Govsei\", so the line now runs to his father Ovsei son of Abram (b. c.1784) and mother Toube, with Movsha's wife Ryvke. The step from Movsha to Izrael is likely but not proven: the 1883 list, as indexed, enters Izrael as a son of Movsha and nephew of Ovsei's son Leyzer. Golde's maiden name is in the one gap in the Linkuva marriage index (1867–68).",
+      "text": "Lithuania: Movsha Breshch found in the 1818 Linkuva list as \"Movsha son of Govsei\", so the line now runs to his father Ovsei son of Abram (b. c.1784) and mother Toube, with Movsha's wife Ryvke. The step from Movsha to Izrael is likely but not proven: the 1883 list, as indexed, enters Izrael as a son of Movsha and nephew of Ovsei's son Leyzer. Golde's maiden name is in the one gap in the Linkuva marriage index (1867–68).",
       "links": [
         {
           "text": "Movsha Breshch",
@@ -10603,7 +10573,7 @@
     },
     {
       "time": "2026-12-24T23:54:56Z",
-      "text": "Szczucin, round 2: four birth entries from 1861–66, read from the scans, name Eliasz Kampf's parents as Josel (Józef) and Beile and Leja's as Izaak and Freide Süsskind of Wólka Mędrzechowska. They confirm Berish as Eliasz's son (b. 25 Apr 1863 at Odmęt), show Eliasz was an innkeeper there, and date the civil marriage to 18 Feb 1899. Józef had died by 1861. No earlier generation is in the surviving registers, which begin in 1849.",
+      "text": "Szczucin: four birth entries from 1861–66, read from the scans, name Eliasz Kampf's parents as Josel (Józef) and Beile and Leja's as Izaak and Freide Süsskind of Wólka Mędrzechowska. They confirm Berish as Eliasz's son (b. 25 Apr 1863 at Odmęt), show Eliasz was an innkeeper there, and date the civil marriage to 18 Feb 1899. Józef had died by 1861. No earlier generation is in the surviving registers, which begin in 1849.",
       "links": [
         {
           "text": "Eliasz Kampf",
@@ -10637,34 +10607,8 @@
     },
     {
       "time": "2026-12-24T23:55:23Z",
-      "text": "Zinger/Laks, round 2: Shimon Zinger is not in the Pińczów births of 1853–55 (every index entry read), so he was born elsewhere. A Pacanów lead links both families: the Miodowniks of Pińczów came from Pacanów, where a large Zynger family also lived and an Ezryel Miodownik died in 1878. Gitla Miodownik's son-in-law Shimon later lived in Szczucin, 10 km away.",
+      "text": "Zinger/Laks: Shimon Zinger is not in the Pińczów births of 1853–55 (every index entry read), so he was born elsewhere. A Pacanów lead links both families: the Miodowniks of Pińczów came from Pacanów, where a large Zynger family also lived and an Ezryel Miodownik died in 1878. Gitla Miodownik's son-in-law Shimon later lived in Szczucin, 10 km away.",
       "links": [
-        {
-          "text": "Shimon Zinger",
-          "id": "shimon_zinger"
-        },
-        {
-          "text": "Gitla Miodownik",
-          "id": "gitla_miodownik"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-24T23:56:30Z",
-      "text": "Round 3 started on five branches, working round 2's leads and searching every surname variant (Urbach as Orbach and Auerbach, Flur as Fluhr and Flohr, and more): Yosef Flor's second Yad Vashem Page and the Frisch deaths; the 1900–13 Kraków death books for Samuel and Sprynca; Pacanów for Shimon Zinger and Gitla Miodownik; the earliest Szczucin births for the Kampfs; and Katz, Jankelowitz and Breshch records in Lithuania and South Africa.",
-      "links": [
-        {
-          "text": "Yosef Flor",
-          "id": "jakob_fluhr"
-        },
-        {
-          "text": "Samuel",
-          "id": "samuel_urbach"
-        },
-        {
-          "text": "Sprynca",
-          "id": "sprynca_urbach"
-        },
         {
           "text": "Shimon Zinger",
           "id": "shimon_zinger"
@@ -10677,7 +10621,7 @@
     },
     {
       "time": "2026-12-25T00:00:41Z",
-      "text": "Friedman, round 2: Leib Hersch Friedman's death found in the Volovets register (scan checked). He died of typhus on 9 Jan 1885, aged 35, and his parents are named: Chaim Ber and Freide (née Katz?), a new generation on the Friedman line. Regina Yuta's 1921 manifest reads \"Uncle Abraham Mohr, 3781 3d Ave\", which supports Jenny Klein as Leah's sister.",
+      "text": "Friedman: Leib Hersch Friedman's death found in the Volovets register (scan checked). He died of typhus on 9 Jan 1885, aged 35, and his parents are named: Chaim Ber and Freide (née Katz?), a new generation on the Friedman line. Regina Yuta's 1921 manifest reads \"Uncle Abraham Mohr, 3781 3d Ave\", which supports Jenny Klein as Leah's sister.",
       "links": [
         {
           "text": "Leib Hersch Friedman",
@@ -10708,7 +10652,7 @@
     },
     {
       "time": "2026-12-25T00:13:35Z",
-      "text": "Szczucin, round 3: every page of the 1849–57 births and 1850–62 marriages was read. They are incomplete later copies without grandparents, so Józef and Beile Kampf and Izaak and Freida Süsskind stay the earliest on this line. The other Süsskind family of the district (Israel and Mirel of Zabrnie) may be kin of Izaak; that is unproven.",
+      "text": "Szczucin: every page of the 1849–57 births and 1850–62 marriages was read. They are incomplete later copies without grandparents, so Józef and Beile Kampf and Izaak and Freida Süsskind stay the earliest on this line. The other Süsskind family of the district (Israel and Mirel of Zabrnie) may be kin of Izaak; that is unproven.",
       "links": [
         {
           "text": "Józef and Beile Kampf",
@@ -10722,7 +10666,7 @@
     },
     {
       "time": "2026-12-25T00:15:58Z",
-      "text": "Urbach, round 3: searched under Urbach, Auerbach and Orbach. Samuel and Sprynca are not in the Kraków death indexes for 1930–33 or the part of the 1903 death book read by hand, and Reizel did not die in Kraków in 1915–36. Tauba Gitla Urbach (b. 1879) turned out to be née Maltzer, so not Reizel's sister. Samuel was still a Chrzanów merchant in 1903, so his death is most likely in the Chrzanów books, which are not online.",
+      "text": "Urbach: searched under Urbach, Auerbach and Orbach. Samuel and Sprynca are not in the Kraków death indexes for 1930–33 or the part of the 1903 death book read by hand, and Reizel did not die in Kraków in 1915–36. Tauba Gitla Urbach (b. 1879) turned out to be née Maltzer, so not Reizel's sister. Samuel was still a Chrzanów merchant in 1903, so his death is most likely in the Chrzanów books, which are not online.",
       "links": [
         {
           "text": "Samuel",
@@ -10740,7 +10684,7 @@
     },
     {
       "time": "2026-12-25T00:19:09Z",
-      "text": "Round 3: Ruchel Friedman was née Roth. Her 1918 death entry (index) names her parents Jozsef Roth and Freide Grosz, a new generation on the Friedman line. On the Zinger line, Ezryel Miodownik, cantor of the Pacanów synagogue (d. 1878, scan checked), and his wife Mirla are probably Gitla Miodownik's parents; possible until a record names her.",
+      "text": "Ruchel Friedman was née Roth. Her 1918 death entry (index) names her parents Jozsef Roth and Freide Grosz, a new generation on the Friedman line. On the Zinger line, Ezryel Miodownik, cantor of the Pacanów synagogue (d. 1878, scan checked), and his wife Mirla are probably Gitla Miodownik's parents; possible until a record names her.",
       "links": [
         {
           "text": "Ruchel Friedman",
@@ -10765,6 +10709,28 @@
         {
           "text": "Gitla Miodownik",
           "id": "gitla_miodownik"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:21:19Z",
+      "text": "Lithuania: Shmuel Breshch's children Dvara (b. 1872), Movsha (1874) and Tuibe Leia (d. 1882) found in the Linkuva books, but Golde's father is left blank in every entry. The Peshe Kats lead turned out to be of Anykščiai, which weakens it. Abel Nathan Jankelowitz's 1944 burial at West Park is confirmed, and a 1905 Transvaal naturalisation file is the best lead to his birthplace.",
+      "links": [
+        {
+          "text": "Shmuel Breshch",
+          "id": "shmuel_breshtz"
+        },
+        {
+          "text": "Dvara",
+          "id": "breshch_dveire"
+        },
+        {
+          "text": "Golde's",
+          "id": "golda_breshtz"
+        },
+        {
+          "text": "Abel Nathan Jankelowitz",
+          "id": "abba_natan_yankelovich"
         }
       ]
     }

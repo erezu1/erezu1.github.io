@@ -185,6 +185,22 @@
    ],
    "used": true
   },
+  "pacanow": {
+   "id": "pacanow",
+   "name": "Pacanów",
+   "local_names": [
+    "Pacanów",
+    "Patshanov"
+   ],
+   "modern_name": "Pacanów",
+   "country": "Poland",
+   "lat": 50.4,
+   "lon": 21.043,
+   "aliases": [
+    "pacanow"
+   ],
+   "used": true
+  },
   "warsaw": {
    "id": "warsaw",
    "name": "Warsaw",
@@ -1220,6 +1236,12 @@
    ],
    "detail": "Witwatersrand Local Division"
   },
+  "Johannesburg (buried West Park)": {
+   "ids": [
+    "johannesburg"
+   ],
+   "detail": "buried West Park"
+  },
   "Johannesburg, South Africa (implied)": {
    "ids": [
     "johannesburg"
@@ -1255,7 +1277,8 @@
    "ids": [
     "dzhusaly"
    ],
-   "detail": "Korean kolkhoz near Dzhusaly"
+   "detail": "Korean kolkhoz near Dzhusaly",
+   "near": true
   },
   "Kraków": {
    "ids": [
@@ -1416,7 +1439,14 @@
    "ids": [
     "szczucin"
    ],
-   "detail": "Odmęt, near Szczucin"
+   "detail": "Odmęt, near Szczucin",
+   "near": true
+  },
+  "Pacanów": {
+   "ids": [
+    "pacanow"
+   ],
+   "detail": ""
   },
   "Pasvitinys area, Lithuania": {
    "ids": [
