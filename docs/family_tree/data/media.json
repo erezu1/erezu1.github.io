@@ -2531,32 +2531,20 @@
      "evidence_source_contains": "Bochnia Jewish births 1889"
     },
     {
-     "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
-     "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
-     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
-     "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
-     "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
-     "evidence_source_contains": "deaths 1916, akt 459"
-    },
-    {
-     "src": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
-     "thumb": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
-     "link": "https://collections.yadvashem.org/en/names/5626832",
-     "caption": "Yad Vashem Page of Testimony for Yosef Flor of Bochnia, b. 1855: iron-shop owner near the salt mine, wife Mindel, nine children, killed 1940. Probably Jakób's brother (submitter details cropped off)",
-     "source": "Yad Vashem, Hall of Names",
-     "evidence_source_contains": "5626832"
-    }
-   ]
-  },
-  "jozef_flor": {
-   "images": [
-    {
      "src": "media/archives/krakow_1904_death_19_henia_fluhr.jpg",
      "thumb": "media/archives/krakow_1904_death_19_henia_fluhr.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719858",
      "caption": "Kraków deaths 1904 no. 19: Henia Fluhr of Bochnia, aged 8, daughter of Józef",
      "source": "Archiwum Narodowe w Krakowie 29/1472",
      "evidence_source_contains": "Kraków Jewish deaths 1904"
+    },
+    {
+     "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
+     "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
+     "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "deaths 1916, akt 459"
     },
     {
      "src": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
@@ -2753,18 +2741,6 @@
      "caption": "Pińczów deaths 1906 no. 10 (Russian): Avraam-Simcha Laks, aged 76, son of Mendel and Frajdla-Estera",
      "source": "Archiwum Państwowe w Kielcach 21/2341, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "Pińczów Jewish civil register 1906"
-    }
-   ]
-  },
-  "henia_fluhr": {
-   "images": [
-    {
-     "src": "media/archives/krakow_1904_death_19_henia_fluhr.jpg",
-     "thumb": "media/archives/krakow_1904_death_19_henia_fluhr.jpg",
-     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719858",
-     "caption": "Kraków deaths 1904 no. 19: Henia Fluhr of Bochnia, aged 8, daughter of Józef",
-     "source": "Archiwum Narodowe w Krakowie 29/1472",
-     "evidence_source_contains": "Kraków Jewish deaths 1904"
     }
    ]
   }

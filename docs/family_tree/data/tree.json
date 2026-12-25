@@ -3,7 +3,7 @@
     "title": "The Urbach Family",
     "root": "erez",
     "updated": "2026-12-25T00:46:59Z",
-    "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "status": "Research in progress: 192 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -8612,111 +8612,6 @@
       ]
     },
     {
-      "id": "itsik_breshch",
-      "name": "Itsik Breshch",
-      "hebrew": "יצחק ברשץ",
-      "sex": "M",
-      "birth": {
-        "date": "c. 1825",
-        "place": "Linkuva"
-      },
-      "death": {
-        "date": "before 1883",
-        "place": ""
-      },
-      "father": "shimel_breshch_sr",
-      "mother": null,
-      "spouse": null,
-      "relation": "Breshch of Linkuva, possibly related (not an ancestor)",
-      "confidence": "possible",
-      "occupation": "",
-      "notes": "Detached: the revision lists show that Glika's father Shmuel was the son of Izrael son of Movsha, not of Itsik. This Breshch family of Linkuva may still be related.",
-      "events": [],
-      "sources": [
-        "jg_lithuania_sa"
-      ],
-      "evidence": [
-        {
-          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
-          "url": "https://www.jewishgen.org/databases/Lithuania/",
-          "match": "likely",
-          "claim": "Named as father of Shimel in the Linkuva revision lists; listed as deceased in 1883",
-          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
-          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
-        }
-      ]
-    },
-    {
-      "id": "shimel_breshch_sr",
-      "name": "Shimel Breshch",
-      "hebrew": "",
-      "sex": "M",
-      "birth": {
-        "date": "c. 1795–1800",
-        "place": "Linkuva"
-      },
-      "death": {
-        "date": "1878",
-        "place": "Linkuva"
-      },
-      "father": "abram_breshch",
-      "mother": null,
-      "spouse": null,
-      "relation": "Breshch of Linkuva, possibly related (not an ancestor)",
-      "confidence": "possible",
-      "occupation": "",
-      "notes": "Detached: the revision lists show that Glika's father Shmuel was the son of Izrael son of Movsha, not of Itsik. This Breshch family of Linkuva may still be related.",
-      "events": [],
-      "sources": [
-        "jg_lithuania_sa"
-      ],
-      "evidence": [
-        {
-          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
-          "url": "https://www.jewishgen.org/databases/Lithuania/",
-          "match": "likely",
-          "claim": "Linkuva revision lists: Itsik and Marek, sons of Shimel; Shimel son of Abram died 1878",
-          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
-          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
-        }
-      ]
-    },
-    {
-      "id": "abram_breshch",
-      "name": "Abram Breshch",
-      "hebrew": "",
-      "sex": "M",
-      "birth": {
-        "date": "late 1700s",
-        "place": "Linkuva"
-      },
-      "death": {
-        "date": "1868",
-        "place": "Linkuva"
-      },
-      "father": null,
-      "mother": null,
-      "spouse": null,
-      "relation": "Breshch of Linkuva, possibly related (not an ancestor)",
-      "confidence": "possible",
-      "occupation": "",
-      "notes": "Detached: the revision lists show that Glika's father Shmuel was the son of Izrael son of Movsha, not of Itsik. This Breshch family of Linkuva may still be related.",
-      "events": [],
-      "sources": [
-        "jg_lithuania_sa"
-      ],
-      "evidence": [
-        {
-          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
-          "url": "https://www.jewishgen.org/databases/Lithuania/",
-          "match": "likely",
-          "claim": "Linkuva revision lists: Shimel son of Abram; Abram died 1868",
-          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
-          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
-        }
-      ]
-    },
-    {
       "id": "bessie_jankelowitz",
       "name": "Pesse (Pessa Mary, Bessie May) Jankelowitz née Isahowitz",
       "hebrew": "",
@@ -8784,7 +8679,7 @@
       "relation": "",
       "confidence": "possible",
       "occupation": "",
-      "notes": "Movsha son of Ovsei (Govsei), recorded in Linkuva in 1818 (as \"BRESTZ, Movsha son of Govsei\", aged 14 by the 1834 list) and in 1834 in his father's household with his wife Ryvke. Father of Izrael and Wulf Abram: the 1883 Linkuva list enters them as sons of Movsha and nephews of Leyzer son of Ovsey, in the same household as Leyzer and Itsik, sons of Ovsey. Likely, not proven: the index marks that relationship with \"?\", and the original page (FamilySearch film 102371886, pp.7–8, reg. 8) needs a login to read.",
+      "notes": "Movsha son of Ovsei (Govsei), recorded in Linkuva in 1818 (as \"BRESTZ, Movsha son of Govsei\", aged 14 by the 1834 list) and in 1834 in his father's household with his wife Ryvke. Father of Izrael and Wulf Abram: the 1883 Linkuva list enters them as sons of Movsha and nephews of Leyzer son of Ovsey, in the same household as Leyzer and Itsik, sons of Ovsey. Likely, not proven: the index marks that relationship with \"?\", and the original page (FamilySearch film 102371886, pp.7–8, reg. 8) needs a login to read. Other Breshch men of Linkuva, Itsik, his father Shimel and grandfather Abram, were once thought to be Glika's line. The revision lists show they were a different Breshch family, possibly related.",
       "events": [],
       "sources": [
         "litvaksig"
@@ -8813,6 +8708,30 @@
           "claim": "Izrael and Wulf Abram, sons of Movsha, entered as \"Leyzer's? nephew\" in the household of Leyzer and Itsik, sons of Ovsey",
           "data": "1883 reg. 8 (one extended household): Abram son of Shimel (head, d.1868) and his descendants; then 'Relative' Leyzer son of Ovsey 64 (55 at last revision; former reg. 94 in 1874) with son Abram 23; Itsik son of Ovsey, 'Leyzer's brother' (runaway 1879) with son Zelik; Izrael son of Movsha 58 (38), 'Leyzer's? nephew; previous registration number 18 in 1868', with son Shmuel 30, wife Base 52 (died), Shmuel's wife Golde 36 and children Chana Rivke, Dveyre, Geshke, Gena, Movsh; Wulf Abram son of Movsha 58 (43), 'Leyzer's? nephew; Izrael's brother', with wife Freyda and sons Avzer, Berel, Tsalel, David. 1908: reg. 17 Leyzer son of Ovsey 89; reg. 18 Itsik son of Ovsey (missing); reg. 19 Izrail son of Movsha 83 with Shmuel 55, Golda 61, Gena 23; reg. 20 Wulf Abram son of Movsha 83 and family. All four come from reg. 8 of 1887. 1834 reg. 293/11: Ovsei son of Abram 50 (32 in 1816), wife Toube 55, sons Movsha 30 (14 in 1818) with wife Ryvke 31 and Leizer 17, Leizer's wife Rokhel 18; grandsons Shmuel son of Movsha 8 and Beitselel son of Movsha 1.",
           "reason": "Leyzer son of Ovsey of 1883/1908 is the Leizer son of Ovsei, aged 17 in 1834 (ages 55 in 1874, 64 in 1883 and 89 in 1908 all give b. c.1817-19). The indexer read the 1883 relationship of Izrael and Wulf Abram as 'Leyzer's nephew' (with a query mark), and the family sat in one registration with Leyzer and his brother Itsik from at least 1874-1883 to 1887, splitting into consecutive numbers 17-20 in 1908. The only Movsha among Leyzer's brothers is Movsha son of Ovsei (b. c.1804, wife Ryvke). So Movsha, father of Izrael and Wulf Abram, is very probably Movsha son of Ovsei son of Abram. Caveats: (1) Izrael (b. c.1825-30) and Wulf Abram (b. c.1825) are NOT in Movsha's 1834 household as indexed, which lists only sons Shmuel 8 and Beitselel 1 (boys were often concealed from conscription lists in 1834); (2) the '?' marks. Wulf Abram carries the name of Ovsei's father Abram, and named a son Tsalel (= Beitselel), which fits this family."
+        },
+        {
+          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "weak",
+          "claim": "(other Breshch family) Named as father of Shimel in the Linkuva revision lists; listed as deceased in 1883",
+          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
+          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
+        },
+        {
+          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "weak",
+          "claim": "(other Breshch family) Linkuva revision lists: Itsik and Marek, sons of Shimel; Shimel son of Abram died 1878",
+          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
+          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
+        },
+        {
+          "source": "JewishGen / LitvakSIG - Lithuania Revision Lists (Linkuva 1874 and 1883 revision lists, KRA I-214/1/1 and I-214/1/4)",
+          "url": "https://www.jewishgen.org/databases/Lithuania/",
+          "match": "weak",
+          "claim": "(other Breshch family) Linkuva revision lists: Shimel son of Abram; Abram died 1868",
+          "data": "1874 Linkuva: BRESHCH, Shimel | Itsik | Head of Household | 23 | previous registration number 66; transferred. -- 1883 Linkuva household of Marek son of Shimel (62): BRESHCH, Itsik | Shimel | Brother | Died || BRESHCH, Shimel | Itsik | Nephew | 33 / 23 | previous registration number 15 in 1873; transferred to Pasvitinys",
+          "reason": "Clear chain within the same revision lists, and the transfer to Pasvitinys ties the Linkuva family to the 1897 Pasvitinys carrier Shimel son of Itsyk."
         }
       ]
     },
@@ -9173,7 +9092,7 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "Iron merchant in Bochnia (1908); former merchant, Kraków (1915)",
-      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Yosef Flor's Page of Testimony (filed by his daughter Sara Monderer, 1956) gives his parents as \"unknown\", so the brother link is still open.",
+      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Possible brother: Józef (Yosef) Flor, born 1855, also an iron-shop owner in Bochnia, killed in 1940. His daughter Sara Monderer's Page of Testimony (1956) gives his parents as \"unknown\", so the link is unproven. His daughter Henia, aged 8, died in Kraków in 1904.",
       "events": [
         {
           "date": "1885-07-30",
@@ -9223,6 +9142,14 @@
           "claim": "Probable brother of Jakób: Yosef Flor, b. 1855, of Bochnia, owner of an iron shop by the salt mine, wife Mindel, nine children, killed in 1940 in a struggle with two Germans",
           "data": "Read from the Page image (Hebrew). 5626832: surname פלור, first name יוסף, male; age at death 85; born 1855; Polish; wife מינדל (Mindel); married; 9 children; permanent residence Bochnia, address 'near the salt mine' (ע\"י מכרה המלח); profession בעל חנות לברזל (owner of an iron shop, ironmonger); residence before deportation Bochnia; wartime: murdered during a struggle with two Germans [at/over] his shop; died 1940, Bochnia. Father and mother fields EMPTY. 414284 (index): Jozef Flors/Flur, b. 1852 Bochnia, merchant, wife Rivka née Baradovitz, died 1942 Bochnia; submitter Sara Monderer, daughter; no parents in the index.",
           "reason": "Chain: (1) This is the Józef Flur of Bochnia known from JRI (wife Mindel Koss; children Hirsch Leib c.1878 to Henne 1896, including Doba Nicha 1887 and Chwula 1892); Mindel's name and Bochnia match, and Rivka (b. 1882 per YV 402909) is evidently a later wife. (2) He was an iron-shop owner in Bochnia, the same rare trade as Jakób Fluhr, 'iron merchant in Bochnia' (1908 marriage of Chawe Frisch). (3) He was about 7-10 years younger than Jakób (b. c.1845). (4) Both men named a daughter Doba Nicha within two years (Jakób 1885, Józef 1887), which points to a recently deceased common female ancestor (a mother or grandmother) named Doba Nicha. Together this makes Józef very probably Jakób's younger brother (possibly a first cousin), i.e. Nuchem's uncle. NOT proven: neither Page names his parents. His descendants (Monderer / Mat family, Israel) are a possible living source for the parents' names."
+        },
+        {
+          "source": "ANK · Kraków Jewish deaths 1904, act 19 (unit 9719858, scan 7)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719858",
+          "match": "weak",
+          "claim": "Henia Fluhr of Bochnia, aged 8, daughter of Józef (probably Jakób's brother), died in Kraków on 13 Jan 1904",
+          "data": "",
+          "reason": "Read from the scan by the research agent."
         }
       ]
     },
@@ -9936,84 +9863,6 @@
           "reason": "Name 'Abram Simcha/Szymcha Laks' (double name stated explicitly), Pińczów, age 76 gives birth c.1829-30, matching Abram Szymcha Lax aged 25 in Oct 1853 (Beila's birth) and Simcha Abram Laks aged 45 in March 1875 (Hersz Lemel's birth). NEW GENERATION: his parents are MENDEL and FRAJDLA-ESTERA LAKS. Mendel is very probably Mendel LAX who died in Pińczów in 1849 (JRI 1849 D 77, not yet read), and Beila named her first son Mendel (1875) after this grandfather, who was dead by then. The 1817 Pińczów birth of Maria Rayzel Lax, daughter of Mendel and Frayda Leyzer (Geneteka), points to the same couple, which would make Frajdla's maiden name LEYZER (likely, not proven). The act's silence on a spouse suggests that Gitla had died before April 1906 (she is not indexed among Pińczów deaths 1878-85, 18"
         }
       ]
-    },
-    {
-      "id": "jozef_flor",
-      "name": "Józef (Yosef) Flor",
-      "hebrew": "יוסף פלור",
-      "other_names": [
-        "Józef Fluhr",
-        "Jozef Flor"
-      ],
-      "sex": "M",
-      "birth": {
-        "date": "1855",
-        "place": "Bochnia"
-      },
-      "death": {
-        "date": "1940",
-        "place": "Bochnia area (Holocaust)"
-      },
-      "father": null,
-      "mother": null,
-      "spouse": null,
-      "relation": "Possible brother of Jakób Fluhr",
-      "confidence": "possible",
-      "occupation": "Owner of an iron shop in Bochnia",
-      "notes": "An iron-shop owner of Bochnia, like Jakób Fluhr, and probably his brother, which would make him Nuchem Flor's uncle. Not proven: his daughter Sara Monderer's Page of Testimony (1956) gives his parents as \"unknown\". His second wife was Rivka née Baradovitz; he had 7 children. His daughter Henia, aged 8, died in Kraków in 1904.",
-      "events": [
-        {
-          "date": "1904-01-13",
-          "place": "Kraków",
-          "type": "event",
-          "text": "His daughter Henia, aged 8, dies in Kraków"
-        }
-      ],
-      "sources": [],
-      "evidence": [
-        {
-          "source": "Yad Vashem · Page of Testimony 5626832 (Yosef Flor, Bochnia; filed 1999 by his grandson)",
-          "url": "https://collections.yadvashem.org/en/names/5626832",
-          "match": "likely",
-          "claim": "Probable brother of Jakób: Yosef Flor, b. 1855, of Bochnia, owner of an iron shop by the salt mine, wife Mindel, nine children, killed in 1940 in a struggle with two Germans",
-          "data": "Read from the Page image (Hebrew). 5626832: surname פלור, first name יוסף, male; age at death 85; born 1855; Polish; wife מינדל (Mindel); married; 9 children; permanent residence Bochnia, address 'near the salt mine' (ע\"י מכרה המלח); profession בעל חנות לברזל (owner of an iron shop, ironmonger); residence before deportation Bochnia; wartime: murdered during a struggle with two Germans [at/over] his shop; died 1940, Bochnia. Father and mother fields EMPTY. 414284 (index): Jozef Flors/Flur, b. 1852 Bochnia, merchant, wife Rivka née Baradovitz, died 1942 Bochnia; submitter Sara Monderer, daughter; no parents in the index.",
-          "reason": "Chain: (1) This is the Józef Flur of Bochnia known from JRI (wife Mindel Koss; children Hirsch Leib c.1878 to Henne 1896, including Doba Nicha 1887 and Chwula 1892); Mindel's name and Bochnia match, and Rivka (b. 1882 per YV 402909) is evidently a later wife. (2) He was an iron-shop owner in Bochnia, the same rare trade as Jakób Fluhr, 'iron merchant in Bochnia' (1908 marriage of Chawe Frisch). (3) He was about 7-10 years younger than Jakób (b. c.1845). (4) Both men named a daughter Doba Nicha within two years (Jakób 1885, Józef 1887), which points to a recently deceased common female ancestor (a mother or grandmother) named Doba Nicha. Together this makes Józef very probably Jakób's younger brother (possibly a first cousin), i.e. Nuchem's uncle. NOT proven: neither Page names his parents. His descendants (Monderer / Mat family, Israel) are a possible living source for the parents' names."
-        }
-      ]
-    },
-    {
-      "id": "henia_fluhr",
-      "name": "Henia Fluhr",
-      "hebrew": "",
-      "other_names": [],
-      "sex": "F",
-      "birth": {
-        "date": "c. 1896",
-        "place": "Bochnia"
-      },
-      "death": {
-        "date": "1904-01-13",
-        "place": "Kraków"
-      },
-      "father": "jozef_flor",
-      "mother": null,
-      "spouse": null,
-      "relation": "Daughter of Józef Flor of Bochnia",
-      "confidence": "probable",
-      "occupation": "",
-      "notes": "\"Henia Fluhr of Bochnia, aged 8, daughter of Józef\", Kraków deaths 1904, act 19 (read from the scan).",
-      "events": [],
-      "sources": [],
-      "evidence": [
-        {
-          "source": "ANK · Kraków Jewish deaths 1904, act 19 (unit 9719858, scan 7)",
-          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719858",
-          "match": "document",
-          "claim": "Henia Fluhr of Bochnia, aged 8, daughter of Józef, died in Kraków on 13 Jan 1904",
-          "data": "",
-          "reason": "Read from the scan by the research agent."
-        }
-      ]
     }
   ],
   "sources": [
@@ -10594,10 +10443,6 @@
           "id": "gelika_katz"
         },
         {
-          "text": "Abram Breshch",
-          "id": "abram_breshch"
-        },
-        {
           "text": "Rachel Freida",
           "id": "rachel_yankelovich"
         },
@@ -10765,10 +10610,6 @@
         {
           "text": "Bassia",
           "id": "bassia_breshch"
-        },
-        {
-          "text": "Itsik line",
-          "id": "itsik_breshch"
         },
         {
           "text": "Sholom Katz",
@@ -11249,15 +11090,15 @@
     },
     {
       "time": "2026-12-25T00:41:24Z",
-      "text": "Urbach: the 1904 Kraków death book and the first half of 1905 were read act by act from the scans, and JRI-Poland was searched by sound for every Urbach in Chrzanów and Kraków. Still no trace of Samuel and Sprynca's deaths, and the Kraków grave of \"Smiel Urbach\" turns out to be double-listed as Samuel Auerbach. A side find: Henia Fluhr, daughter of Józef of Bochnia, died in Kraków in 1904.",
+      "text": "Urbach: the 1904 Kraków death book and the first half of 1905 were read act by act from the scans, and JRI-Poland was searched by sound for every Urbach in Chrzanów and Kraków. Still no trace of Samuel and Sprynca's deaths, and the Kraków grave of \"Smiel Urbach\" turns out to be double-listed as Samuel Auerbach. A side find: Henia Fluhr, daughter of Józef Flor of Bochnia (probably a brother of Jakób Fluhr), died in Kraków in 1904.",
       "links": [
         {
           "text": "Samuel and Sprynca",
           "id": "samuel_urbach"
         },
         {
-          "text": "Józef of Bochnia",
-          "id": "jozef_flor"
+          "text": "Jakób Fluhr",
+          "id": "jakob_fluhr"
         }
       ]
     },
