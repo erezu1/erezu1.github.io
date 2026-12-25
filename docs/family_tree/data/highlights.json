@@ -24,7 +24,7 @@
       "id": "galila",
       "kicker": "1950 · Warsaw to Haifa",
       "title": "A boy of 13, and a ship called Galila",
-      "body": "Yaakov's family remembered leaving Poland in 1950, but not the ship. His travel papers show an Austrian border stamp of 29 June and Venice stamps in the first days of July. The newspaper Davar of 7 July 1950 reported that the Galila had docked in Haifa the day before with hundreds of immigrants from Poland. That ship fits his stamps, and it is probably the one that brought him, aged 13, with his mother and stepfather.",
+      "body": "Yaakov's family remembered leaving Poland in 1950, but not the ship. His travel papers show an Austrian border stamp of 29 June and Venice stamps in the first days of July. The newspaper Davar of 7 July 1950 reported that the Galila had docked in Haifa the day before with 680 immigrants from Poland and 50 tourists. That ship fits his stamps, and it is probably the one that brought him, aged 13, with his mother and stepfather.",
       "people": [
         "jacob",
         "frida",
@@ -36,9 +36,9 @@
         "venice",
         "haifa"
       ],
-      "image": null,
+      "image": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
       "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
-      "link_label": "Davar, 7 Jul 1950"
+      "link_label": "Davar, 7 Jul 1950 (National Library of Israel)"
     },
     {
       "id": "surname",

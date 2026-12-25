@@ -15,16 +15,24 @@
      "evidence_source_contains": "Israeli immigrant visa"
     },
     {
-     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
-     "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",
-     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
-     "evidence_source_contains": "National Library of Israel historical press (JPress) – HaDor, no. 502, 6 Jul 1950, p.1"
+     "src": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+     "thumb": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+     "caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
+     "source": "Davar, via the National Library of Israel historical newspapers",
+     "evidence_source_contains": "Davar"
     },
     {
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
      "caption": "Davar, 7 Jul 1950: 'Immigrants from Poland' (Galila arrived in Haifa)",
      "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
-     "evidence_source_contains": "National Library of Israel historical press (JPress) – Davar, 7 Jul 1950"
+     "evidence_source_contains": "Davar, 7 Jul 1950, p. 8 (\"Olim from Poland\")"
+    },
+    {
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
+     "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",
+     "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
+     "evidence_source_contains": "National Library of Israel historical press (JPress) – HaDor, no. 502, 6 Jul 1950, p.1"
     },
     {
      "src": "media/shorashim/p50_jacob_polish_id_1950.jpg",
@@ -175,6 +183,14 @@
      "thumb": "media/archives/szczucin_1904_birth_book_scan7_full.jpg"
     },
     {
+     "src": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+     "thumb": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+     "caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
+     "source": "Davar, via the National Library of Israel historical newspapers",
+     "evidence_source_contains": "Davar"
+    },
+    {
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
      "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",
      "source": "National Library of Israel, historical Jewish press (article page; scan viewable there)",
@@ -220,6 +236,14 @@
     "credit": "Shorashim p. 19"
    },
    "images": [
+    {
+     "src": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+     "thumb": "media/archives/davar_1950_07_07_olim_mipolin_galila.png",
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+     "caption": "Davar, 7 Jul 1950, p. 8, \"Olim from Poland\": the Galila reached Haifa yesterday with 680 immigrants from Poland and 50 tourists",
+     "source": "Davar, via the National Library of Israel historical newspapers",
+     "evidence_source_contains": "Davar"
+    },
     {
      "link": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
      "caption": "HaDor, 6 Jul 1950, p. 1: 'Immigrants from Poland arrived' (the Galila, Venice to Haifa)",

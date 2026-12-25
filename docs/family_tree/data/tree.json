@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T01:21:19Z",
+    "updated": "2026-12-25T01:27:54Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -488,6 +488,14 @@
         "jacob_id_1950"
       ],
       "evidence": [
+        {
+          "source": "Davar, 7 Jul 1950, p. 8 (\"Olim from Poland\")",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=dav19500707-01.2.127",
+          "match": "likely",
+          "claim": "The Galila reached Haifa on 6 Jul 1950 with 680 immigrants from Poland, matching his Austrian (29 Jun) and Venice stamps",
+          "data": "\"גלילה\" באה אתמול לחיפה עם 680 עולים מפולין, ו־50 תיירים. ביום ג׳, 4.7.50, יצאה מוארשה שיירת העולים ה־21, בת 500 איש.",
+          "reason": "Dates of the ship fit his travel stamps; no passenger list found, so the ship is probable, not certain."
+        },
         {
           "source": "National Library of Israel historical press (JPress) – HaDor, no. 502, 6 Jul 1950, p.1",
           "url": "https://www.nli.org.il/he/newspapers/?a=d&d=hador19500706-01.2.17",
@@ -4645,7 +4653,7 @@
       "spouse": "ephraim_farkas",
       "relation": "2nd-great-grandmother (Charlotte's mother)",
       "confidence": "confirmed",
-      "notes": "2nd-great-grandmother (Charlotte's mother). [Shorashim p. 27, 38] Her birth was registered as \"illegitimate\", meaning her parents had only a religious marriage, so she carried her mother's surname Markovics; her father was Izrael Leib (Leba) Szachin. Her 1915 marriage and 1923 death records also name her mother (Eszter / Etel Markovics). The civil records confirm the family account that she died in 1923. The Page of Testimony Charlotte filed gives her parents as László and Piroska Markovics, born 1895, and a death in Germany; the civil records contradict all of these, and that Page may mix her up with her stepmother Regina Weisz. Two Szachjen children, Márkus (d. 1868, aged 1) and Eszter (d. 1869, aged 5), died at house no. 45 in Kuzmino; the register leaves their parents blank, so they cannot be tied to Roza's parents yet.",
+      "notes": "2nd-great-grandmother (Charlotte's mother). [Shorashim p. 27, 38] Her birth was registered as \"illegitimate\", meaning her parents had only a religious marriage, so she carried her mother's surname Markovics; her father was Izrael Leib (Leba) Szachin. Her 1915 marriage and 1923 death records also name her mother (Eszter / Etel Markovics). The civil records confirm the family account that she died in 1923. The Page of Testimony Charlotte filed gives her parents as László and Piroska Markovics, born 1895, and a death in Germany; the civil records contradict all of these, and that Page may mix her up with her stepmother Regina Weisz. Two Szachjen children, Márkus (d. 1868, aged 1) and Eszter (d. 1869, aged 5), died at house no. 45 in Kuzmino; the register leaves their parents blank, so they cannot be tied to Roza's parents yet. Leba Szachin's children Debora (Apr 1871) and Márkusz (Jan 1876) were born at Kuzmino houses no. 25 and 23 (Benedikovce births, scans read); Márkusz's sandek was Herska Szachjen, probably a relative. The Szachjen children who died at house no. 45 in 1868–69 were therefore probably Jonasz's or Hersko's, not Leba's.",
       "events": [
         {
           "date": "1915-06-18",
@@ -5727,7 +5735,7 @@
       "spouse": "leah_klein",
       "relation": "2nd-great-grandfather (Yona's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images. The 1921 census gives his birth as May 1866 in Galicia, so he was a Galician immigrant to Ungvár. The village is faint; the best reading is Podkamień (Brody district), possibly Biały Kamień. Look there for Juta/Jotta births in the 1860s. A Jotte family of Podkamień supports the census reading: Dawid Jotte \"aus Podkamień\" (b. c. 1850) and Machle Schwadron had children at nearby Załoźce in 1877–1888, and Salamon Jotte and Sime Wolizer had a son in Podkamień in 1903 (scans read). They are probably Izrael's brothers or close kin. No Podkamień birth register from the 1860s survives, so Izrael's own birth cannot be found. He named a son Jozsef in 1891, so his father was probably a Yosef who had died by then. A Josef Jutte and Feige Ostern had sons in Tarnopol in 1867–69, a possible alternative.",
+      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images. The 1921 census gives his birth as May 1866 in Galicia, so he was a Galician immigrant to Ungvár. The village is faint; the best reading is Podkamień (Brody district), possibly Biały Kamień. Look there for Juta/Jotta births in the 1860s. A Jotte family of Podkamień supports the census reading: Dawid Jotte \"aus Podkamień\" (b. c. 1850) and Machle Schwadron had children at nearby Załoźce in 1877–1888, and Salamon Jotte and Sime Wolizer had a son in Podkamień in 1903 (scans read). They are probably Izrael's brothers or close kin. No Podkamień birth register from the 1860s survives, so Izrael's own birth cannot be found. He named a son Jozsef in 1891, so his father was probably a Yosef who had died by then. A Josef Jutte and Feige Ostern had sons in Tarnopol in 1867–69, a possible alternative. New route to his parents: his son Vilmos married Roza Katz (their son Lajos died at Oroszvég, Munkács, in Jan 1917, aged 7 months, JewishGen 1606/15/131), so Vilmos's civil marriage c. 1915 in Munkács should name Izrael and Léni as his parents. Vilmos is not under J in the Munkács marriage index 1908–25; the K section (Katz Roza) is still to read. Gesher Galicia adds a Załoźce child Sare Rachel Jotte (1890) and early Juttes at Brody (1820, 1825).",
       "events": [
         {
           "date": "1921",
@@ -8019,7 +8027,7 @@
       "relation": "3rd-great-grandmother (mother of Shmiel Friedman)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Still alive on 8 Oct 1916: in her son Samuel's marriage entry only the father is marked \"néh.\" (the late). A witness, \"Fridman Bernátné\", probably her daughter-in-law (wife of Chaim Ber). Death not found in the Munkács death index 1917–24 as Ruchel; best candidate \"Friedman Rózsi\", Munkács 1919 no. 360 (book not online). Her maiden name was Roth: her 1918 death entry (JewishGen index of the Volovets-area deaths) names her husband Hers Friedman, deceased, and her parents Jozsef Roth and Freide Grosz. Her birthplace (Stryj in the family records) cannot be checked until the scan is online. The Munkács 1919 \"Friedman Rózsi\" is therefore probably someone else.",
+      "notes": "Still alive on 8 Oct 1916: in her son Samuel's marriage entry only the father is marked \"néh.\" (the late). A witness, \"Fridman Bernátné\", probably her daughter-in-law (wife of Chaim Ber). Death not found in the Munkács death index 1917–24 as Ruchel; best candidate \"Friedman Rózsi\", Munkács 1919 no. 360 (book not online). Her maiden name was Roth: her 1918 death entry (JewishGen index of the Volovets-area deaths) names her husband Hers Friedman, deceased, and her parents Jozsef Roth and Freide Grosz. Her birthplace (Stryj in the family records) cannot be checked until the scan is online. The Munkács 1919 \"Friedman Rózsi\" is therefore probably someone else. The Stryj Jewish births indexed by JRI begin only in 1858, so her c. 1848 birth there cannot be checked online.",
       "events": [
         {
           "date": "1918-10-03",
@@ -9137,7 +9145,7 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "Iron merchant in Bochnia (1908); former merchant, Kraków (1915)",
-      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Possible brother: Józef (Yosef) Flor, born 1855, also an iron-shop owner in Bochnia, killed in 1940. His daughter Sara Monderer's Page of Testimony (1956) gives his parents as \"unknown\", so the link is unproven. His daughter Henia, aged 8, died in Kraków in 1904. Children with Beile found in the Bochnia registers: Hirsch (1877–1893), Chawe (1879), Israel (1880–81), Schulim (1881), the twins Abraham and Berisch (1883) and, later, Dobe Niche (1885) and Isaak (1889); several died young. Nuchem (c. 1870) is not in the surviving Bochnia birth books. A candidate set of parents: (disproved) Süskind and Cypre Flur, dealers in Tarnów, whose son Markus Wolf Flur of Tarnów married in Bochnia in 1882. The witness Schaje Herstein was his father-in-law and was later godfather to Jakób's daughter Dobe Niche (1885). This is a hypothesis only. The Tarnów hypothesis that Süskind and Cypre Flur were his parents is ruled out: Süskind was born in 1837, only about eight years before Jakób. Süskind's own parents, Mojżesz Flur and Neche née Fingerhut, are instead the likely parents of Jakób (see their cards). Possible brother Józef Flor was probably a son of Mojżesz's brother Samuel Dawid Flur and Chwula née Silber: Józef named children Moses (1885) and Chwula (1892), and his son Mordche married Samuel Dawid's granddaughter Serl in 1904.",
+      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Possible brother: Józef (Yosef) Flor, born 1855, also an iron-shop owner in Bochnia, killed in 1940. His daughter Sara Monderer's Page of Testimony (1956) gives his parents as \"unknown\", so the link is unproven. His daughter Henia, aged 8, died in Kraków in 1904. Children with Beile found in the Bochnia registers: Hirsch (1877–1893), Chawe (1879), Israel (1880–81), Schulim (1881), the twins Abraham and Berisch (1883) and, later, Dobe Niche (1885) and Isaak (1889); several died young. Nuchem (c. 1870) is not in the surviving Bochnia birth books. A candidate set of parents: (disproved) Süskind and Cypre Flur, dealers in Tarnów, whose son Markus Wolf Flur of Tarnów married in Bochnia in 1882. The witness Schaje Herstein was his father-in-law and was later godfather to Jakób's daughter Dobe Niche (1885). This is a hypothesis only. The Tarnów hypothesis that Süskind and Cypre Flur were his parents is ruled out: Süskind was born in 1837, only about eight years before Jakób. Süskind's own parents, Mojżesz Flur and Neche née Fingerhut, are instead the likely parents of Jakób (see their cards). Possible brother Józef Flor was probably a son of Mojżesz's brother Samuel Dawid Flur and Chwula née Silber: Józef named children Moses (1885) and Chwula (1892), and his son Mordche married Samuel Dawid's granddaughter Serl in 1904. Józef Fluhr's son Mordche (b. Bochnia 1879) married Serl Flur of Tarnów in 1904 (Tarnów marriages 1904 no. 77, scan read): his parents are given as Józef Fluhr, dealer, and Mindla née Khos of Bochnia, and the bride was a granddaughter of Samuel Dawid Flur. No cousin dispensation is recorded, but Austrian law required none for Jewish cousins. Unlike Jakób and Beile, Józef and Mindel were evidently civilly married by 1879; their marriage act (Bochnia 1876–79) would name Józef's parents.",
       "events": [
         {
           "date": "1885-07-30",
@@ -10163,7 +10171,7 @@
       "relation": "",
       "confidence": "possible",
       "occupation": "Iron-goods merchant, Tarnów",
-      "notes": "Possible father of Jakób Fluhr (likely, not proven). Jakób was an iron dealer like Mojżesz and his father; Jakób named a daughter Dobe Niche in 1885, after Neche, who had died in 1880; and the father-in-law of Mojżesz's grandson Markus Wolf Flur was godfather to Jakób's daughter in 1885. Jakób's own birth (c. 1845) is not in the Tarnów birth index for 1838–49. Mojżesz's known son: Süskind Flur, born Tarnów 20 Mar 1837 (births no. 3153), who married Cypre Preger. His brother Samuel Dawid Flur (c. 1819–1891), also an iron merchant in Tarnów, is probably the father of Józef Flor of Bochnia.",
+      "notes": "Possible father of Jakób Fluhr (likely, not proven). Jakób was an iron dealer like Mojżesz and his father; Jakób named a daughter Dobe Niche in 1885, after Neche, who had died in 1880; and the father-in-law of Mojżesz's grandson Markus Wolf Flur was godfather to Jakób's daughter in 1885. Jakób's own birth (c. 1845) is not in the Tarnów birth index for 1838–49. Mojżesz's known son: Süskind Flur, born Tarnów 20 Mar 1837 (births no. 3153), who married Cypre Preger. His brother Samuel Dawid Flur (c. 1819–1891), also an iron merchant in Tarnów, is probably the father of Józef Flor of Bochnia. His son Süskind's wife Cypora (Cypre) née Präger died in 1884 in the same house, Tarnów no. 65, where Neche had died in 1880; Cypora was the daughter of Samuel and Ruda Präger of Wiśnicz (Tarnów deaths 1884 no. 97, scan read).",
       "events": [
         {
           "date": "1837-03-20",
@@ -11824,6 +11832,24 @@
         {
           "text": "Hirsch Fluhr",
           "id": "hirsch_fluhr"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T01:27:54Z",
+      "text": "Yaakov Urbach: the Davar notice of 7 Jul 1950 is now on his card and in Highlights: the Galila reached Haifa with 680 immigrants from Poland. Yuta: a new route to Izrael Jota's parents through his son Vilmos's marriage to Roza Katz (Munkács, c. 1915). Flur: Józef Fluhr's wife was Mindla née Khos (Tarnów 1904 marriage of their son Mordche).",
+      "links": [
+        {
+          "text": "Yaakov Urbach",
+          "id": "jacob"
+        },
+        {
+          "text": "Izrael Jota's",
+          "id": "azriel_yuta"
+        },
+        {
+          "text": "Józef Fluhr",
+          "id": "jakob_fluhr"
         }
       ]
     }
