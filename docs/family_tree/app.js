@@ -31,6 +31,8 @@
   const LOD_IN = 0.84;    // compact -> full when zoomed in past this scale
   const LOD_OUT = 0.68;   // full -> compact when zoomed out below this scale
   const K_MIN = 0.12, K_MAX = 2.5;
+  // the toolbar (and, in the pedigree, the generation labels) float over the canvas top
+  const topInset = () => (state.mode === 'pedigree' ? 90 : 62);
   const PANEL_W = 430;
   const MAX_ANC_GEN = 40;
   const MAX_DESC_GEN = 8;
@@ -874,10 +876,45 @@
     viewport.setAttribute('transform', `translate(${v.x.toFixed(2)},${v.y.toFixed(2)}) scale(${v.k.toFixed(4)})`);
     updateGenLabels();
   }
-  function setView(v) { state.view = v; applyView(); }
+  function setView(v) { state.view = clampView(v); applyView(); }
+
+  // Keep the tree on screen, as the map does (clampMapView). Zooming out stops once the
+  // whole tree fits (with the fit margins); panning stops while the tree's box still
+  // covers about half the view (at least TREE_KEEP px), so an edge person can still be
+  // centred but the tree can't be flung away. A tree smaller than the visible area stays centred on that axis; the room
+  // to pan grows smoothly as it gets bigger than the view, so nothing jumps at the edges.
+  const TREE_KEEP = 80;
+  function viewLimits() {
+    const b = contentBounds();
+    if (!b) return null;
+    const F = fitFrame();
+    if (!(F.box.h > 40) || !svg.getBoundingClientRect().width) return null;   // hidden or not laid out
+    return { b, F, kLo: Math.min(K_MAX, Math.max(0.02, Math.min(fitK(b, F), 1))) };
+  }
+  function kRange() { const L = viewLimits(); return [L ? L.kLo : K_MIN, K_MAX]; }
+  function clampView(v, L = viewLimits()) {
+    if (!L || !isFinite(v.k) || !isFinite(v.x) || !isFinite(v.y)) return v;
+    const { b, F } = L;
+    const k = clamp(v.k, L.kLo, K_MAX);
+    // pos: screen offset of the box's near edge; size: its size on screen; [v0, v1]: the
+    // visible span; [p0, p1]: the padded span the fit centres the tree in.
+    const axis = (pos, size, v0, v1, p0, p1) => {
+      const c = p0 + (p1 - p0 - size) / 2;                       // centred
+      const r = Math.max(0, size - (p1 - p0)) * 2;               // room grows with the overflow
+      const keep = Math.min(size, Math.max(TREE_KEEP, (v1 - v0) / 2 - 40));
+      const lo = Math.max(c - r, v0 + keep - size);
+      const hi = Math.min(c + r, v1 - keep);
+      return lo > hi ? clamp(c, hi, lo) : clamp(pos, lo, hi);   // (no room: as near the centre as allowed)
+    };
+    const w = F.box.w, h = F.box.h;
+    const L0 = axis(v.x + b.x0 * k, (b.x1 - b.x0) * k, 0, w, F.padX, w - F.padX);
+    const T0 = axis(v.y + b.y0 * k, (b.y1 - b.y0) * k, Math.min(topInset(), h / 3), h, F.padTop, h - F.padBottom);
+    return { k, x: L0 - b.x0 * k, y: T0 - b.y0 * k };
+  }
 
   function animateView(to, dur = 560) {
     if (REDUCED) dur = 0;
+    to = clampView(to);
     const from = { ...state.view };
     const t0 = performance.now();
     const va = state.viewAnim = { cancelled: false };
@@ -900,7 +937,10 @@
     const panelOpen = !ignorePanel && document.body.classList.contains('panel-open') && !isPhone();
     const pw = panelOpen ? Math.min(PANEL_W, r.width) : 0;
     const w = r.width - pw >= Math.max(360, r.width * 0.45) ? r.width - pw : r.width;
-    return { w: Math.max(200, w), h: r.height, left: r.left, top: r.top };
+    // phones: only the part above the bottom sheet (where it will settle) is visible
+    const st = sheetTop();
+    const h = st == null ? r.height : clamp(st - r.top, Math.min(150, r.height), r.height);
+    return { w: Math.max(200, w), h, left: r.left, top: r.top };
   }
 
   function contentBounds() {
@@ -1006,6 +1046,7 @@
       for (const c of state.cur.values()) { c.x += dx; c.y += dy; }
       state.view = { k: v.k, x: v.x - dx * v.k, y: v.y - dy * v.k };
     }
+    state.view = clampView(state.view);
     startAnimation(state.targets);
     applyView();
     applyFocus();
@@ -1014,15 +1055,16 @@
 
   function centerOn(key, force = false) {
     const box = stageBox();
-    const bottomSheet = isPhone() && document.body.classList.contains('panel-open');
-    const cy = bottomSheet ? box.h * 0.17 : box.h / 2;
+    const bottomSheet = sheetTop() != null;
+    // above a bottom sheet: the middle of the strip between the toolbar and the sheet
+    const cy = bottomSheet ? (topInset() + box.h) / 2 : box.h / 2;
     if (state.mode === 'fan') {
       const el = fanLayer.querySelector(`[data-key="${CSS.escape(key)}"]`);
       if (!el) return;
       const bb = el.getBBox();
       const k = state.view.k, v = state.view;
       const sx = v.x + (bb.x + bb.width / 2) * k, sy = v.y + (bb.y + bb.height / 2) * k;
-      if (!force && !bottomSheet && sx > 40 && sx < box.w - 40 && sy > 70 && sy < box.h - 40) return; // already in view
+      if (!force && sx > 40 && sx < box.w - 40 && sy > (bottomSheet ? topInset() + 20 : 70) && sy < box.h - 40) return; // already in view
       animateView({ k, x: box.w / 2 - (bb.x + bb.width / 2) * k, y: cy - (bb.y + bb.height / 2) * k });
       return;
     }
@@ -1038,16 +1080,17 @@
     const t = state.targets.get(key);
     if (!t) return;
     const box = stageBox(), v = state.view;
-    const bottom = isPhone() && document.body.classList.contains('panel-open') ? box.h * 0.45 : box.h - 60;
+    const sheet = sheetTop() != null;
+    const bottom = sheet ? box.h - 8 : box.h - 60;
     const x0 = v.x + t.x * v.k, x1 = v.x + (t.x + t.w) * v.k;
     const y0 = v.y + t.y * v.k, y1 = v.y + (t.y + t.h) * v.k;
-    if (x0 < 12 || x1 > box.w - 12 || y0 < 70 || y1 > bottom) centerOn(key);
+    if (x0 < 12 || x1 > box.w - 12 || y0 < (sheet ? topInset() : 70) || y1 > bottom) centerOn(key);
   }
 
   function zoomAt(factor, sx, sy) {
     stopViewAnim();
     const v = state.view;
-    const k = clamp(v.k * factor, K_MIN, K_MAX);
+    const k = clamp(v.k * factor, ...kRange());
     const wx = (sx - v.x) / v.k, wy = (sy - v.y) / v.k;
     setView({ k, x: sx - wx * k, y: sy - wy * k });
     if (state.mode === 'pedigree') {
@@ -1114,7 +1157,7 @@
       const r = svg.getBoundingClientRect();
       const d = Math.hypot(a.x - b.x, a.y - b.y) || 1;
       const cx = (a.x + b.x) / 2 - r.left, cy = (a.y + b.y) / 2 - r.top;
-      const k = clamp(pinch.v.k * d / pinch.d0, K_MIN, K_MAX);
+      const k = clamp(pinch.v.k * d / pinch.d0, ...kRange());
       const wx = (pinch.cx - pinch.v.x) / pinch.v.k, wy = (pinch.cy - pinch.v.y) / pinch.v.k;
       setView({ k, x: cx - wx * k, y: cy - wy * k });
       state.userMoved = true;
@@ -1129,6 +1172,11 @@
       if (!drag.moved && Math.hypot(dx, dy) > (drag.touch ? 8 : 4)) { drag.moved = true; svg.classList.add('dragging'); }
       if (drag.moved) {
         setView({ k: drag.v.k, x: drag.v.x + dx, y: drag.v.y + dy });
+        // held at an edge: re-base, so dragging back moves the tree at once
+        const v = state.view;
+        if (Math.abs(v.x - (drag.v.x + dx)) > 0.5 || Math.abs(v.y - (drag.v.y + dy)) > 0.5) {
+          drag.v = { ...v }; drag.x0 = e.clientX; drag.y0 = e.clientY;
+        }
         state.userMoved = true;
       }
     }
@@ -1141,7 +1189,7 @@
       svg.classList.remove('dragging');
       if (!drag.moved && e.type === 'pointerup') {
         const el = drag.target && drag.target.closest && drag.target.closest('[data-key]');
-        if (el) select(el.dataset.id, { key: el.dataset.key.includes('~') ? null : el.dataset.key });
+        if (el) select(el.dataset.id, { key: el.dataset.key.includes('~') ? null : el.dataset.key, snap: 'peek' });
         else closePanel();
       }
       drag = null;
@@ -1743,8 +1791,7 @@
       setTimeout(() => sec.classList.remove('flash'), 1700);
     };
     if (isPhone() && !panel.classList.contains('sheet-full')) {
-      panel.style.height = '';
-      panel.classList.add('sheet-full');
+      setSheetSnap('full');
       setTimeout(go, 340);
     } else go();
   }
@@ -1837,7 +1884,7 @@
 
   // ------------------------------------------------------------------ lightbox
 
-  const lb = { el: null, items: [], i: 0 };
+  const lb = { el: null, items: [], i: 0, z: { s: 1, tx: 0, ty: 0 }, pinched: false };
   function buildLightbox() {
     const img = H('img', { class: 'lb-img', alt: '' });
     const fail = H('div', { class: 'lb-fail' }, 'This image could not be loaded here.');
@@ -1848,29 +1895,150 @@
     const prev = H('button', { class: 'lb-nav lb-prev', type: 'button', 'aria-label': 'Previous', onclick: (e) => { e.stopPropagation(); stepLightbox(-1); } }, '‹');
     const next = H('button', { class: 'lb-nav lb-next', type: 'button', 'aria-label': 'Next', onclick: (e) => { e.stopPropagation(); stepLightbox(1); } }, '›');
     const close = H('button', { class: 'lb-close', type: 'button', 'aria-label': 'Close', onclick: (e) => { e.stopPropagation(); closeLightbox(); } }, '×');
-    const figure = H('figure', { class: 'lb-figure' }, H('div', { class: 'lb-frame' }, img, fail),
+    const zb = (cls, label, txt, fn) => H('button', { class: `lb-zb ${cls}`, type: 'button', 'aria-label': label, title: label, onclick: (e) => { e.stopPropagation(); fn(); } }, txt);
+    const zout = zb('lb-zout', 'Zoom out', '−', () => lbZoomBy(1 / 1.6));
+    const zreset = zb('lb-zreset', 'Reset zoom', '1:1', () => lbZoomTo(1, null, true));
+    const zin = zb('lb-zin', 'Zoom in', '+', () => lbZoomBy(1.6));
+    const zoom = H('div', { class: 'lb-zoom', role: 'group', 'aria-label': 'Zoom' }, zout, zreset, zin);
+    const frame = H('div', { class: 'lb-frame' }, img, fail);
+    const figure = H('figure', { class: 'lb-figure' }, frame,
       H('figcaption', { class: 'lb-meta', onclick: (e) => e.stopPropagation() }, cap, src, H('div', { class: 'lb-row' }, count, open)));
     const el = H('div', { class: 'lightbox', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Document viewer', hidden: true },
-      figure, prev, next, close);
+      figure, prev, next, zoom, close);
     el.addEventListener('click', () => { if (Date.now() - (el._swiped || 0) > 400) closeLightbox(); });
     img.addEventListener('error', () => { if (img.getAttribute('src')) el.classList.add('failed'); });
     img.addEventListener('load', () => el.classList.remove('failed'));
     img.addEventListener('click', (e) => e.stopPropagation());
-    // touch: swipe sideways to step, swipe down to close
+    // touch: swipe sideways to step, swipe down to close (only while not zoomed)
     let t0 = null;
-    el.addEventListener('touchstart', (e) => { t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
+    el.addEventListener('touchstart', (e) => { t0 = e.touches.length === 1 && lb.z.s <= 1.001 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
+    el.addEventListener('touchmove', (e) => { if (e.touches.length > 1) t0 = null; }, { passive: true });
     el.addEventListener('touchend', (e) => {
-      if (!t0) return;
+      if (!t0 || lb.z.s > 1.001 || lb.pinched) { t0 = null; return; }
       const t = e.changedTouches[0], dx = t.clientX - t0.x, dy = t.clientY - t0.y;
       t0 = null;
       if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) { el._swiped = Date.now(); stepLightbox(dx < 0 ? 1 : -1); }
       else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.4) { el._swiped = Date.now(); closeLightbox(); }
     }, { passive: true });
+    // zoom: wheel and double-click (mouse), pinch and double-tap (touch); drag pans when zoomed
+    el.addEventListener('wheel', (e) => {
+      if (el.classList.contains('failed')) return;
+      e.preventDefault();
+      let dy = e.deltaY;
+      if (e.deltaMode === 1) dy *= 16; else if (e.deltaMode === 2) dy *= 400;
+      dy = clamp(dy, -120, 120);
+      lbZoomTo(lb.z.s * Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.003)), { x: e.clientX, y: e.clientY });
+    }, { passive: false });
+    frame.addEventListener('dblclick', (e) => { e.preventDefault(); e.stopPropagation(); lbToggleZoom(e.clientX, e.clientY); });
+    frame.addEventListener('click', (e) => e.stopPropagation());
+    const ptrs = new Map();
+    let g = null, lastTap = null;   // g: the gesture in progress
+    const start = () => {
+      const z = lb.z, base = lbBase();
+      if (ptrs.size >= 2) {
+        const [a, b] = [...ptrs.values()];
+        const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+        g = { pinch: true, d0: Math.hypot(a.x - b.x, a.y - b.y) || 1, s0: z.s, base, u: (mx - base.left - z.tx) / z.s, v: (my - base.top - z.ty) / z.s, moved: true };
+        lb.pinched = true;
+      } else {
+        const [a] = [...ptrs.values()];
+        g = { pinch: false, x0: a.x, y0: a.y, tx0: z.tx, ty0: z.ty, moved: g ? g.moved : false };
+      }
+    };
+    frame.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (el.classList.contains('failed')) return;
+      if (ptrs.size === 0) { g = null; lb.pinched = false; }
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      try { frame.setPointerCapture(e.pointerId); } catch (_) {}
+      img.style.transition = 'none';
+      start();
+    });
+    frame.addEventListener('pointermove', (e) => {
+      if (!ptrs.has(e.pointerId) || !g) return;
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (g.pinch && ptrs.size >= 2) {
+        const [a, b] = [...ptrs.values()];
+        const sNew = clamp(g.s0 * (Math.hypot(a.x - b.x, a.y - b.y) || 1) / g.d0, 1, LB_MAX);
+        const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+        lbSet({ s: sNew, tx: mx - g.base.left - sNew * g.u, ty: my - g.base.top - sNew * g.v });
+        return;
+      }
+      const dx = e.clientX - g.x0, dy = e.clientY - g.y0;
+      if (!g.moved && Math.hypot(dx, dy) > (e.pointerType === 'mouse' ? 3 : 8)) g.moved = true;
+      if (g.moved && lb.z.s > 1.001) {
+        lbSet({ s: lb.z.s, tx: g.tx0 + dx, ty: g.ty0 + dy });
+        el.classList.add('panning');
+      }
+    });
+    const end = (e) => {
+      if (!ptrs.has(e.pointerId)) return;
+      ptrs.delete(e.pointerId);
+      el.classList.remove('panning');
+      if (g && g.moved) el._swiped = Date.now();   // no close-on-click after a pan or pinch
+      if (ptrs.size > 0) { start(); return; }     // pinch -> one finger: keep panning from here
+      const wasTap = g && !g.moved && !lb.pinched && e.type === 'pointerup';
+      g = null;
+      if (wasTap && e.pointerType !== 'mouse') {
+        const now = Date.now();
+        if (lastTap && now - lastTap.t < 320 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 30) {
+          lastTap = null; el._swiped = now; lbToggleZoom(e.clientX, e.clientY);
+        } else lastTap = { t: now, x: e.clientX, y: e.clientY };
+      }
+    };
+    frame.addEventListener('pointerup', end);
+    frame.addEventListener('pointercancel', end);
     document.body.appendChild(el);
-    lb.el = el; lb.parts = { img, cap, src, open, count, prev, next, close };
+    lb.el = el; lb.parts = { img, frame, cap, src, open, count, prev, next, close, zout, zin, zreset };
   }
+
+  // ---- lightbox zoom. The image is transformed by translate(tx, ty) scale(s) about its
+  // top-left corner; panning is clamped so an image smaller than the screen stays wholly
+  // on it, and a bigger one always covers it (no dragging it off).
+  const LB_MAX = 5;
+  // The image's untransformed box: the frame around it, which the transform doesn't move
+  // (reading the image itself would catch a zoom animation half-way).
+  function lbBase() { const r = lb.parts.frame.getBoundingClientRect(); return { left: r.left, top: r.top, w: r.width, h: r.height }; }
+  function lbClamp(z) {
+    const B = lbBase(), bw = B.w, bh = B.h, bl = B.left, bt = B.top;
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const s = clamp(z.s, 1, LB_MAX);
+    const ax = (t, b0, size, view) => {
+      const w = size * s, lo = Math.min(0, view - w), hi = Math.max(0, view - w);
+      return clamp(b0 + t, lo, hi) - b0;
+    };
+    if (s <= 1.001) return { s: 1, tx: 0, ty: 0 };
+    return { s, tx: ax(z.tx, bl, bw, vw), ty: ax(z.ty, bt, bh, vh) };
+  }
+  function lbSet(z, animate = false) {
+    if (!lb.parts) return;
+    z = lbClamp(z);
+    lb.z = z;
+    const img = lb.parts.img;
+    img.style.transition = animate && !REDUCED ? 'transform 0.22s cubic-bezier(.2,.7,.2,1)' : 'none';
+    img.style.transform = z.s <= 1.001 ? '' : `translate(${z.tx.toFixed(1)}px, ${z.ty.toFixed(1)}px) scale(${z.s.toFixed(4)})`;
+    const zoomed = z.s > 1.001;
+    lb.el.classList.toggle('zoomed', zoomed);
+    lb.parts.zout.disabled = lb.parts.zreset.disabled = !zoomed;
+    lb.parts.zin.disabled = z.s >= LB_MAX - 0.001;
+  }
+  // Zoom to scale s, keeping the screen point p (default: the image's centre on screen) still.
+  function lbZoomTo(s, p, animate = false) {
+    if (!lb.parts || lb.el.classList.contains('failed')) return;
+    const B = lbBase(), z = lb.z;
+    s = clamp(s, 1, LB_MAX);
+    const bl = B.left, bt = B.top;
+    // default anchor: the middle of the screen, or the nearest point of the (zoomed) image
+    if (!p) p = { x: clamp(window.innerWidth / 2, bl + z.tx, bl + z.tx + B.w * z.s), y: clamp(window.innerHeight / 2, bt + z.ty, bt + z.ty + B.h * z.s) };
+    const u = (p.x - bl - z.tx) / z.s, v = (p.y - bt - z.ty) / z.s;
+    lbSet({ s, tx: p.x - bl - s * u, ty: p.y - bt - s * v }, animate);
+  }
+  function lbZoomBy(f) { lbZoomTo(lb.z.s * f, null, true); }
+  function lbToggleZoom(x, y) { if (lb.z.s > 1.05) lbZoomTo(1, null, true); else lbZoomTo(2.5, { x, y }, true); }
+  function lbResetZoom() { lb.z = { s: 1, tx: 0, ty: 0 }; if (lb.parts) lbSet(lb.z); }
   function showLightboxItem() {
     const it = lb.items[lb.i]; const q = lb.parts;
+    lbResetZoom();
     lb.el.classList.remove('failed');
     if (isRemote(it.src)) q.img.setAttribute('referrerpolicy', 'no-referrer'); else q.img.removeAttribute('referrerpolicy');
     q.img.src = it.src; q.img.alt = it.caption || '';
@@ -1895,6 +2063,7 @@
   function closeLightbox() {
     if (!lb.el || lb.el.hidden) return;
     lb.el.classList.remove('open');
+    lbResetZoom();
     lb.el.hidden = true;
     lb.parts.img.removeAttribute('src');
     if (lb.last && lb.last.focus) lb.last.focus({ preventScroll: true });
@@ -2050,6 +2219,7 @@
     );
     if (!sources.length) put(body, H('section', { class: 'p-section' }, H('h3', null, 'Sources'), H('p', { class: 'muted' }, 'No sources cited yet.')));
     body.scrollTop = scroll;
+    syncPeek();
   }
 
   function inChartRelation(id) {
@@ -2094,9 +2264,72 @@
         })) : H('p', { class: 'muted' }, 'No sources yet.')));
   }
 
-  function openPanel() {
+  // ---- phones: the panel is a bottom sheet that rests at one of three heights:
+  // peek (about 30%: head, name, dates and the buttons, with the tree or map live above it),
+  // half, or full. Heights are in the same svh units as the CSS, so the address bar can't
+  // make them jump.
+  const sheetProbe = H('div', { 'aria-hidden': 'true', style: 'position:fixed;left:-9px;top:0;width:1px;height:100svh;visibility:hidden;pointer-events:none' });
+  document.body.appendChild(sheetProbe);
+  let sheetPeekH = 0;
+  function sheetSnaps() {
+    const vh = sheetProbe.getBoundingClientRect().height || window.innerHeight;
+    return { peek: sheetPeekH || Math.round(Math.max(210, vh * 0.3)), half: Math.round(vh * 0.64), full: Math.round(vh - 56) };
+  }
+  // The peek is about 30% high, stretched (up to 38%) or shrunk so that it ends just below
+  // the header's buttons (a person's pills; a place's header): a long name never hides them.
+  function syncPeek() {
+    if (!isPhone()) return;
+    const panel = $('panel'), body = $('panel-body'), head = $('sheet-head');
+    const vh = sheetProbe.getBoundingClientRect().height || window.innerHeight;
+    const el = body.querySelector(':scope > .p-pills') || body.querySelector(':scope > .p-head');
+    let need = vh * 0.3;
+    if (el) need = head.offsetHeight + el.getBoundingClientRect().bottom - body.getBoundingClientRect().top + body.scrollTop + 14;
+    const h = Math.round(clamp(need, Math.max(190, vh * 0.24), vh * 0.38));
+    if (h === sheetPeekH) return;
+    sheetPeekH = h;
+    panel.style.setProperty('--peek-h', h + 'px');
+  }
+  function sheetSnap() {
+    const c = $('panel').classList;
+    return c.contains('sheet-full') ? 'full' : c.contains('sheet-peek') ? 'peek' : 'half';
+  }
+  // Where the sheet's top edge settles (viewport y), or null when there is no sheet.
+  function sheetTop() {
+    if (!isPhone() || !document.body.classList.contains('panel-open')) return null;
+    return window.innerHeight - sheetSnaps()[sheetSnap()];
+  }
+  function setSheetSnap(to, { fromPx = false } = {}) {
+    const panel = $('panel');
+    if (!isPhone() || !document.body.classList.contains('panel-open')) return;
+    const from = sheetSnap();
+    panel.classList.toggle('sheet-full', to === 'full');
+    panel.classList.toggle('sheet-peek', to === 'peek');
+    if (fromPx) {
+      // after a drag: animate from the dragged height, then hand back to CSS
+      panel.style.height = sheetSnaps()[to] + 'px';
+      setTimeout(() => { if (!panel.classList.contains('dragging')) panel.style.height = ''; }, 360);
+    } else panel.style.height = '';
+    if (to === 'peek') $('panel-body').scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
+    if (to !== from) sheetMoved();
+  }
+  // The visible strip above the sheet changed: keep the open card (tree) or path (map) in it.
+  function sheetMoved() {
+    clearTimeout(sheetMoved.t);
+    sheetMoved.t = setTimeout(() => {
+      if (!document.body.classList.contains('panel-open') || sheetSnap() === 'full') return;
+      if (state.mode === 'map') { scheduleMapOverlay(); return; }
+      if (state.hl || state.panelMode !== 'person' || !state.selectedKey) return;
+      if (state.mode === 'fan' || state.targets.has(state.selectedKey)) ensureVisible(state.selectedKey);
+    }, 340);
+  }
+
+  function openPanel(snap) {
     const was = document.body.classList.contains('panel-open');
-    if (!was) { $('panel').classList.remove('sheet-full', 'sheet-peek', 'dragging'); $('panel').style.height = ''; }
+    if (!was) {
+      $('panel').classList.remove('sheet-full', 'sheet-peek', 'dragging'); $('panel').style.height = '';
+      if (snap === 'peek' && isPhone()) $('panel').classList.add('sheet-peek');
+    }
+    syncPeek();
     document.body.classList.add('panel-open');
     $('panel').setAttribute('aria-hidden', 'false');
     closeRailOnPhone();
@@ -2150,7 +2383,7 @@
     renderPanel();
     $('panel-body').scrollTop = 0;
     $('panel').classList.remove('scrolled');
-    openPanel();
+    openPanel(opts.snap);
     if (!opts.fromHistory) history[opts.push ? 'pushState' : 'replaceState']({ mode: state.mode }, '', hashFor({ person: id }));
     if (state.mode === 'map') { setJourney(id, { fit: true }); return; }
     if (!opts.center && key) setTimeout(() => ensureVisible(key), 60);
@@ -2188,13 +2421,7 @@
   (() => {
     const panel = $('panel'), head = $('sheet-head'), body = $('panel-body');
     const SLOP = 6;
-    // Snap heights in the same svh units as the CSS, so the address bar can't make it jump.
-    const probe = H('div', { 'aria-hidden': 'true', style: 'position:fixed;left:-9px;top:0;width:1px;height:100svh;visibility:hidden;pointer-events:none' });
-    document.body.appendChild(probe);
-    const snaps = () => {
-      const vh = probe.getBoundingClientRect().height || window.innerHeight;
-      return { half: Math.round(vh * 0.64), full: Math.round(vh - 56) };
-    };
+    const snaps = sheetSnaps;
     let drag = null;   // { y0, h0, h, samples, active, source }
 
     function begin(y, source) {
@@ -2225,28 +2452,22 @@
       panel.classList.remove('dragging');
       const [t0, y0] = d.samples[0], [t1, y1] = d.samples[d.samples.length - 1];
       const v = t1 > t0 ? (y1 - y0) / (t1 - t0) : 0;   // px/ms, positive = down
-      const { half, full } = snaps();
-      const wasFull = d.h0 > (half + full) / 2;
+      // Rest heights, lowest first. A flick goes one step past where the sheet was let go
+      // (peek -> half -> full up; full -> half -> peek -> closed down); a slow release
+      // settles on the nearest, or closes once pulled well below the peek.
+      const sn = snaps();
+      const order = [['close', 0], ['peek', sn.peek], ['half', sn.half], ['full', sn.full]];
       let to;
-      if (d.peek) {
-        // from the peek: up opens the sheet, down closes it, a small move stays
-        if (v < -0.3 || d.h > d.h0 + 40) to = d.h > (half + full) / 2 ? 'full' : 'half';
-        else if (v > 0.6 || d.h < d.h0 - 30) to = 'close';
-        else to = 'peek';
-      } else if (v > 0.6) to = wasFull && d.h > half * 0.75 ? 'half' : 'close';
-      else if (v < -0.6) to = 'full';
-      else if (d.h < half * 0.62) to = 'close';
-      else to = Math.abs(d.h - half) <= Math.abs(d.h - full) ? 'half' : 'full';
+      if (v < -0.45) to = (order.find(([, h]) => h > d.h + 2) || order[3])[0];
+      else if (v > 0.45) to = ([...order].reverse().find(([, h]) => h < d.h - 2) || order[0])[0];
+      else if (d.h < sn.peek - 50) to = 'close';   // pulled clearly below the peek
+      else to = order.reduce((a, o) => (Math.abs(o[1] - d.h) < Math.abs(a[1] - d.h) ? o : a))[0];
       if (to === 'close') {
         closePanel();
-        setTimeout(() => { if (!document.body.classList.contains('panel-open')) { panel.style.height = ''; panel.classList.remove('sheet-full'); } }, 400);
+        setTimeout(() => { if (!document.body.classList.contains('panel-open')) { panel.style.height = ''; panel.classList.remove('sheet-full', 'sheet-peek'); } }, 400);
         return;
       }
-      panel.classList.toggle('sheet-full', to === 'full');
-      panel.classList.toggle('sheet-peek', to === 'peek');
-      panel.style.height = (to === 'full' ? full : to === 'peek' ? PEEK_H : half) + 'px';
-      // Hand back to CSS (svh units) once the snap animation has finished.
-      setTimeout(() => { if (!drag) panel.style.height = ''; }, 360);
+      setSheetSnap(to, { fromPx: true });
     }
 
     // Head: pointer events, touch-action none. Capture only once a drag starts, so taps
@@ -2267,7 +2488,7 @@
     const headEnd = (e) => {
       if (!drag || drag.source !== 'head' || e.pointerId !== drag.pid) return;
       // a tap on the peeking head opens the sheet to half height
-      if (!drag.active && drag.peek && e.type === 'pointerup' && !e.target.closest('button, a')) { drag = null; setPeek(false); return; }
+      if (!drag.active && drag.peek && e.type === 'pointerup' && !e.target.closest('button, a')) { drag = null; setSheetSnap('half'); return; }
       end();
     };
     head.addEventListener('pointerup', headEnd);
@@ -2287,7 +2508,8 @@
       if (!drag.active) {
         const dy = y - drag.y0;
         if (Math.abs(dy) < SLOP) return;
-        if (!drag.top || dy < 0 || body.scrollTop > 0) { drag = null; return; }   // ordinary scroll
+        // at the peek the body doesn't scroll: any vertical drag moves the sheet
+        if (!drag.peek && (!drag.top || dy < 0 || body.scrollTop > 0)) { drag = null; return; }   // ordinary scroll
       }
       if (move(y) && e.cancelable) e.preventDefault();
     }, { passive: false });
@@ -2464,7 +2686,7 @@
       if (state.panelMode === 'person' && state.selected) setJourney(state.selected, { fit: false });
       return;
     }
-    if (prev === 'map') { state.journey = null; setPeek(false); if (state.panelMode === 'place') closePanel({ fromHistory: !!opts.fromHistory }); }
+    if (prev === 'map') { state.journey = null; if (state.panelMode === 'place') closePanel({ fromHistory: !!opts.fromHistory }); }
     if (!state.chart) return;
     if (mode === 'fan') renderFan(); else fanLayer.textContent = '';
     updateGenLabels();
@@ -2522,6 +2744,9 @@
       if (e.key === 'Escape') closeLightbox();
       else if (e.key === 'ArrowLeft') stepLightbox(-1);
       else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === '+' || e.key === '=') lbZoomBy(1.6);
+      else if (e.key === '-' || e.key === '_') lbZoomBy(1 / 1.6);
+      else if (e.key === '0') lbZoomTo(1, null, true);
       else return;
       e.preventDefault();
       return;
@@ -2889,6 +3114,7 @@
   window.addEventListener('resize', () => {
     clearTimeout(resizeT);
     hideTip();
+    if (document.body.classList.contains('panel-open')) syncPeek();
     resizeT = setTimeout(() => { if (state.mode === 'map') return; if (!state.userMoved) fitView(false, !state.fitAll); else updateGenLabels(); }, 120);
   });
 
@@ -3224,8 +3450,7 @@
     let w = r.width, h = r.height;
     if (open && !isPhone()) { const pw = Math.min(PANEL_W, r.width); if (r.width - pw >= 360) w = r.width - pw; }
     if (open && isPhone()) {
-      const sheetTop = $('panel').classList.contains('sheet-peek') ? window.innerHeight - PEEK_H : window.innerHeight * 0.36;
-      h = Math.max(150, sheetTop - r.top);
+      h = Math.max(150, sheetTop() - r.top);
     }
     // phones: the life-path card spans the width, so fit below it
     const base = isPhone() ? 64 : 58;
@@ -3252,10 +3477,13 @@
     }
     return isFinite(x0) ? [x0, y0, x1, y1] : null;
   }
-  // Keep the world on screen: no dragging or zooming out past the map's edges.
+  // Keep the world on screen: no dragging or zooming out past the map's edges. On phones
+  // with the sheet open, "on screen" means above the sheet, so a life path in the far south
+  // can still be lifted into view.
   function clampMapView(v) {
     const r = mapSvg.getBoundingClientRect();
-    const w = r.width || 1, h = r.height || 1;
+    const st = sheetTop();
+    const w = r.width || 1, h = (st == null ? r.height : Math.max(150, Math.min(r.height, st - r.top))) || 1;
     const Y0 = projY(84), Y1 = projY(-58);
     const k = Math.max(v.k, w / MAP_W, h / (Y1 - Y0));
     const cl = (pos, size, lo, hi) => {
@@ -3759,8 +3987,8 @@
     renderPlacePanel();
     $('panel-body').scrollTop = 0;
     $('panel').classList.remove('scrolled');
-    openPanel();
-    setPeek(!!opts.peek);
+    openPanel(opts.snap);
+    if (opts.peek) setPeek(true);
     if (!opts.fromHistory) history[opts.replace ? 'replaceState' : 'pushState']({ mode: 'map' }, '', hashFor({ view: 'map', place: id }));
     if (opts.fly !== false) setTimeout(() => flyToPlace(id, opts.members), 30);
     scheduleMapOverlay();
@@ -3815,6 +4043,7 @@
         b.items.length > 4 ? input : null, cats.size > 1 ? chips : null, list));
     fillPlaceList(list, b);
     body.scrollTop = scroll;
+    syncPeek();
   }
 
   // A place's records, with its quarters folded in (Kazimierz and Podgórze into Kraków).
@@ -3871,15 +4100,10 @@
     setMode('map', { noHash: true });
     setJourney(pid, { fit: true });
   }
-  // Phones: lower the bottom sheet to a peek (drag head and name) so the map shows.
-  const PEEK_H = 84;
+  // Phones: lower the bottom sheet to its peek so the map shows (or lift it back to half).
   function setPeek(on) {
-    const panel = $('panel');
-    on = !!on && isPhone() && document.body.classList.contains('panel-open');
-    if (panel.classList.contains('sheet-peek') === on) return;
-    panel.style.height = '';
-    panel.classList.remove('sheet-full');
-    panel.classList.toggle('sheet-peek', on);
+    if (!isPhone() || !document.body.classList.contains('panel-open')) return;
+    if (on) setSheetSnap('peek'); else if (sheetSnap() === 'peek') setSheetSnap('half');
   }
 
   // ------------------------------------------------------------------ map: input
@@ -3931,7 +4155,7 @@
       if (ptrs.size === 0 && drag) {
         mapSvg.classList.remove('dragging');
         if (!drag.moved && e.type === 'pointerup') {
-          if (drag.place) openPlace(drag.place, { members: drag.members ? drag.members.split(',') : null });
+          if (drag.place) openPlace(drag.place, { members: drag.members ? drag.members.split(',') : null, snap: 'peek' });
           else if (document.body.classList.contains('panel-open')) closePanel();
         }
         drag = null;

@@ -811,6 +811,25 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
 .lb-next { right: 20px; }
 .lb-close { top: 16px; right: 18px; width: 44px; height: 44px; font: 300 26px/1 var(--sans); }
 .lb-nav:hover, .lb-close:hover { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.5); }
+/* Zoom: the image scales about its top-left corner (transform set in app.js). */
+.lb-frame { touch-action: none; }
+.lb-img { transform-origin: 0 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; cursor: zoom-in; }
+.lightbox.zoomed .lb-frame { background: transparent; box-shadow: none; }
+.lightbox.zoomed .lb-img { background: #fff; cursor: grab; box-shadow: 0 30px 80px -20px rgba(0,0,0,.7); }
+.lightbox.zoomed.panning .lb-img { cursor: grabbing; }
+.lb-meta { position: relative; z-index: 1; }
+.lightbox.zoomed .lb-meta { background: rgba(14,14,14,.82); border-radius: 3px; padding: 8px 16px 10px; }
+.lb-zoom { position: fixed; top: 16px; right: 72px; z-index: 2; display: flex; gap: 6px; }
+.lb-zb {
+  height: 44px; min-width: 44px; padding: 0 10px; border-radius: 22px;
+  border: 1px solid rgba(255,255,255,.2); background: rgba(14,14,14,.5); color: #fff; cursor: pointer;
+  font: 300 24px/1 var(--sans); display: grid; place-items: center;
+}
+.lb-zb.lb-zreset { font: 600 11.5px/1 var(--sans); letter-spacing: .06em; }
+.lb-zb:hover:not(:disabled) { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.5); }
+.lb-zb:disabled { opacity: .35; cursor: default; }
+.lb-nav, .lb-close { z-index: 2; }
+.lightbox.zoomed .lb-nav, .lightbox.zoomed .lb-close { background: rgba(14,14,14,.55); }
 
 /* ---------------- Tablet ---------------- */
 
@@ -950,6 +969,7 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   .plink { padding: 4px 0; }
 
   .lb-nav { width: 44px; height: 44px; top: auto; bottom: 18px; margin-top: 0; }
+  .lb-zoom { top: 16px; right: 70px; gap: 4px; }
   .lb-img { max-width: 94vw; max-height: 64vh; }
   .lb-meta { margin-bottom: 70px; }
   .tip { display: none; }
@@ -1135,10 +1155,12 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 .status-text .st-rel { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .m-land110 { fill: var(--map-land); stroke: none; }
 @media (max-width: 640px) {
-  /* Peek: only the drag head with the compact title, so the map above stays visible. */
-  .panel.sheet-peek { height: calc(84px + env(safe-area-inset-bottom)); }
-  .panel.sheet-peek .sheet-title { opacity: 1; transform: none; }
+  /* Peek: about 30% high (head, name, dates and the buttons), so the tree or map above
+     stays visible and live. The body doesn't scroll here: dragging it moves the sheet. */
+  .panel.sheet-peek { height: calc(var(--peek-h, max(210px, 30svh)) + env(safe-area-inset-bottom)); }
   .panel.sheet-peek .sheet-head { cursor: pointer; }
+  .panel.sheet-peek .sheet-title { opacity: 0; transform: translateY(4px); }
+  .panel.sheet-peek .panel-body { overflow: hidden; touch-action: none; }
 }
 
 /* ---- Map detail (1:10m, zoomed in): rivers, lakes, coasts, borders, towns, regions ---- */
