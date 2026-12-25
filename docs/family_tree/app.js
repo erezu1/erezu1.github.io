@@ -260,7 +260,7 @@
   function absTime(iso) { const t = Date.parse(iso); return isNaN(t) ? '' : fmtStamp(t); }
 
   function genLabelShort(g) {
-    if (g === 0) return 'You';
+    if (g === 0) return 'Root';
     if (g === 1) return 'Parents';
     if (g === 2) return 'Grandparents';
     if (g === 3) return 'Great-gp.';
@@ -268,7 +268,7 @@
     return g === -1 ? 'Children' : `Desc. ${-g}`;
   }
   function genLabel(g) {
-    if (g === 0) return 'You';
+    if (g === 0) return 'Root';
     if (g === 1) return 'Parents';
     if (g === 2) return 'Grandparents';
     if (g === 3) return 'Great-grandparents';
@@ -1651,8 +1651,15 @@
     return short ? (today ? time : day) : `${day}, ${time}`;
   }
 
+  // The pedigree of the current root (the drawn one, or built for it in the family view):
+  // the overview's counts, lines and earliest ancestor are about whoever the tree is drawn from.
+  function statChart() {
+    const ch = state.chart;
+    if (ch && !ch.family) return ch;
+    return state.model ? buildChart(state.model, rootId()) : null;
+  }
   function chartStats() {
-    const ch = state.home, m = state.model;
+    const ch = statChart(), m = state.model;
     const anc = new Map();
     let lo = 0, hi = 0;
     for (const n of ch.nodes.values()) {
@@ -1676,15 +1683,16 @@
   }
 
   function renderOverview() {
-    const ch = state.home, m = state.model;
+    const ch = statChart(), m = state.model;
     const tiles = $('tiles');
     tiles.textContent = '';
     if (!ch) return;
     const st = chartStats();
+    st.ch = ch;
     const nPeople = m.byId.size, nSources = m.sources.size;
     const tile = (v, l) => H('div', { class: 'tile' }, H('div', { class: 'v' }, v), H('div', { class: 'l' }, l));
     put(tiles, 
-      tile(String(nPeople), `people, ${st.anc.size} of them direct ancestors`),
+      tile(String(nPeople), `people, ${st.anc.size} of them ${givenName(ch.root.p)}’s direct ancestors`),
       tile(String(st.gens), st.hi > 0 ? `generations, back to ${genLabel(st.hi).toLowerCase()}` : 'generations'),
       tile(st.earliest ? String(st.earliest.y) : '—', st.earliest
         ? H('span', null, 'earliest birth, ', H('button', { class: 'linkish', type: 'button', onclick: () => select(st.earliest.n.id, { key: st.earliest.n.key, center: true }) }, shortName(st.earliest.n.p)))
@@ -1699,14 +1707,16 @@
   function renderLines(st) {
     const box = $('lines');
     box.textContent = '';
-    const ch = state.home;
-    if (!state.lines.length) { put(box, H('p', { class: 'muted' }, 'No grandparents recorded yet.')); return; }
+    const ch = st.ch || statChart();
+    // the current root's four grandparent lines (coloured by the default root's lines)
+    const lines = ch === state.home ? state.lines : computeLines(ch).map((L) => ({ ...L, cls: homeLine(L.node.id) || 'side' }));
+    if (!lines.length) { put(box, H('p', { class: 'muted' }, 'No grandparents recorded yet.')); renderLineLegend(); return; }
     const gMax = Math.max(6, st.hi + 1);
-    for (const L of state.lines) {
+    for (const L of lines) {
       const per = new Map(), ids = new Set();
       let deep = 2, earliest = null;
       for (const n of ch.nodes.values()) {
-        if (n.line !== L.id) continue;
+        if (lineOfKey(n.key) !== L.id) continue;
         per.set(n.gen, (per.get(n.gen) || 0) + 1);
         ids.add(n.id);
         deep = Math.max(deep, n.gen);
@@ -1723,8 +1733,8 @@
         }));
       }
       put(box, H('button', {
-        class: 'line-row', type: 'button', 'data-line': L.id, style: `--lc: var(--l-${L.id})`,
-        title: `Focus on the ${L.label} line`, onclick: () => focusLine(L.id),
+        class: 'line-row', type: 'button', 'data-line': L.id, style: `--lc: var(--l-${L.cls || L.id})`,
+        title: `Focus on the ${L.label} line`, onclick: () => focusLine(L.id, L),
       },
       H('span', { class: 'lr-head' },
         H('span', { class: 'lr-name' }, L.label),
@@ -1753,11 +1763,11 @@
     for (const b of document.querySelectorAll('.line-row')) b.classList.toggle('active', on(b.dataset.line));
   }
 
-  function focusLine(id) {
-    const L = state.lines.find((x) => x.id === id);
+  function focusLine(id, L0) {
+    const L = L0 || state.lines.find((x) => x.id === id);
     if (!L) return;
     if (state.selectedKey === L.key && state.panelMode === 'person') { closePanel(); return; }
-    select(L.node.id, { key: state.chart === state.home ? L.key : null, center: true });
+    select(L.node.id, { key: L.key, center: true });
   }
 
   // Focus trail at the bottom of the chart: You › father › grandfather › …
@@ -2452,6 +2462,7 @@
     applyFocus();
     updateGenLabels();
     renderRootChip();
+    renderOverview();
     if (state.panelMode === 'person' && state.selected && document.body.classList.contains('panel-open')) renderPanel();
     if (fit) { state.userMoved = false; state.fitAll = true; fitView(true); }
   }
@@ -3094,7 +3105,7 @@
     if (prev === 'map') { state.journey = null; if (state.panelMode === 'place') closePanel({ fromHistory: !!opts.fromHistory }); }
     // the family view (or a root changed while away) needs another chart
     if (state.model && chartSig() !== state.chartSig) {
-      if (relayout()) { startAnimation(state.targets); syncRelBtn(); }
+      if (relayout()) { startAnimation(state.targets); syncRelBtn(); renderOverview(); }
     }
     if (!state.chart) return;
     if (mode === 'fan') renderFan(); else fanLayer.textContent = '';
@@ -3264,7 +3275,7 @@
   function runSearch(q) {
     const toks = fold(q).split(/[\s,]+/).filter(Boolean);
     if (!toks.length || !searchable(q)) return [];
-    const ch = state.home;
+    const ch = statChart();
     const out = [];
     for (const e of searchIndex()) {
       if (e.kind === 'place') {
@@ -3330,6 +3341,8 @@
 
   // Relation and line colour for a person: drawn as a card, or a relative of one.
   function searchRelation(r) {
+    // relative to the current root, like the panel
+    if (rerooted() || state.mode === 'family') { const ri = relInfo(r.id, r.key); return { rel: ri.title, line: ri.line }; }
     if (r.key) return { rel: relationLabel(r.key).title, line: lineOfKey(r.key) };
     const ch = state.home, m = state.model;
     if (ch) {
@@ -3452,7 +3465,7 @@
         H('span', { class: 'sr-main' },
           H('span', { class: 'sr-name' }, highlight(displayName(r.p), r.toks)),
           hebHit ? H('span', { class: 'sr-heb', dir: 'rtl', lang: 'he' }, highlight(heb, r.toks)) : null,
-          H('span', { class: 'sr-meta' }, [rel, years].filter(Boolean).join(' · ')),
+          H('span', { class: 'sr-meta' }, [rel === 'Relative' && years ? '' : rel, years].filter(Boolean).join(' · ')),
           akaHit ? H('span', { class: 'sr-place' }, 'Also ', highlight(aka, r.toks)) : null,
           r.place ? H('span', { class: 'sr-place' }, r.place.label + ': ', highlight(r.place.text, r.toks)) : null)));
     });
