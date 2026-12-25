@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T00:46:26Z",
+    "updated": "2026-12-25T00:46:59Z",
     "status": "Research in progress: 195 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -6854,7 +6854,7 @@
       "father": "israel_katz_sr",
       "mother": null,
       "confidence": "probable",
-      "notes": "Named as father on a Page of Testimony for Chaim Ben Zion Katz filed by a grandchild. Son of Israel. Owned a house on Linkovskaya St., Pasvitinys (1915); voter there in 1906. Peshe Kats, daughter of Mortkhel (married in Pakruojis in 1907), turned out to be of Anykščiai, so the link to Shalom's brother Mortkhel is now weak. Bluma's maiden name is in no indexed record.",
+      "notes": "Named as father on a Page of Testimony for Chaim Ben Zion Katz filed by a grandchild. Son of Israel. Owned a house on Linkovskaya St., Pasvitinys (1915); voter there in 1906. Peshe Kats, daughter of Mortkhel (married in Pakruojis in 1907), turned out to be of Anykščiai, so the link to Shalom's brother Mortkhel is now weak. Bluma's maiden name is in no indexed record. His brothers Mortkhel (wife Mina; sons Shlema and Bentsel) and Girsha (wife Pesa; children Khonel Iosif, Lazer, Abram, Yodis) were registered in Pasvitinys in 1887. The Anykščiai Kats family (Peshe, Sore Gene, Yosel Zelik) is not connected.",
       "events": [],
       "sources": [
         "yadvashem",
@@ -7326,7 +7326,7 @@
       "relation": "4th-great-grandfather (father of Eliyahu Kamp)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Named as Eliasz Kampf's father in the 1899 Szczucin marriage registration. Named as Eliasz's father (Josel/Josek/Joseph) in four Szczucin birth entries, 1861–66. He had died by Nov 1861, when a grandson was named Josek after him. Weak candidate: Abraham Josel Kampf, died Szczucin 18 Oct 1857 aged 48 (house no. 45). No other child of Josel appears in the Szczucin births of 1858–67. Round 3: the Szczucin births 1849–57 and marriages 1850–62, read page by page, are incomplete fair copies that give no grandparents before 1858, and no child of Josel appears in them.",
+      "notes": "Named as Eliasz Kampf's father in the 1899 Szczucin marriage registration. Named as Eliasz's father (Josel/Josek/Joseph) in four Szczucin birth entries, 1861–66. He had died by Nov 1861, when a grandson was named Josek after him. Weak candidate: Abraham Josel Kampf, died Szczucin 18 Oct 1857 aged 48 (house no. 45). No other child of Josel appears in the Szczucin births of 1858–67. Round 3: the Szczucin births 1849–57 and marriages 1850–62, read page by page, are incomplete fair copies that give no grandparents before 1858, and no child of Josel appears in them. Zalman (Selman) Kampf of Szczucin was a son of Isak and Itte Kampf, not of Józef (three birth scans re-read); Itte died in 1863 aged 63. Isak may have been Józef's brother. The Yad Vashem \"Jozef Kampf b. 1868\" is Isak's grandson. No Süsskind father of Israel and Izaak appears in any Kraków-region record before 1850.",
       "events": [],
       "sources": [
         "jri_szczucin"
@@ -11190,6 +11190,20 @@
         {
           "text": "Leah",
           "id": "leah_klein"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:46:59Z",
+      "text": "Kampf: Zalman Kampf of Szczucin turns out to be a son of Isak and Itte Kampf, probably a parallel branch, not Józef's son. Katz: Shalom's brothers Mortkhel and Girsha found with their families in the 1887 Pasvitinys lists; the Anykščiai Kats family is unrelated. Bluma's maiden name and Golde Breshch's are still not in any indexed record.",
+      "links": [
+        {
+          "text": "Józef",
+          "id": "jozef_kampf"
+        },
+        {
+          "text": "Shalom",
+          "id": "shalom_katz"
         }
       ]
     }
