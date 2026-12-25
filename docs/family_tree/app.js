@@ -675,20 +675,32 @@
     // of its people belong to; clusters on no line, and little ones, come after.
     const lineRank = (sub) => {
       const cnt = new Map();
-      for (const it of sub.items) { const ln = homeLine(it.id); if (ln) cnt.set(ln, (cnt.get(ln) || 0) + 1); }
+      const m = state.model;
+      // a person's own line, else that of the nearest relative (two steps) who has one
+      const near = (id, depth = 2, seen = new Set()) => {
+        const own = homeLine(id);
+        if (own || !depth) return own;
+        seen.add(id);
+        const { f, mo } = parentsOf(m, id);
+        const rel = [...spousesOf(m, id), f, mo, ...(m.children.get(id) || [])].filter((o) => o && !seen.has(o));
+        for (const o of rel) { const ln = homeLine(o); if (ln) return ln; }
+        for (const o of rel) { const ln = near(o, depth - 1, seen); if (ln) return ln; }
+        return null;
+      };
+      for (const it of sub.items) { const ln = near(it.id); if (ln) cnt.set(ln, (cnt.get(ln) || 0) + 1); }
       const top = [...cnt].sort((x, y) => y[1] - x[1])[0];
       const i = top ? LINE_IDS.findIndex((l) => String(l) === String(top[0])) : -1;
       return i < 0 ? 99 : i;
     };
     const ranked = ch.units.map(lay).map((s) => ({ s, big: s.items.length >= 3, r: lineRank(s) }))
-      .sort((a, b) => (b.big - a.big) || (a.r - b.r) || (b.s.items.length - a.s.items.length));
+      .sort((a, b) => (a.r - b.r) || (b.big - a.big) || (b.s.items.length - a.s.items.length));
     const subs = ranked.map((x) => x.s);
     const all = new Map(), clusters = [], small = { ids: [], cont: new Map() };
     // each line's clusters start below everything drawn for the lines before it (within a
     // line they may tuck in beside each other)
     let prevRank = null, floor = -Infinity;
     for (const [i, sub] of subs.entries()) {
-      const rk = ranked[i].big ? ranked[i].r : 100;
+      const rk = ranked[i].r;
       if (all.size && rk !== prevRank) floor = Math.max(...[...all.values()].map((e) => e.hi)) + FAM * 2;
       prevRank = rk;
       let off = all.size ? shiftFor(all, sub, sub.items.length >= 3 ? FAM : SIB) : 0;
