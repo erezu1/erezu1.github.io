@@ -817,6 +817,7 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
 .lightbox.zoomed .lb-frame { background: transparent; box-shadow: none; }
 .lightbox.zoomed .lb-img { background: #fff; cursor: grab; box-shadow: 0 30px 80px -20px rgba(0,0,0,.7); }
 .lightbox.zoomed.panning .lb-img { cursor: grabbing; }
+@media (hover: hover) and (pointer: fine) { .lightbox.zoomed .lb-img { cursor: zoom-out; } .lightbox.zoomed.panning .lb-img { cursor: grabbing; } }
 .lb-meta { position: relative; z-index: 1; }
 .lightbox.zoomed .lb-meta { background: rgba(14,14,14,.82); border-radius: 3px; padding: 8px 16px 10px; }
 .lb-zoom { position: fixed; top: 16px; right: 72px; z-index: 2; display: flex; gap: 6px; }
@@ -866,9 +867,10 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
   .line-legend .ll span { display: none; }
   .line-legend .ll { padding: 3px 6px; }
 }
+/* a narrow canvas: the swatches would wrap into a tall column over the chart (the rail
+   lists the lines anyway) */
 @container (max-width: 760px) {
-  .line-legend .ll span { display: none; }
-  .line-legend .ll { padding: 3px 6px; }
+  .line-legend { display: none; }
 }
 
 /* ---------------- Phone ---------------- */
@@ -1188,8 +1190,6 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 /* Timeline: undated events under their own heading */
 .timeline li.t-sub { display: block; padding: 10px 0 6px 76px; font: 700 10px var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink3); }
 .timeline li.t-sub::before { display: none; }
-/* "Show in tree" (on the map): a tiny pedigree glyph */
-.pill-tree .pill-ico { width: 12px; height: 12px; fill: none; stroke: var(--ink2); stroke-width: 1.2; stroke-linejoin: round; flex: none; }
 
 #home-link { color: inherit; text-decoration: none; }
 #home-link:hover h1 { opacity: .78; }
@@ -1312,17 +1312,15 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 
 .timeline .t-thumb { display: block; margin: 6px 0 2px; padding: 0; border: 1px solid var(--line2); background: #fff; cursor: zoom-in; max-width: 220px; }
 .timeline .t-thumb img { display: block; width: 100%; height: auto; }
-/* An event's record link and "source" chip (research/link_events.py). */
+/* An event's "source" chip, which jumps to its evidence card (research/link_events.py). */
 .timeline .t-refs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 2px 0 1px; font: 500 12px/1.4 var(--sans); }
-.timeline .t-rec { color: var(--link); text-decoration: none; }
-.timeline .t-rec:hover { text-decoration: underline; }
 .timeline .t-src { font: inherit; color: var(--ink2); background: none; border: 1px solid var(--line2); border-radius: 9px; padding: 0 7px; cursor: pointer; }
 .timeline .t-src:hover { color: var(--ink); border-color: var(--ink2); }
 .evidence li.flash { animation: fresh-bg 1.6s ease-out; }
 
-/* ---------------- Another person's tree (#root=…) and the family view ---------------- */
+/* ---------------- Another person's tree (#root=…) ---------------- */
 
-.pill-root .pill-ico, .pill-fam .pill-ico { width: 12px; height: 12px; fill: none; stroke: var(--ink2); stroke-width: 1.2; stroke-linejoin: round; flex: none; }
+.pill-root .pill-ico { width: 12px; height: 12px; fill: none; stroke: var(--ink2); stroke-width: 1.2; stroke-linejoin: round; flex: none; }
 
 /* "Tree of Yishai Urbach · Back to Erez": a small chip under the generation labels */
 .root-chip {
@@ -1352,23 +1350,26 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
 .root-chip .rc-act::before { content: '·'; color: var(--ink3); margin-right: 8px; }
 .root-chip button:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .root-chip button:focus-visible { outline: 2px solid var(--focus); outline-offset: 0; }
-.root-chip .rc-back { color: var(--ink); }
+.root-chip .rc-back { color: var(--ink); flex: 0 1 auto; min-width: 3em; }
+/* in a tight chip the name keeps a few letters and "Back to full tree" gives way first */
+.root-chip .rc-name { min-width: 5em; }
+/* Chart / Fan: the two styles of the same person's tree */
+.root-chip .rc-style { display: inline-flex; flex: none; margin: 0 2px 0 6px; border: 1px solid var(--line2); border-radius: 3px; overflow: hidden; }
+.root-chip .rc-style button { font-weight: 500; color: var(--ink2); padding: 3px 9px; border-radius: 0; }
+.root-chip .rc-style button + button { border-left: 1px solid var(--line2); }
+.root-chip .rc-style button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.root-chip .rc-style button[aria-pressed="true"]:hover { color: var(--bg); text-decoration: none; }
 
 @media (max-width: 640px) {
   .root-chip { left: 8px; top: 92px; max-width: calc(100% - 16px); padding-left: 9px; }
   body.panel-open .root-chip { max-width: calc(100% - 16px); }
   .mode-fan .root-chip { top: 66px; }
   .root-chip button { min-height: 34px; padding: 4px 6px; }
-  .rc-k, .rc-long { display: none; }
+  .rc-k { display: none; }
 }
 
-/* On a phone the Family button is a small glyph, like Highlights' star, so the toolbar fits. */
-.fam-ico { display: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; }
 @media (max-width: 640px) {
-  #view-family { display: grid; place-items: center; padding: 4px 0; min-width: 34px; }
-  #view-family .fam-ico { display: block; }
-  #view-family .fam-lbl { display: none; }
-  /* five view buttons: a little narrower than 44px each (still 44px tall) */
+  /* the view buttons: a little narrower than 44px each (still 44px tall) */
   .seg button { min-width: 40px; font-size: 12.5px; }
   #view-highlights { min-width: 34px; }
   #relatives { font-size: 12.5px; padding-left: 4px; padding-right: 4px; flex-shrink: 0; }
@@ -1379,12 +1380,6 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
 /* Full tree (#view=full): couple joins and links to a child who sits with their spouse's family */
 .link.link-couple { stroke: var(--ink3); stroke-width: 1.5; }
 .link.far { stroke-opacity: 0.35; stroke-dasharray: 2 3; }
-.full-ico, .ped-ico { display: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; }
-@media (max-width: 640px) {
-  #view-full, #view-pedigree { display: grid; place-items: center; padding: 4px 0; min-width: 34px; }
-  #view-full .full-ico, #view-pedigree .ped-ico { display: block; }
-  #view-full .full-lbl, #view-pedigree .ped-lbl { display: none; }
-}
 #view-full { white-space: nowrap; }
 
 /* image viewer: no text selection on double-click; caption hides while zoomed */
@@ -1405,9 +1400,9 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
 /* Panel open on a desktop narrower than ~1560px: the view buttons become their glyphs and the
    −/+ buttons give way (Fit stays), so search, Relatives and Fit are not hidden under the panel. */
 @media (max-width: 1560px) and (min-width: 641px) {
-  body.panel-open #view-full, body.panel-open #view-pedigree, body.panel-open #view-family, body.panel-open #view-highlights:not([hidden]) { display: grid; place-items: center; padding: 4px 8px; }
-  body.panel-open .full-ico, body.panel-open .ped-ico, body.panel-open .fam-ico, body.panel-open .hl-ico { display: block; }
-  body.panel-open .full-lbl, body.panel-open .ped-lbl, body.panel-open .fam-lbl, body.panel-open .hl-lbl { display: none; }
+  body.panel-open #view-highlights:not([hidden]) { display: grid; place-items: center; padding: 4px 8px; }
+  body.panel-open .hl-ico { display: block; }
+  body.panel-open .hl-lbl { display: none; }
   body.panel-open #zoom-in, body.panel-open #zoom-out { display: none; }
   body.panel-open .zoom .fit { border-radius: 3px; }
 }
