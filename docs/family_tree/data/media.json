@@ -1944,7 +1944,26 @@
   },
   "ostroff_harry": {},
   "ostroff_julius": {},
-  "ostroff_simon": {},
+  "ostroff_simon": {
+   "images": [
+    {
+     "src": "media/archives/simon_ostroff_grave_redhill_2002.jpg",
+     "thumb": "media/archives/simon_ostroff_grave_redhill_2002.jpg",
+     "link": "https://www.natalgraves.eggsa.org/Dbn-NORTH/Redhill/2-jewish/O%20-%20Surnames%20__%20Vanne%20-%20O/redhill-jewish-orthodox-cemetery-629.jpg",
+     "caption": "Gravestone of Simon Ostroff, \"Shimon son of Shlomo\", 1913–2002, Redhill Cemetery, Durban",
+     "source": "eGGSA South African gravestones",
+     "evidence_source_contains": "Redhill Jewish Orthodox"
+    },
+    {
+     "src": "media/archives/helen_ostroff_grave_redhill_2007.jpg",
+     "thumb": "media/archives/helen_ostroff_grave_redhill_2007.jpg",
+     "link": "https://www.natalgraves.eggsa.org/Dbn-NORTH/Redhill/2-jewish/O%20-%20Surnames%20__%20Vanne%20-%20O/redhill-jewish-orthodox-cemetery-628.JPG",
+     "caption": "Gravestone of his wife Helen (Hinda) Ostroff, 1923–2007, Redhill, Durban",
+     "source": "eGGSA South African gravestones",
+     "evidence_source_contains": ""
+    }
+   ]
+  },
   "ostroff_dubby": {},
   "ostroff_morris": {
    "images": [

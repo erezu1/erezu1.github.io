@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T10:25:41Z",
+    "updated": "2026-12-25T10:40:15Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -4211,7 +4211,7 @@
       "spouse": null,
       "relation": "great-grand-uncle/aunt (Rivka's sibling)",
       "confidence": "probable",
-      "notes": "Great-grand-uncle/aunt (rivka's sibling).  [Shorashim p. 12, 23]",
+      "notes": "Great-grand-uncle/aunt (rivka's sibling).  [Shorashim p. 12, 23] Possibly the Julius Ostroff buried in Pinelands No. 2 Jewish Cemetery, Cape Town (d. 22 Dec 1996), near a Lillian Ostroff (d. 1999); no age or father's name, so unproven.",
       "events": [
         {
           "date": "1954–1955",
@@ -4239,30 +4239,45 @@
           "claim": "Court applications: Rachel Frieda Leiman v. Julius Ostroff and six others (1954), and Julius Ostroff v. Rachel Freda Leiman (1955), probably over Solomon's estate",
           "data": "1954: 'OPPOSED APPLICATION. RACHEL FRIEDA LEIMAN VERSUS JULIUS OSTROFF AND SIX OTHERS.' 1955: 'OPPOSED APPLICATION. JULIUS OSTROFF VERSUS RACHEL FREDA LEIMAN.' · Ref: TAB, WLD, vol. 0, ref. 1079/1954; and TAB, WLD, vol. 0, ref. 696/1955",
           "reason": "Rare combination of the names Rachel Frieda, Leiman and Ostroff, in Johannesburg, seven years after Solomon's estate names her as Rachael Frieda Ostroff. Search: database TAB, keyword OSTROFF or LEIMAN"
+        },
+        {
+          "source": "Find a Grave memorial 243513502",
+          "url": "https://www.findagrave.com/memorial/243513502/julius-ostroff",
+          "match": "weak",
+          "claim": "Possible burial",
+          "data": "Julius Ostroff, d. 22 Dec 1996, Pinelands No. 2 Jewish Cemetery, Cape Town",
+          "reason": "Name only; one of four Ostroff burials in South Africa on Find a Grave."
         }
       ]
     },
     {
       "id": "ostroff_simon",
       "name": "Simon Ostroff",
-      "hebrew": "סיימון אוסטרוף",
+      "hebrew": "שמעון בן שלמה אוסטרוף",
       "other_names": [],
       "sex": "M",
       "birth": {
-        "date": "c. 1913?",
-        "place": ""
+        "date": "1913-05-27",
+        "place": "South Africa"
       },
       "death": {
-        "date": "2002-08-07 (possible match)",
-        "place": "Durban"
+        "date": "2002-08-07",
+        "place": "Durban; buried Redhill Jewish Cemetery"
       },
       "father": "shalom_ostroff",
       "mother": "rachel_yankelovich",
       "spouse": null,
       "relation": "great-grand-uncle/aunt (Rivka's sibling)",
       "confidence": "probable",
-      "notes": "Great-grand-uncle/aunt (rivka's sibling).  [Shorashim p. 12, 23]",
-      "events": [],
+      "notes": "Great-grand-uncle/aunt (rivka's sibling).  [Shorashim p. 12, 23] His gravestone at Redhill, Durban, reads \"Shimon son of Shlomo\", 27 May 1913 – 7 Aug 2002 (29 Av 5762). His wife Helen (Hinda, daughter of Shlomo), 19 Dec 1923 – 6 Mar 2007, lies beside him; both stones name their children Laraine, Sherrill and David. Very probably Rivka's brother: Ostroff is rare in South Africa and a 1913 birth fits, though his father is \"Shlomo\" here and \"Shalom\" on Rivka's record (both \"Solomon\" in English). Not proven.",
+      "events": [
+        {
+          "date": "2002-08-07",
+          "place": "Durban",
+          "type": "death",
+          "text": "Died; buried Redhill Jewish Cemetery"
+        }
+      ],
       "sources": [
         "shorashim",
         "jg_lithuania_sa"
@@ -4282,6 +4297,22 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-uncle/aunt (Rivka's sibling)"
+        },
+        {
+          "source": "Gravestone, Redhill Jewish Orthodox Cemetery, Durban (eGGSA photo)",
+          "url": "https://www.natalgraves.eggsa.org/Dbn-NORTH/Redhill/2-jewish/O%20-%20Surnames%20__%20Vanne%20-%20O/redhill-jewish-orthodox-cemetery-629.jpg",
+          "match": "document",
+          "claim": "Birth, death, father's Hebrew name, wife and children",
+          "data": "שמעון בן שלמה · Simon Ostroff 27-05-1913 — 07-08-2002 · wife Helen, children Laraine, Sherrill and David",
+          "reason": "Read from the photo."
+        },
+        {
+          "source": "Gravestone of Helen (Hinda) Ostroff, Redhill, Durban (eGGSA photo)",
+          "url": "https://www.natalgraves.eggsa.org/Dbn-NORTH/Redhill/2-jewish/O%20-%20Surnames%20__%20Vanne%20-%20O/redhill-jewish-orthodox-cemetery-628.JPG",
+          "match": "document",
+          "claim": "Wife",
+          "data": "Helen Ostroff, 19 Dec 1923 – 6 Mar 2007, children Laraine, Sherrill and David",
+          "reason": "Beside Simon's stone; same children."
         }
       ]
     },
@@ -13007,6 +13038,24 @@
         {
           "text": "Mendel",
           "id": "menachem_mendel_zinger"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T10:40:15Z",
+      "text": "Ostroff: Simon Ostroff's gravestone in Durban gives \"Shimon son of Shlomo\", born 27 May 1913, died 7 Aug 2002; his wife Helen lies beside him, and the stones name their children Laraine, Sherrill and David. A Julius Ostroff buried in Cape Town in 1996 may be Rivka's brother Julius.",
+      "links": [
+        {
+          "text": "Simon Ostroff",
+          "id": "ostroff_simon"
+        },
+        {
+          "text": "Julius Ostroff",
+          "id": "ostroff_julius"
+        },
+        {
+          "text": "Rivka",
+          "id": "rivka_ostroff"
         }
       ]
     }
