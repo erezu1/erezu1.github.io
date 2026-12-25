@@ -2399,6 +2399,22 @@
   "beile_frisch": {
    "images": [
     {
+     "src": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+     "thumb": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+     "caption": "Bochnia births 1885 no. 114: Dobe Niche Flühr, daughter of Jakob Flühr and Beile Frisch, daughter of Rubin (deceased) and Chaja Ester Frisch of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228",
+     "evidence_source_contains": "Bochnia Jewish births 1885"
+    },
+    {
+     "src": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "thumb": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+     "caption": "Bochnia births 1889 no. 149, mother's column (Polish): Beila Frisch, unmarried, of Bochnia, daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Bochnia Jewish births 1889"
+    },
+    {
      "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
      "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
@@ -2410,6 +2426,22 @@
   },
   "jakob_fluhr": {
    "images": [
+    {
+     "src": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+     "thumb": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+     "caption": "Bochnia births 1885 no. 114: Dobe Niche Flühr, daughter of Jakob Flühr and Beile Frisch, daughter of Rubin (deceased) and Chaja Ester Frisch of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228",
+     "evidence_source_contains": "Bochnia Jewish births 1885"
+    },
+    {
+     "src": "media/archives/bochnia_births_1889_akt149_paternity_jakob_fluhr.jpg",
+     "thumb": "media/archives/bochnia_births_1889_akt149_paternity_jakob_fluhr.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+     "caption": "Bochnia births 1889 no. 149: Jakób Flühr's signed acknowledgement of paternity",
+     "source": "Archiwum Narodowe w Krakowie 29/4228",
+     "evidence_source_contains": "Bochnia Jewish births 1889"
+    },
     {
      "src": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
      "thumb": "media/archives/krakow_1916_death_459_beile_fluhr_recte_frisch.jpg",
@@ -2533,6 +2565,62 @@
      "caption": "Pacanów deaths 1878 no. 23 (Russian): Ezryel Miodownik, synagogue singer in Pacanów, aged 67, son of Icek and Maria; leaves his widow Mirla",
      "source": "Archiwum Państwowe w Kielcach 21/2477, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "Pacanów Jewish civil register 1878"
+    }
+   ]
+  },
+  "rubin_frisch": {
+   "images": [
+    {
+     "src": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "thumb": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+     "caption": "Bochnia births 1889 no. 149, mother's column (Polish): Beila Frisch, unmarried, of Bochnia, daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Bochnia Jewish births 1889"
+    }
+   ]
+  },
+  "chaja_estera_wohlmuth": {
+   "images": [
+    {
+     "src": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "thumb": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+     "caption": "Bochnia births 1889 no. 149, mother's column (Polish): Beila Frisch, unmarried, of Bochnia, daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Bochnia Jewish births 1889"
+    }
+   ]
+  },
+  "isaak_fluhr": {
+   "images": [
+    {
+     "src": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "thumb": "media/archives/bochnia_births_1889_akt149_isaak_mother_beila_frisch_dau_of_rubin_and_chaja_ester_wohlmuth.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+     "caption": "Bochnia births 1889 no. 149, mother's column (Polish): Beila Frisch, unmarried, of Bochnia, daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Bochnia Jewish births 1889"
+    },
+    {
+     "src": "media/archives/bochnia_births_1889_akt149_paternity_jakob_fluhr.jpg",
+     "thumb": "media/archives/bochnia_births_1889_akt149_paternity_jakob_fluhr.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+     "caption": "Bochnia births 1889 no. 149: Jakób Flühr's signed acknowledgement of paternity",
+     "source": "Archiwum Narodowe w Krakowie 29/4228",
+     "evidence_source_contains": "Bochnia Jewish births 1889"
+    }
+   ]
+  },
+  "dobe_niche_fluhr": {
+   "images": [
+    {
+     "src": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+     "thumb": "media/archives/bochnia_births_1885_akt114_dobe_niche_fluhr_mother_beile_frisch_parents_rubin_chaja_ester.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+     "caption": "Bochnia births 1885 no. 114: Dobe Niche Flühr, daughter of Jakob Flühr and Beile Frisch, daughter of Rubin (deceased) and Chaja Ester Frisch of Kopaliny",
+     "source": "Archiwum Narodowe w Krakowie 29/4228",
+     "evidence_source_contains": "Bochnia Jewish births 1885"
     }
    ]
   }

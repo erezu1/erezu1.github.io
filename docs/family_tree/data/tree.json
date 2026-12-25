@@ -2,8 +2,8 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T00:21:19Z",
-    "status": "Research in progress: 189 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
+    "updated": "2026-12-25T00:27:14Z",
+    "status": "Research in progress: 193 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
     {
@@ -1727,22 +1727,16 @@
       "notes": "3rd-great-grandfather (father of dvora kamp). Only in tree, dates '????'. [Shorashim p. 12] His mother is \"Beile\" in 1863, 1866 and 1899 but \"Reisel\" in 1864; he named daughters both Beile Niessel (1868) and Raize (1870), so his father Józef may have had two wives. The Szczucin innkeeper Chaim Kampf (d. 1872 aged 71), sandek in 1863, was the community's regular sandek, so this does not suggest a relationship.",
       "events": [
         {
-          "date": "1899-02",
+          "date": "1899-02-18",
           "place": "Szczucin",
           "type": "marriage",
-          "text": "Civil registration of their (long-standing religious) marriage, both aged 62 (1899 no. 1)"
+          "text": "Civil registration of their (long-standing religious) marriage, both aged 62 (1899 no. 1) (date from the margin of the 1863 birth entry of their son)"
         },
         {
           "date": "1863",
           "place": "Odmęt, near Szczucin",
           "type": "residence",
           "text": "Innkeeper at Odmęt, at the birth of his son Berel Berisch"
-        },
-        {
-          "date": "1899-02-18",
-          "place": "Szczucin",
-          "type": "marriage",
-          "text": "Civil marriage to Leja Süsskind (date from the margin of the 1863 birth entry)"
         }
       ],
       "sources": [
@@ -9095,12 +9089,41 @@
       "relation": "",
       "confidence": "probable",
       "occupation": "Iron merchant in Bochnia (1908); former merchant, Kraków (1915)",
-      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother.",
-      "events": [],
+      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Yosef Flor's Page of Testimony (filed by his daughter Sara Monderer, 1956) gives his parents as \"unknown\", so the brother link is still open.",
+      "events": [
+        {
+          "date": "1885-07-30",
+          "place": "Bochnia",
+          "type": "event",
+          "text": "Daughter Dobe Niche born"
+        },
+        {
+          "date": "1889-11-05",
+          "place": "Bochnia",
+          "type": "event",
+          "text": "Son Isaak born; signs as father, \"unmarried, iron dealer\""
+        }
+      ],
       "sources": [
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "ANK · Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "match": "document",
+          "claim": "Isaak, son of Jakób Flühr, iron dealer of Bochnia (paternity signed in the register), and Beila Frisch of Bochnia, \"daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny\" (I checked the scan)",
+          "data": "Read from the full-size scans, all columns (Polish). Akt 149: born 5 Nov (listopada) 1889, Bochnia, house no. 71 [or 77]; circumcised 12 Nov 1889, Bochnia; Isaak, male; nieślubne (illegitimate); father: 'Jakób Flühr, wolny [unmarried], handlarz żelaza [iron dealer], zamieszkały w Bochni'; mother: 'Beila Frisch, wolna, zamieszkała w Bochni, córka zmarłego Rubina Frischa, byłego propinatora, i Chai Estery z Wohlmuthów w Kopalinach' (Beila Frisch, unmarried, living in Bochnia, daughter of the late Rubin Frisch, former propinator [holder of a liquor-propination lease], and of Chaja Estera née Wohlmuth, of Kopaliny); sandek: Jakób Flühr, Bochnia [reading of col. 8: 'Jakób Flühr, Bochnia'], mohel Mendel Matzner [?], Bochnia; midwife Amalia Bromberger; remark: 'Przyznaję się do ojcowstwa. Jakób Flühr' (I acknowledge paternity), witness Israel Goldstein. Crops: ..._isaak_fluhr_left.jpg, ..._paternity_jakob_fluhr.jpg.",
+          "reason": "Second, independent act naming Beile's parents, and giving more detail than 1885: Rubin Frisch (deceased, a former propinator, i.e. leaseholder of the manorial liquor monopoly, a typical rural Jewish occupation) and Chaja Estera née WOHLMUTH, living in Kopaliny (village in Bochnia county). This adds the Wohlmuth surname, a further generation back on Nuchem's maternal side (probable, inheriting the Nuchem-Beile link). It also shows Jakób and Beile were still civilly unmarried in 1889 and that Jakób formally acknowledged paternity."
+        },
+        {
+          "source": "ANK · Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "match": "document",
+          "claim": "Dobe Niche Flühr, b. 30 Jul 1885 at Bochnia no. 64, daughter of Jakob Flühr, iron dealer, and Beile Frisch; mother's parents \"Rubin Frisch, deceased; Chaja Ester Frisch, Kopaliny\"",
+          "data": "Read from the full-size scans, all columns. Akt 114: born 30 July 1885, Bochnia, house no. 64; named (Namens-Beilegung) 1 August 1885, Bochnia 64; child Dobe Niche Flühr, female; legitimacy column 'ehelich' with the first letters struck through (i.e. 'unehelich' corrected, or vice versa; unclear); father (col. 6) Jakob Flühr, Eisenhändler (iron dealer), Bochnia; mother with her parents (col. 7): 'Beile Frisch, Bochnia; Rubin Frisch, gestorben [deceased]; Chaja Ester Frisch, Kopalin[y]'; col. 8 (godparent/witness): Schaje Herstein, Isak Horowitz, 'per me E. Rosę'; col. 10 midwife: Antonina Jarowiska [reading uncertain]; col. 12 remark: 'Laut k.k. Bezirkshauptmannschaftlichen mündlichen Auftrag nachträglich eingetragen' (entered afterwards on the oral order of the district authority). Crops: ..._left.jpg, ..._remark.jpg.",
+          "reason": "This is the birth of Jakób Fluhr and Beile Frisch's daughter Dobe Niche (1885), sister of Chawe (b. 1879) and, by the circumstantial case, of Nuchem. The mother's column names Beile's parents: Rubin Frisch, already dead by 1885, and Chaja Ester Frisch, living at Kopaliny (a village just north-east of Bochnia; first read as 'Kopalnia', corrected from the 1889 act). This adds a generation on the Frisch side: Rubin and Chaja Ester Frisch are very probably Nuchem's maternal grandparents (inherits the 'probable' status of the Jakób/Beile-Nuchem link). Naming check: Nuchem's daughter 'Chaja Estera Urbach' (b. 1901) is named after Chaja Ester, which strongly supports that Nuchem is Beile's son and that Chaja Ester Frisch had died by Aug 1901; Shlomo Reuven Urbach (b. 1895) carries 'Reuven', probably for Rubin Frisch (deceased by 1885). Confirmed and extended by Bochnia births 1889 akt 149 (see next finding)."
+        },
         {
           "source": "Archiwum Narodowe w Krakowie · Kraków Jewish deaths 1915, akt 17 (29/1472/0/3/574, scan 5)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374507?_Jednostka_delta=1&_Jednostka_cur=5",
@@ -9135,18 +9158,47 @@
         "date": "1916-11-29",
         "place": "Kraków, ul. Starowiślna 36"
       },
-      "father": null,
-      "mother": null,
+      "father": "rubin_frisch",
+      "mother": "chaja_estera_wohlmuth",
       "spouse": "jakob_fluhr",
       "relation": "",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Probably Nuchem's mother. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870.",
-      "events": [],
+      "notes": "Probably Nuchem's mother. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Her parents were Rubin Frisch, a propinator (d. before 1885), and Chaja Estera née Wohlmuth of Kopaliny, from two Bochnia birth acts of her children with Jakób (1885, 1889).",
+      "events": [
+        {
+          "date": "1885-07-30",
+          "place": "Bochnia",
+          "type": "event",
+          "text": "Daughter Dobe Niche born at Bochnia no. 64"
+        },
+        {
+          "date": "1889-11-05",
+          "place": "Bochnia",
+          "type": "event",
+          "text": "Son Isaak born; Jakób signs the paternity acknowledgement"
+        }
+      ],
       "sources": [
         "jri_krakow"
       ],
       "evidence": [
+        {
+          "source": "ANK · Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "match": "document",
+          "claim": "Isaak, son of Jakób Flühr, iron dealer of Bochnia (paternity signed in the register), and Beila Frisch of Bochnia, \"daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny\" (I checked the scan)",
+          "data": "Read from the full-size scans, all columns (Polish). Akt 149: born 5 Nov (listopada) 1889, Bochnia, house no. 71 [or 77]; circumcised 12 Nov 1889, Bochnia; Isaak, male; nieślubne (illegitimate); father: 'Jakób Flühr, wolny [unmarried], handlarz żelaza [iron dealer], zamieszkały w Bochni'; mother: 'Beila Frisch, wolna, zamieszkała w Bochni, córka zmarłego Rubina Frischa, byłego propinatora, i Chai Estery z Wohlmuthów w Kopalinach' (Beila Frisch, unmarried, living in Bochnia, daughter of the late Rubin Frisch, former propinator [holder of a liquor-propination lease], and of Chaja Estera née Wohlmuth, of Kopaliny); sandek: Jakób Flühr, Bochnia [reading of col. 8: 'Jakób Flühr, Bochnia'], mohel Mendel Matzner [?], Bochnia; midwife Amalia Bromberger; remark: 'Przyznaję się do ojcowstwa. Jakób Flühr' (I acknowledge paternity), witness Israel Goldstein. Crops: ..._isaak_fluhr_left.jpg, ..._paternity_jakob_fluhr.jpg.",
+          "reason": "Second, independent act naming Beile's parents, and giving more detail than 1885: Rubin Frisch (deceased, a former propinator, i.e. leaseholder of the manorial liquor monopoly, a typical rural Jewish occupation) and Chaja Estera née WOHLMUTH, living in Kopaliny (village in Bochnia county). This adds the Wohlmuth surname, a further generation back on Nuchem's maternal side (probable, inheriting the Nuchem-Beile link). It also shows Jakób and Beile were still civilly unmarried in 1889 and that Jakób formally acknowledged paternity."
+        },
+        {
+          "source": "ANK · Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "match": "document",
+          "claim": "Dobe Niche Flühr, b. 30 Jul 1885 at Bochnia no. 64, daughter of Jakob Flühr, iron dealer, and Beile Frisch; mother's parents \"Rubin Frisch, deceased; Chaja Ester Frisch, Kopaliny\"",
+          "data": "Read from the full-size scans, all columns. Akt 114: born 30 July 1885, Bochnia, house no. 64; named (Namens-Beilegung) 1 August 1885, Bochnia 64; child Dobe Niche Flühr, female; legitimacy column 'ehelich' with the first letters struck through (i.e. 'unehelich' corrected, or vice versa; unclear); father (col. 6) Jakob Flühr, Eisenhändler (iron dealer), Bochnia; mother with her parents (col. 7): 'Beile Frisch, Bochnia; Rubin Frisch, gestorben [deceased]; Chaja Ester Frisch, Kopalin[y]'; col. 8 (godparent/witness): Schaje Herstein, Isak Horowitz, 'per me E. Rosę'; col. 10 midwife: Antonina Jarowiska [reading uncertain]; col. 12 remark: 'Laut k.k. Bezirkshauptmannschaftlichen mündlichen Auftrag nachträglich eingetragen' (entered afterwards on the oral order of the district authority). Crops: ..._left.jpg, ..._remark.jpg.",
+          "reason": "This is the birth of Jakób Fluhr and Beile Frisch's daughter Dobe Niche (1885), sister of Chawe (b. 1879) and, by the circumstantial case, of Nuchem. The mother's column names Beile's parents: Rubin Frisch, already dead by 1885, and Chaja Ester Frisch, living at Kopaliny (a village just north-east of Bochnia; first read as 'Kopalnia', corrected from the 1889 act). This adds a generation on the Frisch side: Rubin and Chaja Ester Frisch are very probably Nuchem's maternal grandparents (inherits the 'probable' status of the Jakób/Beile-Nuchem link). Naming check: Nuchem's daughter 'Chaja Estera Urbach' (b. 1901) is named after Chaja Ester, which strongly supports that Nuchem is Beile's son and that Chaja Ester Frisch had died by Aug 1901; Shlomo Reuven Urbach (b. 1895) carries 'Reuven', probably for Rubin Frisch (deceased by 1885). Confirmed and extended by Bochnia births 1889 akt 149 (see next finding)."
+        },
         {
           "source": "Archiwum Narodowe w Krakowie · Kraków Jewish deaths 1916, akt 459 (29/1472/0/3/582, scan 51)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374515?_Jednostka_delta=1&_Jednostka_cur=51",
@@ -9577,6 +9629,162 @@
           "claim": "Named as Ezryel's widow in his 1878 death act",
           "data": "READ FROM THE SCAN (Russian): Pacanów, 7/19 November 1878, 2 p.m. Appeared the witnesses Icek Grinbaum, school-man (szkolnik), and Josek Mordkowicz, labourer, both 58, of Pacanów, and declared that yesterday at 4 p.m. died in Pacanów EZRYEL MIODOWNIK (Эзрыель Мiодовникъ), SINGER OF THE SYNAGOGUE in Pacanów (пѣвецъ Синагоги, i.e. cantor/chazzan), aged 67, son of ICEK (Ицько) and MARIA, surname unknown, leaving a widow MIRLA, born of unknown parents. Signed by both witnesses and the registrar (Krzyżowski?). No children are named in the act (Russian-Polish death acts of this period do not list children).",
           "reason": "Identity with the 1859 Pińczów marriage: Abram Icek Miodownik of Pacanów was the son of 'Izrael and Mirla', both living in 1859; here Ezryel Miodownik of Pacanów dies in 1878 leaving widow MIRLA, so 'Izrael' 1859 = Ezryel 1878 (same couple, strong). Grandson Abram ICEK bears the name of Ezryel's father Icek, consistent with Ashkenazi naming. As Gitla's father: born c.1811, he is of the right age to be the father of Gitla (b. c.1829-35); Miodownik is a rare surname (in Pińczów only Abram Icek's family appears, and he married there in 1859, the same years Gitla lived there as Laks's wife); Beila named her son EZRIEL (b. 1892 Szczucin) after Ezryel's death in 1878. Mendel Zinger's daughter Estera MIRLA (b. 1905) also echoes Mirla. No record yet names Gitla as Ezryel's daughter, so for Gitla this is LIKELY, not document. New generation (Gitla's grandparents, if the link holds): Icek Miodownik and Maria. Note the occupation: Ezryel was the synagogue singer (cantor) of Pacanów; a musical/religious family could bear on the 'Rabbi' Shimon Zinger tradition."
+        }
+      ]
+    },
+    {
+      "id": "rubin_frisch",
+      "name": "Rubin Frisch",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1820s",
+        "place": ""
+      },
+      "death": {
+        "date": "before 1885",
+        "place": ""
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "chaja_estera_wohlmuth",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "Propinator (holder of a liquor lease)",
+      "notes": "Father of Beile Frisch, named in two Bochnia births of her children (1885 and 1889), and dead by 1885. Very probably Nuchem Flor's maternal grandfather: Nuchem named his son Shlomo Reuven (b. 1895) after him. As strong as the Nuchem–Beile link itself, which is circumstantial.",
+      "events": [],
+      "sources": [
+        "ank_bochnia"
+      ],
+      "evidence": [
+        {
+          "source": "ANK · Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "match": "document",
+          "claim": "Named as Beile's late father, a former propinator",
+          "data": "Read from the full-size scans, all columns (Polish). Akt 149: born 5 Nov (listopada) 1889, Bochnia, house no. 71 [or 77]; circumcised 12 Nov 1889, Bochnia; Isaak, male; nieślubne (illegitimate); father: 'Jakób Flühr, wolny [unmarried], handlarz żelaza [iron dealer], zamieszkały w Bochni'; mother: 'Beila Frisch, wolna, zamieszkała w Bochni, córka zmarłego Rubina Frischa, byłego propinatora, i Chai Estery z Wohlmuthów w Kopalinach' (Beila Frisch, unmarried, living in Bochnia, daughter of the late Rubin Frisch, former propinator [holder of a liquor-propination lease], and of Chaja Estera née Wohlmuth, of Kopaliny); sandek: Jakób Flühr, Bochnia [reading of col. 8: 'Jakób Flühr, Bochnia'], mohel Mendel Matzner [?], Bochnia; midwife Amalia Bromberger; remark: 'Przyznaję się do ojcowstwa. Jakób Flühr' (I acknowledge paternity), witness Israel Goldstein. Crops: ..._isaak_fluhr_left.jpg, ..._paternity_jakob_fluhr.jpg.",
+          "reason": "Second, independent act naming Beile's parents, and giving more detail than 1885: Rubin Frisch (deceased, a former propinator, i.e. leaseholder of the manorial liquor monopoly, a typical rural Jewish occupation) and Chaja Estera née WOHLMUTH, living in Kopaliny (village in Bochnia county). This adds the Wohlmuth surname, a further generation back on Nuchem's maternal side (probable, inheriting the Nuchem-Beile link). It also shows Jakób and Beile were still civilly unmarried in 1889 and that Jakób formally acknowledged paternity."
+        },
+        {
+          "source": "ANK · Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "match": "document",
+          "claim": "Dobe Niche Flühr, b. 30 Jul 1885 at Bochnia no. 64, daughter of Jakob Flühr, iron dealer, and Beile Frisch; mother's parents \"Rubin Frisch, deceased; Chaja Ester Frisch, Kopaliny\"",
+          "data": "Read from the full-size scans, all columns. Akt 114: born 30 July 1885, Bochnia, house no. 64; named (Namens-Beilegung) 1 August 1885, Bochnia 64; child Dobe Niche Flühr, female; legitimacy column 'ehelich' with the first letters struck through (i.e. 'unehelich' corrected, or vice versa; unclear); father (col. 6) Jakob Flühr, Eisenhändler (iron dealer), Bochnia; mother with her parents (col. 7): 'Beile Frisch, Bochnia; Rubin Frisch, gestorben [deceased]; Chaja Ester Frisch, Kopalin[y]'; col. 8 (godparent/witness): Schaje Herstein, Isak Horowitz, 'per me E. Rosę'; col. 10 midwife: Antonina Jarowiska [reading uncertain]; col. 12 remark: 'Laut k.k. Bezirkshauptmannschaftlichen mündlichen Auftrag nachträglich eingetragen' (entered afterwards on the oral order of the district authority). Crops: ..._left.jpg, ..._remark.jpg.",
+          "reason": "This is the birth of Jakób Fluhr and Beile Frisch's daughter Dobe Niche (1885), sister of Chawe (b. 1879) and, by the circumstantial case, of Nuchem. The mother's column names Beile's parents: Rubin Frisch, already dead by 1885, and Chaja Ester Frisch, living at Kopaliny (a village just north-east of Bochnia; first read as 'Kopalnia', corrected from the 1889 act). This adds a generation on the Frisch side: Rubin and Chaja Ester Frisch are very probably Nuchem's maternal grandparents (inherits the 'probable' status of the Jakób/Beile-Nuchem link). Naming check: Nuchem's daughter 'Chaja Estera Urbach' (b. 1901) is named after Chaja Ester, which strongly supports that Nuchem is Beile's son and that Chaja Ester Frisch had died by Aug 1901; Shlomo Reuven Urbach (b. 1895) carries 'Reuven', probably for Rubin Frisch (deceased by 1885). Confirmed and extended by Bochnia births 1889 akt 149 (see next finding)."
+        }
+      ]
+    },
+    {
+      "id": "chaja_estera_wohlmuth",
+      "name": "Chaja Estera Frisch née Wohlmuth",
+      "hebrew": "",
+      "other_names": [
+        "Chaja Ester Frisch"
+      ],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1830s",
+        "place": ""
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "rubin_frisch",
+      "relation": "",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Mother of Beile Frisch; living in Kopaliny (near Bochnia) in 1885 and 1889. Nuchem named a daughter Chaja Estera (b. 1901), which fits her having died by then. Her death act would name her parents; the Wohlmuths were numerous around Bochnia.",
+      "events": [
+        {
+          "date": "1885",
+          "place": "Kopaliny",
+          "type": "residence",
+          "text": "Living in Kopaliny"
+        }
+      ],
+      "sources": [
+        "ank_bochnia"
+      ],
+      "evidence": [
+        {
+          "source": "ANK · Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "match": "document",
+          "claim": "Named as Beile's mother, née Wohlmuth, of Kopaliny",
+          "data": "Read from the full-size scans, all columns (Polish). Akt 149: born 5 Nov (listopada) 1889, Bochnia, house no. 71 [or 77]; circumcised 12 Nov 1889, Bochnia; Isaak, male; nieślubne (illegitimate); father: 'Jakób Flühr, wolny [unmarried], handlarz żelaza [iron dealer], zamieszkały w Bochni'; mother: 'Beila Frisch, wolna, zamieszkała w Bochni, córka zmarłego Rubina Frischa, byłego propinatora, i Chai Estery z Wohlmuthów w Kopalinach' (Beila Frisch, unmarried, living in Bochnia, daughter of the late Rubin Frisch, former propinator [holder of a liquor-propination lease], and of Chaja Estera née Wohlmuth, of Kopaliny); sandek: Jakób Flühr, Bochnia [reading of col. 8: 'Jakób Flühr, Bochnia'], mohel Mendel Matzner [?], Bochnia; midwife Amalia Bromberger; remark: 'Przyznaję się do ojcowstwa. Jakób Flühr' (I acknowledge paternity), witness Israel Goldstein. Crops: ..._isaak_fluhr_left.jpg, ..._paternity_jakob_fluhr.jpg.",
+          "reason": "Second, independent act naming Beile's parents, and giving more detail than 1885: Rubin Frisch (deceased, a former propinator, i.e. leaseholder of the manorial liquor monopoly, a typical rural Jewish occupation) and Chaja Estera née WOHLMUTH, living in Kopaliny (village in Bochnia county). This adds the Wohlmuth surname, a further generation back on Nuchem's maternal side (probable, inheriting the Nuchem-Beile link). It also shows Jakób and Beile were still civilly unmarried in 1889 and that Jakób formally acknowledged paternity."
+        },
+        {
+          "source": "ANK · Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "match": "document",
+          "claim": "Dobe Niche Flühr, b. 30 Jul 1885 at Bochnia no. 64, daughter of Jakob Flühr, iron dealer, and Beile Frisch; mother's parents \"Rubin Frisch, deceased; Chaja Ester Frisch, Kopaliny\"",
+          "data": "Read from the full-size scans, all columns. Akt 114: born 30 July 1885, Bochnia, house no. 64; named (Namens-Beilegung) 1 August 1885, Bochnia 64; child Dobe Niche Flühr, female; legitimacy column 'ehelich' with the first letters struck through (i.e. 'unehelich' corrected, or vice versa; unclear); father (col. 6) Jakob Flühr, Eisenhändler (iron dealer), Bochnia; mother with her parents (col. 7): 'Beile Frisch, Bochnia; Rubin Frisch, gestorben [deceased]; Chaja Ester Frisch, Kopalin[y]'; col. 8 (godparent/witness): Schaje Herstein, Isak Horowitz, 'per me E. Rosę'; col. 10 midwife: Antonina Jarowiska [reading uncertain]; col. 12 remark: 'Laut k.k. Bezirkshauptmannschaftlichen mündlichen Auftrag nachträglich eingetragen' (entered afterwards on the oral order of the district authority). Crops: ..._left.jpg, ..._remark.jpg.",
+          "reason": "This is the birth of Jakób Fluhr and Beile Frisch's daughter Dobe Niche (1885), sister of Chawe (b. 1879) and, by the circumstantial case, of Nuchem. The mother's column names Beile's parents: Rubin Frisch, already dead by 1885, and Chaja Ester Frisch, living at Kopaliny (a village just north-east of Bochnia; first read as 'Kopalnia', corrected from the 1889 act). This adds a generation on the Frisch side: Rubin and Chaja Ester Frisch are very probably Nuchem's maternal grandparents (inherits the 'probable' status of the Jakób/Beile-Nuchem link). Naming check: Nuchem's daughter 'Chaja Estera Urbach' (b. 1901) is named after Chaja Ester, which strongly supports that Nuchem is Beile's son and that Chaja Ester Frisch had died by Aug 1901; Shlomo Reuven Urbach (b. 1895) carries 'Reuven', probably for Rubin Frisch (deceased by 1885). Confirmed and extended by Bochnia births 1889 akt 149 (see next finding)."
+        }
+      ]
+    },
+    {
+      "id": "dobe_niche_fluhr",
+      "name": "Dobe Niche Flühr",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "1885-07-30",
+        "place": "Bochnia"
+      },
+      "death": null,
+      "father": "jakob_fluhr",
+      "mother": "beile_frisch",
+      "spouse": null,
+      "relation": "Probable sister of Chaim Nachum Flor",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "No death found in the Bochnia deaths 1876–1900. Probably named after Dobe/Dobra.",
+      "events": [],
+      "sources": [],
+      "evidence": [
+        {
+          "source": "ANK · Bochnia Jewish births 1885, act 114 (29/4228/0/-/1, scans 355, 357)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058314?_Jednostka_delta=1&_Jednostka_cur=357",
+          "match": "document",
+          "claim": "Dobe Niche Flühr, b. 30 Jul 1885 at Bochnia no. 64, daughter of Jakob Flühr, iron dealer, and Beile Frisch; mother's parents \"Rubin Frisch, deceased; Chaja Ester Frisch, Kopaliny\"",
+          "data": "Read from the full-size scans, all columns. Akt 114: born 30 July 1885, Bochnia, house no. 64; named (Namens-Beilegung) 1 August 1885, Bochnia 64; child Dobe Niche Flühr, female; legitimacy column 'ehelich' with the first letters struck through (i.e. 'unehelich' corrected, or vice versa; unclear); father (col. 6) Jakob Flühr, Eisenhändler (iron dealer), Bochnia; mother with her parents (col. 7): 'Beile Frisch, Bochnia; Rubin Frisch, gestorben [deceased]; Chaja Ester Frisch, Kopalin[y]'; col. 8 (godparent/witness): Schaje Herstein, Isak Horowitz, 'per me E. Rosę'; col. 10 midwife: Antonina Jarowiska [reading uncertain]; col. 12 remark: 'Laut k.k. Bezirkshauptmannschaftlichen mündlichen Auftrag nachträglich eingetragen' (entered afterwards on the oral order of the district authority). Crops: ..._left.jpg, ..._remark.jpg.",
+          "reason": "This is the birth of Jakób Fluhr and Beile Frisch's daughter Dobe Niche (1885), sister of Chawe (b. 1879) and, by the circumstantial case, of Nuchem. The mother's column names Beile's parents: Rubin Frisch, already dead by 1885, and Chaja Ester Frisch, living at Kopaliny (a village just north-east of Bochnia; first read as 'Kopalnia', corrected from the 1889 act). This adds a generation on the Frisch side: Rubin and Chaja Ester Frisch are very probably Nuchem's maternal grandparents (inherits the 'probable' status of the Jakób/Beile-Nuchem link). Naming check: Nuchem's daughter 'Chaja Estera Urbach' (b. 1901) is named after Chaja Ester, which strongly supports that Nuchem is Beile's son and that Chaja Ester Frisch had died by Aug 1901; Shlomo Reuven Urbach (b. 1895) carries 'Reuven', probably for Rubin Frisch (deceased by 1885). Confirmed and extended by Bochnia births 1889 akt 149 (see next finding)."
+        }
+      ]
+    },
+    {
+      "id": "isaak_fluhr",
+      "name": "Isaak Flühr (Frisch)",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "1889-11-05",
+        "place": "Bochnia"
+      },
+      "death": null,
+      "father": "jakob_fluhr",
+      "mother": "beile_frisch",
+      "spouse": null,
+      "relation": "Probable brother of Chaim Nachum Flor",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "",
+      "events": [],
+      "sources": [],
+      "evidence": [
+        {
+          "source": "ANK · Bochnia Jewish births 1889, act 149 (29/4228/0/-/3, scans 28–29)",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058327?_Jednostka_delta=1&_Jednostka_cur=29",
+          "match": "document",
+          "claim": "Isaak, son of Jakób Flühr, iron dealer of Bochnia (paternity signed in the register), and Beila Frisch of Bochnia, \"daughter of the late Rubin Frisch, former propinator, and of Chaja Estera née Wohlmuth of Kopaliny\" (I checked the scan)",
+          "data": "Read from the full-size scans, all columns (Polish). Akt 149: born 5 Nov (listopada) 1889, Bochnia, house no. 71 [or 77]; circumcised 12 Nov 1889, Bochnia; Isaak, male; nieślubne (illegitimate); father: 'Jakób Flühr, wolny [unmarried], handlarz żelaza [iron dealer], zamieszkały w Bochni'; mother: 'Beila Frisch, wolna, zamieszkała w Bochni, córka zmarłego Rubina Frischa, byłego propinatora, i Chai Estery z Wohlmuthów w Kopalinach' (Beila Frisch, unmarried, living in Bochnia, daughter of the late Rubin Frisch, former propinator [holder of a liquor-propination lease], and of Chaja Estera née Wohlmuth, of Kopaliny); sandek: Jakób Flühr, Bochnia [reading of col. 8: 'Jakób Flühr, Bochnia'], mohel Mendel Matzner [?], Bochnia; midwife Amalia Bromberger; remark: 'Przyznaję się do ojcowstwa. Jakób Flühr' (I acknowledge paternity), witness Israel Goldstein. Crops: ..._isaak_fluhr_left.jpg, ..._paternity_jakob_fluhr.jpg.",
+          "reason": "Second, independent act naming Beile's parents, and giving more detail than 1885: Rubin Frisch (deceased, a former propinator, i.e. leaseholder of the manorial liquor monopoly, a typical rural Jewish occupation) and Chaja Estera née WOHLMUTH, living in Kopaliny (village in Bochnia county). This adds the Wohlmuth surname, a further generation back on Nuchem's maternal side (probable, inheriting the Nuchem-Beile link). It also shows Jakób and Beile were still civilly unmarried in 1889 and that Jakób formally acknowledged paternity."
         }
       ]
     }
@@ -10731,6 +10939,40 @@
         {
           "text": "Abel Nathan Jankelowitz",
           "id": "abba_natan_yankelovich"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T00:27:14Z",
+      "text": "Flur: Beile Frisch's parents found in the Bochnia birth registers (scan checked): Rubin Frisch, a former liquor-lease holder who died before 1885, and Chaja Estera née Wohlmuth of Kopaliny. They are named in the births of Jakób Fluhr and Beile's children Dobe Niche (1885) and Isaak (1889). Nuchem's children Shlomo Reuven and Chaja Estera fit the naming after them. Yosef Flor's Page of Testimony gives his parents as unknown.",
+      "links": [
+        {
+          "text": "Beile Frisch",
+          "id": "beile_frisch"
+        },
+        {
+          "text": "Rubin Frisch",
+          "id": "rubin_frisch"
+        },
+        {
+          "text": "Chaja Estera née Wohlmuth",
+          "id": "chaja_estera_wohlmuth"
+        },
+        {
+          "text": "Jakób Fluhr",
+          "id": "jakob_fluhr"
+        },
+        {
+          "text": "Dobe Niche",
+          "id": "dobe_niche_fluhr"
+        },
+        {
+          "text": "Isaak",
+          "id": "isaak_fluhr"
+        },
+        {
+          "text": "Shlomo Reuven",
+          "id": "shlomo_reuven"
         }
       ]
     }

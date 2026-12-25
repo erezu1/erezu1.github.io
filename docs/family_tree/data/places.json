@@ -89,6 +89,22 @@
    ],
    "used": true
   },
+  "kopaliny": {
+   "id": "kopaliny",
+   "name": "Kopaliny",
+   "local_names": [
+    "Kopaliny",
+    "Kopalinach"
+   ],
+   "modern_name": "Kopaliny (near Bochnia)",
+   "country": "Poland",
+   "lat": 49.933,
+   "lon": 20.547,
+   "aliases": [
+    "kopaliny"
+   ],
+   "used": true
+  },
   "szczucin": {
    "id": "szczucin",
    "name": "Szczucin",
@@ -1272,6 +1288,12 @@
     "kis_szolyva"
    ],
    "detail": "(Szvalyavka); buried Alsó-Verecke (Volovets)"
+  },
+  "Kopaliny": {
+   "ids": [
+    "kopaliny"
+   ],
+   "detail": ""
   },
   "Korean kolkhoz near Dzhusaly": {
    "ids": [
