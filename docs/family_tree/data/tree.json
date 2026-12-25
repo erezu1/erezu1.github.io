@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T10:06:33Z",
+    "updated": "2026-12-25T10:25:41Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -2292,7 +2292,7 @@
     {
       "id": "alona",
       "name": "Alona Helman née Urbach",
-      "hebrew": "אלונה הלמן לבית אורבך",
+      "hebrew": "אלונה הלמון לבית אורבך",
       "other_names": [],
       "sex": "F",
       "birth": {
@@ -2330,7 +2330,7 @@
     {
       "id": "israel_helman",
       "name": "Israel Helman",
-      "hebrew": "ישראל הלמן",
+      "hebrew": "ישראל הלמון",
       "other_names": [],
       "sex": "M",
       "birth": {
@@ -2361,7 +2361,7 @@
     {
       "id": "helman_sapir",
       "name": "Sapir Helman",
-      "hebrew": "ספיר הלמן",
+      "hebrew": "ספיר הלמון",
       "other_names": [],
       "sex": "",
       "birth": {
@@ -2392,7 +2392,7 @@
     {
       "id": "helman_shani",
       "name": "Shani Helman",
-      "hebrew": "שני הלמן",
+      "hebrew": "שני הלמון",
       "other_names": [],
       "sex": "",
       "birth": {
@@ -2423,7 +2423,7 @@
     {
       "id": "helman_arael",
       "name": "Arael Helman",
-      "hebrew": "אראל הלמן",
+      "hebrew": "אראל הלמון",
       "other_names": [],
       "sex": "",
       "birth": {
@@ -2454,7 +2454,7 @@
     {
       "id": "helman_tamir",
       "name": "Tamir Helman",
-      "hebrew": "תמיר הלמן",
+      "hebrew": "תמיר הלמון",
       "other_names": [],
       "sex": "",
       "birth": {
@@ -2485,7 +2485,7 @@
     {
       "id": "helman_shoham",
       "name": "Shoham Helman",
-      "hebrew": "שהם הלמן",
+      "hebrew": "שהם הלמון",
       "other_names": [],
       "sex": "",
       "birth": {
@@ -2516,7 +2516,7 @@
     {
       "id": "helman_eyal",
       "name": "Eyal Helman",
-      "hebrew": "אייל הלמן",
+      "hebrew": "אייל הלמון",
       "other_names": [],
       "sex": "",
       "birth": {
@@ -13007,6 +13007,16 @@
         {
           "text": "Mendel",
           "id": "menachem_mendel_zinger"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T10:25:41Z",
+      "text": "Correction: the Hebrew spelling of the Helman family name is הלמון, not הלמן.",
+      "links": [
+        {
+          "text": "Helman",
+          "id": "alona"
         }
       ]
     }
