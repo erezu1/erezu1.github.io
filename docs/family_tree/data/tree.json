@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T13:34:23Z",
+    "updated": "2026-12-25T14:20:10Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -6963,8 +6963,8 @@
     },
     {
       "id": "markus_feiwel_urbach",
-      "name": "Markus Feiwel Urbach",
-      "hebrew": "מרקוס פייבל אורבך",
+      "name": "Markus Feiwel (Mottel-Mordechai) Urbach",
+      "hebrew": "מרדכי (מוטל) פייבל אורבך",
       "sex": "M",
       "birth": {
         "date": "1894-09-20",
@@ -6975,7 +6975,7 @@
       "mother": "reizel_urbach",
       "confidence": "probable",
       "relation": "Great-grand-aunt/uncle (sibling of Shlomo Reuven)",
-      "notes": "A sibling of Shlomo Reuven, found in the 1910 Kraków census. Not mentioned in the family document. Later fate unknown.",
+      "notes": "A sibling of Shlomo Reuven, born in Chrzanów in 1894 and listed in the 1910 Kraków census. Family account (his nephew Yaakov Urbach): known as Mottel-Mordechai, he was Shlomo Reuven's older brother and went with him to Belgium and Holland, but did not return to Poland. He spent the Second World War mainly in Belgium and France and was a member of the French Resistance; for this he and his wife received French citizenship and free university study in France. After their studies they settled in Belgium and joined the Communist Party, and after the Soviet party's 20th Congress (1956) became socialist Zionists. Records are being searched.",
       "events": [
         {
           "date": "1910",
@@ -6995,6 +6995,11 @@
           "claim": "Birth date and place; child of Rozalia Urbach in the same household as Salomon Ryven",
           "data": "Markus Feiwel URBACH · b. 1894-09-20 · Chrzanów · Berka Joselewicza 9 · 1910"
         }
+      ],
+      "other_names": [
+        "Mottel-Mordechai",
+        "Mordechai Urbach",
+        "Markus Fluhr"
       ]
     },
     {
@@ -13096,6 +13101,24 @@
         {
           "text": "Samuel and Chana Urbach",
           "id": "samuel_urbach"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T14:20:10Z",
+      "text": "Urbach: according to Yaakov Urbach, Shlomo Reuven's older brother Markus Feiwel was known as Mottel-Mordechai. He went with Shlomo Reuven to Belgium and Holland, stayed in the West, fought in the French Resistance, and later lived in Belgium.",
+      "links": [
+        {
+          "text": "Markus Feiwel",
+          "id": "markus_feiwel_urbach"
+        },
+        {
+          "text": "Shlomo Reuven",
+          "id": "shlomo_reuven"
+        },
+        {
+          "text": "Yaakov Urbach",
+          "id": "jacob"
         }
       ]
     }
