@@ -1011,13 +1011,6 @@
  "strings": {
   "(\"the late\", in her child's 1915 marriage entry)": null,
   "(Israel)": null,
-  "(Munkács/Ungvár; complications of pneumonia)": {
-   "ids": [
-    "munkacs",
-    "ungvar"
-   ],
-   "detail": "Munkács/Ungvár; complications of pneumonia"
-  },
   "Aknaszlatina (Solotvyno)": {
    "ids": [
     "aknaszlatina"
@@ -1042,11 +1035,18 @@
    ],
    "detail": "Kievitstraat 15"
   },
+  "Atzmona (Gush Katif)": null,
   "Auschwitz": {
    "ids": [
     "auschwitz"
    ],
    "detail": "Auschwitz"
+  },
+  "Auschwitz (presumed)": {
+   "ids": [
+    "auschwitz"
+   ],
+   "detail": "Auschwitz (presumed)"
   },
   "Bar-Ilan University": {
    "ids": [
@@ -1095,12 +1095,6 @@
     "bochnia"
    ],
    "detail": ""
-  },
-  "Bochnia, no. 68": {
-   "ids": [
-    "bochnia"
-   ],
-   "detail": "no. 68"
   },
   "Bolechów": {
    "ids": [
@@ -1162,6 +1156,14 @@
    ],
    "detail": ""
   },
+  "Budapest (buried in Hod HaSharon)": {
+   "ids": [
+    "budapest",
+    "hod_hasharon"
+   ],
+   "detail": "buried in Hod HaSharon"
+  },
+  "Cape Colony": null,
   "Chrzanów": {
    "ids": [
     "chrzanow"
@@ -1197,18 +1199,6 @@
     "dabrowa_tarnowska"
    ],
    "detail": ""
-  },
-  "Dąbrowa Tarnowska (death act 35, age 82; the family account says 1938)": {
-   "ids": [
-    "dabrowa_tarnowska"
-   ],
-   "detail": "death act 35, age 82; the family account says 1938"
-  },
-  "Dąbrowa Tarnowska (death act 36; the family account says 1938, on the way to his father's funeral)": {
-   "ids": [
-    "dabrowa_tarnowska"
-   ],
-   "detail": "death act 36; the family account says 1938, on the way to his father's funeral"
   },
   "Galicia": null,
   "Galicia (\"Kopi…\"; her daughter's 1905 birth record says Lemberg)": null,
@@ -1266,6 +1256,7 @@
    ],
    "detail": "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana"
   },
+  "Jinan, China": null,
   "Johannesburg": {
    "ids": [
     "johannesburg"
@@ -1340,6 +1331,12 @@
    ],
    "detail": ""
   },
+  "Kraków (probable)": {
+   "ids": [
+    "krakow"
+   ],
+   "detail": "probable"
+  },
   "Kraków, Plac Wolnica 6": {
    "ids": [
     "kazimierz"
@@ -1357,6 +1354,12 @@
     "kazimierz"
    ],
    "detail": "ul. Berka Joselewicza 9 (Kazimierz)"
+  },
+  "Kraków, ul. Estery 10": {
+   "ids": [
+    "krakow"
+   ],
+   "detail": "ul. Estery 10"
   },
   "Kraków, ul. Starowiślna 36": {
    "ids": [
@@ -1376,12 +1379,6 @@
    ],
    "detail": "Bereg county"
   },
-  "Kuzmino, aged 2": {
-   "ids": [
-    "kuzmino"
-   ],
-   "detail": "aged 2"
-  },
   "Kyzylorda": {
    "ids": [
     "kyzylorda"
@@ -1400,12 +1397,18 @@
    ],
    "detail": ""
   },
-  "Lygumai / Pasvitinys area, Lithuania": {
+  "Lygumai": {
+   "ids": [
+    "lygumai"
+   ],
+   "detail": ""
+  },
+  "Lygumai / Pašvitinys area, Lithuania": {
    "ids": [
     "lygumai",
     "pasvitinys"
    ],
-   "detail": "Lygumai / Pasvitinys area, Lithuania"
+   "detail": "Lygumai / Pašvitinys area, Lithuania"
   },
   "Mezőkaszony (Koson'), Bereg county": {
    "ids": [
@@ -1450,6 +1453,12 @@
    ],
    "detail": "Munkács / Uzhhorod"
   },
+  "Munkács area": {
+   "ids": [
+    "munkacs"
+   ],
+   "detail": "area"
+  },
   "Munkács ghetto (brick factory) -> Auschwitz": {
    "ids": [
     "munkacs",
@@ -1464,11 +1473,12 @@
    ],
    "detail": "ghetto -> Auschwitz"
   },
-  "Munkács, aged 33": {
+  "Munkács or Ungvár": {
    "ids": [
-    "munkacs"
+    "munkacs",
+    "ungvar"
    ],
-   "detail": "aged 33"
+   "detail": "or Ungvár"
   },
   "Netanya": {
    "ids": [
@@ -1502,23 +1512,24 @@
    ],
    "detail": ""
   },
-  "Pasvitinys area, Lithuania": {
-   "ids": [
-    "pasvitinys"
-   ],
-   "detail": "area, Lithuania"
-  },
-  "Pasvitinys, Lithuania": {
+  "Pandėlys": null,
+  "Pašvitinys": {
    "ids": [
     "pasvitinys"
    ],
    "detail": ""
   },
-  "Pasvitinys, aged 86": {
+  "Pašvitinys area, Lithuania": {
    "ids": [
     "pasvitinys"
    ],
-   "detail": "aged 86"
+   "detail": "area, Lithuania"
+  },
+  "Pašvitinys, Linkovskaya St.": {
+   "ids": [
+    "pasvitinys"
+   ],
+   "detail": "Linkovskaya St."
   },
   "Pašvitinys, Lithuania": {
    "ids": [
@@ -1561,12 +1572,6 @@
     "pinczow"
    ],
    "detail": "Kielce gubernia (Russian Poland)"
-  },
-  "Pińczów?": {
-   "ids": [
-    "pinczow"
-   ],
-   "detail": "Pińczów?"
   },
   "Podgórze": {
    "ids": [
@@ -1616,6 +1621,12 @@
    ],
    "detail": ""
   },
+  "Riga": {
+   "ids": [
+    "riga"
+   ],
+   "detail": ""
+  },
   "Riga -> South Africa": {
    "ids": [
     "riga"
@@ -1639,6 +1650,12 @@
     "riga"
    ],
    "detail": "Latvia (family lived in Riga)"
+  },
+  "Riga, Lāčplēša 52/54-34": {
+   "ids": [
+    "riga"
+   ],
+   "detail": "Lāčplēša 52/54-34"
   },
   "Riga, murdered by Nazis": {
    "ids": [
@@ -1668,47 +1685,12 @@
    ],
    "detail": ""
   },
+  "Subačius": null,
   "Szczucin": {
    "ids": [
     "szczucin"
    ],
    "detail": ""
-  },
-  "Szczucin (birth 1905 no. 31)": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "birth 1905 no. 31"
-  },
-  "Szczucin (birth 1907 no. 26)": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "birth 1907 no. 26"
-  },
-  "Szczucin (birth 1913 no. 13)": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "birth 1913 no. 13"
-  },
-  "Szczucin (birth 1916 no. 14)": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "birth 1916 no. 14"
-  },
-  "Szczucin (killed)": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "killed"
-  },
-  "Szczucin (stillborn)": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "stillborn"
   },
   "Szczucin -> Bolechów": {
    "ids": [
@@ -1717,35 +1699,17 @@
    ],
    "detail": "Szczucin -> Bolechów"
   },
-  "Szczucin, aged 14 months": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "aged 14 months"
-  },
-  "Szczucin, aged 2": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "aged 2"
-  },
-  "Szczucin, aged 27": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "aged 27"
-  },
-  "Szczucin, aged 3 months": {
-   "ids": [
-    "szczucin"
-   ],
-   "detail": "aged 3 months"
-  },
   "Szczucin, house no. 145": {
    "ids": [
     "szczucin"
    ],
    "detail": "house no. 145"
+  },
+  "Szczucin, house no. 147": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "house no. 147"
   },
   "Szczucin, house no. 80": {
    "ids": [
@@ -1817,29 +1781,18 @@
    ],
    "detail": "University"
   },
-  "Ungvár (civil spelling Jotta)": {
+  "Ungvár ghetto or Auschwitz (Pages of Testimony differ)": {
    "ids": [
-    "ungvar"
+    "ungvar",
+    "auschwitz"
    ],
-   "detail": "civil spelling Jotta"
+   "detail": "ghetto or Auschwitz (Pages of Testimony differ)"
   },
   "Ungvár, Kapos utca 27": {
    "ids": [
     "ungvar"
    ],
    "detail": "Kapos utca 27"
-  },
-  "Ungvár, Kapus utca 27": {
-   "ids": [
-    "ungvar"
-   ],
-   "detail": "Kapus utca 27"
-  },
-  "Uzhhorod (Ungvár) (Page 354047; Page 431528 says Auschwitz)": {
-   "ids": [
-    "ungvar"
-   ],
-   "detail": "Page 354047; Page 431528 says Auschwitz"
   },
   "Warsaw": {
    "ids": [
@@ -1867,6 +1820,7 @@
    ],
    "detail": ""
   },
+  "Yated": null,
   "Ząbkowice": {
    "ids": [
     "zabkowice"
@@ -1885,11 +1839,11 @@
    ],
    "detail": "ghetto (Szczucin area)"
   },
-  "ghetto (Szczucin area; Yad Vashem geocoded it as Szczuczyn), murdered": {
+  "ghetto, Szczucin area (murdered)": {
    "ids": [
     "szczucin"
    ],
-   "detail": "ghetto (Szczucin area; Yad Vashem geocoded it as Szczuczyn), murdered"
+   "detail": "ghetto, Szczucin area (murdered)"
   },
   "hospital, Kyzylorda oblast, Kazakhstan": {
    "ids": [
