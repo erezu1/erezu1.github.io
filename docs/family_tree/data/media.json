@@ -659,10 +659,26 @@
    },
    "images": [
     {
+     "src": "media/archives/nyc_1904_marriage_9115_mohr_klein.jpg",
+     "thumb": "media/archives/nyc_1904_marriage_9115_mohr_klein.jpg",
+     "link": "https://a860-historicalvitalrecords.nyc.gov/view/8278984",
+     "caption": "Manhattan marriage no. 9115, 5 May 1904: Abraham Mohr and Jeny Klein, 21, born Hungary; bride's parents Josef and Mary Lebowics; witness \"Elias Klein\". Jeny is probably Leah's sister, and Abraham the uncle Regina joined in 1921 (key entries boxed)",
+     "source": "NYC Municipal Archives, historical vital records",
+     "evidence_source_contains": "marriage certificate 9115"
+    },
+    {
      "src": "media/shorashim/p29_yuta_family.jpg",
      "caption": "Yuta family. Caption: top, from right, Yona and her sister Chani; bottom, from right, Azriel and Leah Yuta (Shorashim p. 29)",
      "source": "Shorashim roots project (family document), p. 29",
      "evidence_source_contains": "Shorashim roots project"
+    },
+    {
+     "src": "media/archives/nyc_1935_death_21761_jennie_mohr.jpg",
+     "thumb": "media/archives/nyc_1935_death_21761_jennie_mohr.jpg",
+     "link": "https://a860-historicalvitalrecords.nyc.gov/view/6567758",
+     "caption": "Manhattan death no. 21761, 15 Oct 1935: Jennie Mohr, 51, wife of Abraham, born Hungary; father \"Sam Falk\", mother \"Mary Klein\"; buried Mount Hebron (key entries boxed)",
+     "source": "NYC Municipal Archives, historical vital records",
+     "evidence_source_contains": "death certificate 21761"
     },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/25021004_365_1685/211.jpg",
@@ -1531,6 +1547,38 @@
   "eliyahu_kamp": {
    "images": [
     {
+     "src": "media/archives/szczucin_1861_birth_22_josek.jpg",
+     "thumb": "media/archives/szczucin_1861_birth_22_josek.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1861 no. 22: Josek, son of Ela son of Josek Kampf and Laje daughter of Izaak Sühskind",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1861 no. 22"
+    },
+    {
+     "src": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "thumb": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1863 no. 10"
+    },
+    {
+     "src": "media/archives/szczucin_1864_birth_18_fischel.jpg",
+     "thumb": "media/archives/szczucin_1864_birth_18_fischel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1864 no. 18: Fischel, son of Ela son of Josel and \"Reisel\" Kampf",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1864 no. 18"
+    },
+    {
+     "src": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "thumb": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1866 no. 15: Irichem Chaim; father Elia, son of Joseph and Beile Kampf; mother Leja, daughter of Izaak and Freide",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1866 no. 15"
+    },
+    {
      "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
@@ -1739,7 +1787,26 @@
   "kessler_malka": {},
   "kessler_elza": {},
   "kessler_margaret": {},
-  "yuta_regina": {},
+  "yuta_regina": {
+   "images": [
+    {
+     "src": "media/archives/nyc_1904_marriage_9115_mohr_klein.jpg",
+     "thumb": "media/archives/nyc_1904_marriage_9115_mohr_klein.jpg",
+     "link": "https://a860-historicalvitalrecords.nyc.gov/view/8278984",
+     "caption": "Manhattan marriage no. 9115, 5 May 1904: Abraham Mohr and Jeny Klein, 21, born Hungary; bride's parents Josef and Mary Lebowics; witness \"Elias Klein\". Jeny is probably Leah's sister, and Abraham the uncle Regina joined in 1921 (key entries boxed)",
+     "source": "NYC Municipal Archives, historical vital records",
+     "evidence_source_contains": "marriage certificate 9115"
+    },
+    {
+     "src": "media/archives/nyc_1935_death_21761_jennie_mohr.jpg",
+     "thumb": "media/archives/nyc_1935_death_21761_jennie_mohr.jpg",
+     "link": "https://a860-historicalvitalrecords.nyc.gov/view/6567758",
+     "caption": "Manhattan death no. 21761, 15 Oct 1935: Jennie Mohr, 51, wife of Abraham, born Hungary; father \"Sam Falk\", mother \"Mary Klein\"; buried Mount Hebron (key entries boxed)",
+     "source": "NYC Municipal Archives, historical vital records",
+     "evidence_source_contains": "death certificate 21761"
+    }
+   ]
+  },
   "yuta_mina": {},
   "yuta_dov": {
    "images": [
@@ -1880,6 +1947,22 @@
   "lea_kamp": {
    "images": [
     {
+     "src": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "thumb": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1863 no. 10"
+    },
+    {
+     "src": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "thumb": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1866 no. 15: Irichem Chaim; father Elia, son of Joseph and Beile Kampf; mother Leja, daughter of Izaak and Freide",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1866 no. 15"
+    },
+    {
      "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
@@ -1915,6 +1998,14 @@
   },
   "berish_kampf": {
    "images": [
+    {
+     "src": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "thumb": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1863 no. 10"
+    },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
      "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
@@ -2112,6 +2203,22 @@
   "jozef_kampf": {
    "images": [
     {
+     "src": "media/archives/szczucin_1857_death_17_abraham.jpg",
+     "thumb": "media/archives/szczucin_1857_death_17_abraham.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin deaths 1857 no. 17: Abraham Josel Kampf, aged 48, a candidate (unproven) for Józef",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "deaths 1857 no. 17"
+    },
+    {
+     "src": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "thumb": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1863 no. 10"
+    },
+    {
      "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
@@ -2123,6 +2230,14 @@
   },
   "beile_kampf": {
    "images": [
+    {
+     "src": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "thumb": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1863 no. 10"
+    },
     {
      "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
@@ -2136,6 +2251,14 @@
   "izak_susskind": {
    "images": [
     {
+     "src": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "thumb": "media/archives/szczucin_1863_birth_10_berel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1863 no. 10: Berel Berisch, b. 25 Apr 1863 at Odmęt; father Ele Kampf, son of Josel and Beile, innkeeper; mother Laje, daughter of Izaak and Ryfke Sühskind of Wola Mędrzechowska; margin: married 18 Feb 1899",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1863 no. 10"
+    },
+    {
      "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845494",
@@ -2147,6 +2270,14 @@
   },
   "freida_susskind": {
    "images": [
+    {
+     "src": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "thumb": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1866 no. 15: Irichem Chaim; father Elia, son of Joseph and Beile Kampf; mother Leja, daughter of Izaak and Freide",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1866 no. 15"
+    },
     {
      "src": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
      "thumb": "media/archives/szczucin_1899_marriage_1_eliasz_kampf_leja_susskind_marked.jpg",
@@ -2278,6 +2409,98 @@
      "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
      "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "deaths 1916, akt 459"
+    },
+    {
+     "src": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
+     "thumb": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
+     "link": "https://collections.yadvashem.org/en/names/5626832",
+     "caption": "Yad Vashem Page of Testimony for Yosef Flor of Bochnia, b. 1855: iron-shop owner near the salt mine, wife Mindel, nine children, killed 1940. Probably Jakób's brother (submitter details cropped off)",
+     "source": "Yad Vashem, Hall of Names",
+     "evidence_source_contains": "5626832"
+    }
+   ]
+  },
+  "kampf_irichem": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "thumb": "media/archives/szczucin_1866_birth_15_irichem.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1866 no. 15: Irichem Chaim; father Elia, son of Joseph and Beile Kampf; mother Leja, daughter of Izaak and Freide",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1866 no. 15"
+    }
+   ]
+  },
+  "kampf_joske": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1861_birth_22_josek.jpg",
+     "thumb": "media/archives/szczucin_1861_birth_22_josek.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1861 no. 22: Josek, son of Ela son of Josek Kampf and Laje daughter of Izaak Sühskind",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1861 no. 22"
+    }
+   ]
+  },
+  "kampf_fischel": {
+   "images": [
+    {
+     "src": "media/archives/szczucin_1864_birth_18_fischel.jpg",
+     "thumb": "media/archives/szczucin_1864_birth_18_fischel.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845514",
+     "caption": "Szczucin births 1864 no. 18: Fischel, son of Ela son of Josel and \"Reisel\" Kampf",
+     "source": "Archiwum Narodowe w Krakowie, Tarnów branch 33/375, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "births 1864 no. 18"
+    }
+   ]
+  },
+  "leib_hersch_friedman": {
+   "images": [
+    {
+     "src": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "thumb": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "link": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
+     "caption": "Alsóverecke (Volovets) deaths 1885 no. 1: Friedman Hersch of Szvalyavka, 35, died 9 Jan 1885 of typhus; parents Chaim Ber and \"Kaz Freide\"; widow Rachel",
+     "source": "State Archives of Zakarpattia (DAZO) 1606-16-6, via Wikimedia Commons",
+     "evidence_source_contains": "Volovets) Jewish deaths 1885"
+    }
+   ]
+  },
+  "chaim_ber_friedman_sr": {
+   "images": [
+    {
+     "src": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "thumb": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "link": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
+     "caption": "Alsóverecke (Volovets) deaths 1885 no. 1: Friedman Hersch of Szvalyavka, 35, died 9 Jan 1885 of typhus; parents Chaim Ber and \"Kaz Freide\"; widow Rachel",
+     "source": "State Archives of Zakarpattia (DAZO) 1606-16-6, via Wikimedia Commons",
+     "evidence_source_contains": "Volovets) Jewish deaths 1885"
+    }
+   ]
+  },
+  "freide_friedman": {
+   "images": [
+    {
+     "src": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "thumb": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "link": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
+     "caption": "Alsóverecke (Volovets) deaths 1885 no. 1: Friedman Hersch of Szvalyavka, 35, died 9 Jan 1885 of typhus; parents Chaim Ber and \"Kaz Freide\"; widow Rachel",
+     "source": "State Archives of Zakarpattia (DAZO) 1606-16-6, via Wikimedia Commons",
+     "evidence_source_contains": "Volovets) Jewish deaths 1885"
+    }
+   ]
+  },
+  "ruchel_friedman": {
+   "images": [
+    {
+     "src": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "thumb": "media/archives/volovets_1885_death_1_hersch_friedman.jpg",
+     "link": "https://www.statueofliberty.org/arrival-details/?id=J62N-YZX",
+     "caption": "Alsóverecke (Volovets) deaths 1885 no. 1: Friedman Hersch of Szvalyavka, 35, died 9 Jan 1885 of typhus; parents Chaim Ber and \"Kaz Freide\"; widow Rachel",
+     "source": "State Archives of Zakarpattia (DAZO) 1606-16-6, via Wikimedia Commons",
+     "evidence_source_contains": "Volovets) Jewish deaths 1885"
     }
    ]
   }

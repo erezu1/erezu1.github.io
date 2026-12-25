@@ -51,6 +51,7 @@
         <div class="seg" role="group" aria-label="View">
           <button type="button" id="view-pedigree" aria-pressed="true" title="Pedigree chart (V)">Pedigree</button>
           <button type="button" id="view-fan" aria-pressed="false" title="Fan chart of direct ancestors (V)">Fan</button>
+          <button type="button" id="view-map" aria-pressed="false" title="Map of the places in the family's records (M)">Map</button>
         </div>
         <div class="line-legend" id="line-legend" aria-label="Family lines"></div>
         <div class="tb-spacer"></div>
@@ -86,6 +87,23 @@
           <g id="fan"></g>
         </g>
       </svg>
+
+      <svg id="map" class="map" role="group" aria-label="Map of places linked to the family">
+        <defs>
+          <marker id="m-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M1.5 1.8L8.5 5L1.5 8.2"/></marker>
+        </defs>
+        <g id="map-land"></g>
+        <g id="map-over"></g>
+      </svg>
+      <div class="map-ui" id="map-ui">
+        <div class="map-journey" id="map-journey" hidden></div>
+        <div class="map-extent" role="group" aria-label="Map extent">
+          <button type="button" data-extent="europe" aria-pressed="true" title="Europe and Israel">Europe</button>
+          <button type="button" data-extent="all" aria-pressed="false" title="Every place on record, from New York to Novosibirsk and Johannesburg">All places</button>
+        </div>
+        <div class="map-size" id="map-size"></div>
+        <div class="map-credit">Basemap: Natural Earth</div>
+      </div>
 
       <div class="empty" id="empty">Waiting for the first records&hellip;</div>
 

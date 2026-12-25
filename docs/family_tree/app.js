@@ -299,6 +299,7 @@
     lod: 'full',
     online: null, firstLoad: true,
     media: {}, mediaText: null, fanBounds: null,
+    places: null, placesText: null, pIdx: null, placeSel: null, journey: null,
   };
 
   // ------------------------------------------------------------------ media
@@ -812,8 +813,14 @@
       from.set(k, { ...c });
       to.set(k, { x: t.x, y: t.y, o: 1 });
     }
+    // Leaving elements mirror entering ones: a relative chip folds back into its card (moving
+    // with the card to the card's new place) while it fades, instead of fading where it stood.
     for (const [k, c] of state.cur) {
-      if (!targets.has(k)) { from.set(k, { ...c }); to.set(k, { ...c, o: 0 }); }
+      if (targets.has(k)) continue;
+      from.set(k, { ...c });
+      const t = k.indexOf('~');
+      const at = t > 0 ? targets.get(k.slice(0, t)) : null;
+      to.set(k, at ? { x: at.x, y: at.y, o: 0 } : { ...c, o: 0 });
     }
     const A = state.anim = { from, to, t0: performance.now(), dur: REDUCED ? 0 : ANIM_MS };
     if (!state.raf) state.raf = requestAnimationFrame(frame);
@@ -1357,14 +1364,14 @@
     const dek = $('dek');
     if (ch) {
       const names = state.lines.map((l) => l.label);
-      const list = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names.join('');
-      const text = `The ancestors of ${displayName(ch.root.p)}` +
-        (names.length ? `, traced along ${names.length === 4 ? 'four' : names.length} family lines, ${list},` : '') +
-        ' through archives, registers, gravestones and the family’s own records.';
+      const NUM = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'];
+      const text = names.length
+        ? `${NUM[names.length] || names.length} family ${names.length === 1 ? 'line' : 'lines'} — ${names.join(', ')} — traced through the records.`
+        : 'A family traced through the records.';
       if (dek.textContent !== text) dek.textContent = text;
     }
 
-    const status = str(meta.status) || (d ? '' : 'Connecting…');
+    const status = str(meta.status);   // used only to tell "live" from "done"; never shown
     const st = $('status');
     const stText = $('status-text');
     const latest = latestLog();
@@ -1379,18 +1386,17 @@
       } else if (latest) {
         const t = Date.parse(latest.time);
         const has = !isNaN(t);
-        const msg = euroDates(firstSentence(str(latest.text)));
+        const msg = linkedText(firstSentence(str(latest.text)), { links: latest.links, places: false, inert: true, people: true });
         put(stText,
           H('span', { class: 'st-sep', 'aria-hidden': 'true' }, '·'),
-          has ? H('span', { class: 'st-long' }, logStamp(t, false)) : null,
-          has ? H('span', { class: 'st-short' }, logStamp(t, true)) : null,
+          has ? H('time', { class: 'st-rel', datetime: str(latest.time) }, relTime(latest.time)) : null,
           has ? H('span', { class: 'st-dash' }, ' — ') : null,
           H('span', { class: 'st-msg' }, msg));
         st.title = `Latest research-log entry${has ? ', ' + fmtStamp(t) : ''}:\n${euroDates(str(latest.text))}\n\nClick to open the research log.`;
         if (changed) { st.classList.remove('fresh'); void st.offsetWidth; st.classList.add('fresh'); setTimeout(() => st.classList.remove('fresh'), 3600); }
       } else {
-        put(stText, H('span', { class: 'st-msg' }, euroDates(status)));
-        st.title = euroDates(status);
+        put(stText, H('span', { class: 'st-msg' }, d ? '' : 'Connecting…'));
+        st.title = '';
       }
     }
     const live = state.online !== false && !!d && !/^done/i.test(status);
@@ -1400,11 +1406,10 @@
 
     // The overall status sentence lives on the "Updated" line now.
     const up = meta.updated;
-    const showStatus = latest && status && state.online !== false;
     const upEl = $('updated');
     upEl.textContent = '';
-    put(upEl, up ? H('span', { class: 'up-time' }, `Updated ${relTime(up)}`) : null, showStatus ? H('span', { class: 'up-status' }, euroDates(status)) : null);
-    $('updated').title = [absTime(up), showStatus ? euroDates(status) : ''].filter(Boolean).join('\n');
+    put(upEl, up ? H('span', { class: 'up-time' }, `Updated ${relTime(up)}`) : null);
+    $('updated').title = absTime(up);
   }
 
   // Most recent research-log entry, by time (the last item when times are missing).
@@ -1592,7 +1597,7 @@
       keys.add(k);
       const li = H('li', { class: !state.firstLoad && !state.logKeys.has(k) ? 'fresh' : null, 'data-key': k },
         e.time ? H('time', { datetime: str(e.time), title: absTime(e.time) }, relTime(e.time)) : null,
-        H('p', null, str(e.text)));
+        H('p', null, linkedText(str(e.text), { links: e.links, people: true })));
       list.appendChild(li);
     }
     if (!entries.length) list.appendChild(H('li', { class: 'muted' }, 'No entries yet.'));
@@ -1634,7 +1639,12 @@
       }
     }), wait);
   }
-  $('status').addEventListener('click', showLog);
+  // A name in the status line opens that person; anywhere else opens the log.
+  $('status').addEventListener('click', (e) => {
+    const pl = e.target.closest && e.target.closest('[data-pid]');
+    if (pl && state.model && state.model.byId.has(pl.dataset.pid)) { closeRailOnPhone(); select(pl.dataset.pid, { center: true, push: true }); return; }
+    showLog();
+  });
 
   // ------------------------------------------------------------------ side panel
 
@@ -1691,7 +1701,7 @@
     const parts = [];
     const date = str(o.date), place = str(o.place);
     if (date) parts.push(H('span', { class: 'v-date' }, date));
-    if (place) parts.push(H('span', { class: 'v-place' }, place));
+    if (place) parts.push(H('span', { class: 'v-place' }, placeText(place)));
     for (const k of Object.keys(o)) {
       if (k === 'date' || k === 'place' || o[k] == null || o[k] === '') continue;
       parts.push(H('span', { class: 'sub' }, `${prettyKey(k)}: ${typeof o[k] === 'object' ? JSON.stringify(o[k]) : o[k]}`));
@@ -1705,7 +1715,27 @@
   function section(title, ...body) {
     const content = body.flat(Infinity).filter(Boolean);
     if (!content.length) return null;
-    return H('section', { class: 'p-section' }, H('h3', null, title), ...content);
+    return H('section', { class: 'p-section', 'data-sec': title }, H('h3', null, title), ...content);
+  }
+
+  // Scroll the panel (or the phone's bottom sheet, expanded first) to a section and flash it.
+  function goToSection(name) {
+    const body = $('panel-body'), panel = $('panel');
+    const sec = [...body.querySelectorAll('[data-sec]')].find((x) => x.dataset.sec === name);
+    if (!sec) return;
+    const go = () => {
+      const top = body.scrollTop + sec.getBoundingClientRect().top - body.getBoundingClientRect().top - 10;
+      body.scrollTo({ top, behavior: REDUCED ? 'auto' : 'smooth' });
+      sec.classList.remove('flash');
+      void sec.offsetWidth;
+      sec.classList.add('flash');
+      setTimeout(() => sec.classList.remove('flash'), 1700);
+    };
+    if (isPhone() && !panel.classList.contains('sheet-full')) {
+      panel.style.height = '';
+      panel.classList.add('sheet-full');
+      setTimeout(go, 340);
+    } else go();
   }
 
   function sourceItem(s, fallbackId) {
@@ -1738,9 +1768,9 @@
           safe ? H('a', { class: 'ev-src', href: url, target: '_blank', rel: 'noopener noreferrer' }, src, H('span', { class: 'ext' }, ' ↗')) : H('span', { class: 'ev-src' }, src),
           match ? H('span', { class: `ev-match ev-m-${match}`, title: `Match: ${match}` },
             H('span', { class: 'ev-bars', 'aria-hidden': 'true' }, [0, 1, 2].map((i) => H('i', { class: i < s ? 'on' : '' }))), match) : null),
-        str(e.claim) ? H('div', { class: 'ev-claim' }, str(e.claim)) : null,
-        str(e.data) ? H('div', { class: 'ev-data' }, str(e.data)) : null,
-        str(e.reason) ? H('div', { class: 'ev-reason' }, str(e.reason)) : null,
+        str(e.claim) ? H('div', { class: 'ev-claim' }, linkedText(str(e.claim))) : null,
+        str(e.data) ? H('div', { class: 'ev-data' }, linkedText(str(e.data))) : null,
+        str(e.reason) ? H('div', { class: 'ev-reason' }, linkedText(str(e.reason))) : null,
         evidenceMedia(media, src));
     }));
   }
@@ -1880,14 +1910,15 @@
       H('span', { class: 't-year' }, shortDate(e.date) || '—'),
       H('div', null,
         e.type ? H('span', { class: 't-type' }, str(e.type)) : null,
-        str(e.text) ? H('span', { class: 't-text' }, str(e.text)) : null,
-        str(e.place) ? H('span', { class: 't-place' }, str(e.place)) : null,
+        str(e.text) ? H('span', { class: 't-text' }, linkedText(str(e.text))) : null,
+        str(e.place) ? H('span', { class: 't-place' }, placeText(e.place)) : null,
         str(e.date) && str(e.date) !== shortDate(e.date) ? H('span', { class: 't-place' }, str(e.date)) : null))));
   }
 
   function renderPanel() {
     const body = $('panel-body');
     if (state.panelMode === 'sources') return renderSourcesPanel();
+    if (state.panelMode === 'place') return renderPlacePanel();
     const m = state.model;
     const id = state.selected;
     const p = m && m.byId.get(id);
@@ -1910,6 +1941,9 @@
     const unknown = Object.keys(p).filter((k) => !KNOWN_FIELDS.has(k) && !(k === 'occupation' && occ) && p[k] != null && p[k] !== '');
 
     const media = mediaFor(String(p.id));
+    const hasEv = Array.isArray(p.evidence) && p.evidence.some((e) => e && typeof e === 'object');
+    const pidx = placeIndex();
+    const mapped = !!(pidx && (pidx.byPerson.get(id) || []).length);
     const head = H('div', { class: 'p-head-text' },
       H('div', { class: 'p-kicker', style: line ? `--lc: var(--l-${line})` : null },
         line ? H('span', { class: 'p-line' }, `${lineLabel(line)} line`) : null,
@@ -1917,7 +1951,6 @@
       H('h2', { class: 'p-name' }, displayName(p)),
       str(p.hebrew) ? H('div', { class: 'p-heb', dir: 'rtl', lang: 'he' }, str(p.hebrew)) : null,
       lifespan(p) ? H('div', { class: 'p-life' }, lifespan(p)) : null,
-      rel.lineage ? H('div', { class: 'p-lineage' }, rel.lineage) : null,
       Array.isArray(p.other_names) && p.other_names.length ? H('div', { class: 'p-aka' }, 'Also known as ' + p.other_names.join(' · ')) : null);
     let portraitEl = null;
     if (media.portrait) {
@@ -1932,8 +1965,13 @@
       H('div', { class: 'p-head' }, head, portraitEl),
       H('div', { class: 'p-pills' },
         H('span', { class: `pill conf-${conf(p)}` }, H('i', { 'aria-hidden': 'true' }), str(p.confidence) || 'unrated'),
-        nev ? H('span', { class: 'pill pill-ev' }, H('span', { class: 'ev-bars', 'aria-hidden': 'true' }, [0, 1, 2].map((i) => H('i', { class: i < strength ? 'on' : '' }))),
+        nev ? H(hasEv ? 'button' : 'span', { class: 'pill pill-ev', type: hasEv ? 'button' : null,
+          'aria-label': hasEv ? `Go to the ${nev} ${nev === 1 ? 'record' : 'records'}` : null, title: hasEv ? 'Go to the evidence' : null,
+          onclick: hasEv ? () => goToSection('Evidence') : null },
+          H('span', { class: 'ev-bars', 'aria-hidden': 'true' }, [0, 1, 2].map((i) => H('i', { class: i < strength ? 'on' : '' }))),
           `${nev} ${nev === 1 ? 'record' : 'records'}`) : null,
+        mapped ? H('button', { type: 'button', class: 'pill pill-map', onclick: () => { if (state.mode === 'map') { setPeek(true); setJourney(id, { fit: true }); } else showOnMap(id); } },
+          H('i', { 'aria-hidden': 'true' }), 'Show on map') : null,
         fresh ? H('span', { class: 'pill fresh-pill' }, 'Just updated') : null),
 
       section('Vital records', H('dl', { class: 'p-dl' },
@@ -1953,7 +1991,7 @@
       section('Documents & photos', galleryFor(String(p.id))),
       section('Evidence', evidenceFor(p)),
       section('Timeline', timelineFor(p)),
-      section('Notes', str(p.notes) ? H('p', { class: 'p-notes' }, str(p.notes)) : null),
+      section('Notes', str(p.notes) ? H('p', { class: 'p-notes' }, linkedText(str(p.notes))) : null),
       section('Sources', sources.length ? H('ol', { class: 'sources' }, sources.map((s) =>
         s && typeof s === 'object' ? sourceItem(s) : sourceItem(m.sources.get(String(s)), s))) : null),
       section('Other details', unknown.length ? H('dl', { class: 'p-dl' }, unknown.map((k) => [
@@ -2009,25 +2047,27 @@
 
   function openPanel() {
     const was = document.body.classList.contains('panel-open');
-    if (!was) { $('panel').classList.remove('sheet-full', 'dragging'); $('panel').style.height = ''; }
+    if (!was) { $('panel').classList.remove('sheet-full', 'sheet-peek', 'dragging'); $('panel').style.height = ''; }
     document.body.classList.add('panel-open');
     $('panel').setAttribute('aria-hidden', 'false');
     closeRailOnPhone();
     if (!was) setTimeout(updateGenLabels, 400);
   }
-  function closePanel() {
-    if (!document.body.classList.contains('panel-open') && !state.selected) return;
+  function closePanel(opts = {}) {
+    if (!document.body.classList.contains('panel-open') && !state.selected && !state.placeSel) return;
     document.body.classList.remove('panel-open');
     $('panel').setAttribute('aria-hidden', 'true');
-    state.selected = null; state.selectedKey = null; state.panelMode = null;
+    state.selected = null; state.selectedKey = null; state.panelMode = null; state.placeSel = null; state.journey = null;
     for (const el of state.els.values()) el.classList.remove('selected');
     applyFocus();
-    history.replaceState(null, '', location.pathname + location.search);
+    if (state.mode === 'map') scheduleMapOverlay();
+    if (!opts.fromHistory) history.replaceState({ mode: state.mode }, '', location.pathname + location.search);
   }
 
   function select(id, opts = {}) {
     if (!state.model || !state.model.byId.has(id)) return;
     state.panelMode = 'person';
+    state.placeSel = null;
     state.selected = id;
     const key = opts.key || (state.chart && state.chart.firstKey.get(id)) || null;
     state.selectedKey = key;
@@ -2037,7 +2077,8 @@
     $('panel-body').scrollTop = 0;
     $('panel').classList.remove('scrolled');
     openPanel();
-    history.replaceState(null, '', '#person=' + encodeURIComponent(id));
+    if (!opts.fromHistory) history[opts.push ? 'pushState' : 'replaceState']({ mode: state.mode }, '', '#person=' + encodeURIComponent(id));
+    if (state.mode === 'map') { setJourney(id, { fit: true }); return; }
     if (!opts.center && key) setTimeout(() => ensureVisible(key), 60);
     if (opts.center) {
       const target = key || [...state.els.entries()].find(([, el]) => el.dataset.id === id && !el._dying)?.[0];
@@ -2055,7 +2096,7 @@
     openPanel();
   }
 
-  $('panel-close').addEventListener('click', closePanel);
+  $('panel-close').addEventListener('click', () => closePanel());
 
   // Compact title pinned in the sheet's head on phones; shown once the big name scrolls away.
   function setSheetTitle(kicker, name, line) {
@@ -2083,7 +2124,7 @@
     let drag = null;   // { y0, h0, h, samples, active, source }
 
     function begin(y, source) {
-      drag = { y0: y, h0: panel.getBoundingClientRect().height, h: 0, samples: [[performance.now(), y]], active: false, source };
+      drag = { y0: y, h0: panel.getBoundingClientRect().height, h: 0, samples: [[performance.now(), y]], active: false, source, peek: panel.classList.contains('sheet-peek') };
     }
     function move(y) {
       if (!drag) return false;
@@ -2113,7 +2154,12 @@
       const { half, full } = snaps();
       const wasFull = d.h0 > (half + full) / 2;
       let to;
-      if (v > 0.6) to = wasFull && d.h > half * 0.75 ? 'half' : 'close';
+      if (d.peek) {
+        // from the peek: up opens the sheet, down closes it, a small move stays
+        if (v < -0.3 || d.h > d.h0 + 40) to = d.h > (half + full) / 2 ? 'full' : 'half';
+        else if (v > 0.6 || d.h < d.h0 - 30) to = 'close';
+        else to = 'peek';
+      } else if (v > 0.6) to = wasFull && d.h > half * 0.75 ? 'half' : 'close';
       else if (v < -0.6) to = 'full';
       else if (d.h < half * 0.62) to = 'close';
       else to = Math.abs(d.h - half) <= Math.abs(d.h - full) ? 'half' : 'full';
@@ -2123,7 +2169,8 @@
         return;
       }
       panel.classList.toggle('sheet-full', to === 'full');
-      panel.style.height = (to === 'full' ? full : half) + 'px';
+      panel.classList.toggle('sheet-peek', to === 'peek');
+      panel.style.height = (to === 'full' ? full : to === 'peek' ? PEEK_H : half) + 'px';
       // Hand back to CSS (svh units) once the snap animation has finished.
       setTimeout(() => { if (!drag) panel.style.height = ''; }, 360);
     }
@@ -2143,7 +2190,12 @@
       const was = drag.active;
       if (move(e.clientY) && !was) { try { head.setPointerCapture(e.pointerId); } catch (_) {} }
     });
-    const headEnd = (e) => { if (drag && drag.source === 'head' && e.pointerId === drag.pid) end(); };
+    const headEnd = (e) => {
+      if (!drag || drag.source !== 'head' || e.pointerId !== drag.pid) return;
+      // a tap on the peeking head opens the sheet to half height
+      if (!drag.active && drag.peek && e.type === 'pointerup' && !e.target.closest('button, a')) { drag = null; setPeek(false); return; }
+      end();
+    };
     head.addEventListener('pointerup', headEnd);
     head.addEventListener('pointercancel', headEnd);
 
@@ -2212,14 +2264,24 @@
       fitView(false, true);
       const m = location.hash.match(/^#person=(.+)$/);
       if (m) { const id = decodeURIComponent(m[1]); if (state.model.byId.has(id)) select(id); }
-    } else if (!state.userMoved) {
+    } else if (!state.userMoved && state.mode !== 'map') {
       fitView(true, !state.fitAll);
+    }
+    if (state.firstLoad) {
+      const mp = location.hash.match(/^#place=(.+)$/);
+      if (mp) openPlace(decodeURIComponent(mp[1]), { replace: true });
+      else if (history.state && history.state.mode === 'map' && state.mode !== 'map') {
+        setMode('map');
+        if (state.selected) setJourney(state.selected, { fit: true });
+      }
     }
     if (document.body.classList.contains('panel-open')) {
       if (state.panelMode === 'sources') renderSourcesPanel();
+      else if (state.panelMode === 'place') renderPlacePanel();
       else if (state.selected && state.model.byId.has(state.selected)) renderPanel();
       else closePanel();
     }
+    if (state.mode === 'map') scheduleMapOverlay();
     state.firstLoad = false;
   }
 
@@ -2256,6 +2318,7 @@
   async function poll() {
     let mediaChanged = false;
     try { mediaChanged = await pollMedia(); } catch (_) { mediaChanged = false; }
+    try { if (await pollPlaces()) mediaChanged = true; } catch (_) { /* keep the last gazetteer */ }
     let treeChanged = false;
     try {
       const sep = DATA_URL.includes('?') ? '&' : '?';
@@ -2286,13 +2349,13 @@
   const relBtn = $('relatives');
   function syncRelBtn() {
     relBtn.setAttribute('aria-pressed', String(state.showRelatives));
-    relBtn.disabled = state.mode === 'fan';
+    relBtn.disabled = state.mode !== 'pedigree';
     relBtn.classList.toggle('latent', state.mode === 'pedigree' && state.lod === 'compact');
     relBtn.title = state.mode === 'fan' ? 'Siblings and spouses appear in the pedigree view'
       : state.lod === 'compact' ? 'Show siblings and spouses (R): they appear when you zoom in' : 'Show siblings and spouses (R)';
   }
   function toggleRelatives() {
-    if (state.mode === 'fan') return;
+    if (state.mode !== 'pedigree') return;
     state.showRelatives = !state.showRelatives;
     localStorage.setItem('tree.relatives', state.showRelatives ? '1' : '0');
     syncRelBtn();
@@ -2300,15 +2363,25 @@
   }
   relBtn.addEventListener('click', toggleRelatives);
 
-  function setMode(mode) {
+  function setMode(mode, opts = {}) {
     if (mode === state.mode) return;
+    const prev = state.mode;
     state.mode = mode;
-    localStorage.setItem('tree.mode', mode);
+    if (mode !== 'map') localStorage.setItem('tree.mode', mode);
     document.body.classList.toggle('mode-fan', mode === 'fan');
+    document.body.classList.toggle('mode-map', mode === 'map');
     $('view-pedigree').setAttribute('aria-pressed', String(mode === 'pedigree'));
     $('view-fan').setAttribute('aria-pressed', String(mode === 'fan'));
+    $('view-map').setAttribute('aria-pressed', String(mode === 'map'));
     syncRelBtn();
     hideTip();
+    if (mode === 'map') {
+      fanLayer.textContent = '';
+      showMap();
+      if (state.panelMode === 'person' && state.selected) setJourney(state.selected, { fit: false });
+      return;
+    }
+    if (prev === 'map') { state.journey = null; setPeek(false); if (state.panelMode === 'place') closePanel({ fromHistory: !!opts.fromHistory }); }
     if (!state.chart) return;
     if (mode === 'fan') renderFan(); else fanLayer.textContent = '';
     applyFocus();
@@ -2318,14 +2391,19 @@
   }
   $('view-pedigree').addEventListener('click', () => setMode('pedigree'));
   $('view-fan').addEventListener('click', () => setMode('fan'));
+  $('view-map').addEventListener('click', () => setMode('map'));
   document.body.classList.toggle('mode-fan', state.mode === 'fan');
   $('view-pedigree').setAttribute('aria-pressed', String(state.mode === 'pedigree'));
   $('view-fan').setAttribute('aria-pressed', String(state.mode === 'fan'));
   syncRelBtn();
 
-  const doFit = () => { state.userMoved = false; state.fitAll = true; fitView(true); };
+  const doFit = () => {
+    if (state.mode === 'map') { fitMapExtent(map.extent === 'europe' ? 'all' : 'europe'); return; }
+    state.userMoved = false; state.fitAll = true; fitView(true);
+  };
   $('fit').addEventListener('click', doFit);
   const zoomBtn = (f) => () => {
+    if (state.mode === 'map') { mapZoomCenter(f); return; }
     const b = stageBox();
     zoomAt(f, b.w / 2, b.h / 2);
     state.userMoved = true;
@@ -2349,6 +2427,7 @@
     else if (e.key === 'f' || e.key === 'F') doFit();
     else if (e.key === 'r' || e.key === 'R') toggleRelatives();
     else if (e.key === 'v' || e.key === 'V') setMode(state.mode === 'fan' ? 'pedigree' : 'fan');
+    else if (e.key === 'm' || e.key === 'M') setMode(state.mode === 'map' ? 'pedigree' : 'map');
     else if (e.key === 'l' || e.key === 'L') $('log-toggle').click();
     else if (e.key === '+' || e.key === '=') zoomBtn(1.25)();
     else if (e.key === '-' || e.key === '_') zoomBtn(0.8)();
@@ -2384,14 +2463,28 @@
   }
   const fold = (s) => foldMap(s).s;
 
-  const KIND_W = { name: 10, hebrew: 8, aka: 8, place: 3 };
-  let searchIdx = null, searchIdxModel = null;
+  const KIND_W = { name: 10, hebrew: 8, aka: 8, place: 3, pname: 9, palias: 7 };
+  let searchIdx = null, searchIdxModel = null, searchIdxPlaces = null;
   function searchIndex() {
     const m = state.model;
     if (!m) return [];
-    if (searchIdxModel === m) return searchIdx;
+    if (searchIdxModel === m && searchIdxPlaces === state.places) return searchIdx;
     searchIdxModel = m;
+    searchIdxPlaces = state.places;
     searchIdx = [];
+    // Places from the gazetteer that someone is linked to: "Place" rows that open the map.
+    const pidx = placeIndex();
+    if (pidx) for (const [id, b] of pidx.byPlace) {
+      const pl = placeById(id);
+      if (!pl) continue;
+      const fields = [];
+      const add = (kind, text) => { const t = str(text).trim(); if (t && !fields.some((f) => f.f === fold(t))) fields.push({ kind, text: t, f: fold(t) }); };
+      add('pname', pl.name);
+      for (const n of pl.local_names || []) add('palias', n);
+      add('palias', pl.modern_name);
+      for (const n of pl.aliases || []) add('palias', n);
+      searchIdx.push({ kind: 'place', id, pl, n: b.people.size, line: b.line, fields });
+    }
     for (const [id, p] of m.byId) {
       const fields = [];
       const add = (kind, text, label) => { const t = str(text).trim(); if (t) fields.push({ kind, text: t, f: fold(t), label }); };
@@ -2432,6 +2525,18 @@
     const ch = state.chart;
     const out = [];
     for (const e of searchIndex()) {
+      if (e.kind === 'place') {
+        let score = 0, alias = null;
+        for (const t of toks) {
+          let best = 0, bestF = null;
+          for (const fd of e.fields) { const sc = scoreField(fd, t); if (sc > best) { best = sc; bestF = fd; } }
+          if (!best) { score = 0; break; }
+          score += best;
+          if (bestF.kind === 'palias' && !alias) alias = bestF.text;
+        }
+        if (score) out.push({ kind: 'place', id: e.id, pl: e.pl, n: e.n, line: e.line, score: score + Math.min(e.n, 20) / 10, toks, alias });
+        continue;
+      }
       let score = 0, place = null, nameHit = false;
       let ok = true;
       for (const t of toks) {
@@ -2446,10 +2551,13 @@
       if (key) score += 2;
       out.push({ id: e.id, p: e.p, score, key, place: nameHit && !place ? null : place, toks });
     }
+    const label = (r) => (r.kind === 'place' ? r.pl.name : displayName(r.p));
     out.sort((a, b) => b.score - a.score
       || (a.key ? a.key.split('.').length : 99) - (b.key ? b.key.split('.').length : 99)
-      || displayName(a.p).localeCompare(displayName(b.p)));
-    return out.slice(0, 12);
+      || label(a).localeCompare(label(b)));
+    const places = out.filter((r) => r.kind === 'place').slice(0, 4);
+    const people = out.filter((r) => r.kind !== 'place').slice(0, 12 - places.length);
+    return out.filter((r) => places.includes(r) || people.includes(r));
   }
 
   // Wrap the folded-matching parts of `text` in <mark>.
@@ -2563,12 +2671,28 @@
     const q = search.input.value.trim();
     if (!q || !searchable(q)) { showList(false); search.status.textContent = ''; return; }
     if (!search.results.length) {
-      put(list, H('li', { class: 'sr-empty', role: 'presentation' }, state.model ? `No one matches “${q}”` : 'Loading…'));
+      put(list, H('li', { class: 'sr-empty', role: 'presentation' }, state.model ? `Nothing matches “${q}”` : 'Loading…'));
       showList(true);
       search.status.textContent = 'No results';
       return;
     }
     search.results.forEach((r, i) => {
+      if (r.kind === 'place') {
+        const today = r.pl.modern_name && fold(r.pl.modern_name) !== fold(r.pl.name) ? `today ${r.pl.modern_name}` : '';
+        put(list, H('li', {
+          class: 'sr-item sr-placerow', role: 'option', id: 'sr-opt-' + i, 'aria-selected': 'false',
+          style: `--lc: ${r.line ? `var(--l-${r.line})` : 'var(--ink2)'}`,
+          onmousedown: (e) => e.preventDefault(),
+          onclick: () => openResult(i),
+          onmousemove: () => { if (search.active !== i) setActive(i); },
+        },
+          H('i', { class: 'sr-pin', 'aria-hidden': 'true' }),
+          H('span', { class: 'sr-main' },
+            H('span', { class: 'sr-name' }, highlight(r.pl.name, r.toks)),
+            H('span', { class: 'sr-meta' }, ['Place', [today, r.pl.country].filter(Boolean).join(', '), plural(r.n, 'person', 'people')].filter(Boolean).join(' · ')),
+            r.alias && fold(r.alias) !== fold(r.pl.name) ? H('span', { class: 'sr-place' }, 'Also ', highlight(r.alias, r.toks)) : null)));
+        return;
+      }
       const { rel, line } = searchRelation(r);
       const years = lifespan(r.p);
       const heb = str(r.p.hebrew);
@@ -2612,7 +2736,8 @@
     showList(false);
     search.input.blur();
     if (isPhone()) collapseSearch();
-    select(r.id, { center: true });
+    if (r.kind === 'place') { openPlace(r.id); return; }
+    select(r.id, { center: true, push: true });
   }
 
   search.input.addEventListener('input', () => updateSearch(false));
@@ -2658,15 +2783,988 @@
   window.addEventListener('resize', () => {
     clearTimeout(resizeT);
     hideTip();
-    resizeT = setTimeout(() => { if (!state.userMoved) fitView(false, !state.fitAll); else updateGenLabels(); }, 120);
+    resizeT = setTimeout(() => { if (state.mode === 'map') return; if (!state.userMoved) fitView(false, !state.fitAll); else updateGenLabels(); }, 120);
   });
 
   // refresh relative timestamps
   setInterval(() => {
     if (!state.data) return;
     renderHeader();
-    for (const t of document.querySelectorAll('#log-list time')) t.textContent = relTime(t.getAttribute('datetime'));
+    for (const t of document.querySelectorAll('#log-list time, #status-text time')) t.textContent = relTime(t.getAttribute('datetime'));
   }, 20000);
+
+  // ------------------------------------------------------------------ places (gazetteer)
+
+  // data/places.json (built by research/build_places.py) maps every raw place string in
+  // tree.json to canonical places with coordinates. Strings it does not know yet fall back to
+  // an alias match, so a place typed into tree.json today still links if its name is known.
+  const PLACES_URL = 'data/places.json';
+  const WORLD_URL = 'data/world.json';
+  const hasOwn = (o, k) => !!o && Object.prototype.hasOwnProperty.call(o, k);
+  const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  async function pollPlaces() {
+    let text = '';
+    try {
+      const res = await fetch(`${PLACES_URL}?_=${Date.now()}`, { cache: 'no-store' });
+      text = res.ok ? await res.text() : '';
+    } catch (_) { return false; }
+    if (!text || text === state.placesText) return false;
+    let pj = null;
+    try { pj = JSON.parse(text); } catch (_) { return false; }   // mid-write: keep the last good copy
+    if (!pj || typeof pj !== 'object' || !pj.places || typeof pj.places !== 'object') return false;
+    state.placesText = text;
+    state.places = pj;
+    placeCache.clear();
+    aliasRe = null;
+    return true;
+  }
+  const placeById = (id) => (state.places && hasOwn(state.places.places, id) ? state.places.places[id] : null);
+
+  let aliasRe = null, aliasMap = null;
+  function aliasMatcher() {
+    if (aliasRe || !state.places) return aliasRe;
+    aliasMap = new Map();
+    const P = state.places.places;
+    for (const id in P) {
+      const pl = P[id];
+      const names = [pl.name, ...(pl.local_names || []), ...(pl.aliases || [])];
+      if (pl.modern_name && !/,/.test(pl.modern_name)) names.push(pl.modern_name);
+      for (const a of names) {
+        const f = fold(str(a));
+        if (f.length < 4 || !/^[a-z]/.test(f)) continue;   // Latin-script names of 4+ letters only
+        if (!aliasMap.has(f)) aliasMap.set(f, id);
+      }
+    }
+    const keys = [...aliasMap.keys()].sort((a, b) => b.length - a.length).map(escapeRe);
+    aliasRe = keys.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${keys.join('|')})(?![\\p{L}\\p{N}])`, 'gu') : null;
+    return aliasRe;
+  }
+  // Known place names inside free text, as ranges of the original string.
+  function matchPlaces(text) {
+    const re = aliasMatcher();
+    if (!re || !text) return [];
+    const { s, map: mp } = foldMap(text);
+    const out = [];
+    re.lastIndex = 0;
+    let m;
+    while ((m = re.exec(s))) out.push({ id: aliasMap.get(m[0]), start: mp[m.index], end: mp[m.index + m[0].length] });
+    return out;
+  }
+  const placeCache = new Map();
+  function placeIds(raw) {
+    const s = str(raw);
+    if (!s || !state.places) return [];
+    if (placeCache.has(s)) return placeCache.get(s);
+    let ids;
+    const S2 = state.places.strings;
+    if (hasOwn(S2, s)) ids = S2[s] && Array.isArray(S2[s].ids) ? S2[s].ids.filter((id) => placeById(id)) : [];
+    else {
+      ids = [];
+      for (const mt of matchPlaces(s)) if (!ids.includes(mt.id)) ids.push(mt.id);
+      for (const id of [...ids]) { const par = placeById(id).parent; if (par && ids.includes(par)) ids.splice(ids.indexOf(par), 1); }
+    }
+    placeCache.set(s, ids);
+    return ids;
+  }
+  function placeDetail(raw) {
+    const s = str(raw), S2 = state.places && state.places.strings;
+    if (hasOwn(S2, s)) return S2[s] ? str(S2[s].detail) : '';
+    const ids = placeIds(s);
+    return ids.length && fold(s) !== fold(placeById(ids[0]).name) ? s : '';
+  }
+
+  // A place name as a link to the map (subtle dotted underline).
+  function placeAnchor(id, text) {
+    const pl = placeById(id);
+    return H('a', {
+      class: 'place-link', href: '#place=' + encodeURIComponent(id), title: `Show ${pl ? pl.name : 'this place'} on the map`,
+      onclick: (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); openPlace(id, { peek: state.mode !== 'map' }); },
+    }, text);
+  }
+  // A place field ("Kraków, ul. Starowiślna 36", "Bolechów -> Siberia"): each named stop links.
+  function placeText(raw) {
+    const s = str(raw);
+    if (!s) return null;
+    const ids = placeIds(s);
+    if (!ids.length) return s;
+    if (/->/.test(s)) {
+      return s.split(/\s*->\s*/).flatMap((seg, i) => {
+        const mt = placeIds(seg)[0] || (matchPlaces(seg)[0] || {}).id;
+        return [i ? ' → ' : null, mt ? placeAnchor(mt, seg) : seg];
+      }).filter(Boolean);
+    }
+    return placeAnchor(ids[0], s);
+  }
+  // Full names (two words or more) that belong to exactly one person, for linking names in
+  // log entries that carry no explicit `links`.
+  let nameRe = null, nameMap = null, nameModel = null;
+  function personMatcher() {
+    const m = state.model;
+    if (!m) return null;
+    if (nameModel === m) return nameRe;
+    nameModel = m;
+    const owners = new Map();
+    for (const [id, p] of m.byId) {
+      const names = new Set(nameVariants(p));
+      for (const o of Array.isArray(p.other_names) ? p.other_names : []) names.add(str(o).replace(/\s*\([^)]*\)/g, '').trim());
+      for (const n of names) {
+        const f = fold(n).replace(/\s+/g, ' ').trim();
+        if (f.split(' ').length < 2 || f.length < 6 || /unknown|unnamed/.test(f)) continue;
+        if (!owners.has(f)) owners.set(f, new Set());
+        owners.get(f).add(id);
+      }
+    }
+    nameMap = new Map([...owners].filter(([, ids]) => ids.size === 1).map(([f, ids]) => [f, [...ids][0]]));
+    const keys = [...nameMap.keys()].sort((a, b) => b.length - a.length).map(escapeRe);
+    nameRe = keys.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${keys.join('|')})(?![\\p{L}\\p{N}])`, 'gu') : null;
+    return nameRe;
+  }
+  function matchPeople(text) {
+    const re = personMatcher();
+    if (!re || !text) return [];
+    const { s, map: mp } = foldMap(text);
+    const out = [];
+    re.lastIndex = 0;
+    let mm;
+    while ((mm = re.exec(s))) out.push({ id: nameMap.get(mm[0]), start: mp[mm.index], end: mp[mm.index + mm[0].length] });
+    return out;
+  }
+
+  // Free text with known place names (and, optionally, people) turned into links.
+  // links: [{text, id}] person links, taking precedence over places; inert: spans instead of
+  // anchors (for text inside a button, which may not contain interactive elements).
+  function linkedText(text, { links = null, places = true, inert = false, people = false } = {}) {
+    const t = String(text == null ? '' : text);
+    if (!t) return [];
+    const ranges = [];
+    const free = (a, b) => !ranges.some((r) => a < r.end && b > r.start);
+    if (Array.isArray(links) && state.model) {
+      for (const L of links) {
+        const lt = L && L.text != null ? String(L.text) : '', id = L && L.id != null ? String(L.id) : '';
+        if (!lt || !state.model.byId.has(id)) continue;
+        const at = t.indexOf(lt);
+        if (at < 0 || !free(at, at + lt.length)) continue;
+        ranges.push({ start: at, end: at + lt.length, kind: 'person', id });
+      }
+    }
+    if (people) for (const mt of matchPeople(t)) if (free(mt.start, mt.end)) ranges.push({ ...mt, kind: 'person' });
+    if (places) for (const mt of matchPlaces(t)) if (free(mt.start, mt.end)) ranges.push({ ...mt, kind: 'place' });
+    if (!ranges.length) return [t];
+    ranges.sort((a, b) => a.start - b.start);
+    const out = [];
+    let i = 0;
+    for (const r of ranges) {
+      if (r.start > i) out.push(t.slice(i, r.start));
+      const seg = t.slice(r.start, r.end);
+      if (r.kind === 'person') {
+        out.push(inert ? H('span', { class: 'log-plink', 'data-pid': r.id }, seg)
+          : H('a', { class: 'log-plink', href: '#person=' + encodeURIComponent(r.id), title: `Open ${displayName(state.model.byId.get(r.id))}`,
+            onclick: (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); closeRailOnPhone(); select(r.id, { center: true, push: true }); } }, seg));
+      } else {
+        out.push(inert ? H('span', { class: 'place-link', 'data-place': r.id }, seg) : placeAnchor(r.id, seg));
+      }
+      i = r.end;
+    }
+    if (i < t.length) out.push(t.slice(i));
+    return out;
+  }
+
+  // ------------------------------------------------------------------ place index
+
+  const EV_WORD = {
+    birth: 'Born', death: 'Died', marriage: 'Married', residence: 'Lived', census: 'Census', holocaust: 'Holocaust',
+    deportation: 'Deported', aliyah: 'Aliyah', emigration: 'Emigrated', immigration: 'Immigrated', migration: 'Moved',
+    education: 'Studied', occupation: 'Worked', military: 'Served', 'labor camp': 'Labour camp', evacuation: 'Evacuated',
+    survival: 'Survived', liberation: 'Liberated', return: 'Returned', document: 'Record', repatriation: 'Repatriated',
+    refugee: 'Refugee', flight: 'Fled', childhood: 'Childhood', naming: 'Named', war: 'War', family: 'Family', event: 'Event', note: 'Note',
+  };
+  function evWord(it) {
+    if (it.type === 'death') {
+      const f = fold(it.raw + ' ' + it.text);
+      if (/murder|killed|ghetto|auschwitz|shoah/.test(f)) return 'Murdered';
+      if (/buried|cemetery/.test(f)) return 'Died · buried';
+    }
+    return EV_WORD[it.type] || cap(it.type || 'event');
+  }
+  const EV_CATS = [['all', 'All'], ['born', 'Born'], ['married', 'Married'], ['lived', 'Lived'], ['moved', 'Moved'], ['died', 'Died']];
+  function evCat(it) {
+    const t = it.type;
+    if (t === 'birth') return 'born';
+    if (t === 'marriage') return 'married';
+    if (t === 'death' || t === 'holocaust') return 'died';
+    if (['residence', 'census', 'occupation', 'education', 'childhood', 'document'].includes(t)) return 'lived';
+    return 'moved';
+  }
+
+  function personLine(pid) {
+    const key = state.chart && state.chart.firstKey.get(pid);
+    if (key) return lineOfKey(key);
+    return searchRelation({ id: pid, key: null }).line;
+  }
+
+  // place id -> { items, people, y0, y1, line } and person id -> their placed items.
+  function placeIndex() {
+    const m = state.model;
+    if (!m || !state.places) return null;
+    const pi = state.pIdx;
+    if (pi && pi.model === m && pi.places === state.places && pi.chart === state.chart) return pi;
+    const byPlace = new Map(), byPerson = new Map(), lineOf = new Map();
+    for (const [pid, p] of m.byId) {
+      const list = [];
+      const evs = Array.isArray(p.events) ? p.events.filter((e) => e && typeof e === 'object') : [];
+      // a dated "death" event without a place must not hide the place on the death record
+      const hasType = (t) => evs.some((e) => str(e.type).toLowerCase() === t && placeIds(e.place).length);
+      const add = (raw, type, date, text, ord) => {
+        const ids = placeIds(raw);
+        if (!ids.length) return;
+        const it = { pid, raw: str(raw), type, date: str(date), y: yearOf(date), k: dateKey(date), text: str(text), ids, ord };
+        list.push(it);
+        for (const id of ids) {
+          if (!byPlace.has(id)) byPlace.set(id, { items: [], people: new Set() });
+          const b = byPlace.get(id);
+          b.items.push(it);
+          b.people.add(pid);
+        }
+      };
+      const b = lifeObj(p.birth), d = lifeObj(p.death);
+      if (!hasType('birth')) add(b.place, 'birth', b.date, '', 0);
+      evs.forEach((e, i) => add(e.place, str(e.type).toLowerCase() || 'event', e.date, e.text, 1 + i));
+      if (p.death != null && !hasType('death')) add(d.place, 'death', d.date, '', 1e4);
+      byPerson.set(pid, list);
+    }
+    for (const b of byPlace.values()) {
+      const ys = b.items.map((i) => i.y).filter(Boolean);
+      b.y0 = ys.length ? Math.min(...ys) : null;
+      b.y1 = ys.length ? Math.max(...ys) : null;
+      b.line = dominantLine(b.people, lineOf);
+    }
+    return (state.pIdx = { model: m, places: state.places, chart: state.chart, byPlace, byPerson, lineOf });
+  }
+  function dominantLine(people, cache) {
+    const c = {};
+    for (const pid of people) {
+      if (!cache.has(pid)) cache.set(pid, personLine(pid) || 'none');
+      const L = cache.get(pid);
+      c[L] = (c[L] || 0) + 1;
+    }
+    let best = null, bn = 0;
+    for (const L in c) if (c[L] > bn) { best = L; bn = c[L]; }
+    return best && best !== 'none' && bn / people.size >= 0.5 ? best : null;
+  }
+  const yearRange = (y0, y1) => (y0 ? (y0 === y1 ? String(y0) : `${y0}–${y1}`) : '');
+  const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+
+  // A sortable number for the loose dates in the records: "1914-05", "1916-10-30 (…)",
+  // "before 1916", "c. 1930", "1916–1930" / "1942-46" (a range sorts at its middle).
+  function dateKey(d) {
+    const s = str(d);
+    if (!s) return null;
+    const shift = /^(bef\.?|before)\b/i.test(s) ? -0.5 : /^(aft\.?|after)\b/i.test(s) ? 0.5 : 0;
+    let m = s.match(/(\d{4})-(\d{2})(?:-(\d{2}))?(?!\d)/);
+    if (m && +m[2] >= 1 && +m[2] <= 12) return +m[1] + (+m[2] - 1) / 12 + (m[3] ? (+m[3] - 1) / 372 : 1 / 24) + shift;
+    m = s.match(/(\d{4})\s*[–—-]\s*(\d{4}|\d{2})(?!\d)/);
+    if (m) {
+      const y1 = +m[1];
+      const y2 = m[2].length === 2 ? Math.floor(y1 / 100) * 100 + +m[2] : +m[2];
+      if (y2 > y1) return (y1 + y2) / 2 + shift;
+    }
+    const y = yearOf(s);
+    return y == null ? null : y + 0.5 + shift;   // a bare year sits mid-year
+  }
+
+  // A person's moves in date order: birth first, death last, dated events between.
+  function journeyOf(pid) {
+    const idx = placeIndex();
+    const list = (idx && idx.byPerson.get(pid)) || [];
+    const rank = (it) => (it.type === 'birth' ? 0 : it.type === 'death' ? 2 : 1);
+    // undated events are skipped (they cannot be placed in the sequence); birth first, death last
+    const its = list.filter((it) => it.type !== 'note' && it.type !== 'family' && (it.y || it.type === 'birth' || it.type === 'death'))
+      .sort((a, z) => rank(a) - rank(z) || (a.k ?? 1e9) - (z.k ?? 1e9) || a.ord - z.ord);
+    const stops = [];
+    for (const it of its) {
+      for (const id of it.ids) {
+        const last = stops[stops.length - 1];
+        if (last && last.id === id) { if (it.y) last.years.push(it.y); continue; }
+        stops.push({ id, years: it.y ? [it.y] : [] });
+      }
+    }
+    return stops.filter((s) => placeById(s.id));
+  }
+
+  // ------------------------------------------------------------------ map: projection & view
+
+  const MAP_W = 1000;                     // world units across 360° of longitude
+  const MK_MIN = 0.9, MK_MAX = 2400;
+  const EUROPE = [-1.5, 30.5, 42, 58.6];  // opening extent: Europe and Israel (lon0, lat0, lon1, lat1)
+  const mapSvg = $('map'), mapLand = $('map-land'), mapOver = $('map-over');
+  const map = { view: { x: 0, y: 0, k: 6 }, anim: null, world: null, worldState: 'none', fitted: false, els: new Map(), raf: 0, extent: 'europe' };
+  const projX = (lon) => (lon + 180) / 360 * MAP_W;
+  const projY = (lat) => {
+    const f = clamp(lat, -85, 85) * Math.PI / 180;
+    return MAP_W / (2 * Math.PI) * (Math.PI - Math.log(Math.tan(Math.PI / 4 + f / 2)));
+  };
+  const plXY = (pl) => [projX(pl.lon), projY(pl.lat)];
+  const scr = (wx, wy) => [wx * map.view.k + map.view.x, wy * map.view.k + map.view.y];
+
+  // Visible part of the map: minus the side panel on desktop, above the bottom sheet on phones.
+  function mapBox() {
+    const r = mapSvg.getBoundingClientRect();
+    const open = document.body.classList.contains('panel-open');
+    let w = r.width, h = r.height;
+    if (open && !isPhone()) { const pw = Math.min(PANEL_W, r.width); if (r.width - pw >= 360) w = r.width - pw; }
+    if (open && isPhone()) {
+      const sheetTop = $('panel').classList.contains('sheet-peek') ? window.innerHeight - PEEK_H : window.innerHeight * 0.36;
+      h = Math.max(150, sheetTop - r.top);
+    }
+    // phones: the life-path card spans the width, so fit below it
+    const base = isPhone() ? 64 : 58;
+    let top = base;
+    const jc = state.journey && isPhone() ? $('map-journey') : null;
+    if (jc && !jc.hidden) top = Math.max(base, jc.getBoundingClientRect().bottom - r.top + 10);
+    return { w: Math.max(120, w), h: Math.max(120, h), top, left: r.left, rtop: r.top };
+  }
+  function viewForBounds(x0, y0, x1, y1, maxK = MK_MAX, pad = 36) {
+    const b = mapBox();
+    const top = b.top, bottom = isPhone() ? 16 : 56;
+    pad = Math.min(pad, b.w * (state.journey ? 0.17 : 0.12), Math.max(4, (b.h - top - bottom) * 0.15));
+    const k = clamp(Math.min((b.w - 2 * pad) / Math.max(1e-6, x1 - x0), (b.h - top - bottom - pad) / Math.max(1e-6, y1 - y0)), MK_MIN, maxK);
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    return { k, x: b.w / 2 - cx * k, y: top + (b.h - top - bottom) / 2 - cy * k };
+  }
+  function boundsOfPlaces(ids) {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const id of ids) {
+      const pl = placeById(id);
+      if (!pl || pl.lat == null) continue;
+      const [x, y] = plXY(pl);
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+    }
+    return isFinite(x0) ? [x0, y0, x1, y1] : null;
+  }
+  function setMapView(v) {
+    map.view = v;
+    mapLand.setAttribute('transform', `translate(${v.x.toFixed(2)},${v.y.toFixed(2)}) scale(${v.k.toFixed(5)})`);
+    scheduleMapOverlay();
+  }
+  function animateMap(to, dur = 650) {
+    stopMapAnim();
+    if (REDUCED || !mapShown()) dur = 0;
+    const from = { ...map.view };
+    // Zoom in log space so big zoom changes feel even.
+    const lk0 = Math.log(from.k), lk1 = Math.log(to.k);
+    const b = mapBox();
+    const cx = b.w / 2, cy = b.h / 2;
+    const wf = [(cx - from.x) / from.k, (cy - from.y) / from.k], wt = [(cx - to.x) / to.k, (cy - to.y) / to.k];
+    const t0 = performance.now();
+    const a = map.anim = { cancelled: false };
+    const step = (now) => {
+      if (a.cancelled) return;
+      const t = dur ? Math.min(1, (now - t0) / dur) : 1;
+      const e = ease(t);
+      const k = Math.exp(lk0 + (lk1 - lk0) * e);
+      const wx = wf[0] + (wt[0] - wf[0]) * e, wy = wf[1] + (wt[1] - wf[1]) * e;
+      setMapView(t < 1 ? { k, x: cx - wx * k, y: cy - wy * k } : to);
+      if (t < 1) requestAnimationFrame(step); else if (map.anim === a) map.anim = null;
+    };
+    if (!dur) { setMapView(to); map.anim = null; return; }
+    requestAnimationFrame(step);
+  }
+  function stopMapAnim() { if (map.anim) { map.anim.cancelled = true; map.anim = null; } }
+  function mapZoomAt(f, sx, sy) {
+    const v = map.view;
+    const k = clamp(v.k * f, MK_MIN, MK_MAX);
+    const wx = (sx - v.x) / v.k, wy = (sy - v.y) / v.k;
+    setMapView({ k, x: sx - wx * k, y: sy - wy * k });
+  }
+  function mapZoomCenter(f) {
+    const b = mapBox();
+    const v = map.view;
+    const k = clamp(v.k * f, MK_MIN, MK_MAX);
+    const wx = (b.w / 2 - v.x) / v.k, wy = (b.h / 2 - v.y) / v.k;
+    animateMap({ k, x: b.w / 2 - wx * k, y: b.h / 2 - wy * k }, 260);
+  }
+  function fitMapExtent(which, animate = true) {
+    map.extent = which;
+    let bb;
+    if (which === 'all') {
+      const idx = placeIndex();
+      bb = idx ? boundsOfPlaces([...idx.byPlace.keys()]) : null;
+    }
+    if (!bb) bb = [projX(EUROPE[0]), projY(EUROPE[3]), projX(EUROPE[2]), projY(EUROPE[1])];
+    const v = viewForBounds(...bb, MK_MAX, which === 'all' ? 28 : 8);
+    if (animate) animateMap(v); else setMapView(v);
+    syncExtentBtns();
+  }
+  function syncExtentBtns() {
+    for (const b of document.querySelectorAll('[data-extent]')) b.setAttribute('aria-pressed', String(b.dataset.extent === map.extent));
+  }
+  function flyToPlace(id, members) {
+    const pl = placeById(id);
+    if (!pl || pl.lat == null) return;
+    map.extent = null; syncExtentBtns();
+    const ids = members && members.length > 1 ? members : [id];
+    const bb = boundsOfPlaces(ids);
+    let v;
+    if (ids.length > 1 && bb && (bb[2] - bb[0] > 0.02 || bb[3] - bb[1] > 0.02)) v = viewForBounds(...bb, 90, 70);
+    else {
+      const b = mapBox();
+      // a quarter of a city (Kazimierz, Podgórze) needs street-level zoom to stand apart
+      const k = clamp(Math.max(map.view.k, pl.parent ? 900 : 40), MK_MIN, MK_MAX);
+      const [x, y] = plXY(pl);
+      v = { k, x: b.w / 2 - x * k, y: b.top + (b.h - b.top) / 2 - y * k };
+    }
+    animateMap(v);
+  }
+  const mapShown = () => state.mode === 'map';
+
+  // ------------------------------------------------------------------ map: basemap
+
+  async function loadWorld() {
+    if (map.worldState !== 'none') return;
+    map.worldState = 'loading';
+    try {
+      const res = await fetch(WORLD_URL);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      map.world = await res.json();
+      map.worldState = 'ready';
+      buildLand(map.world);
+    } catch (e) {
+      map.worldState = 'none';
+      console.warn('Basemap unavailable', e);
+    }
+  }
+  function buildLand(world) {
+    mapLand.textContent = '';
+    const pt = (c) => `${projX(c[0]).toFixed(2)},${projY(c[1]).toFixed(2)}`;
+    const land = S('g', { class: 'm-land' }, mapLand);
+    let borders = '';
+    for (const f of world.features || []) {
+      const g = f.geometry;
+      if (!g) continue;
+      if (g.type === 'MultiPolygon') {
+        const d = g.coordinates.map((poly) => poly.map((r) => 'M' + r.map(pt).join('L') + 'Z').join('')).join('');
+        S('path', { d, class: f.properties && f.properties.name === '_land110' ? 'm-land110' : 'm-country' }, land);
+      } else if (g.type === 'MultiLineString') {
+        borders += g.coordinates.map((l) => 'M' + l.map(pt).join('L')).join('');
+      }
+    }
+    S('path', { d: borders, class: 'm-border' }, mapLand);
+  }
+
+  // Country names, hand-placed: [label, lon, lat, minK, maxK]
+  const COUNTRY_LABELS = [
+    ['Poland', 19.4, 52.2, 3, 60], ['Ukraine', 31.5, 49.0, 3, 60], ['Hungary', 19.2, 47.1, 4, 80], ['Lithuania', 23.9, 55.35, 5, 80],
+    ['Latvia', 25.6, 56.85, 5, 80], ['Belarus', 28.0, 53.6, 4, 60], ['Germany', 10.4, 51.0, 3, 60], ['Austria', 14.6, 47.55, 6, 80],
+    ['Czechia', 15.4, 49.8, 6, 80], ['Slovakia', 19.6, 48.75, 7, 90], ['Romania', 25.0, 45.9, 4, 60], ['Italy', 12.6, 43.0, 3, 60],
+    ['Netherlands', 5.6, 52.4, 7, 90], ['Belgium', 4.6, 50.6, 8, 90], ['France', 2.4, 46.6, 3, 60], ['Israel', 34.95, 30.9, 6, 80],
+    ['Turkey', 34.0, 39.1, 3, 40], ['Russia', 40.0, 56.5, 2, 30], ['Kazakhstan', 67.0, 48.0, 1.5, 40], ['Egypt', 29.8, 26.8, 3, 40],
+    ['South Africa', 24.0, -30.3, 1.2, 40], ['United States', -78.5, 38.0, 1.2, 30], ['Greece', 22.0, 39.4, 5, 60], ['Syria', 38.5, 35.0, 5, 60],
+  ];
+
+  // ------------------------------------------------------------------ map: overlay (bubbles, labels, arcs)
+
+  const bubbleR = (n) => Math.min(19, 3.2 + 2.5 * Math.sqrt(Math.max(1, n)));
+  function scheduleMapOverlay() {
+    if (map.raf) return;
+    map.raf = requestAnimationFrame(() => { map.raf = 0; drawMapOverlay(); });
+  }
+
+  // Bubbles merge when they would overlap a lot; the biggest place hosts the cluster.
+  function mapClusters(idx) {
+    const pts = [];
+    for (const [id, b] of idx.byPlace) {
+      const pl = placeById(id);
+      if (!pl || pl.lat == null) continue;
+      const [x, y] = scr(...plXY(pl));
+      pts.push({ id, pl, b, n: b.people.size, x, y });
+    }
+    // a city counts its quarters (Kraków with Kazimierz and Podgórze) when choosing the host
+    const wt = new Map(pts.map((p) => [p.id, p.n]));
+    for (const p of pts) if (p.pl.parent && wt.has(p.pl.parent)) wt.set(p.pl.parent, wt.get(p.pl.parent) + p.n);
+    pts.sort((a, z) => wt.get(z.id) - wt.get(a.id) || a.id.localeCompare(z.id));
+    const cl = [];
+    for (const p of pts) {
+      const r = bubbleR(p.n);
+      const host = cl.find((c) => Math.hypot(c.x - p.x, c.y - p.y) < (c.r + r) * 0.62);
+      if (host) {
+        host.members.push(p.id);
+        for (const pid of p.b.people) host.people.add(pid);
+        host.items += p.b.items.length;
+        host.r = bubbleR(host.people.size);
+      } else {
+        cl.push({ id: p.id, pl: p.pl, x: p.x, y: p.y, r, members: [p.id], people: new Set(p.b.people), items: p.b.items.length, b: p.b });
+      }
+    }
+    for (const c of cl) c.line = c.members.length > 1 ? dominantLine(c.people, idx.lineOf) : c.b.line;
+    return cl;
+  }
+
+  function drawMapOverlay() {
+    if (!mapShown()) return;
+    const idx = placeIndex();
+    const over = mapOver;
+    const box = mapSvg.getBoundingClientRect();
+    if (!idx) { over.textContent = ''; return; }
+    const v = map.view;
+    const clusters = mapClusters(idx);
+    const journey = state.journey ? journeyOf(state.journey) : null;
+    const jset = new Set(journey ? journey.map((s) => s.id) : []);
+    const sel = state.panelMode === 'place' ? state.placeSel : null;
+
+    // layers, kept in a fixed order
+    let gArcs = over.querySelector('.m-arcs'), gMk = over.querySelector('.m-marks'), gLab = over.querySelector('.m-labels');
+    if (!gArcs) {
+      over.textContent = '';
+      gLab = null;
+      S('g', { class: 'm-clabels' }, over);
+      gMk = S('g', { class: 'm-marks' }, over);
+      gArcs = S('g', { class: 'm-arcs' }, over);
+      gLab = S('g', { class: 'm-labels' }, over);
+    }
+    const gC = over.querySelector('.m-clabels');
+
+    // bubbles (keyed, so hover and focus survive redraws)
+    const seen = new Set();
+    for (const c of clusters) {
+      seen.add(c.id);
+      let g = map.els.get(c.id);
+      if (!g || !g.isConnected) {
+        g = S('g', { class: 'mk', 'data-place': c.id, tabindex: '0', role: 'button' }, gMk);
+        S('circle', { class: 'mk-hit' }, g);
+        S('circle', { class: 'mk-b' }, g);
+        map.els.set(c.id, g);
+      }
+      const inJ = c.members.some((m) => jset.has(m));
+      const isSel = sel && c.members.includes(sel);
+      g.setAttribute('transform', `translate(${c.x.toFixed(1)},${c.y.toFixed(1)})`);
+      g.setAttribute('class', `mk ln-${c.line || 'none'}${isSel ? ' sel' : ''}${journey && !inJ ? ' dim' : ''}${inJ ? ' inj' : ''}`);
+      g.setAttribute('aria-label', `${c.pl.name}${c.members.length > 1 ? ` and ${c.members.length - 1} nearby` : ''}: ${plural(c.people.size, 'person', 'people')}`);
+      g.dataset.members = c.members.join(',');
+      g.firstChild.setAttribute('r', Math.max(c.r, 22));
+      g.lastChild.setAttribute('r', c.r.toFixed(1));
+    }
+    for (const [id, g] of map.els) if (!seen.has(id)) { g.remove(); map.els.delete(id); }
+    // biggest on the bottom, so small neighbours stay clickable
+    for (const c of clusters) gMk.appendChild(map.els.get(c.id));
+
+    // journey arcs
+    gArcs.textContent = '';
+    const boxes = [];   // occupied label space, screen coords
+    for (const c of clusters) boxes.push([c.x - c.r, c.y - c.r, c.x + c.r, c.y + c.r, c.id, 'b']);
+    if (journey && journey.length) {
+      const P = journey.map((s) => { const pl = placeById(s.id); const [x, y] = scr(...plXY(pl)); return { ...s, pl, x, y }; });
+      for (let i = 1; i < P.length; i++) {
+        const a = P[i - 1], b = P[i];
+        const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+        if (d < 2) continue;
+        const bend = Math.min(0.28 * d, 160);
+        const cx = (a.x + b.x) / 2 + (dy / d) * bend, cy = (a.y + b.y) / 2 - (dx / d) * bend;
+        // stop the arrow just short of the destination dot
+        const tx = b.x - cx, ty = b.y - cy, tl = Math.hypot(tx, ty) || 1;
+        const ex = b.x - (tx / tl) * 5, ey = b.y - (ty / tl) * 5;
+        S('path', { class: 'm-arc', d: `M${a.x.toFixed(1)},${a.y.toFixed(1)}Q${cx.toFixed(1)},${cy.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`, 'marker-end': 'url(#m-arrow)' }, gArcs);
+      }
+      const placedStops = new Map();
+      P.forEach((s, i) => {
+        const key = `${Math.round(s.x)},${Math.round(s.y)}`;
+        S('circle', { class: 'm-stop', cx: s.x.toFixed(1), cy: s.y.toFixed(1), r: 3.4 }, gArcs);
+        const yrs = s.years.length ? yearRange(Math.min(...s.years), Math.max(...s.years)).replace(/–(\d\d)(\d\d)$/, (m0, c1, y2) => (String(Math.min(...s.years)).slice(0, 2) === c1 ? '–' + y2 : m0)) : '';
+        const lbl = `${i + 1}${yrs ? ' · ' + yrs : ''}`;
+        const n = placedStops.get(key) || 0;
+        placedStops.set(key, n + 1);
+        const tx = s.x + 7, ty = s.y - 7 - n * 12;
+        S('text', { class: 'm-stop-t', x: tx.toFixed(1), y: ty.toFixed(1) }, gArcs).textContent = lbl;
+        const w = textW(lbl, `600 10.5px ${SANS}`);
+        boxes.push([tx - 1, ty - 10, tx + w + 1, ty + 2, s.id]);
+      });
+    }
+
+    // labels: callouts for a few key places at the overview zoom, then names, largest first
+    gLab.textContent = '';
+    // big places may sit over a neighbour's bubble (never over another label)
+    const hits = (bx, labelsOnly) => boxes.some((o) => bx[0] < o[2] && bx[2] > o[0] && bx[1] < o[3] && bx[3] > o[1] && o[4] !== bx[4] && !(labelsOnly && o[5] === 'b'));
+    const inView = (bx) => bx[0] >= 4 && bx[1] >= 52 && bx[2] <= box.width - 4 && bx[3] <= box.height - 4;
+    const placeLabel = (c) => {
+      const big = c.people.size >= 8;
+      const label = c.members.length > 1 ? `${c.pl.name} +${c.members.length - 1}` : c.pl.name;
+      const font = big ? `600 12.5px ${SANS}` : `500 11.5px ${SANS}`;
+      const w = textW(label, font), h = big ? 13 : 12;
+      const cand = [[c.x + c.r + 4, c.y + h / 2 - 2], [c.x - c.r - 4 - w, c.y + h / 2 - 2], [c.x - w / 2, c.y - c.r - 4], [c.x - w / 2, c.y + c.r + h]];
+      for (const [x, y] of cand) {
+        const bx = [x - 1, y - h + 1, x + w + 1, y + 3, c.id];
+        if (!inView(bx) || hits(bx, big)) continue;
+        S('text', { class: `m-label${big ? ' big' : ''}${sel && c.members.includes(sel) ? ' sel' : ''}`, x: x.toFixed(1), y: y.toFixed(1), 'data-place': c.id }, gLab).textContent = label;
+        boxes.push(bx);
+        return true;
+      }
+      return false;
+    };
+    // Callouts: one key place per family line, at the overview zoom only.
+    const callCands = [];
+    if (!journey && !sel && v.k >= 3 && v.k <= 16) {
+      const used = new Set();
+      for (const c of clusters.filter((x) => x.line && x.people.size >= 6).sort((x, z) => z.people.size - x.people.size)) {
+        if (callCands.length >= 3) break;
+        if (used.has(c.line)) continue;
+        used.add(c.line);
+        callCands.push(c);
+      }
+    }
+    const order = clusters.slice().sort((x, z) => (sel && z.members.includes(sel)) - (sel && x.members.includes(sel)) || jset.has(z.id) - jset.has(x.id) || z.people.size - x.people.size);
+    const done = new Set(callCands.map((c) => c.id));
+    // the biggest names first, then the callouts, then everything else that fits
+    for (const c of order) if (!done.has(c.id) && c.people.size >= 6) { placeLabel(c); done.add(c.id); }
+    const callouts = new Set();
+    for (const c of callCands) {
+      const ys = c.members.flatMap((m) => { const bb = idx.byPlace.get(m); return bb ? [bb.y0, bb.y1] : []; }).filter(Boolean);
+      const dec = ys.length ? `${Math.floor(Math.min(...ys) / 10) * 10}s–${Math.floor(Math.max(...ys) / 10) * 10}s` : '';
+      const l1 = c.pl.name, l2 = `${lineLabel(c.line)} line${dec ? ', ' + dec : ''}`;
+      const w = Math.max(textW(l1, `700 12px ${SANS}`), textW(l2, `400 11.5px ${SANS}`)) + 4;
+      let ok = false;
+      for (const [ox, oy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
+        const lx = c.x + ox * (c.r + 34), ly = c.y + oy * (c.r + 30);
+        const tx = ox < 0 ? lx - w : lx;
+        const bx = [tx - 2, ly - 13, tx + w + 2, ly + 17, c.id];
+        if (!inView(bx) || hits(bx)) continue;
+        const ex = c.x + ox * c.r * 0.72, ey = c.y + oy * c.r * 0.72;
+        S('path', { class: 'm-leader', d: `M${ex.toFixed(1)},${ey.toFixed(1)}L${lx.toFixed(1)},${(ly + 2).toFixed(1)}` }, gLab);
+        const t = S('text', { class: 'm-callout', x: tx.toFixed(1), y: ly.toFixed(1), 'data-place': c.id }, gLab);
+        S('tspan', { class: 'm-callout-h', x: tx.toFixed(1) }, t).textContent = l1;
+        S('tspan', { x: tx.toFixed(1), dy: '14' }, t).textContent = l2;
+        boxes.push(bx);
+        callouts.add(c.id);
+        ok = true;
+        break;
+      }
+      if (!ok) placeLabel(c);
+    }
+    for (const c of order) if (!done.has(c.id)) placeLabel(c);
+    // country names last, only where nothing else sits
+    gC.textContent = '';
+    for (const [name, lon, lat, k0, k1] of COUNTRY_LABELS) {
+      if (v.k < k0 || v.k > k1) continue;
+      const [x, y] = scr(projX(lon), projY(lat));
+      const txt = name.toUpperCase();
+      const w = textW(txt, `500 10px ${SANS}`) + txt.length * 1.6;
+      const bx = [x - w / 2, y - 9, x + w / 2, y + 2, '_c'];
+      if (!inView(bx) || hits(bx)) continue;
+      S('text', { class: 'm-country-l', x: x.toFixed(1), y: y.toFixed(1) }, gC).textContent = txt;
+      boxes.push(bx);
+    }
+    renderMapUi(journey);
+  }
+
+  // HTML overlay: the journey caption and the size legend.
+  function renderMapUi(journey) {
+    const jb = $('map-journey');
+    const sig = state.journey && journey ? state.journey + '|' + journey.map((s) => s.id).join('>') : '';
+    if (jb._sig !== sig) {
+      jb._sig = sig;
+      jb.textContent = '';
+      jb.hidden = !sig;
+      if (sig) {
+        const p = state.model.byId.get(state.journey);
+        put(jb,
+          H('div', { class: 'mj-k' }, 'Life path'),
+          H('div', { class: 'mj-n' }, displayName(p)),
+          journey.length > 1
+            ? H('ol', { class: 'mj-stops' }, journey.map((s) => H('li', null, H('button', { type: 'button', class: 'mj-stop', onclick: () => openPlace(s.id) }, placeById(s.id).name))))
+            : H('div', { class: 'mj-none' }, journey.length ? `Only one place on record: ${placeById(journey[0].id).name}` : 'No mapped places on record yet'),
+          H('button', { type: 'button', class: 'mj-close', 'aria-label': 'Hide the life path', onclick: () => setJourney(null) }, '×'));
+      }
+    }
+  }
+
+  function setJourney(pid, { fit = false } = {}) {
+    state.journey = pid && state.model && state.model.byId.has(pid) ? pid : null;
+    if (state.journey && fit) {
+      const stops = journeyOf(state.journey);
+      renderMapUi(stops);   // the card's height decides the room left for the path
+      const bb = boundsOfPlaces(stops.map((s) => s.id));
+      if (bb) {
+        map.extent = null; syncExtentBtns();
+        animateMap(viewForBounds(...bb, stops.length > 1 ? 40 : 22, stops.length > 1 ? 60 : 8));
+      }
+    }
+    scheduleMapOverlay();
+  }
+
+  // ------------------------------------------------------------------ map: show / hide, place panel
+
+  function showMap() {
+    loadWorld();
+    if (!map.fitted) { map.fitted = true; fitMapExtent('europe', false); }
+    scheduleMapOverlay();
+  }
+
+  function openPlace(id, opts = {}) {
+    const pl = placeById(id);
+    if (!pl) return;
+    if (state.mode !== 'map') setMode('map');
+    state.panelMode = 'place';
+    state.placeSel = id;
+    state.selected = null; state.selectedKey = null;
+    for (const el of state.els.values()) el.classList.remove('selected');
+    applyFocus();
+    placeFilter.q = ''; placeFilter.cat = 'all';
+    renderPlacePanel();
+    $('panel-body').scrollTop = 0;
+    $('panel').classList.remove('scrolled');
+    openPanel();
+    setPeek(!!opts.peek);
+    if (!opts.fromHistory) history[opts.replace ? 'replaceState' : 'pushState']({ mode: 'map' }, '', '#place=' + encodeURIComponent(id));
+    if (opts.fly !== false) setTimeout(() => flyToPlace(id, opts.members), 30);
+    scheduleMapOverlay();
+  }
+
+  const placeFilter = { q: '', cat: 'all' };
+  function renderPlacePanel() {
+    const body = $('panel-body');
+    const id = state.placeSel, pl = placeById(id), idx = placeIndex();
+    if (!pl) { closePanel(); return; }
+    const b = (idx && idx.byPlace.get(id)) || { items: [], people: new Set(), y0: null, y1: null, line: null };
+    const scroll = body.scrollTop;
+    body.textContent = '';
+    const local = (pl.local_names || []).filter((n) => fold(n) !== fold(pl.name));
+    const today = pl.modern_name && fold(pl.modern_name) !== fold(pl.name) ? `Today ${pl.modern_name}, ${pl.country}` : pl.country;
+    const range = yearRange(b.y0, b.y1);
+    // nearby places (within ~25 km) that also have people
+    const near = [];
+    if (idx) for (const [oid, ob] of idx.byPlace) {
+      const o = placeById(oid);
+      if (!o || oid === id || o.lat == null) continue;
+      const km = Math.hypot((o.lat - pl.lat) * 111, (o.lon - pl.lon) * 111 * Math.cos(pl.lat * Math.PI / 180));
+      if (km < 25) near.push({ id: oid, o, km, n: ob.people.size });
+    }
+    near.sort((a, z) => a.km - z.km);
+    setSheetTitle(`Place · ${pl.country}`, pl.name, b.line);
+    const list = H('div', { class: 'pl-list' });
+    const chips = H('div', { class: 'pl-chips', role: 'group', 'aria-label': 'Filter by kind of event' });
+    const cats = new Set(b.items.map(evCat));
+    for (const [k, label] of EV_CATS) {
+      if (k !== 'all' && !cats.has(k)) continue;
+      put(chips, H('button', { type: 'button', class: 'pl-chip', 'aria-pressed': String(placeFilter.cat === k), onclick: (e) => {
+        placeFilter.cat = k;
+        for (const c of chips.children) c.setAttribute('aria-pressed', String(c === e.currentTarget));
+        fillPlaceList(list, b);
+      } }, label));
+    }
+    const input = H('input', { type: 'search', class: 'pl-filter', placeholder: 'Filter people and events', 'aria-label': 'Filter people and events', value: placeFilter.q,
+      oninput: (e) => { placeFilter.q = e.target.value; fillPlaceList(list, b); } });
+    put(body,
+      H('div', { class: 'p-head' }, H('div', { class: 'p-head-text' },
+        H('div', { class: 'p-kicker', style: b.line ? `--lc: var(--l-${b.line})` : null },
+          b.line ? H('span', { class: 'p-line' }, `${lineLabel(b.line)} line`) : null, H('span', null, 'Place')),
+        H('h2', { class: 'p-name' }, pl.name),
+        local.length ? H('div', { class: 'pl-local' }, local.join(' · ')) : null,
+        H('div', { class: 'p-life' }, [today, range].filter(Boolean).join(' · ')),
+        H('div', { class: 'pl-counts' }, `${plural(b.people.size, 'person', 'people')} · ${plural(b.items.length, 'event', 'events')}`))),
+      pl.approx || pl.note ? H('p', { class: 'pl-note' }, [pl.note, pl.approx ? 'The position is approximate, to within a few kilometres.' : ''].filter(Boolean).join(' ')) : null,
+      near.length ? H('div', { class: 'pl-near' }, H('span', { class: 'pl-near-k' }, near.length === 1 ? 'Nearby' : `${near.length} nearby places`),
+        near.map((n) => H('button', { type: 'button', class: 'pl-near-b', onclick: () => openPlace(n.id, { replace: true }) }, n.o.name, H('span', null, ` ${n.n}`)))) : null,
+      H('section', { class: 'p-section', 'data-sec': 'People & events' }, H('h3', null, 'People & events'),
+        b.items.length > 4 ? input : null, cats.size > 1 ? chips : null, list));
+    fillPlaceList(list, b);
+    body.scrollTop = scroll;
+  }
+
+  function fillPlaceList(list, b) {
+    list.textContent = '';
+    const q = fold(placeFilter.q.trim());
+    const m = state.model;
+    const byP = new Map();
+    for (const it of b.items) {
+      if (placeFilter.cat !== 'all' && evCat(it) !== placeFilter.cat) continue;
+      const p = m.byId.get(it.pid);
+      if (!p) continue;
+      if (q && !fold(`${displayName(p)} ${str(p.hebrew)} ${it.text} ${it.raw} ${evWord(it)}`).includes(q)) continue;
+      if (!byP.has(it.pid)) byP.set(it.pid, []);
+      byP.get(it.pid).push(it);
+    }
+    const rows = [...byP.entries()].map(([pid, its]) => ({ pid, its: its.sort((a, z) => (a.y ?? 1e9) - (z.y ?? 1e9) || a.ord - z.ord) }));
+    rows.sort((a, z) => (a.its[0].y ?? 1e9) - (z.its[0].y ?? 1e9) || displayName(m.byId.get(a.pid)).localeCompare(displayName(m.byId.get(z.pid))));
+    if (!rows.length) { put(list, H('p', { class: 'muted' }, b.items.length ? 'Nothing matches the filter.' : 'No one is linked to this place yet.')); return; }
+    put(list, H('ul', { class: 'pl-people' }, rows.map(({ pid, its }) => {
+      const p = m.byId.get(pid);
+      const { rel, line } = searchRelation({ id: pid, key: state.chart ? state.chart.firstKey.get(pid) : null });
+      return H('li', { class: 'pl-person', style: `--lc: ${line ? `var(--l-${line})` : 'var(--ink3)'}` },
+        H('div', { class: 'pl-ph' },
+          H('button', { type: 'button', class: `plink conf-${conf(p)}`, onclick: () => select(pid, { center: true, push: true }) }, displayName(p)),
+          H('span', { class: 'plink-years' }, lifespan(p))),
+        rel ? H('div', { class: 'pl-rel' }, rel) : null,
+        H('ul', { class: 'pl-evs' }, its.map((it) => {
+          const det = placeDetail(it.raw);
+          return H('li', null,
+            H('span', { class: 'pl-ev-d' }, shortDate(it.date) || '—'),
+            H('span', { class: 'pl-ev-t' }, H('b', null, evWord(it)), it.text ? ` · ${it.text}` : '', det ? H('span', { class: 'pl-ev-x' }, det) : null));
+        })));
+    })));
+  }
+
+  function showOnMap(pid) {
+    history.pushState({ mode: 'map' }, '', '#person=' + encodeURIComponent(pid));
+    setPeek(true);
+    setMode('map');
+    setJourney(pid, { fit: true });
+  }
+  // Phones: lower the bottom sheet to a peek (drag head and name) so the map shows.
+  const PEEK_H = 84;
+  function setPeek(on) {
+    const panel = $('panel');
+    on = !!on && isPhone() && document.body.classList.contains('panel-open');
+    if (panel.classList.contains('sheet-peek') === on) return;
+    panel.style.height = '';
+    panel.classList.remove('sheet-full');
+    panel.classList.toggle('sheet-peek', on);
+  }
+
+  // ------------------------------------------------------------------ map: input
+
+  (() => {
+    const ptrs = new Map();
+    let drag = null, pinch = null;
+    const placeAt = (t) => { const el = t && t.closest && t.closest('[data-place]'); return el ? el.dataset.place : null; };
+    mapSvg.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      stopMapAnim();
+      hideTip();
+      try { mapSvg.setPointerCapture(e.pointerId); } catch (_) {}
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (ptrs.size === 1) {
+        const mk = e.target.closest && e.target.closest('.mk');
+        drag = { x0: e.clientX, y0: e.clientY, v: { ...map.view }, moved: false, place: placeAt(e.target), members: mk ? mk.dataset.members : null, touch: e.pointerType !== 'mouse' };
+      } else if (ptrs.size === 2) {
+        const [a, b] = [...ptrs.values()];
+        const r = mapSvg.getBoundingClientRect();
+        pinch = { d0: Math.hypot(a.x - b.x, a.y - b.y) || 1, cx: (a.x + b.x) / 2 - r.left, cy: (a.y + b.y) / 2 - r.top, v: { ...map.view } };
+        if (drag) drag.moved = true;
+      }
+    });
+    mapSvg.addEventListener('pointermove', (e) => {
+      if (!ptrs.has(e.pointerId)) { if (e.pointerType === 'mouse') mapHover(e); return; }
+      ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pinch && ptrs.size >= 2) {
+        const [a, b] = [...ptrs.values()];
+        const r = mapSvg.getBoundingClientRect();
+        const d = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+        const cx = (a.x + b.x) / 2 - r.left, cy = (a.y + b.y) / 2 - r.top;
+        const k = clamp(pinch.v.k * d / pinch.d0, MK_MIN, MK_MAX);
+        const wx = (pinch.cx - pinch.v.x) / pinch.v.k, wy = (pinch.cy - pinch.v.y) / pinch.v.k;
+        setMapView({ k, x: cx - wx * k, y: cy - wy * k });
+        map.extent = null;
+        return;
+      }
+      if (drag) {
+        const dx = e.clientX - drag.x0, dy = e.clientY - drag.y0;
+        if (!drag.moved && Math.hypot(dx, dy) > (drag.touch ? 8 : 4)) { drag.moved = true; mapSvg.classList.add('dragging'); map.extent = null; syncExtentBtns(); }
+        if (drag.moved) setMapView({ k: drag.v.k, x: drag.v.x + dx, y: drag.v.y + dy });
+      }
+    });
+    const end = (e) => {
+      if (!ptrs.has(e.pointerId)) return;
+      ptrs.delete(e.pointerId);
+      if (ptrs.size < 2) pinch = null;
+      if (ptrs.size === 0 && drag) {
+        mapSvg.classList.remove('dragging');
+        if (!drag.moved && e.type === 'pointerup') {
+          if (drag.place) openPlace(drag.place, { members: drag.members ? drag.members.split(',') : null });
+          else if (document.body.classList.contains('panel-open')) closePanel();
+        }
+        drag = null;
+      } else if (ptrs.size === 1) {
+        const [p] = [...ptrs.values()];
+        drag = { x0: p.x, y0: p.y, v: { ...map.view }, moved: true, place: null };
+      }
+    };
+    mapSvg.addEventListener('pointerup', end);
+    mapSvg.addEventListener('pointercancel', end);
+    mapSvg.addEventListener('pointerleave', () => hideTip());
+    mapSvg.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      hideTip();
+      stopMapAnim();
+      const r = mapSvg.getBoundingClientRect();
+      let dy = e.deltaY;
+      if (e.deltaMode === 1) dy *= 16; else if (e.deltaMode === 2) dy *= 400;
+      dy = clamp(dy, -120, 120);
+      mapZoomAt(Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0025)), e.clientX - r.left, e.clientY - r.top);
+      map.extent = null; syncExtentBtns();
+    }, { passive: false });
+    mapSvg.addEventListener('dblclick', (e) => {
+      if (placeAt(e.target)) return;
+      const r = mapSvg.getBoundingClientRect();
+      const v = map.view, k = clamp(v.k * 2, MK_MIN, MK_MAX), sx = e.clientX - r.left, sy = e.clientY - r.top;
+      const wx = (sx - v.x) / v.k, wy = (sy - v.y) / v.k;
+      animateMap({ k, x: sx - wx * k, y: sy - wy * k }, 300);
+    });
+    mapSvg.addEventListener('keydown', (e) => {
+      const el = e.target.closest && e.target.closest('.mk');
+      if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openPlace(el.dataset.place, { members: el.dataset.members.split(',') }); }
+    });
+    for (const b of document.querySelectorAll('[data-extent]')) b.addEventListener('click', () => fitMapExtent(b.dataset.extent));
+  })();
+
+  let mapTipId = null;
+  function mapHover(e) {
+    const el = e.target.closest && e.target.closest('.mk');
+    if (!el) { if (mapTipId) { hideTip(); mapTipId = null; } return; }
+    const idx = placeIndex();
+    const id = el.dataset.place, members = (el.dataset.members || id).split(',');
+    if (mapTipId !== el.dataset.members) {
+      mapTipId = el.dataset.members;
+      tip.textContent = '';
+      const people = new Set();
+      let n = 0, y0 = Infinity, y1 = -Infinity;
+      for (const m of members) { const b = idx && idx.byPlace.get(m); if (!b) continue; b.people.forEach((p) => people.add(p)); n += b.items.length; if (b.y0) { y0 = Math.min(y0, b.y0); y1 = Math.max(y1, b.y1); } }
+      const pl = placeById(id);
+      put(tip,
+        H('div', { class: 'tip-k' }, pl.country),
+        H('div', { class: 'tip-n' }, pl.name),
+        members.length > 1 ? H('div', { class: 'tip-p' }, 'With ' + members.slice(1).map((m) => placeById(m).name).join(', ')) : null,
+        H('div', { class: 'tip-l' }, [plural(people.size, 'person', 'people'), plural(n, 'event', 'events'), isFinite(y0) ? yearRange(y0, y1) : ''].filter(Boolean).join(' · ')));
+      tip.hidden = false;
+    }
+    const pad = 14, tw = tip.offsetWidth, th = tip.offsetHeight;
+    let x = e.clientX + pad, y = e.clientY + pad;
+    if (x + tw > window.innerWidth - 8) x = e.clientX - tw - pad;
+    if (y + th > window.innerHeight - 8) y = e.clientY - th - pad;
+    tip.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
+  }
+
+  // ------------------------------------------------------------------ history (#person= / #place=)
+
+  window.addEventListener('popstate', (e) => {
+    if (!state.model) return;
+    const hs = e.state || {};
+    const h = location.hash;
+    let m;
+    if ((m = h.match(/^#place=(.+)$/))) { openPlace(decodeURIComponent(m[1]), { fromHistory: true }); return; }
+    if (hs.mode && hs.mode !== state.mode) setMode(hs.mode, { fromHistory: true });
+    if ((m = h.match(/^#person=(.+)$/))) {
+      const id = decodeURIComponent(m[1]);
+      if (state.model.byId.has(id)) select(id, { center: true, fromHistory: true });
+    } else closePanel({ fromHistory: true });
+  });
+
+  window.addEventListener('resize', () => { if (mapShown()) scheduleMapOverlay(); });
+
+  // Size legend: 1 / 10 / 30 people.
+  (() => {
+    const box = $('map-size');
+    const ns = [1, 10, 30];
+    const R = ns.map(bubbleR);
+    const W = R.reduce((s, r) => s + 2 * r + 14, 0) + 4, Hh = 2 * R[2] + 16;
+    const svgEl = S('svg', { width: W, height: Hh, viewBox: `0 0 ${W} ${Hh}`, 'aria-hidden': 'true' });
+    let x = 2;
+    ns.forEach((n, i) => {
+      const r = R[i];
+      S('circle', { cx: x + r, cy: 2 * R[2] - r + 1, r, class: 'ms-c' }, svgEl);
+      S('text', { x: x + r, y: Hh - 1, class: 'ms-t' }, svgEl).textContent = String(n);
+      x += 2 * r + 14;
+    });
+    put(box, H('span', { class: 'ms-k' }, 'People per place'), svgEl);
+  })();
 
   applyView();
   poll();

@@ -1,0 +1,1842 @@
+{
+ "generated_from": "data/tree.json",
+ "places": {
+  "krakow": {
+   "id": "krakow",
+   "name": "Kraków",
+   "local_names": [
+    "Kraków",
+    "Krakau",
+    "Cracow",
+    "קראקא"
+   ],
+   "modern_name": "Kraków",
+   "country": "Poland",
+   "lat": 50.0614,
+   "lon": 19.9366,
+   "aliases": [
+    "krakow",
+    "krakau",
+    "cracow",
+    "cracovia"
+   ],
+   "used": true
+  },
+  "kazimierz": {
+   "id": "kazimierz",
+   "name": "Kazimierz",
+   "local_names": [
+    "Kazimierz",
+    "Kuzmir"
+   ],
+   "modern_name": "Kazimierz, Kraków",
+   "country": "Poland",
+   "lat": 50.0515,
+   "lon": 19.9455,
+   "aliases": [
+    "kazimierz",
+    "berka joselewicza",
+    "plac wolnica"
+   ],
+   "parent": "krakow",
+   "used": true
+  },
+  "podgorze": {
+   "id": "podgorze",
+   "name": "Podgórze",
+   "local_names": [
+    "Podgórze"
+   ],
+   "modern_name": "Podgórze, Kraków",
+   "country": "Poland",
+   "lat": 50.0434,
+   "lon": 19.9561,
+   "aliases": [
+    "podgorze"
+   ],
+   "parent": "krakow",
+   "used": true
+  },
+  "chrzanow": {
+   "id": "chrzanow",
+   "name": "Chrzanów",
+   "local_names": [
+    "Chrzanów",
+    "Kshanev"
+   ],
+   "modern_name": "Chrzanów",
+   "country": "Poland",
+   "lat": 50.1355,
+   "lon": 19.4022,
+   "aliases": [
+    "chrzanow"
+   ],
+   "used": true
+  },
+  "bochnia": {
+   "id": "bochnia",
+   "name": "Bochnia",
+   "local_names": [
+    "Bochnia",
+    "Bochnie"
+   ],
+   "modern_name": "Bochnia",
+   "country": "Poland",
+   "lat": 49.969,
+   "lon": 20.43,
+   "aliases": [
+    "bochnia"
+   ],
+   "used": true
+  },
+  "szczucin": {
+   "id": "szczucin",
+   "name": "Szczucin",
+   "local_names": [
+    "Szczucin",
+    "Shtchutzin"
+   ],
+   "modern_name": "Szczucin",
+   "country": "Poland",
+   "lat": 50.3093,
+   "lon": 21.0747,
+   "aliases": [
+    "szczucin"
+   ],
+   "used": true
+  },
+  "wolka_medrzechowska": {
+   "id": "wolka_medrzechowska",
+   "name": "Wólka Mędrzechowska",
+   "local_names": [
+    "Wólka Mędrzechowska"
+   ],
+   "modern_name": "Wólka Mędrzechowska",
+   "country": "Poland",
+   "lat": 50.278,
+   "lon": 20.93,
+   "aliases": [
+    "wolka medrzechowska"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "dabrowa_tarnowska": {
+   "id": "dabrowa_tarnowska",
+   "name": "Dąbrowa Tarnowska",
+   "local_names": [
+    "Dąbrowa Tarnowska",
+    "Dombrowa"
+   ],
+   "modern_name": "Dąbrowa Tarnowska",
+   "country": "Poland",
+   "lat": 50.1747,
+   "lon": 20.9867,
+   "aliases": [
+    "dabrowa tarnowska"
+   ],
+   "used": true
+  },
+  "tarnow": {
+   "id": "tarnow",
+   "name": "Tarnów",
+   "local_names": [
+    "Tarnów",
+    "Tarne"
+   ],
+   "modern_name": "Tarnów",
+   "country": "Poland",
+   "lat": 50.0121,
+   "lon": 20.9858,
+   "aliases": [
+    "tarnow"
+   ],
+   "used": true
+  },
+  "mielec": {
+   "id": "mielec",
+   "name": "Mielec",
+   "local_names": [
+    "Mielec",
+    "Melitz"
+   ],
+   "modern_name": "Mielec",
+   "country": "Poland",
+   "lat": 50.2873,
+   "lon": 21.4239,
+   "aliases": [
+    "mielec"
+   ],
+   "used": true
+  },
+  "pinczow": {
+   "id": "pinczow",
+   "name": "Pińczów",
+   "local_names": [
+    "Pińczów",
+    "Pintchev"
+   ],
+   "modern_name": "Pińczów",
+   "country": "Poland",
+   "lat": 50.521,
+   "lon": 20.528,
+   "aliases": [
+    "pinczow"
+   ],
+   "used": true
+  },
+  "warsaw": {
+   "id": "warsaw",
+   "name": "Warsaw",
+   "local_names": [
+    "Warszawa",
+    "Varshe"
+   ],
+   "modern_name": "Warsaw",
+   "country": "Poland",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "aliases": [
+    "warsaw",
+    "warszawa"
+   ],
+   "used": true
+  },
+  "zabkowice": {
+   "id": "zabkowice",
+   "name": "Ząbkowice",
+   "local_names": [
+    "Ząbkowice Śląskie",
+    "Frankenstein in Schlesien"
+   ],
+   "modern_name": "Ząbkowice Śląskie",
+   "country": "Poland",
+   "lat": 50.5897,
+   "lon": 16.8128,
+   "aliases": [
+    "zabkowice"
+   ],
+   "note": "Read as Ząbkowice Śląskie in Lower Silesia, where Jewish repatriates from the USSR were settled in 1946.",
+   "used": true
+  },
+  "auschwitz": {
+   "id": "auschwitz",
+   "name": "Auschwitz-Birkenau",
+   "local_names": [
+    "Oświęcim",
+    "Brzezinka"
+   ],
+   "modern_name": "Oświęcim",
+   "country": "Poland",
+   "lat": 50.0359,
+   "lon": 19.1783,
+   "aliases": [
+    "auschwitz",
+    "birkenau",
+    "oswiecim"
+   ],
+   "used": true
+  },
+  "bolechow": {
+   "id": "bolechow",
+   "name": "Bolechów",
+   "local_names": [
+    "Bolechów",
+    "Bolekhiv",
+    "Bolechow"
+   ],
+   "modern_name": "Bolekhiv",
+   "country": "Ukraine",
+   "lat": 49.0667,
+   "lon": 23.85,
+   "aliases": [
+    "bolechow",
+    "bolekhiv"
+   ],
+   "used": true
+  },
+  "stryj": {
+   "id": "stryj",
+   "name": "Stryj",
+   "local_names": [
+    "Stryj",
+    "Stryi"
+   ],
+   "modern_name": "Stryi",
+   "country": "Ukraine",
+   "lat": 49.261,
+   "lon": 23.851,
+   "aliases": [
+    "stryj",
+    "stryi"
+   ],
+   "used": true
+  },
+  "munkacs": {
+   "id": "munkacs",
+   "name": "Munkács",
+   "local_names": [
+    "Munkács",
+    "Mukačevo",
+    "Minkatch"
+   ],
+   "modern_name": "Mukachevo",
+   "country": "Ukraine",
+   "lat": 48.4392,
+   "lon": 22.7178,
+   "aliases": [
+    "munkacs",
+    "mukachevo",
+    "mukacheve",
+    "munkatsch"
+   ],
+   "used": true
+  },
+  "ungvar": {
+   "id": "ungvar",
+   "name": "Ungvár",
+   "local_names": [
+    "Ungvár",
+    "Užhorod",
+    "Ungvar"
+   ],
+   "modern_name": "Uzhhorod",
+   "country": "Ukraine",
+   "lat": 48.6208,
+   "lon": 22.2879,
+   "aliases": [
+    "ungvar",
+    "uzhhorod",
+    "uzhorod"
+   ],
+   "used": true
+  },
+  "kuzmino": {
+   "id": "kuzmino",
+   "name": "Kuzmino",
+   "local_names": [
+    "Kuzmino",
+    "Beregszilvás"
+   ],
+   "modern_name": "Kuzmyno",
+   "country": "Ukraine",
+   "lat": 48.495,
+   "lon": 22.91,
+   "aliases": [
+    "kuzmino",
+    "beregszilvas",
+    "kuzmyno"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "botragy": {
+   "id": "botragy",
+   "name": "Botrágy",
+   "local_names": [
+    "Botrágy",
+    "Batrad'"
+   ],
+   "modern_name": "Batrad",
+   "country": "Ukraine",
+   "lat": 48.24,
+   "lon": 22.4,
+   "aliases": [
+    "botragy",
+    "batrad"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "kis_szolyva": {
+   "id": "kis_szolyva",
+   "name": "Kis Szolyva",
+   "local_names": [
+    "Kisszolyva",
+    "Skotars'ke"
+   ],
+   "modern_name": "Skotarske",
+   "country": "Ukraine",
+   "lat": 48.69,
+   "lon": 23.12,
+   "aliases": [
+    "kis szolyva",
+    "skotars'ke",
+    "skotarske"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "mezokaszony": {
+   "id": "mezokaszony",
+   "name": "Mezőkaszony",
+   "local_names": [
+    "Mezőkaszony",
+    "Koson'"
+   ],
+   "modern_name": "Kosony",
+   "country": "Ukraine",
+   "lat": 48.25,
+   "lon": 22.45,
+   "aliases": [
+    "mezokaszony",
+    "koson"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "aknaszlatina": {
+   "id": "aknaszlatina",
+   "name": "Aknaszlatina",
+   "local_names": [
+    "Aknaszlatina",
+    "Solotvyno"
+   ],
+   "modern_name": "Solotvyno",
+   "country": "Ukraine",
+   "lat": 47.95,
+   "lon": 23.8667,
+   "aliases": [
+    "aknaszlatina",
+    "solotvyno"
+   ],
+   "used": true
+  },
+  "prekopa": {
+   "id": "prekopa",
+   "name": "Prekopa",
+   "local_names": [
+    "Prikopa",
+    "Prekopa"
+   ],
+   "modern_name": "Prekopa",
+   "country": "Slovakia",
+   "lat": 48.58,
+   "lon": 22.15,
+   "aliases": [
+    "prikopa",
+    "prekopa",
+    "prikapa"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "budapest": {
+   "id": "budapest",
+   "name": "Budapest",
+   "local_names": [
+    "Budapest"
+   ],
+   "modern_name": "Budapest",
+   "country": "Hungary",
+   "lat": 47.4979,
+   "lon": 19.0402,
+   "aliases": [
+    "budapest"
+   ],
+   "used": true
+  },
+  "vienna": {
+   "id": "vienna",
+   "name": "Vienna",
+   "local_names": [
+    "Wien"
+   ],
+   "modern_name": "Vienna",
+   "country": "Austria",
+   "lat": 48.2082,
+   "lon": 16.3738,
+   "aliases": [
+    "vienna",
+    "wien"
+   ],
+   "used": true
+  },
+  "ravensbruck": {
+   "id": "ravensbruck",
+   "name": "Ravensbrück",
+   "local_names": [
+    "Ravensbrück"
+   ],
+   "modern_name": "Fürstenberg/Havel",
+   "country": "Germany",
+   "lat": 53.1897,
+   "lon": 13.17,
+   "aliases": [
+    "ravensbruck"
+   ],
+   "used": true
+  },
+  "linkuva": {
+   "id": "linkuva",
+   "name": "Linkuva",
+   "local_names": [
+    "Linkuva",
+    "Linkeve"
+   ],
+   "modern_name": "Linkuva",
+   "country": "Lithuania",
+   "lat": 56.0833,
+   "lon": 23.9667,
+   "aliases": [
+    "linkuva"
+   ],
+   "used": true
+  },
+  "lygumai": {
+   "id": "lygumai",
+   "name": "Lygumai",
+   "local_names": [
+    "Lygumai",
+    "Ligum"
+   ],
+   "modern_name": "Lygumai",
+   "country": "Lithuania",
+   "lat": 56.03,
+   "lon": 23.73,
+   "aliases": [
+    "lygumai"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "pasvitinys": {
+   "id": "pasvitinys",
+   "name": "Pašvitinys",
+   "local_names": [
+    "Pašvitinys",
+    "Pasvitin"
+   ],
+   "modern_name": "Pašvitinys",
+   "country": "Lithuania",
+   "lat": 56.156,
+   "lon": 23.817,
+   "aliases": [
+    "pasvitinys"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "zagare": {
+   "id": "zagare",
+   "name": "Žagarė",
+   "local_names": [
+    "Žagarė",
+    "Zager",
+    "Zhager"
+   ],
+   "modern_name": "Žagarė",
+   "country": "Lithuania",
+   "lat": 56.36,
+   "lon": 23.25,
+   "aliases": [
+    "zagare",
+    "zager"
+   ],
+   "used": true
+  },
+  "riga": {
+   "id": "riga",
+   "name": "Riga",
+   "local_names": [
+    "Rīga"
+   ],
+   "modern_name": "Riga",
+   "country": "Latvia",
+   "lat": 56.9496,
+   "lon": 24.1052,
+   "aliases": [
+    "riga",
+    "olaine"
+   ],
+   "used": true
+  },
+  "novosibirsk": {
+   "id": "novosibirsk",
+   "name": "Novosibirsk oblast",
+   "local_names": [
+    "Новосибирск"
+   ],
+   "modern_name": "Novosibirsk",
+   "country": "Russia",
+   "lat": 55.0084,
+   "lon": 82.9357,
+   "aliases": [
+    "novosibirsk"
+   ],
+   "note": "Pinned at the city of Novosibirsk; the labour camp was somewhere in the oblast.",
+   "used": true
+  },
+  "dzhusaly": {
+   "id": "dzhusaly",
+   "name": "Dzhusaly",
+   "local_names": [
+    "Джусалы",
+    "Zhosaly"
+   ],
+   "modern_name": "Zhosaly",
+   "country": "Kazakhstan",
+   "lat": 45.4883,
+   "lon": 64.0786,
+   "aliases": [
+    "dzhusaly",
+    "zhosaly",
+    "djusaly"
+   ],
+   "used": true
+  },
+  "kyzylorda": {
+   "id": "kyzylorda",
+   "name": "Kyzylorda",
+   "local_names": [
+    "Қызылорда",
+    "Kzyl-Orda"
+   ],
+   "modern_name": "Kyzylorda",
+   "country": "Kazakhstan",
+   "lat": 44.8488,
+   "lon": 65.4823,
+   "aliases": [
+    "kyzylorda",
+    "kzyl-orda",
+    "kzyl orda"
+   ],
+   "used": true
+  },
+  "amsterdam": {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "local_names": [
+    "Amsterdam"
+   ],
+   "modern_name": "Amsterdam",
+   "country": "Netherlands",
+   "lat": 52.3676,
+   "lon": 4.9041,
+   "aliases": [
+    "amsterdam"
+   ],
+   "used": true
+  },
+  "antwerp": {
+   "id": "antwerp",
+   "name": "Antwerp",
+   "local_names": [
+    "Antwerpen",
+    "Anvers"
+   ],
+   "modern_name": "Antwerp",
+   "country": "Belgium",
+   "lat": 51.2194,
+   "lon": 4.4025,
+   "aliases": [
+    "antwerp",
+    "antwerpen",
+    "anvers"
+   ],
+   "used": true
+  },
+  "venice": {
+   "id": "venice",
+   "name": "Venice",
+   "local_names": [
+    "Venezia"
+   ],
+   "modern_name": "Venice",
+   "country": "Italy",
+   "lat": 45.4408,
+   "lon": 12.3155,
+   "aliases": [
+    "venice",
+    "venezia"
+   ],
+   "used": true
+  },
+  "haifa": {
+   "id": "haifa",
+   "name": "Haifa",
+   "local_names": [
+    "חיפה"
+   ],
+   "modern_name": "Haifa",
+   "country": "Israel",
+   "lat": 32.794,
+   "lon": 34.9896,
+   "aliases": [
+    "haifa"
+   ],
+   "used": true
+  },
+  "jerusalem": {
+   "id": "jerusalem",
+   "name": "Jerusalem",
+   "local_names": [
+    "ירושלים"
+   ],
+   "modern_name": "Jerusalem",
+   "country": "Israel",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "aliases": [
+    "jerusalem",
+    "shaare zedek"
+   ],
+   "used": true
+  },
+  "tel_aviv": {
+   "id": "tel_aviv",
+   "name": "Tel Aviv",
+   "local_names": [
+    "תל אביב"
+   ],
+   "modern_name": "Tel Aviv-Yafo",
+   "country": "Israel",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "aliases": [
+    "tel aviv",
+    "nahalat yitzhak"
+   ],
+   "used": true
+  },
+  "ramat_gan": {
+   "id": "ramat_gan",
+   "name": "Ramat Gan",
+   "local_names": [
+    "רמת גן"
+   ],
+   "modern_name": "Ramat Gan",
+   "country": "Israel",
+   "lat": 32.0684,
+   "lon": 34.8248,
+   "aliases": [
+    "ramat gan",
+    "bar-ilan university",
+    "bar ilan university"
+   ],
+   "used": true
+  },
+  "ramat_chen": {
+   "id": "ramat_chen",
+   "name": "Ramat Chen",
+   "local_names": [
+    "רמת חן"
+   ],
+   "modern_name": "Ramat Hen, Ramat Gan",
+   "country": "Israel",
+   "lat": 32.095,
+   "lon": 34.821,
+   "aliases": [
+    "ramat chen",
+    "ramat hen"
+   ],
+   "parent": "ramat_gan",
+   "used": true
+  },
+  "petah_tikva": {
+   "id": "petah_tikva",
+   "name": "Petah Tikva",
+   "local_names": [
+    "פתח תקווה"
+   ],
+   "modern_name": "Petah Tikva",
+   "country": "Israel",
+   "lat": 32.084,
+   "lon": 34.8878,
+   "aliases": [
+    "petah tikva",
+    "petach tikva",
+    "beilinson hospital",
+    "hasharon hospital",
+    "segula"
+   ],
+   "used": true
+  },
+  "holon": {
+   "id": "holon",
+   "name": "Holon",
+   "local_names": [
+    "חולון"
+   ],
+   "modern_name": "Holon",
+   "country": "Israel",
+   "lat": 32.0158,
+   "lon": 34.7874,
+   "aliases": [
+    "holon"
+   ],
+   "used": true
+  },
+  "savyon": {
+   "id": "savyon",
+   "name": "Savyon",
+   "local_names": [
+    "סביון"
+   ],
+   "modern_name": "Savyon",
+   "country": "Israel",
+   "lat": 32.0497,
+   "lon": 34.8775,
+   "aliases": [
+    "savyon"
+   ],
+   "used": true
+  },
+  "raanana": {
+   "id": "raanana",
+   "name": "Ra'anana",
+   "local_names": [
+    "רעננה"
+   ],
+   "modern_name": "Ra'anana",
+   "country": "Israel",
+   "lat": 32.1848,
+   "lon": 34.8713,
+   "aliases": [
+    "ra'anana",
+    "raanana",
+    "kfar nahman"
+   ],
+   "used": true
+  },
+  "hod_hasharon": {
+   "id": "hod_hasharon",
+   "name": "Hod HaSharon",
+   "local_names": [
+    "הוד השרון"
+   ],
+   "modern_name": "Hod HaSharon",
+   "country": "Israel",
+   "lat": 32.15,
+   "lon": 34.893,
+   "aliases": [
+    "hod hasharon"
+   ],
+   "used": true
+  },
+  "netanya": {
+   "id": "netanya",
+   "name": "Netanya",
+   "local_names": [
+    "נתניה"
+   ],
+   "modern_name": "Netanya",
+   "country": "Israel",
+   "lat": 32.3215,
+   "lon": 34.8532,
+   "aliases": [
+    "netanya"
+   ],
+   "used": true
+  },
+  "rehovot": {
+   "id": "rehovot",
+   "name": "Rehovot",
+   "local_names": [
+    "רחובות"
+   ],
+   "modern_name": "Rehovot",
+   "country": "Israel",
+   "lat": 31.8928,
+   "lon": 34.8113,
+   "aliases": [
+    "rehovot",
+    "weizmann institute"
+   ],
+   "used": true
+  },
+  "lod": {
+   "id": "lod",
+   "name": "Lod",
+   "local_names": [
+    "לוד"
+   ],
+   "modern_name": "Lod",
+   "country": "Israel",
+   "lat": 31.9516,
+   "lon": 34.8953,
+   "aliases": [
+    "lod"
+   ],
+   "used": true
+  },
+  "dimona": {
+   "id": "dimona",
+   "name": "Dimona",
+   "local_names": [
+    "דימונה"
+   ],
+   "modern_name": "Dimona",
+   "country": "Israel",
+   "lat": 31.07,
+   "lon": 35.033,
+   "aliases": [
+    "dimona"
+   ],
+   "used": true
+  },
+  "beit_lid": {
+   "id": "beit_lid",
+   "name": "Beit Lid",
+   "local_names": [
+    "בית ליד"
+   ],
+   "modern_name": "Beit Lid",
+   "country": "Israel",
+   "lat": 32.324,
+   "lon": 34.932,
+   "aliases": [
+    "beit lid"
+   ],
+   "approx": true,
+   "used": true
+  },
+  "johannesburg": {
+   "id": "johannesburg",
+   "name": "Johannesburg",
+   "local_names": [
+    "Johannesburg",
+    "Egoli"
+   ],
+   "modern_name": "Johannesburg",
+   "country": "South Africa",
+   "lat": -26.2041,
+   "lon": 28.0473,
+   "aliases": [
+    "johannesburg",
+    "west park cemetery",
+    "witwatersrand"
+   ],
+   "used": true
+  },
+  "durban": {
+   "id": "durban",
+   "name": "Durban",
+   "local_names": [
+    "eThekwini"
+   ],
+   "modern_name": "Durban",
+   "country": "South Africa",
+   "lat": -29.8587,
+   "lon": 31.0218,
+   "aliases": [
+    "durban"
+   ],
+   "used": true
+  },
+  "new_york": {
+   "id": "new_york",
+   "name": "New York",
+   "local_names": [
+    "New York"
+   ],
+   "modern_name": "New York City",
+   "country": "United States",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "aliases": [
+    "new york",
+    "ellis island"
+   ],
+   "used": true
+  },
+  "poughkeepsie": {
+   "id": "poughkeepsie",
+   "name": "Poughkeepsie",
+   "local_names": [
+    "Poughkeepsie"
+   ],
+   "modern_name": "Poughkeepsie, NY",
+   "country": "United States",
+   "lat": 41.7004,
+   "lon": -73.921,
+   "aliases": [
+    "poughkeepsie"
+   ],
+   "used": true
+  }
+ },
+ "strings": {
+  "(\"the late\", in her child's 1915 marriage entry)": null,
+  "(Israel)": null,
+  "(Munkács/Ungvár; complications of pneumonia)": {
+   "ids": [
+    "munkacs",
+    "ungvar"
+   ],
+   "detail": "Munkács/Ungvár; complications of pneumonia"
+  },
+  "Aknaszlatina (Solotvyno)": {
+   "ids": [
+    "aknaszlatina"
+   ],
+   "detail": ""
+  },
+  "Amsterdam": {
+   "ids": [
+    "amsterdam"
+   ],
+   "detail": ""
+  },
+  "Antwerp": {
+   "ids": [
+    "antwerp"
+   ],
+   "detail": ""
+  },
+  "Antwerp, Kievitstraat 15": {
+   "ids": [
+    "antwerp"
+   ],
+   "detail": "Kievitstraat 15"
+  },
+  "Auschwitz": {
+   "ids": [
+    "auschwitz"
+   ],
+   "detail": "Auschwitz"
+  },
+  "Bar-Ilan University": {
+   "ids": [
+    "ramat_gan"
+   ],
+   "detail": "Bar-Ilan University"
+  },
+  "Bar-Ilan University, Ramat Gan": {
+   "ids": [
+    "ramat_gan"
+   ],
+   "detail": "Bar-Ilan University, Ramat Gan"
+  },
+  "Beilinson Hospital, Petah Tikva": {
+   "ids": [
+    "petah_tikva"
+   ],
+   "detail": "Beilinson Hospital, Petah Tikva"
+  },
+  "Beit Lid": {
+   "ids": [
+    "beit_lid"
+   ],
+   "detail": ""
+  },
+  "Birkenau / Auschwitz": {
+   "ids": [
+    "auschwitz"
+   ],
+   "detail": "Birkenau / Auschwitz"
+  },
+  "Bochnia": {
+   "ids": [
+    "bochnia"
+   ],
+   "detail": ""
+  },
+  "Bochnia area?": {
+   "ids": [
+    "bochnia"
+   ],
+   "detail": "area?"
+  },
+  "Bochnia, Galicia": {
+   "ids": [
+    "bochnia"
+   ],
+   "detail": ""
+  },
+  "Bolechów": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": ""
+  },
+  "Bolechów (Bolekhiv), near Stanisławów, Galicia, Poland (now Ukraine)": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": "near Stanisławów, Galicia, Poland (now Ukraine)"
+  },
+  "Bolechów (Soviet zone)": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": "Soviet zone"
+  },
+  "Bolechów (Soviet-occupied), probably": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": "(Soviet-occupied), probably"
+  },
+  "Bolechów (presumably)": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": "presumably"
+  },
+  "Bolechów -> Siberia": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": "Bolechów -> Siberia"
+  },
+  "Bolechów area": {
+   "ids": [
+    "bolechow"
+   ],
+   "detail": "area"
+  },
+  "Botrágy": {
+   "ids": [
+    "botragy"
+   ],
+   "detail": ""
+  },
+  "Botrágy (Batrad'), Bereg county": {
+   "ids": [
+    "botragy"
+   ],
+   "detail": "Bereg county"
+  },
+  "Budapest": {
+   "ids": [
+    "budapest"
+   ],
+   "detail": ""
+  },
+  "Chrzanów": {
+   "ids": [
+    "chrzanow"
+   ],
+   "detail": ""
+  },
+  "Chrzanów, Galicia": {
+   "ids": [
+    "chrzanow"
+   ],
+   "detail": ""
+  },
+  "Durban": {
+   "ids": [
+    "durban"
+   ],
+   "detail": ""
+  },
+  "Dzhusaly": {
+   "ids": [
+    "dzhusaly"
+   ],
+   "detail": ""
+  },
+  "Dzhusaly, Kyzylorda oblast, Kazakhstan (on Syr Darya)": {
+   "ids": [
+    "dzhusaly"
+   ],
+   "detail": "Kyzylorda oblast, Kazakhstan (on Syr Darya)"
+  },
+  "Dąbrowa Tarnowska": {
+   "ids": [
+    "dabrowa_tarnowska"
+   ],
+   "detail": ""
+  },
+  "Dąbrowa Tarnowska (death act 35, age 82; the family account says 1938)": {
+   "ids": [
+    "dabrowa_tarnowska"
+   ],
+   "detail": "death act 35, age 82; the family account says 1938"
+  },
+  "Dąbrowa Tarnowska (death act 36; the family account says 1938, on the way to his father's funeral)": {
+   "ids": [
+    "dabrowa_tarnowska"
+   ],
+   "detail": "death act 36; the family account says 1938, on the way to his father's funeral"
+  },
+  "Galicia": null,
+  "Galicia (\"Kopi…\"; her daughter's 1905 birth record says Lemberg)": null,
+  "Galicia, Poland": null,
+  "Ganei Barak, 21 Yerushalayim St. (Ziv Centre)": null,
+  "HaSharon Hospital (Petah Tikva)": {
+   "ids": [
+    "petah_tikva"
+   ],
+   "detail": "HaSharon Hospital (Petah Tikva)"
+  },
+  "Haifa": {
+   "ids": [
+    "haifa"
+   ],
+   "detail": ""
+  },
+  "Hod HaSharon": {
+   "ids": [
+    "hod_hasharon"
+   ],
+   "detail": ""
+  },
+  "Holocaust": null,
+  "Holocaust (Auschwitz)": {
+   "ids": [
+    "auschwitz"
+   ],
+   "detail": "Holocaust (Auschwitz)"
+  },
+  "Hungarian forced-labour service, Ukraine": null,
+  "Hungary -> Auschwitz and other camps": {
+   "ids": [
+    "auschwitz"
+   ],
+   "detail": "Hungary -> Auschwitz and other camps"
+  },
+  "Israel": null,
+  "Israel (lived in Savyon); buried Holon cemetery, block 26, area 3, row 4, plot 29": {
+   "ids": [
+    "savyon",
+    "holon"
+   ],
+   "detail": "Israel (lived in Savyon); buried Holon cemetery, block 26, area 3, row 4, plot 29"
+  },
+  "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana": {
+   "ids": [
+    "raanana"
+   ],
+   "detail": "Israel; buried New Ra'anana Kfar Nahman Cemetery, Ra'anana"
+  },
+  "Johannesburg": {
+   "ids": [
+    "johannesburg"
+   ],
+   "detail": ""
+  },
+  "Johannesburg (West Park Cemetery)": {
+   "ids": [
+    "johannesburg"
+   ],
+   "detail": "West Park Cemetery"
+  },
+  "Johannesburg (Witwatersrand Local Division)": {
+   "ids": [
+    "johannesburg"
+   ],
+   "detail": "Witwatersrand Local Division"
+  },
+  "Johannesburg, South Africa (implied)": {
+   "ids": [
+    "johannesburg"
+   ],
+   "detail": "South Africa (implied)"
+  },
+  "Kazakhstan": null,
+  "Kis Szolyva": {
+   "ids": [
+    "kis_szolyva"
+   ],
+   "detail": ""
+  },
+  "Kis Szolyva (Skotars'ke)": {
+   "ids": [
+    "kis_szolyva"
+   ],
+   "detail": ""
+  },
+  "Kis Szolyva (Skotars'ke), Bereg county": {
+   "ids": [
+    "kis_szolyva"
+   ],
+   "detail": "Bereg county"
+  },
+  "Kis Szolyva (Szvalyavka); buried Alsó-Verecke (Volovets)": {
+   "ids": [
+    "kis_szolyva"
+   ],
+   "detail": "(Szvalyavka); buried Alsó-Verecke (Volovets)"
+  },
+  "Korean kolkhoz near Dzhusaly": {
+   "ids": [
+    "dzhusaly"
+   ],
+   "detail": "Korean kolkhoz near Dzhusaly"
+  },
+  "Kraków": {
+   "ids": [
+    "krakow"
+   ],
+   "detail": ""
+  },
+  "Kraków, Plac Wolnica 6": {
+   "ids": [
+    "kazimierz"
+   ],
+   "detail": "Plac Wolnica 6"
+  },
+  "Kraków, ul. Berka Joselewicza 9": {
+   "ids": [
+    "kazimierz"
+   ],
+   "detail": "ul. Berka Joselewicza 9"
+  },
+  "Kraków, ul. Berka Joselewicza 9 (Kazimierz)": {
+   "ids": [
+    "kazimierz"
+   ],
+   "detail": "ul. Berka Joselewicza 9 (Kazimierz)"
+  },
+  "Kraków, ul. Starowiślna 36": {
+   "ids": [
+    "krakow"
+   ],
+   "detail": "ul. Starowiślna 36"
+  },
+  "Kuzmino": {
+   "ids": [
+    "kuzmino"
+   ],
+   "detail": ""
+  },
+  "Kuzmino (Beregszilvás), Bereg county": {
+   "ids": [
+    "kuzmino"
+   ],
+   "detail": "Bereg county"
+  },
+  "Kuzmino, aged 2": {
+   "ids": [
+    "kuzmino"
+   ],
+   "detail": "aged 2"
+  },
+  "Kyzylorda": {
+   "ids": [
+    "kyzylorda"
+   ],
+   "detail": ""
+  },
+  "Linkuva": {
+   "ids": [
+    "linkuva"
+   ],
+   "detail": ""
+  },
+  "Linkuva, Lithuania": {
+   "ids": [
+    "linkuva"
+   ],
+   "detail": ""
+  },
+  "Lygumai / Pasvitinys area, Lithuania": {
+   "ids": [
+    "lygumai",
+    "pasvitinys"
+   ],
+   "detail": "Lygumai / Pasvitinys area, Lithuania"
+  },
+  "Mezőkaszony (Koson'), Bereg county": {
+   "ids": [
+    "mezokaszony"
+   ],
+   "detail": "Bereg county"
+  },
+  "Mielec": {
+   "ids": [
+    "mielec"
+   ],
+   "detail": ""
+  },
+  "Mielec (murdered)": {
+   "ids": [
+    "mielec"
+   ],
+   "detail": "murdered"
+  },
+  "Munkács": {
+   "ids": [
+    "munkacs"
+   ],
+   "detail": ""
+  },
+  "Munkács (Mukachevo)": {
+   "ids": [
+    "munkacs"
+   ],
+   "detail": ""
+  },
+  "Munkács (Mukachevo), USSR (formerly Hungary, now Ukraine)": {
+   "ids": [
+    "munkacs"
+   ],
+   "detail": "USSR (formerly Hungary, now Ukraine)"
+  },
+  "Munkács / Uzhhorod": {
+   "ids": [
+    "munkacs",
+    "ungvar"
+   ],
+   "detail": "Munkács / Uzhhorod"
+  },
+  "Munkács ghetto (brick factory) -> Auschwitz": {
+   "ids": [
+    "munkacs",
+    "auschwitz"
+   ],
+   "detail": "ghetto (brick factory) -> Auschwitz"
+  },
+  "Munkács ghetto -> Auschwitz": {
+   "ids": [
+    "munkacs",
+    "auschwitz"
+   ],
+   "detail": "ghetto -> Auschwitz"
+  },
+  "Munkács, aged 33": {
+   "ids": [
+    "munkacs"
+   ],
+   "detail": "aged 33"
+  },
+  "Netanya": {
+   "ids": [
+    "netanya"
+   ],
+   "detail": ""
+  },
+  "Netherlands": null,
+  "New York (Ellis Island)": {
+   "ids": [
+    "new_york"
+   ],
+   "detail": "Ellis Island"
+  },
+  "Novosibirsk oblast, Siberia": {
+   "ids": [
+    "novosibirsk"
+   ],
+   "detail": "Siberia"
+  },
+  "Odmęt, near Szczucin": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "Odmęt, near Szczucin"
+  },
+  "Pasvitinys area, Lithuania": {
+   "ids": [
+    "pasvitinys"
+   ],
+   "detail": "area, Lithuania"
+  },
+  "Pasvitinys, Lithuania": {
+   "ids": [
+    "pasvitinys"
+   ],
+   "detail": ""
+  },
+  "Pasvitinys, aged 86": {
+   "ids": [
+    "pasvitinys"
+   ],
+   "detail": "aged 86"
+  },
+  "Pašvitinys, Lithuania": {
+   "ids": [
+    "pasvitinys"
+   ],
+   "detail": ""
+  },
+  "Petah Tikva": {
+   "ids": [
+    "petah_tikva"
+   ],
+   "detail": ""
+  },
+  "Petah Tikva (buried at Segula)": {
+   "ids": [
+    "petah_tikva"
+   ],
+   "detail": "buried at Segula"
+  },
+  "Petah Tikva (buried at Segula, plot י, row קח, spot 38)": {
+   "ids": [
+    "petah_tikva"
+   ],
+   "detail": "buried at Segula, plot י, row קח, spot 38"
+  },
+  "Petah Tikva (buried next to Frida at Segula)": {
+   "ids": [
+    "petah_tikva"
+   ],
+   "detail": "buried next to Frida at Segula"
+  },
+  "Pińczów": {
+   "ids": [
+    "pinczow"
+   ],
+   "detail": ""
+  },
+  "Pińczów, Kielce gubernia (Russian Poland)": {
+   "ids": [
+    "pinczow"
+   ],
+   "detail": "Kielce gubernia (Russian Poland)"
+  },
+  "Pińczów?": {
+   "ids": [
+    "pinczow"
+   ],
+   "detail": "Pińczów?"
+  },
+  "Podgórze": {
+   "ids": [
+    "podgorze"
+   ],
+   "detail": ""
+  },
+  "Podgórze (Kraków), house no. 16": {
+   "ids": [
+    "podgorze"
+   ],
+   "detail": "house no. 16"
+  },
+  "Poughkeepsie, NY, USA": {
+   "ids": [
+    "poughkeepsie"
+   ],
+   "detail": "USA"
+  },
+  "Poughkeepsie, New York": {
+   "ids": [
+    "poughkeepsie"
+   ],
+   "detail": "New York"
+  },
+  "Prikopa (Prekopa), Ung county": {
+   "ids": [
+    "prekopa"
+   ],
+   "detail": "Ung county"
+  },
+  "Ramat Chen": {
+   "ids": [
+    "ramat_chen"
+   ],
+   "detail": ""
+  },
+  "Ravensbrück": {
+   "ids": [
+    "ravensbruck"
+   ],
+   "detail": ""
+  },
+  "Rehovot": {
+   "ids": [
+    "rehovot"
+   ],
+   "detail": ""
+  },
+  "Riga -> South Africa": {
+   "ids": [
+    "riga"
+   ],
+   "detail": "Riga -> South Africa"
+  },
+  "Riga ghetto (murdered)": {
+   "ids": [
+    "riga"
+   ],
+   "detail": "ghetto (murdered)"
+  },
+  "Riga ghetto / Olaine camp": {
+   "ids": [
+    "riga"
+   ],
+   "detail": "ghetto / Olaine camp"
+  },
+  "Riga, Latvia (family lived in Riga)": {
+   "ids": [
+    "riga"
+   ],
+   "detail": "Latvia (family lived in Riga)"
+  },
+  "Riga, murdered by Nazis": {
+   "ids": [
+    "riga"
+   ],
+   "detail": "murdered by Nazis"
+  },
+  "Russia -> South Africa": null,
+  "Savyon": {
+   "ids": [
+    "savyon"
+   ],
+   "detail": ""
+  },
+  "Shaare Zedek Hospital, Jerusalem": {
+   "ids": [
+    "jerusalem"
+   ],
+   "detail": "Shaare Zedek Hospital, Jerusalem"
+  },
+  "South Africa": null,
+  "South Africa -> Israel": null,
+  "Soviet labor camp": null,
+  "Stryj, Galicia": {
+   "ids": [
+    "stryj"
+   ],
+   "detail": ""
+  },
+  "Szczucin": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": ""
+  },
+  "Szczucin (birth 1905 no. 31)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "birth 1905 no. 31"
+  },
+  "Szczucin (birth 1907 no. 26)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "birth 1907 no. 26"
+  },
+  "Szczucin (birth 1913 no. 13)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "birth 1913 no. 13"
+  },
+  "Szczucin (birth 1916 no. 14)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "birth 1916 no. 14"
+  },
+  "Szczucin (killed)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "killed"
+  },
+  "Szczucin (stillborn)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "stillborn"
+  },
+  "Szczucin -> Bolechów": {
+   "ids": [
+    "szczucin",
+    "bolechow"
+   ],
+   "detail": "Szczucin -> Bolechów"
+  },
+  "Szczucin, aged 14 months": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "aged 14 months"
+  },
+  "Szczucin, aged 2": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "aged 2"
+  },
+  "Szczucin, aged 27": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "aged 27"
+  },
+  "Szczucin, aged 3 months": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "aged 3 months"
+  },
+  "Szczucin, house no. 145": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "house no. 145"
+  },
+  "Szczucin, house no. 80": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "house no. 80"
+  },
+  "Tarnów": {
+   "ids": [
+    "tarnow"
+   ],
+   "detail": ""
+  },
+  "Tarnów (murdered)": {
+   "ids": [
+    "tarnow"
+   ],
+   "detail": "murdered"
+  },
+  "Tarnów ghetto": {
+   "ids": [
+    "tarnow"
+   ],
+   "detail": "ghetto"
+  },
+  "Tarnów ghetto (murdered)": {
+   "ids": [
+    "tarnow"
+   ],
+   "detail": "ghetto (murdered)"
+  },
+  "Tel Aviv (Nahalat Yitzhak)": {
+   "ids": [
+    "tel_aviv"
+   ],
+   "detail": "Nahalat Yitzhak"
+  },
+  "Transvaal": null,
+  "Transvaal (Johannesburg)": {
+   "ids": [
+    "johannesburg"
+   ],
+   "detail": "Transvaal (Johannesburg)"
+  },
+  "USSR -> Vienna -> Lod -> Dimona": {
+   "ids": [
+    "vienna",
+    "lod",
+    "dimona"
+   ],
+   "detail": "USSR -> Vienna -> Lod -> Dimona"
+  },
+  "Ukraine": null,
+  "Ungvár": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": ""
+  },
+  "Ungvár (Uzhhorod)": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": ""
+  },
+  "Ungvár (Uzhhorod) University": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": "University"
+  },
+  "Ungvár (civil spelling Jotta)": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": "civil spelling Jotta"
+  },
+  "Ungvár, Kapus utca 27": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": "Kapus utca 27"
+  },
+  "Uzhhorod (Ungvár) (Page 354047; Page 431528 says Auschwitz)": {
+   "ids": [
+    "ungvar"
+   ],
+   "detail": "Page 354047; Page 431528 says Auschwitz"
+  },
+  "Warsaw": {
+   "ids": [
+    "warsaw"
+   ],
+   "detail": ""
+  },
+  "Warsaw -> Czechoslovakia -> Austria -> Venice -> Haifa": {
+   "ids": [
+    "warsaw",
+    "venice",
+    "haifa"
+   ],
+   "detail": "Warsaw -> Czechoslovakia -> Austria -> Venice -> Haifa"
+  },
+  "Weizmann Institute": {
+   "ids": [
+    "rehovot"
+   ],
+   "detail": "Weizmann Institute"
+  },
+  "Wólka Mędrzechowska": {
+   "ids": [
+    "wolka_medrzechowska"
+   ],
+   "detail": ""
+  },
+  "Ząbkowice": {
+   "ids": [
+    "zabkowice"
+   ],
+   "detail": ""
+  },
+  "Ząbkowice, Poland": {
+   "ids": [
+    "zabkowice"
+   ],
+   "detail": ""
+  },
+  "ghetto (Szczucin area)": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "ghetto (Szczucin area)"
+  },
+  "ghetto (Szczucin area; Yad Vashem geocoded it as Szczuczyn), murdered": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "ghetto (Szczucin area; Yad Vashem geocoded it as Szczuczyn), murdered"
+  },
+  "hospital, Kyzylorda oblast, Kazakhstan": {
+   "ids": [
+    "kyzylorda"
+   ],
+   "detail": "hospital, Kyzylorda oblast, Kazakhstan"
+  },
+  "murdered in the Shoah": null,
+  "probably Chrzanów": {
+   "ids": [
+    "chrzanow"
+   ],
+   "detail": "probably Chrzanów"
+  },
+  "probably Pińczów": {
+   "ids": [
+    "pinczow"
+   ],
+   "detail": "probably Pińczów"
+  },
+  "probably Szczucin": {
+   "ids": [
+    "szczucin"
+   ],
+   "detail": "probably Szczucin"
+  },
+  "probably Žagarė, Lithuania": {
+   "ids": [
+    "zagare"
+   ],
+   "detail": "probably Žagarė, Lithuania"
+  },
+  "Žagarė (Zager), Lithuania": {
+   "ids": [
+    "zagare"
+   ],
+   "detail": ""
+  }
+ }
+}
