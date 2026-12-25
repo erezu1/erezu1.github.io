@@ -44,7 +44,7 @@
       "id": "surname",
       "kicker": "1910 · Kraków",
       "title": "Why the family is called Urbach",
-      "body": "In the 1910 census of Kazimierz, Nuchem Flur and Rozalia (Reizel) Urbach share a home at ul. Berka Joselewicza 9, both listed as single, with six children, every one under her surname. Their marriage was a religious one, which Austrian law did not recognise, so the children were registered as illegitimate and carried their mother's name. The couple registered a civil marriage only on 3 April 1930, when he was 59 and she 58. That is how a family of Fluhrs became the Urbachs.",
+      "body": "In the 1910 census of Kazimierz, Nuchem Flur and Rozalia (Reizel) Urbach share a home at ul. Berka Joselewicza 9, both listed as single, with six children, every one under her surname. Their marriage was a religious one, which Austrian law did not recognise, so the children were registered as illegitimate and carried their mother's name. The couple registered a civil marriage only on 3 April 1930, when he was 59 and she 58. That is how a family of Fluhrs became the Urbachs. At each birth Nuchem signed the register as an acknowledged but unmarried father; at Wolf Leib's in 1903 he wrote \"Oświadczam, że jestem ojcem tego dziecka\": I declare that I am the father of this child.",
       "people": [
         "chaim_nachum_flor",
         "reizel_urbach",
@@ -56,8 +56,9 @@
         "kazimierz",
         "krakow"
       ],
-      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
-      "link_label": "Gesher Galicia, Kraków residents 1910"
+      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+      "link_label": "Kraków births 1903, no. 337 (National Archive in Kraków)",
+      "image": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg"
     },
     {
       "id": "podgorze-1895",

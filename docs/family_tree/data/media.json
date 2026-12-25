@@ -1468,6 +1468,14 @@
      "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
     },
     {
+     "src": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "thumb": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+     "caption": "Kraków Jewish births 1903 no. 337 (rotated for reading): Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6; mother \"Reizel Urbach z Chrzanowa, córka Samuela Urbacha … i żony jego Sprynzy\"; remarks: \"Oświadczam, że jestem ojcem tego dziecka\", signed Nuchem Flühr, father (scan 61)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "link": "https://app.geshergalicia.org/agd/?surname=Flur&phonetic=false&page_number=1",
      "caption": "Gesher Galicia All Galicia Database: search results for Flur (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
@@ -1480,6 +1488,14 @@
      "caption": "Kraków deaths 1916, no. 459: \"Beile Flühr recte Frisch, widow of Jakób Flühr of Bochnia\", aged 70, died at ul. Starowiślna 36",
      "source": "Archiwum Narodowe w Krakowie 29/1472/0/3/582, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "deaths 1916, akt 459"
+    },
+    {
+     "src": "media/archives/krakow_1930_marriage_122_nuchem_fluhr_reisla_urbach_detail.jpg",
+     "thumb": "media/archives/krakow_1930_marriage_122_nuchem_fluhr_reisla_urbach_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18",
+     "caption": "Kraków civil marriages 1930 no. 122 (3 Apr 1930): Nuchem Fluhr, merchant, born Bochnia 21.IV.1870, and Reisla Urbach, born Chrzanów 18.IV.1871, both of ul. Starowiślna 36; officiant rabbi Józef Nechemja Kornitzer (scan 18)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
     }
    ]
   },
@@ -1494,10 +1510,26 @@
      "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
     },
     {
+     "src": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "thumb": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+     "caption": "Kraków Jewish births 1903 no. 337 (rotated for reading): Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6; mother \"Reizel Urbach z Chrzanowa, córka Samuela Urbacha … i żony jego Sprynzy\"; remarks: \"Oświadczam, że jestem ojcem tego dziecka\", signed Nuchem Flühr, father (scan 61)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
      "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
      "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:932"
+    },
+    {
+     "src": "media/archives/krakow_1930_marriage_122_nuchem_fluhr_reisla_urbach_detail.jpg",
+     "thumb": "media/archives/krakow_1930_marriage_122_nuchem_fluhr_reisla_urbach_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/16374574?_Jednostka_delta=1&_Jednostka_cur=18",
+     "caption": "Kraków civil marriages 1930 no. 122 (3 Apr 1930): Nuchem Fluhr, merchant, born Bochnia 21.IV.1870, and Reisla Urbach, born Chrzanów 18.IV.1871, both of ul. Starowiślna 36; officiant rabbi Józef Nechemja Kornitzer (scan 18)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
     }
    ]
   },
@@ -1952,6 +1984,14 @@
   },
   "zeev_flor": {
    "images": [
+    {
+     "src": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "thumb": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+     "caption": "Kraków Jewish births 1903 no. 337 (rotated for reading): Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6; mother \"Reizel Urbach z Chrzanowa, córka Samuela Urbacha … i żony jego Sprynzy\"; remarks: \"Oświadczam, że jestem ojcem tego dziecka\", signed Nuchem Flühr, father (scan 61)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
     {
      "link": "https://app.geshergalicia.org/agd/?surname=Urbach&phonetic=false&page_number=1",
      "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
@@ -2441,6 +2481,14 @@
      "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
     },
     {
+     "src": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "thumb": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+     "caption": "Kraków Jewish births 1903 no. 337 (rotated for reading): Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6; mother \"Reizel Urbach z Chrzanowa, córka Samuela Urbacha … i żony jego Sprynzy\"; remarks: \"Oświadczam, że jestem ojcem tego dziecka\", signed Nuchem Flühr, father (scan 61)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    },
+    {
      "src": "media/archives/krakow_deaths_1912_scan34_act297_Samuel_Urbach.jpg",
      "thumb": "media/archives/krakow_deaths_1912_scan34_act297_Samuel_Urbach.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719883?_Jednostka_delta=1&_Jednostka_cur=34",
@@ -2459,6 +2507,14 @@
      "caption": "Shlomo Reuven's birth record, Podgórze 1895, no. 267 (detail, names marked in red): Salomon Riwen, born 30 Dec 1895; father Nuchem Fluhr, lubricant manufacturer; mother Reizel, daughter of Samuel and Sprince Urbach of Chrzanów; sandek Jakób Fluhr",
      "source": "Archiwum Narodowe w Krakowie, via UC Irvine Jewish Kraków image service",
      "evidence_source_contains": "Podgórze Jewish births 1895, akt 267 (scan"
+    },
+    {
+     "src": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "thumb": "media/archives/krakow_1903_birth_337_wolf_leib_paternity_detail.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9719853?_Jednostka_delta=1&_Jednostka_cur=61",
+     "caption": "Kraków Jewish births 1903 no. 337 (rotated for reading): Wolf Leib, born 27 Apr 1903 at Plac Wolnica 6; mother \"Reizel Urbach z Chrzanowa, córka Samuela Urbacha … i żony jego Sprynzy\"; remarks: \"Oświadczam, że jestem ojcem tego dziecka\", signed Nuchem Flühr, father (scan 61)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
     }
    ]
   },
