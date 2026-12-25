@@ -2291,7 +2291,7 @@
     },
     {
       "id": "alona",
-      "name": "Alona Helman née Urbach",
+      "name": "Alona Halmon née Urbach",
       "hebrew": "אלונה הלמון לבית אורבך",
       "other_names": [],
       "sex": "F",
@@ -2329,7 +2329,7 @@
     },
     {
       "id": "israel_helman",
-      "name": "Israel Helman",
+      "name": "Israel Halmon",
       "hebrew": "ישראל הלמון",
       "other_names": [],
       "sex": "M",
@@ -2360,7 +2360,7 @@
     },
     {
       "id": "helman_sapir",
-      "name": "Sapir Helman",
+      "name": "Sapir Halmon",
       "hebrew": "ספיר הלמון",
       "other_names": [],
       "sex": "",
@@ -2391,7 +2391,7 @@
     },
     {
       "id": "helman_shani",
-      "name": "Shani Helman",
+      "name": "Shani Halmon",
       "hebrew": "שני הלמון",
       "other_names": [],
       "sex": "",
@@ -2422,7 +2422,7 @@
     },
     {
       "id": "helman_arael",
-      "name": "Arael Helman",
+      "name": "Arael Halmon",
       "hebrew": "אראל הלמון",
       "other_names": [],
       "sex": "",
@@ -2453,7 +2453,7 @@
     },
     {
       "id": "helman_tamir",
-      "name": "Tamir Helman",
+      "name": "Tamir Halmon",
       "hebrew": "תמיר הלמון",
       "other_names": [],
       "sex": "",
@@ -2484,7 +2484,7 @@
     },
     {
       "id": "helman_shoham",
-      "name": "Shoham Helman",
+      "name": "Shoham Halmon",
       "hebrew": "שהם הלמון",
       "other_names": [],
       "sex": "",
@@ -2515,7 +2515,7 @@
     },
     {
       "id": "helman_eyal",
-      "name": "Eyal Helman",
+      "name": "Eyal Halmon",
       "hebrew": "אייל הלמון",
       "other_names": [],
       "sex": "",
@@ -13007,16 +13007,6 @@
         {
           "text": "Mendel",
           "id": "menachem_mendel_zinger"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-25T10:25:41Z",
-      "text": "Correction: the Hebrew spelling of the Helman family name is הלמון, not הלמן.",
-      "links": [
-        {
-          "text": "Helman",
-          "id": "alona"
         }
       ]
     }
