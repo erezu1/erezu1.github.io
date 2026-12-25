@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T01:20:14Z",
+    "updated": "2026-12-25T01:21:19Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -9131,13 +9131,13 @@
         "date": "1915-01-13",
         "place": "Kraków, ul. Starowiślna 36"
       },
-      "father": null,
-      "mother": null,
+      "father": "mojzesz_flur",
+      "mother": "neche_fingerhut",
       "spouse": "beile_frisch",
       "relation": "",
       "confidence": "probable",
       "occupation": "Iron merchant in Bochnia (1908); former merchant, Kraków (1915)",
-      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Possible brother: Józef (Yosef) Flor, born 1855, also an iron-shop owner in Bochnia, killed in 1940. His daughter Sara Monderer's Page of Testimony (1956) gives his parents as \"unknown\", so the link is unproven. His daughter Henia, aged 8, died in Kraków in 1904. Children with Beile found in the Bochnia registers: Hirsch (1877–1893), Chawe (1879), Israel (1880–81), Schulim (1881), the twins Abraham and Berisch (1883) and, later, Dobe Niche (1885) and Isaak (1889); several died young. Nuchem (c. 1870) is not in the surviving Bochnia birth books. A candidate set of parents: Süskind and Cypre Flur, dealers in Tarnów, whose son Markus Wolf Flur of Tarnów married in Bochnia in 1882. The witness Schaje Herstein was his father-in-law and was later godfather to Jakób's daughter Dobe Niche (1885). This is a hypothesis only.",
+      "notes": "Probably Nuchem's father. Not yet proven by a record naming Nuchem's parents; the case is circumstantial but strong: Jakób was sandek at Nuchem's son's circumcision in 1896; Jakób and Beile died in 1915–16 at ul. Starowiślna 36, Kraków, where Nuchem and Reizel lived in 1930; Jakób and Beile's marriage was religious-only, so their children were registered as Frisch with \"natural father Jakób Fluhr\", the same pattern Nuchem followed; and Beile was about 24 when Nuchem was born in Bochnia in 1870. Buried at the Miodowa cemetery, Kraków (section 21, row 1, grave 48, as \"Jankiew Fluhr\"; the stone, not yet read, would give his father's name). Possibly a son of the Tarnów Flur clan (Samuel Dawid Flur and Chwula née Silber), unproven. Probable younger brother: Józef (Yosef) Flor of Bochnia (b. c.1852–55), an iron-shop owner by the salt mine, married to Mindel (or Rivka née Baradovitz), nine children; killed in Bochnia in 1940 in a struggle with two Germans (Yad Vashem Pages 5626832, read from the scan, and 414284). Same rare trade, the right age gap, and both brothers named a daughter Doba Nicha in 1885/1887, pointing to a recently deceased common ancestor of that name. Likely, not proven. His 1915 death act and Beile's 1916 act were re-read in every column: this register gives parents only for children, so neither names parents. Tarnów link weakened: Chwula née Silber (b. c.1827) is too young to be his mother. Possible brother: Józef (Yosef) Flor, born 1855, also an iron-shop owner in Bochnia, killed in 1940. His daughter Sara Monderer's Page of Testimony (1956) gives his parents as \"unknown\", so the link is unproven. His daughter Henia, aged 8, died in Kraków in 1904. Children with Beile found in the Bochnia registers: Hirsch (1877–1893), Chawe (1879), Israel (1880–81), Schulim (1881), the twins Abraham and Berisch (1883) and, later, Dobe Niche (1885) and Isaak (1889); several died young. Nuchem (c. 1870) is not in the surviving Bochnia birth books. A candidate set of parents: (disproved) Süskind and Cypre Flur, dealers in Tarnów, whose son Markus Wolf Flur of Tarnów married in Bochnia in 1882. The witness Schaje Herstein was his father-in-law and was later godfather to Jakób's daughter Dobe Niche (1885). This is a hypothesis only. The Tarnów hypothesis that Süskind and Cypre Flur were his parents is ruled out: Süskind was born in 1837, only about eight years before Jakób. Süskind's own parents, Mojżesz Flur and Neche née Fingerhut, are instead the likely parents of Jakób (see their cards). Possible brother Józef Flor was probably a son of Mojżesz's brother Samuel Dawid Flur and Chwula née Silber: Józef named children Moses (1885) and Chwula (1892), and his son Mordche married Samuel Dawid's granddaughter Serl in 1904.",
       "events": [
         {
           "date": "1885-07-30",
@@ -9968,7 +9968,7 @@
         "place": "Bochnia"
       },
       "death": {
-        "date": "1893",
+        "date": "1893-05-23",
         "place": "Bochnia"
       },
       "father": "jakob_fluhr",
@@ -9981,6 +9981,14 @@
       "events": [],
       "sources": [],
       "evidence": [
+        {
+          "source": "ANK, Bochnia Jewish deaths 1890-1900, sygn. 29/4228/0/-/11 (szukajwarchiwach unit 3058316), Blatt 56, 1893 akt 27 (left page scan 228, right page scan 230); ind",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/3058316?_Jednostka_delta=1&_Jednostka_cur=228",
+          "match": "document",
+          "claim": "Hirsch (Fluhr) Frisch, illegitimate son of Jakób Fluhr, iron dealer, and Beila Frisch, died at Bochnia no. 107 on 23 May 1893, aged 16",
+          "data": "Read from the full-size scans, all columns. Akt 27: inspection card 24 May (maja) 1893, no. 118, Dr Oświęcimsky; died at 8 o'clock [evening], 23 May 1893, Bochnia no. 107; buried 25 May 1893, Bochnia; 'Hirsch (Fluhr) Frisch, wolny, nieślubny syn Jakóba Fluhra handlarza żelaza i Beili Frisch w Bochni' (Hirsch (Fluhr) Frisch, single, illegitimate son of Jakób Fluhr, iron dealer, and Beila Frisch, of Bochnia); residence Bochnia 107; male; aged 16; single; cause pneumonia crouposa. Right-page crop: bochnia_deaths_1893_akt27_hirsch_fluhr_right_age16_pneumonia.jpg.",
+          "reason": "Confirms that the index's 'Flohr/Frisch Hirsch' is Jakób and Beile's son Hirsch, born 1877. He died on 23 May 1893 at Bochnia no. 107, aged 16, of croupous pneumonia. The act names only the parents (the form gives no grandparents for the deceased)."
+        },
         {
           "source": "ANK · Bochnia Jewish births index 1877–1882 (29/4228/0/-/37)",
           "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/42322626?_Jednostka_delta=1&_Jednostka_cur=11",
@@ -10134,6 +10142,250 @@
           "reason": "A third act naming Beile's parents, and the earliest. It puts Rubin Frisch's death before Sept 1883 and Chaja Ester at Kopaliny in 1883. It gives no remark naming Jakób's parents."
         }
       ]
+    },
+    {
+      "id": "mojzesz_flur",
+      "name": "Mojżesz (Moses) Flur",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1812",
+        "place": "Tarnów"
+      },
+      "death": {
+        "date": "1888-06-18",
+        "place": "Tarnów"
+      },
+      "father": "markus_flur",
+      "mother": "lea_flur",
+      "spouse": "neche_fingerhut",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "Iron-goods merchant, Tarnów",
+      "notes": "Possible father of Jakób Fluhr (likely, not proven). Jakób was an iron dealer like Mojżesz and his father; Jakób named a daughter Dobe Niche in 1885, after Neche, who had died in 1880; and the father-in-law of Mojżesz's grandson Markus Wolf Flur was godfather to Jakób's daughter in 1885. Jakób's own birth (c. 1845) is not in the Tarnów birth index for 1838–49. Mojżesz's known son: Süskind Flur, born Tarnów 20 Mar 1837 (births no. 3153), who married Cypre Preger. His brother Samuel Dawid Flur (c. 1819–1891), also an iron merchant in Tarnów, is probably the father of Józef Flor of Bochnia.",
+      "events": [
+        {
+          "date": "1837-03-20",
+          "place": "Tarnów",
+          "type": "event",
+          "text": "Son Süskind born (godfather Salomon Fingerhut)"
+        },
+        {
+          "date": "1888-06-18",
+          "place": "Tarnów",
+          "type": "death",
+          "text": "Died at Zabłocie no. 40, aged 76"
+        }
+      ],
+      "sources": [
+        "ank_tarnow"
+      ],
+      "evidence": [
+        {
+          "source": "ANK Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów 1887-1895, sygn. 33/276/0/-/52 (szukajwarchiwach unit 5",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199?_Jednostka_delta=1&_Jednostka_cur=32",
+          "match": "document",
+          "claim": "Mojżesz Flur, former iron-goods merchant, died in Tarnów 18 Jun 1888 aged 76, widower, \"son of Markus Flur, iron-goods merchant, and Lea Flur\" (I checked the scan)",
+          "data": "Read from the full-size scan, all columns. Akt 147: inspection card Tarnów 18 June (czerwca) 1888, no. 399, Dr Metzger; died at 2 at night (w nocy), 18 June 1888, Tarnów, przedmieście Zabłocie no. 40; buried 20 June 1888, Tarnów, Jewish cemetery; 'Mojżesz Flur, były kupiec towarów żelaznych, syn Markusa Flura kupca towarów żelaznych i Ley Flur w Tarnowie' (Mojżesz Flur, former merchant in iron goods, son of Markus Flur, merchant in iron goods, and Lea Flur, of Tarnów); residence Tarnów, Zabłocie no. 40; male; aged 76; widower (wdowiec); cause wiąd starczy (senile decay). Full-row crop: tarnow_deaths_1888_akt147_mojzesz_flur_full_row_age76_widower.jpg.",
+          "reason": "This is the husband of Neche née Fingerhut (d. 1880; he is a widower in 1888, she was 'wife of Mojżesz Flur, dealer in old iron') and the father of Süsskind (b. 1837, 'Moses Flor and Neche'). His parents, Markus Flur (d. Tarnów 7 May 1848, aged 76) and Lea (d. Tarnów 2 Jan 1860, aged 75, 'Markus'), are the oldest Flurs in the Tarnów registers, so the act ties the round-1 'Marcus Flur' to this family by document. The trade runs through three generations: Markus, merchant in iron goods; Mojżesz, former merchant in iron goods (also 'dealer in old iron'); and in Bochnia, Jakób, 'iron dealer', and Józef, owner of an iron shop. With Neche's death in 1880 matching the daughters Dobe Niche (Jakób, 1"
+        }
+      ]
+    },
+    {
+      "id": "neche_fingerhut",
+      "name": "Neche Flur née Fingerhut",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "c. 1812",
+        "place": "Tarnów"
+      },
+      "death": {
+        "date": "1880-07-24",
+        "place": "Tarnów"
+      },
+      "father": "salomon_fingerhut",
+      "mother": "mala_fingerhut",
+      "spouse": "mojzesz_flur",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "",
+      "notes": "Wife of Mojżesz Flur. Possible mother of Jakób Fluhr, who named a daughter Dobe Niche in 1885. The JRI index wrongly reads her father as Mojżesz; the scan shows she was the daughter of Salomon Fingerhut.",
+      "events": [
+        {
+          "date": "1880-07-24",
+          "place": "Tarnów",
+          "type": "death",
+          "text": "Died at Tarnów no. 65, aged 68"
+        }
+      ],
+      "sources": [
+        "ank_tarnow"
+      ],
+      "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów 1877-1880, sygn. 33/276/0/-/5",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832197?_Jednostka_delta=1&_Jednostka_cur=220",
+          "match": "document",
+          "claim": "Neche Flur, wife of Mojżesz Flur, dealer in old iron, died in Tarnów 24 Jul 1880 aged 68, \"daughter of Salomon Fingerhut, assessor of the rabbinate, and Mala Fingerhut\" (I checked the scan)",
+          "data": "Read from the full-size scan, all columns. Akt 294: inspection card Tarnów 25 July 1880, no. 694, Dr Metzger; died at 12 noon [w południe], 24 July (lipca) 1880, Tarnów miasto no. 65; buried 26 July 1880, Tarnów, Jewish cemetery [zamiejski cmentarz izraelicki]; 'Neche Flur, żona Mojżesza Flura, handlarz starem żelazem, córka Salomona Fingerhuta, assesora rabinatu i Mali Fingerhut w Tarnowie' (Neche Flur, wife of Mojżesz Flur, dealer in old [scrap] iron; daughter of Salomon Fingerhut, assessor of the rabbinate, and Mala Fingerhut, of Tarnów); residence Tarnów miasto 65; female; aged 68; married (zamężna); cause czerwonka (dysentery).",
+          "reason": "Corrects the JRI index (which reads 'Mojżesz' as her father and 'Salomon Fingerhut' as spouse): Neche was née Fingerhut and the WIFE of Mojżesz Flur, a scrap-iron dealer in Tarnów. She is the mother of Süsskind Flur (b. Tarnów 20 Mar 1837, parents Moses and Neche, witness Salomon Fingerhut = her father), and so the paternal grandmother of Markus Wolf Flur, who married in Bochnia in 1882. Three things tie her to Jakób and Józef of Bochnia: (1) the family trade, iron (Jakób 'iron dealer', Józef 'iron shop'); (2) she died in July 1880, and both Jakób (1885, Dobe Niche) and Józef (1887, Doba Nicha) named daughters 'Niche/Nicha' within seven years, as is done for a dead grandmother; (3) her age ("
+        }
+      ]
+    },
+    {
+      "id": "markus_flur",
+      "name": "Markus (Marcus) Flur",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "c. 1772",
+        "place": ""
+      },
+      "death": {
+        "date": "1848",
+        "place": "Tarnów"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "lea_flur",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "Iron-goods merchant, Tarnów",
+      "notes": "Head of the Tarnów Flur iron-trading family. Father of Mojżesz (c. 1812–1888) and Samuel Dawid (c. 1819–1891), both named as his sons in their death acts. Died in Tarnów in 1848 aged 76 (JRI index).",
+      "events": [],
+      "sources": [
+        "ank_tarnow"
+      ],
+      "evidence": [
+        {
+          "source": "ANK Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów 1887-1895, sygn. 33/276/0/-/52 (szukajwarchiwach unit 5",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199?_Jednostka_delta=1&_Jednostka_cur=32",
+          "match": "document",
+          "claim": "Named as father in his son Mojżesz's 1888 death act: \"Markus Flur, iron-goods merchant\"",
+          "data": "Read from the full-size scan, all columns. Akt 147: inspection card Tarnów 18 June (czerwca) 1888, no. 399, Dr Metzger; died at 2 at night (w nocy), 18 June 1888, Tarnów, przedmieście Zabłocie no. 40; buried 20 June 1888, Tarnów, Jewish cemetery; 'Mojżesz Flur, były kupiec towarów żelaznych, syn Markusa Flura kupca towarów żelaznych i Ley Flur w Tarnowie' (Mojżesz Flur, former merchant in iron goods, son of Markus Flur, merchant in iron goods, and Lea Flur, of Tarnów); residence Tarnów, Zabłocie no. 40; male; aged 76; widower (wdowiec); cause wiąd starczy (senile decay). Full-row crop: tarnow_deaths_1888_akt147_mojzesz_flur_full_row_age76_widower.jpg.",
+          "reason": "This is the husband of Neche née Fingerhut (d. 1880; he is a widower in 1888, she was 'wife of Mojżesz Flur, dealer in old iron') and the father of Süsskind (b. 1837, 'Moses Flor and Neche'). His parents, Markus Flur (d. Tarnów 7 May 1848, aged 76) and Lea (d. Tarnów 2 Jan 1860, aged 75, 'Markus'), are the oldest Flurs in the Tarnów registers, so the act ties the round-1 'Marcus Flur' to this family by document. The trade runs through three generations: Markus, merchant in iron goods; Mojżesz, former merchant in iron goods (also 'dealer in old iron'); and in Bochnia, Jakób, 'iron dealer', and Józef, owner of an iron shop. With Neche's death in 1880 matching the daughters Dobe Niche (Jakób, 1"
+        },
+        {
+          "source": "ANK Oddział w Tarnowie, Izraelicki Okręg Metrykalny Tarnów, Księga zgonów 1887-1895, sygn. 33/276/0/-/52 (szukajwarchiwach unit 5832199), scan 215 (folio 212), ",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199?_Jednostka_delta=1&_Jednostka_cur=215",
+          "match": "document",
+          "claim": "Named as father in his son Samuel Dawid's 1891 death act",
+          "data": "Read from the full-size scan, all columns. Akt 323: inspection card Tarnów 5 December (grudnia) 1891, no. 813, Dr Metzger; died at 10 in the evening (wieczór), 4 December 1891, Tarnów, przedmieście Zawale no. 166; buried 6 December 1891, Tarnów, Jewish cemetery; 'Samuel Dawid Flur, kupiec towarów żelaznych, syn Markusa Flura kupca towarów żelaznych i Ley Flur w Tarnowie' (Samuel Dawid Flur, merchant in iron goods, son of Markus Flur, merchant in iron goods, and Lea Flur, of Tarnów); residence Zawale 166; male; aged 72; married (żonaty; his wife Chwula née Silber had died in Jan 1890, so either he remarried or the column is in error); cause rak żołądka (stomach cancer). Full-row crop: tarnow_deaths_1891_akt323_samuel_dawid_flur_full_row_age72.jpg.",
+          "reason": "Documents that Samuel Dawid Flur (husband of Chwula née Silber, father of Chaskel Markus, Hersch, Süsskind Nissen, Benjamin Wolf, Leie and Malka) was a brother of Mojżesz Flur: both acts give the same parents, Markus Flur, iron-goods merchant, and Lea, of Tarnów. So the Tarnów Flurs are a single iron-trading family descended from Markus (c.1772-1848) and Lea (c.1785-1860). Jakób and Józef Fluhr of Bochnia, both iron dealers, almost certainly belong to it as grandsons of Markus. Which brother was the father of each is not documented. Naming clues: Józef named a son Moses in 1885, while Mojżesz was still alive, and a daughter Chwula in Jan 1892, two years after Chwula née Silber died; his son "
+        }
+      ]
+    },
+    {
+      "id": "lea_flur",
+      "name": "Lea Flur",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "",
+        "place": ""
+      },
+      "death": {
+        "date": "1860",
+        "place": "Tarnów"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "markus_flur",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "",
+      "notes": "Wife of Markus Flur; named as mother in the death acts of Mojżesz (1888) and Samuel Dawid (1891). Probably the Lea Flur who died in Tarnów in 1860 (JRI index).",
+      "events": [],
+      "sources": [
+        "ank_tarnow"
+      ],
+      "evidence": [
+        {
+          "source": "ANK Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów 1887-1895, sygn. 33/276/0/-/52 (szukajwarchiwach unit 5",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199?_Jednostka_delta=1&_Jednostka_cur=32",
+          "match": "document",
+          "claim": "Named as mother in her son Mojżesz's 1888 death act",
+          "data": "Read from the full-size scan, all columns. Akt 147: inspection card Tarnów 18 June (czerwca) 1888, no. 399, Dr Metzger; died at 2 at night (w nocy), 18 June 1888, Tarnów, przedmieście Zabłocie no. 40; buried 20 June 1888, Tarnów, Jewish cemetery; 'Mojżesz Flur, były kupiec towarów żelaznych, syn Markusa Flura kupca towarów żelaznych i Ley Flur w Tarnowie' (Mojżesz Flur, former merchant in iron goods, son of Markus Flur, merchant in iron goods, and Lea Flur, of Tarnów); residence Tarnów, Zabłocie no. 40; male; aged 76; widower (wdowiec); cause wiąd starczy (senile decay). Full-row crop: tarnow_deaths_1888_akt147_mojzesz_flur_full_row_age76_widower.jpg.",
+          "reason": "This is the husband of Neche née Fingerhut (d. 1880; he is a widower in 1888, she was 'wife of Mojżesz Flur, dealer in old iron') and the father of Süsskind (b. 1837, 'Moses Flor and Neche'). His parents, Markus Flur (d. Tarnów 7 May 1848, aged 76) and Lea (d. Tarnów 2 Jan 1860, aged 75, 'Markus'), are the oldest Flurs in the Tarnów registers, so the act ties the round-1 'Marcus Flur' to this family by document. The trade runs through three generations: Markus, merchant in iron goods; Mojżesz, former merchant in iron goods (also 'dealer in old iron'); and in Bochnia, Jakób, 'iron dealer', and Józef, owner of an iron shop. With Neche's death in 1880 matching the daughters Dobe Niche (Jakób, 1"
+        }
+      ]
+    },
+    {
+      "id": "salomon_fingerhut",
+      "name": "Salomon Fingerhut",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "M",
+      "birth": {
+        "date": "",
+        "place": ""
+      },
+      "death": {
+        "date": "",
+        "place": ""
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "mala_fingerhut",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "Assessor of the rabbinate, Tarnów",
+      "notes": "Named in his daughter Neche's 1880 death act as \"assessor of the rabbinate\" in Tarnów (a member of the rabbinical court). Godfather at his grandson Süskind Flur's birth in 1837.",
+      "events": [],
+      "sources": [
+        "ank_tarnow"
+      ],
+      "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów 1877-1880, sygn. 33/276/0/-/5",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832197?_Jednostka_delta=1&_Jednostka_cur=220",
+          "match": "document",
+          "claim": "Named as father, \"assessor of the rabbinate\", in his daughter Neche's 1880 death act",
+          "data": "Read from the full-size scan, all columns. Akt 294: inspection card Tarnów 25 July 1880, no. 694, Dr Metzger; died at 12 noon [w południe], 24 July (lipca) 1880, Tarnów miasto no. 65; buried 26 July 1880, Tarnów, Jewish cemetery [zamiejski cmentarz izraelicki]; 'Neche Flur, żona Mojżesza Flura, handlarz starem żelazem, córka Salomona Fingerhuta, assesora rabinatu i Mali Fingerhut w Tarnowie' (Neche Flur, wife of Mojżesz Flur, dealer in old [scrap] iron; daughter of Salomon Fingerhut, assessor of the rabbinate, and Mala Fingerhut, of Tarnów); residence Tarnów miasto 65; female; aged 68; married (zamężna); cause czerwonka (dysentery).",
+          "reason": "Corrects the JRI index (which reads 'Mojżesz' as her father and 'Salomon Fingerhut' as spouse): Neche was née Fingerhut and the WIFE of Mojżesz Flur, a scrap-iron dealer in Tarnów. She is the mother of Süsskind Flur (b. Tarnów 20 Mar 1837, parents Moses and Neche, witness Salomon Fingerhut = her father), and so the paternal grandmother of Markus Wolf Flur, who married in Bochnia in 1882. Three things tie her to Jakób and Józef of Bochnia: (1) the family trade, iron (Jakób 'iron dealer', Józef 'iron shop'); (2) she died in July 1880, and both Jakób (1885, Dobe Niche) and Józef (1887, Doba Nicha) named daughters 'Niche/Nicha' within seven years, as is done for a dead grandmother; (3) her age ("
+        }
+      ]
+    },
+    {
+      "id": "mala_fingerhut",
+      "name": "Mala Fingerhut",
+      "hebrew": "",
+      "other_names": [],
+      "sex": "F",
+      "birth": {
+        "date": "",
+        "place": ""
+      },
+      "death": {
+        "date": "",
+        "place": ""
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "salomon_fingerhut",
+      "relation": "",
+      "confidence": "possible",
+      "occupation": "",
+      "notes": "Named as mother in her daughter Neche Flur's 1880 death act.",
+      "events": [],
+      "sources": [
+        "ank_tarnow"
+      ],
+      "evidence": [
+        {
+          "source": "Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów 1877-1880, sygn. 33/276/0/-/5",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832197?_Jednostka_delta=1&_Jednostka_cur=220",
+          "match": "document",
+          "claim": "Named as mother in her daughter Neche's 1880 death act",
+          "data": "Read from the full-size scan, all columns. Akt 294: inspection card Tarnów 25 July 1880, no. 694, Dr Metzger; died at 12 noon [w południe], 24 July (lipca) 1880, Tarnów miasto no. 65; buried 26 July 1880, Tarnów, Jewish cemetery [zamiejski cmentarz izraelicki]; 'Neche Flur, żona Mojżesza Flura, handlarz starem żelazem, córka Salomona Fingerhuta, assesora rabinatu i Mali Fingerhut w Tarnowie' (Neche Flur, wife of Mojżesz Flur, dealer in old [scrap] iron; daughter of Salomon Fingerhut, assessor of the rabbinate, and Mala Fingerhut, of Tarnów); residence Tarnów miasto 65; female; aged 68; married (zamężna); cause czerwonka (dysentery).",
+          "reason": "Corrects the JRI index (which reads 'Mojżesz' as her father and 'Salomon Fingerhut' as spouse): Neche was née Fingerhut and the WIFE of Mojżesz Flur, a scrap-iron dealer in Tarnów. She is the mother of Süsskind Flur (b. Tarnów 20 Mar 1837, parents Moses and Neche, witness Salomon Fingerhut = her father), and so the paternal grandmother of Markus Wolf Flur, who married in Bochnia in 1882. Three things tie her to Jakób and Józef of Bochnia: (1) the family trade, iron (Jakób 'iron dealer', Józef 'iron shop'); (2) she died in July 1880, and both Jakób (1885, Dobe Niche) and Józef (1887, Doba Nicha) named daughters 'Niche/Nicha' within seven years, as is done for a dead grandmother; (3) her age ("
+        }
+      ]
     }
   ],
   "sources": [
@@ -10245,6 +10497,12 @@
       "id": "apkielce_pinczow",
       "title": "Archiwum Państwowe w Kielcach · Pińczów Jewish civil registers (fond 21/2341), scans on szukajwarchiwach.gov.pl",
       "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/15276739",
+      "type": "archive"
+    },
+    {
+      "id": "ank_tarnow",
+      "title": "National Archive in Kraków, Tarnów branch: Jewish civil registers (szukajwarchiwach.gov.pl)",
+      "url": "https://www.szukajwarchiwach.gov.pl/",
       "type": "archive"
     }
   ],
@@ -11536,6 +11794,36 @@
         {
           "text": "Reizel",
           "id": "reizel_urbach"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T01:21:19Z",
+      "text": "Flur: two possible generations further back, in Tarnów. Mojżesz Flur, an iron-goods merchant (d. 1888, aged 76), was the son of Markus and Lea Flur, and his wife Neche (d. 1880) was the daughter of Salomon Fingerhut, assessor of the rabbinate, and Mala (both death acts read). Jakób Fluhr, also an iron dealer, named a daughter Dobe Niche in 1885, after Neche, so Mojżesz and Neche are likely Jakób's parents, though no record names them as such. The earlier idea of Süskind and Cypre Flur is ruled out: Süskind was their son, born 1837. Also: Hirsch Fluhr, Jakób and Beile's son, died in Bochnia in 1893 aged 16.",
+      "links": [
+        {
+          "text": "Mojżesz Flur",
+          "id": "mojzesz_flur"
+        },
+        {
+          "text": "Markus and Lea Flur",
+          "id": "markus_flur"
+        },
+        {
+          "text": "Neche",
+          "id": "neche_fingerhut"
+        },
+        {
+          "text": "Salomon Fingerhut",
+          "id": "salomon_fingerhut"
+        },
+        {
+          "text": "Jakób Fluhr",
+          "id": "jakob_fluhr"
+        },
+        {
+          "text": "Hirsch Fluhr",
+          "id": "hirsch_fluhr"
         }
       ]
     }
