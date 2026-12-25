@@ -371,7 +371,12 @@
      "caption": "Gravestone of Israel Alexander Katz (d. 1985) and Rivka Katz daughter of Shalom (d. 2000), Netanya (small thumbnail; full photo on BillionGraves)",
      "source": "BillionGraves, photo 2015 (thumbnail hotlinked)"
     }
-   ]
+   ],
+   "portrait": {
+    "src": "media/archives/israel_katz_sayb1945_portrait.jpg",
+    "caption": "Israel Katz, portrait from \"The Jew in South Africa\" (1945), p. 47",
+    "credit": "The Jew in South Africa (1945), via JewishGen"
+   }
   },
   "shlomo": {
    "portrait": {
@@ -2149,6 +2154,59 @@
      "evidence_source_contains": "Yad Vashem · Page of Testimony #671759 (submitted by Shalom Yaakov Zinger, brother)"
     }
    ]
+  },
+  "yishai": {
+   "images": [
+    {
+     "link": "https://www.izkor.gov.il/%D7%99%D7%A9%D7%99-%D7%90%D7%9C%D7%99%D7%A7%D7%99%D7%9D%20%D7%90%D7%95%D7%A8%D7%91%D7%9A/en_dd98f20c77894240d4293f67b7e84768",
+     "caption": "Official memorial page: Sgt. Yishai Elyakim Urbach, Yizkor (Israel Ministry of Defense)",
+     "source": "Yizkor, Israel Ministry of Defense",
+     "evidence_source_contains": "Yizkor, Israel Ministry of Defense memorial site"
+    },
+    {
+     "src": "media/archives/yishai_urbach_portrait_idf.jpg",
+     "thumb": "media/archives/yishai_urbach_portrait_idf.jpg",
+     "link": "https://www.kan.org.il/content/kan-news/defense/900670/",
+     "caption": "Sgt. Yishai Elyakim Urbach (2004–2025)",
+     "source": "IDF Spokesperson release photo (צילום: אתר צה\"ל), as published by Arutz Sheva and Kan",
+     "evidence_source_contains": ""
+    },
+    {
+     "link": "https://www.inn.co.il/news/668432",
+     "caption": "IDF announcement and funeral details, Arutz Sheva, 9 May 2025",
+     "source": "Arutz Sheva (Hebrew)",
+     "evidence_source_contains": "Arutz Sheva, 9 May 2025: IDF announcement"
+    },
+    {
+     "link": "https://www.kan.org.il/content/kan-news/defense/900670/",
+     "caption": "\"Yishai married Yuval two months before he fell\", Kan News, 14 May 2025",
+     "source": "Kan News (Hebrew)",
+     "evidence_source_contains": "Kan News, 14 May 2025"
+    },
+    {
+     "link": "https://www.israelnationalnews.com/news/408144",
+     "caption": "Funeral: over a thousand mourners, Israel National News, 11 May 2025",
+     "source": "Israel National News",
+     "evidence_source_contains": "Israel National News, 11 May 2025: funeral"
+    },
+    {
+     "link": "https://www.kan.org.il/content/kan-news/local/945690/",
+     "caption": "His father on the IDF's corrected account, Kan News, 27 Aug 2025",
+     "source": "Kan News (Hebrew)",
+     "evidence_source_contains": "Kan News, 27 Aug 2025"
+    },
+    {
+     "link": "https://www.israelnationalnews.com/news/409681",
+     "caption": "Mishnah completed in his memory by Midreshet Nishmat, June 2025",
+     "source": "Israel National News",
+     "evidence_source_contains": "Israel National News, June 2025: Mishnah completed in his memory"
+    }
+   ],
+   "portrait": {
+    "src": "media/archives/yishai_urbach_portrait_idf.jpg",
+    "caption": "Sgt. Yishai Elyakim Urbach (2004–2025)",
+    "credit": "IDF Spokesperson"
+   }
   },
   "eliezer_katz": {
    "images": [
