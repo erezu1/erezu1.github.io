@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T01:27:54Z",
+    "updated": "2026-12-25T01:28:34Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -6468,11 +6468,14 @@
         "date": "c. 1837",
         "place": "Wólka Mędrzechowska"
       },
-      "death": null,
+      "death": {
+        "date": "before Sep 1918",
+        "place": ""
+      },
       "father": "izak_susskind",
       "mother": "freida_susskind",
       "confidence": "confirmed",
-      "notes": "Wife of Eliyahu Kamp; named as mother on the Pages of Testimony for her children Dvora Zinger and Berish Kampf. Her daughter Dobra named her first surviving daughter Freida (1904), probably after Lea's mother Freida Süsskind. Her mother is \"Freide\" in 1866 and 1899 but \"Ryfke\" in 1863. Possible brother: Mendel Süsskind of Wólka Mędrzechowska (children died 1869, 1874), unproven.",
+      "notes": "Wife of Eliyahu Kamp; named as mother on the Pages of Testimony for her children Dvora Zinger and Berish Kampf. Her daughter Dobra named her first surviving daughter Freida (1904), probably after Lea's mother Freida Süsskind. Her mother is \"Freide\" in 1866 and 1899 but \"Ryfke\" in 1863. Possible brother: Mendel Süsskind of Wólka Mędrzechowska (children died 1869, 1874), unproven. She had died by September 1918, when her great-granddaughter Lea Eisland was named after her (Tarnów births 1918 no. 169).",
       "events": [
         {
           "date": "1899-02",
@@ -7030,7 +7033,7 @@
       "father": null,
       "mother": null,
       "confidence": "possible",
-      "notes": "Recorded as Golde, wife of Shmuel son of Izrael, in the Linkuva family list of 1908; mother of Moisei and Gene (1883, 1886). Her maiden name is not indexed. Her maiden name is still unknown: she and Shmuel married c.1866–67, and the Linkuva marriages for 1867–68 are the only years missing from the index (all 772 indexed records were read). The Linkuva death index skips 1893–1921 (except 1897), and Golde was alive in 1908, so her death act, which would name her father, is not indexed.",
+      "notes": "Recorded as Golde, wife of Shmuel son of Izrael, in the Linkuva family list of 1908; mother of Moisei and Gene (1883, 1886). Her maiden name is not indexed. Her maiden name is still unknown: she and Shmuel married c.1866–67, and the Linkuva marriages for 1867–68 are the only years missing from the index (all 772 indexed records were read). The Linkuva death index skips 1893–1921 (except 1897), and Golde was alive in 1908, so her death act, which would name her father, is not indexed. None of the 24 indexed Linkuva deaths of women named Golde (1866–1929) is hers.",
       "events": [],
       "sources": [
         "yadvashem"
@@ -7350,7 +7353,7 @@
       "relation": "4th-great-grandfather (father of Eliyahu Kamp)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Named as Eliasz Kampf's father in the 1899 Szczucin marriage registration. Named as Eliasz's father (Josel/Josek/Joseph) in four Szczucin birth entries, 1861–66. He had died by Nov 1861, when a grandson was named Josek after him. Weak candidate: Abraham Josel Kampf, died Szczucin 18 Oct 1857 aged 48 (house no. 45). No other child of Josel appears in the Szczucin births of 1858–67. Round 3: the Szczucin births 1849–57 and marriages 1850–62, read page by page, are incomplete fair copies that give no grandparents before 1858, and no child of Josel appears in them. Zalman (Selman) Kampf of Szczucin was a son of Isak and Itte Kampf, not of Józef (three birth scans re-read); Itte died in 1863 aged 63. Isak may have been Józef's brother. The Yad Vashem \"Jozef Kampf b. 1868\" is Isak's grandson. No Süsskind father of Israel and Izaak appears in any Kraków-region record before 1850. A possible father: Nüssel Kampf of Szczucin, a man, died 6 Jan 1855 aged 71 (b. c. 1784). Eliasz named a daughter Beile Niessel in 1868, after him and Beile, perhaps. This rests on the naming pattern only. Gabriel Kampf \"of Odmęt\" (d. 1857, aged 52) may be another relative; Eliasz ran the Odmęt inn in 1863.",
+      "notes": "Named as Eliasz Kampf's father in the 1899 Szczucin marriage registration. Named as Eliasz's father (Josel/Josek/Joseph) in four Szczucin birth entries, 1861–66. He had died by Nov 1861, when a grandson was named Josek after him. Weak candidate: Abraham Josel Kampf, died Szczucin 18 Oct 1857 aged 48 (house no. 45). No other child of Josel appears in the Szczucin births of 1858–67. Round 3: the Szczucin births 1849–57 and marriages 1850–62, read page by page, are incomplete fair copies that give no grandparents before 1858, and no child of Josel appears in them. Zalman (Selman) Kampf of Szczucin was a son of Isak and Itte Kampf, not of Józef (three birth scans re-read); Itte died in 1863 aged 63. Isak may have been Józef's brother. The Yad Vashem \"Jozef Kampf b. 1868\" is Isak's grandson. No Süsskind father of Israel and Izaak appears in any Kraków-region record before 1850. A possible father: Nüssel Kampf of Szczucin, a man, died 6 Jan 1855 aged 71 (b. c. 1784). Eliasz named a daughter Beile Niessel in 1868, after him and Beile, perhaps. This rests on the naming pattern only. Gabriel Kampf \"of Odmęt\" (d. 1857, aged 52) may be another relative; Eliasz ran the Odmęt inn in 1863. He had died by June 1902, when his great-grandson Izak Józef Balsam was named after him.",
       "events": [],
       "sources": [
         "jri_szczucin"
@@ -7459,7 +7462,7 @@
       "relation": "4th-great-grandfather (father of Lea Kamp)",
       "confidence": "probable",
       "occupation": "",
-      "notes": "Named as Leja Süsskind's father in the 1899 Szczucin marriage registration; of Wólka Mędrzechowska. Of Wólka (Wola) Mędrzechowska in every record; probably still alive in 1877, judging by his grandchildren's names. The other Süsskind family of the district, Israel (d. 1856 aged 58) and Mirel of Zabrnie, with children Hersch, Gürtel and Pinches, may be related (Israel could be Izaak's brother), but no record links them.",
+      "notes": "Named as Leja Süsskind's father in the 1899 Szczucin marriage registration; of Wólka Mędrzechowska. Of Wólka (Wola) Mędrzechowska in every record; probably still alive in 1877, judging by his grandchildren's names. The other Süsskind family of the district, Israel (d. 1856 aged 58) and Mirel of Zabrnie, with children Hersch, Gürtel and Pinches, may be related (Israel could be Izaak's brother), but no record links them. He had died by June 1902, when his great-grandson Izak Józef Balsam was named after him.",
       "events": [],
       "sources": [
         "jri_szczucin"
@@ -7811,14 +7814,17 @@
         "date": "1868",
         "place": "Szczucin"
       },
-      "death": null,
+      "death": {
+        "date": "1891-11-14",
+        "place": "Szczucin"
+      },
       "father": "eliyahu_kamp",
       "mother": "lea_kamp",
       "spouse": null,
       "relation": "Great-great-grand-aunt (Dvora Kamp's sibling)",
       "confidence": "confirmed",
       "occupation": "",
-      "notes": "",
+      "notes": " Very probably the \"Beile Nusel, wife of Majer Balsam\" who died in Szczucin on 14 Nov 1891 aged 22, of consumption (deaths 1891 no. 20, scan read). A year later Majer had a child with her younger sister Rojza. The death act does not name her parents, so the identification rests on name, age and the later marriage.",
       "events": [],
       "sources": [
         "jri_szczucin"
@@ -7831,6 +7837,14 @@
           "claim": "Beile Niessel KAMPF (sibling of Dvora)",
           "data": "KAMPF Beile Niessel 1868 B 16 (mother Leje ZÜSSKIND) | parents Elias/Eliasz & Lea/Leja",
           "reason": "Parents named Elias/Eliasz + Lea/Leja (Züsskind) Kampf in Szczucin."
+        },
+        {
+          "source": "Szczucin Jewish deaths 1891, no. 20",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845498?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=11",
+          "match": "likely",
+          "claim": "Beile Nusel, wife of Majer Balsam, died 14 Nov 1891 aged 22",
+          "data": "Read from the scan. No. 20 (death inspection card 15/11 1891, Dr Rudnicki): died 8 a.m., 14 listopada (November) 1891, Szczucin; buried 15 Nov 1891, Szczucin. 'Beile Nusel żona Majora [Majera] Balsama, wyrobnik w Szczucinie', female, aged 22, married; cause 'suchoty' (consumption). The parents are not named.",
+          "reason": "Beile Niessel Kampf, daughter of Eliasz and Leja, was born in Szczucin in 1868, so she was 23 in November 1891; the rare double name Beile Nusel/Niessel matches. A year later (Dec 1892) the same Majer Balsam had a child with her younger sister Rojza (b. 1870). So Beile Niessel married Majer Balsam, died of consumption on 14 Nov 1891, and the widower then married her sister, a common pattern. Her parents are not written in the death entry, so the identification rests on the name, the age, the hus"
         }
       ]
     },
@@ -7853,7 +7867,7 @@
       "relation": "Great-great-grand-aunt (Dvora Kamp's sibling)",
       "confidence": "confirmed",
       "occupation": "",
-      "notes": " She married a Balsam and lived in Tarnów. Her children's Tarnów births (c. 1890–1910) may give her mother Laja's maiden name and parents.",
+      "notes": " She married a Balsam and lived in Tarnów. Her children's Tarnów births (c. 1890–1910) may give her mother Laja's maiden name and parents. Her husband was Majer Balsam (probably b. 1867, son of Dawid and Hencie Balsam), a labourer in Szczucin in 1891–92 and a merchant in Mielec by 1902. Their children: Feiga Reizel (b. Szczucin 14 Dec 1892, at no. 145, the house where Frida was born in 1904; Eliasz Kampf signed as witness), Dawid Naftali (1894), Izak Józef (b. 24 Jun 1902, named after both great-grandfathers, Izak Süsskind and Józef Kampf) and Simon (1905, Tarnów). Feiga Reizel married Markus Dawid Eisland (alias Baum), a printer in Rzeszów, in 1917; their daughter Lea, born in Tarnów in Sept 1918, was named after Lea Kampf née Süsskind.",
       "events": [
         {
           "date": "1932-07-22",
@@ -7881,6 +7895,22 @@
           "claim": "Raize KAMPF (sibling of Dvora)",
           "data": "KAMPF Raize 1870 B 25 | parents Elias/Eliasz & Lea/Leja",
           "reason": "Parents named Elias/Eliasz + Lea/Leja (Züsskind) Kampf in Szczucin."
+        },
+        {
+          "source": "Szczucin Jewish births 1892, no. 26",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845519?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=13",
+          "match": "document",
+          "claim": "Feiga Reizel, daughter of Majer Balsam, labourer, and \"Rojza, daughter of Eliasz and Leja Kampf\", merchant, Szczucin no. 145; witness Eliasz Kampf (I checked the scan)",
+          "data": "Read from the scan, every column. No. 26: born 14 grudnia (December) 1892, Szczucin house no. 145; named 17 Dec 1892, Szczucin no. 145. Child: Feiga Reizel, female, illegitimate (nieślubne: religious marriage only). Father: 'Majer Balsam, wyrobnik, w Szczucinie'. Mother: 'Rojza córka Eliasza i Leji Kampf, kupiec, w Szczucinie'. Kumów (witnesses): M. Büttner and Eliasz Kampf. Midwife: Feiga Mansdorf. Remarks: none.",
+          "reason": "Names Rojza's parents as Eliasz and Leja Kampf, the grandfather Eliasz signs as witness, and the house is no. 145, the Kampf house in which Frida was born in 1904. Rojza's husband was Majer Balsam. The mother is not given with her maiden name (Süsskind), and Leja's parents are not named, so no new generation."
+        },
+        {
+          "source": "Szczucin Jewish births 1902, no. 19",
+          "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5845499?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=19",
+          "match": "document",
+          "claim": "Izak Józef, son of Majer Balsam of Mielec and Rojza, daughter of Eliasz and Lea Kampf",
+          "data": "Read from the scan. No. 19: born 24 czerwca (June) 1902, Szczucin house no. 147; circumcised 1 lipca (July) 1902, Szczucin. Child: Izak Józef, male, illegitimate. Father: 'Majer Balzam, kupiec, w Mielcu' (merchant in Mielec). Mother: 'Rojza córka Eliasza i Lea Kampf, kupcy, w Szczucinie'. Kumów/sandek: Rabbi Isak Horowitz and Chaim Kampf. Mohel: Markus Büttner (with Paltiel? Grossfater). Midwife: Jerowa.",
+          "reason": "A second child of Majer Balsam and Rojza, daughter of Eliasz and Lea Kampf. By 1902 Majer was a merchant living in Mielec, which explains why few of their children appear in the Szczucin books. The boy was named Izak Józef, after both great-grandfathers: Izak Süsskind (Lea's father) and Józef Kampf (Eliasz's father). This suggests Izak Süsskind had died by June 1902."
         }
       ],
       "other_names": [
@@ -11850,6 +11880,40 @@
         {
           "text": "Józef Fluhr",
           "id": "jakob_fluhr"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T01:28:34Z",
+      "text": "Kampf: Rojza Kampf's husband was Majer Balsam, and their daughter Feiga Reizel was born in 1892 in the Szczucin house where Frida was later born; Eliasz Kampf signed the entry (scan checked). Beile Niessel Kampf was probably Majer's first wife, who died in 1891 aged 22. A 1902 grandson named Izak Józef shows that both Izak Süsskind and Józef Kampf had died by then, and a 1918 great-granddaughter named Lea shows that Lea Kampf had died by then.",
+      "links": [
+        {
+          "text": "Rojza Kampf",
+          "id": "kampf_raize"
+        },
+        {
+          "text": "Frida",
+          "id": "frida"
+        },
+        {
+          "text": "Eliasz Kampf",
+          "id": "eliyahu_kamp"
+        },
+        {
+          "text": "Beile Niessel Kampf",
+          "id": "kampf_beile_niessel"
+        },
+        {
+          "text": "Izak Süsskind",
+          "id": "izak_susskind"
+        },
+        {
+          "text": "Józef Kampf",
+          "id": "jozef_kampf"
+        },
+        {
+          "text": "Lea Kampf",
+          "id": "lea_kamp"
         }
       ]
     }
