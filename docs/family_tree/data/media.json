@@ -1659,6 +1659,14 @@
      "evidence_source_contains": "Szczucin PSA Fond 375"
     },
     {
+     "src": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+     "thumb": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832129?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=24",
+     "caption": "Tarnów deaths 1932 no. 123: Rojza Balsam, daughter of Eliasz and Laja Kampf, aged 60",
+     "source": "Tarnów civil register, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Tarnów civil deaths 1932"
+    },
+    {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
      "thumb": "https://assets.yadvashem.org/image/upload/w_400/f_auto/q_auto/v1/remote_media/arch1_yadvashem/04031700_308_2875/67.jpg",
      "link": "https://collections.yadvashem.org/en/names/1994849",
@@ -2057,6 +2065,14 @@
      "caption": "Marriage register, Szczucin 1902 no. 3, 16 Sep 1902: Mendel Singer of Pińczów, son of Szymon and Beila Marjem née Laks, and Dobra Kampf, daughter of Eliasz and Lea (detail, names marked in red)",
      "source": "Polish State Archives (Archiwum Narodowe w Krakowie, Oddział w Tarnowie), via szukajwarchiwach.gov.pl",
      "evidence_source_contains": "Szczucin PSA Fond 375"
+    },
+    {
+     "src": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+     "thumb": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832129?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=24",
+     "caption": "Tarnów deaths 1932 no. 123: Rojza Balsam, daughter of Eliasz and Laja Kampf, aged 60",
+     "source": "Tarnów civil register, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Tarnów civil deaths 1932"
     },
     {
      "src": "https://assets.yadvashem.org/image/upload/w_1600/f_auto/q_auto/v1/remote_media/arch1_yadvashem/24020946_214_1474/58.jpg",
@@ -2837,6 +2853,18 @@
      "caption": "Bochnia births index 1877–1882, letter F: the Fluhr/Frisch children of Jakob and Beile",
      "source": "Archiwum Narodowe w Krakowie 29/4228",
      "evidence_source_contains": "Bochnia Jewish births index 1877"
+    }
+   ]
+  },
+  "kampf_raize": {
+   "images": [
+    {
+     "src": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+     "thumb": "media/archives/tarnow_1932_death_123_rojza_balsam_daughter_of_eliasz_and_laja_kampf.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832129?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=24",
+     "caption": "Tarnów deaths 1932 no. 123: Rojza Balsam, daughter of Eliasz and Laja Kampf, aged 60",
+     "source": "Tarnów civil register, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Tarnów civil deaths 1932"
     }
    ]
   }
