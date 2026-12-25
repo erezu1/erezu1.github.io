@@ -670,11 +670,30 @@
     // The clusters are packed like the branches: each as close below the ones before as
     // their outlines allow, column by column (a cluster of old generations tucks in beside a
     // cluster of young ones). The largest go first; little ones fill the gaps at the end.
-    const subs = ch.units.map(lay).sort((a, b) => (b.items.length >= 3) - (a.items.length >= 3));
+    // Clusters go in family-line order (the four lines as the legend lists them: father's
+    // father's, father's mother's, mother's father's, mother's mother's), each by the line most
+    // of its people belong to; clusters on no line, and little ones, come after.
+    const lineRank = (sub) => {
+      const cnt = new Map();
+      for (const it of sub.items) { const ln = homeLine(it.id); if (ln) cnt.set(ln, (cnt.get(ln) || 0) + 1); }
+      const top = [...cnt].sort((x, y) => y[1] - x[1])[0];
+      const i = top ? LINE_IDS.findIndex((l) => String(l) === String(top[0])) : -1;
+      return i < 0 ? 99 : i;
+    };
+    const ranked = ch.units.map(lay).map((s) => ({ s, big: s.items.length >= 3, r: lineRank(s) }))
+      .sort((a, b) => (b.big - a.big) || (a.r - b.r) || (b.s.items.length - a.s.items.length));
+    const subs = ranked.map((x) => x.s);
     const all = new Map(), clusters = [], small = { ids: [], cont: new Map() };
-    for (const sub of subs) {
+    // each line's clusters start below everything drawn for the lines before it (within a
+    // line they may tuck in beside each other)
+    let prevRank = null, floor = -Infinity;
+    for (const [i, sub] of subs.entries()) {
+      const rk = ranked[i].big ? ranked[i].r : 100;
+      if (all.size && rk !== prevRank) floor = Math.max(...[...all.values()].map((e) => e.hi)) + FAM * 2;
+      prevRank = rk;
       let off = all.size ? shiftFor(all, sub, sub.items.length >= 3 ? FAM : SIB) : 0;
       if (off === -Infinity) off = 0;
+      if (floor > -Infinity) off = Math.max(off, floor - Math.min(...[...sub.cont.values()].map((e) => e.lo)));
       merge(all, sub, off);
       for (const it of sub.items) {
         const n = ch.nodes.get(ch.firstKey.get(it.id));
