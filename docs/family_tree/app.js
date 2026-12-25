@@ -295,7 +295,8 @@
     view: { x: 40, y: 80, k: 1 }, viewAnim: null, userMoved: false, fitAll: false,
     selected: null, selectedKey: null, panelMode: null,
     showRelatives: localStorage.getItem('tree.relatives') !== '0',
-    mode: localStorage.getItem('tree.mode') === 'fan' ? 'fan' : 'pedigree',
+    // the address decides the view (#view=fan&person=…); a bare address keeps the last tree view
+    mode: initialMode(),
     lod: 'full',
     online: null, firstLoad: true,
     media: {}, mediaText: null, fanBounds: null,
@@ -1009,7 +1010,7 @@
     syncRelBtn();
   }
 
-  function centerOn(key) {
+  function centerOn(key, force = false) {
     const box = stageBox();
     const bottomSheet = isPhone() && document.body.classList.contains('panel-open');
     const cy = bottomSheet ? box.h * 0.17 : box.h / 2;
@@ -1019,7 +1020,7 @@
       const bb = el.getBBox();
       const k = state.view.k, v = state.view;
       const sx = v.x + (bb.x + bb.width / 2) * k, sy = v.y + (bb.y + bb.height / 2) * k;
-      if (!bottomSheet && sx > 40 && sx < box.w - 40 && sy > 70 && sy < box.h - 40) return; // already in view
+      if (!force && !bottomSheet && sx > 40 && sx < box.w - 40 && sy > 70 && sy < box.h - 40) return; // already in view
       animateView({ k, x: box.w / 2 - (bb.x + bb.width / 2) * k, y: cy - (bb.y + bb.height / 2) * k });
       return;
     }
@@ -1353,6 +1354,14 @@
   }
 
   // ------------------------------------------------------------------ header, overview, lines, log
+
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('#home-link');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    history.pushState(null, '', location.pathname + '#view=pedigree');
+    location.reload();
+  });
 
   function renderHeader() {
     const d = state.data, meta = (d && d.meta) || {};
@@ -1945,8 +1954,9 @@
     if (el && state.panelMode === 'person' && state.selected) el.replaceWith(mapPill(state.selected));
   }
   function showInTree(id) {
-    setMode('pedigree');
-    select(id, { center: true, push: true });
+    if (state.selected !== id) select(id, { fromHistory: true });
+    history.pushState({ mode: 'pedigree' }, '', hashFor({ view: 'pedigree', person: id }));
+    setMode('pedigree', { noHash: true });   // centres the open card's person
   }
 
   function renderPanel() {
@@ -2095,7 +2105,29 @@
     for (const el of state.els.values()) el.classList.remove('selected');
     applyFocus();
     if (state.mode === 'map') scheduleMapOverlay();
-    if (!opts.fromHistory) history.replaceState({ mode: state.mode }, '', location.pathname + location.search);
+    if (!opts.fromHistory) history.replaceState({ mode: state.mode }, '', location.pathname + location.search + hashFor({}));
+  }
+
+  // ------------------------------------------------------------------ address: #view=…&person=… / &place=…
+  // (a function declaration, and no outer consts: it runs while `state` is being built)
+  function parseHash(h = location.hash) {
+    const VIEWS = ['pedigree', 'fan', 'map'];
+    const q = new URLSearchParams(String(h).replace(/^#/, ''));
+    const v = q.get('view'), place = q.get('place') || null, person = q.get('person') || null;
+    // old links: a place implies the map, anything else the pedigree
+    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person ? 'pedigree' : null), place, person, explicit: VIEWS.includes(v) };
+  }
+  function hashFor({ view = state.mode, person = null, place = null } = {}) {
+    let h = '#view=' + view;
+    if (place) h += '&place=' + encodeURIComponent(place);
+    else if (person) h += '&person=' + encodeURIComponent(person);
+    return h;
+  }
+  function initialMode() {
+    const v = parseHash().view;
+    if (v === 'fan' || v === 'pedigree') return v;
+    if (v === 'map') return 'pedigree';      // the map opens once the data is in
+    return localStorage.getItem('tree.mode') === 'fan' ? 'fan' : 'pedigree';
   }
 
   function select(id, opts = {}) {
@@ -2111,7 +2143,7 @@
     $('panel-body').scrollTop = 0;
     $('panel').classList.remove('scrolled');
     openPanel();
-    if (!opts.fromHistory) history[opts.push ? 'pushState' : 'replaceState']({ mode: state.mode }, '', '#person=' + encodeURIComponent(id));
+    if (!opts.fromHistory) history[opts.push ? 'pushState' : 'replaceState']({ mode: state.mode }, '', hashFor({ person: id }));
     if (state.mode === 'map') { setJourney(id, { fit: true }); return; }
     if (!opts.center && key) setTimeout(() => ensureVisible(key), 60);
     if (opts.center) {
@@ -2296,18 +2328,17 @@
 
     if (state.firstLoad) {
       fitView(false, true);
-      const m = location.hash.match(/^#person=(.+)$/);
-      if (m) { const id = decodeURIComponent(m[1]); if (state.model.byId.has(id)) select(id); }
+      // restore the view from the address, then the person or place
+      const hp = parseHash();
+      const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
+      if (hp.place) openPlace(hp.place, { replace: true });
+      else {
+        if (hp.view === 'map') setMode('map', { noHash: true });
+        if (pid) select(pid);
+        history.replaceState({ mode: state.mode }, '', hashFor({ person: pid }));
+      }
     } else if (!state.userMoved && state.mode !== 'map') {
       fitView(true, !state.fitAll);
-    }
-    if (state.firstLoad) {
-      const mp = location.hash.match(/^#place=(.+)$/);
-      if (mp) openPlace(decodeURIComponent(mp[1]), { replace: true });
-      else if (history.state && history.state.mode === 'map' && state.mode !== 'map') {
-        setMode('map');
-        if (state.selected) setJourney(state.selected, { fit: true });
-      }
     }
     if (document.body.classList.contains('panel-open')) {
       if (state.panelMode === 'sources') renderSourcesPanel();
@@ -2402,6 +2433,11 @@
     const prev = state.mode;
     state.mode = mode;
     if (mode !== 'map') localStorage.setItem('tree.mode', mode);
+    // switching views rewrites the address in place (no new history entry)
+    if (!opts.fromHistory && !opts.noHash) {
+      const hp = parseHash();
+      history.replaceState({ ...(history.state || {}), mode }, '', hashFor({ view: mode, person: hp.person, place: mode === 'map' ? hp.place : null }));
+    }
     document.body.classList.toggle('mode-fan', mode === 'fan');
     document.body.classList.toggle('mode-map', mode === 'map');
     $('view-pedigree').setAttribute('aria-pressed', String(mode === 'pedigree'));
@@ -2419,8 +2455,20 @@
     if (prev === 'map') { state.journey = null; setPeek(false); if (state.panelMode === 'place') closePanel({ fromHistory: !!opts.fromHistory }); }
     if (!state.chart) return;
     if (mode === 'fan') renderFan(); else fanLayer.textContent = '';
-    applyFocus();
     updateGenLabels();
+    // With a person's card open, that person becomes the focus of the tree view.
+    const pid = state.panelMode === 'person' && document.body.classList.contains('panel-open') ? state.selected : null;
+    if (pid && state.model && state.model.byId.has(pid)) {
+      const key = (state.selectedKey && state.targets.has(state.selectedKey) ? state.selectedKey : null) || state.chart.firstKey.get(pid) || null;
+      state.selectedKey = key;
+      for (const el of state.els.values()) el.classList.toggle('selected', el.dataset.id === pid);
+      applyFocus();
+      fitView(false);
+      state.userMoved = true; state.fitAll = false;
+      if (key) setTimeout(() => centerOn(key, true), 60);
+      return;
+    }
+    applyFocus();
     state.userMoved = false; state.fitAll = true;
     fitView(true);
   }
@@ -2913,7 +2961,7 @@
   function placeAnchor(id, text) {
     const pl = placeById(id);
     return H('a', {
-      class: 'place-link', href: '#place=' + encodeURIComponent(id), title: `Show ${pl ? pl.name : 'this place'} on the map`,
+      class: 'place-link', href: '#view=map&place=' + encodeURIComponent(id), title: `Show ${pl ? pl.name : 'this place'} on the map`,
       onclick: (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); openPlace(id, { peek: state.mode !== 'map' }); },
     }, text);
   }
@@ -2994,7 +3042,7 @@
       const seg = t.slice(r.start, r.end);
       if (r.kind === 'person') {
         out.push(inert ? H('span', { class: 'log-plink', 'data-pid': r.id }, seg)
-          : H('a', { class: 'log-plink', href: '#person=' + encodeURIComponent(r.id), title: `Open ${displayName(state.model.byId.get(r.id))}`,
+          : H('a', { class: 'log-plink', href: hashFor({ person: r.id }), title: `Open ${displayName(state.model.byId.get(r.id))}`,
             onclick: (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); closeRailOnPhone(); select(r.id, { center: true, push: true }); } }, seg));
       } else {
         out.push(inert ? H('span', { class: 'place-link', 'data-place': r.id }, seg) : placeAnchor(r.id, seg));
@@ -3664,7 +3712,7 @@
   function openPlace(id, opts = {}) {
     const pl = placeById(id);
     if (!pl) return;
-    if (state.mode !== 'map') setMode('map');
+    if (state.mode !== 'map') setMode('map', { noHash: true });
     state.panelMode = 'place';
     state.placeSel = id;
     state.selected = null; state.selectedKey = null;
@@ -3676,7 +3724,7 @@
     $('panel').classList.remove('scrolled');
     openPanel();
     setPeek(!!opts.peek);
-    if (!opts.fromHistory) history[opts.replace ? 'replaceState' : 'pushState']({ mode: 'map' }, '', '#place=' + encodeURIComponent(id));
+    if (!opts.fromHistory) history[opts.replace ? 'replaceState' : 'pushState']({ mode: 'map' }, '', hashFor({ view: 'map', place: id }));
     if (opts.fly !== false) setTimeout(() => flyToPlace(id, opts.members), 30);
     scheduleMapOverlay();
   }
@@ -3781,9 +3829,9 @@
   }
 
   function showOnMap(pid) {
-    history.pushState({ mode: 'map' }, '', '#person=' + encodeURIComponent(pid));
+    history.pushState({ mode: 'map' }, '', hashFor({ view: 'map', person: pid }));
     setPeek(true);
-    setMode('map');
+    setMode('map', { noHash: true });
     setJourney(pid, { fit: true });
   }
   // Phones: lower the bottom sheet to a peek (drag head and name) so the map shows.
@@ -3915,14 +3963,13 @@
   window.addEventListener('popstate', (e) => {
     if (!state.model) return;
     const hs = e.state || {};
-    const h = location.hash;
-    let m;
-    if ((m = h.match(/^#place=(.+)$/))) { openPlace(decodeURIComponent(m[1]), { fromHistory: true }); return; }
-    if (hs.mode && hs.mode !== state.mode) setMode(hs.mode, { fromHistory: true });
-    if ((m = h.match(/^#person=(.+)$/))) {
-      const id = decodeURIComponent(m[1]);
-      if (state.model.byId.has(id)) select(id, { center: true, fromHistory: true });
-    } else closePanel({ fromHistory: true });
+    const hp = parseHash();
+    if (hp.place) { openPlace(hp.place, { fromHistory: true }); return; }
+    const view = hp.view || hs.mode || 'pedigree';
+    const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
+    if (!pid && document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
+    if (view !== state.mode) setMode(view, { fromHistory: true });
+    if (pid) select(pid, { center: true, fromHistory: true });
   });
 
   window.addEventListener('resize', () => { if (mapShown()) scheduleMapOverlay(); });
