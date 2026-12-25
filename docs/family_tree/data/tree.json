@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T09:48:16Z",
+    "updated": "2026-12-25T09:53:31Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -921,6 +921,14 @@
           "claim": "Context: in 1940 most refugees in Bolechów who refused Soviet citizenship were deported to Siberia by special train, the event the family document describes. The family is not named",
           "data": "Narrative: most refugees who had fled the Germans to Bolechów, and refused Soviet citizenship, were deported to Siberia by special train (1940).",
           "reason": "The family is not named; the page describes the event the family document reports."
+        },
+        {
+          "source": "Arolsen Archives, post-war tracing cards (documents 103442577–103442579)",
+          "url": "https://www.jewishgen.org/databases/all/ (surname KAMPF phonetic + any field Szczucin)",
+          "match": "strong",
+          "claim": "Post-war record naming her parents",
+          "data": "\"Nomerbach / Singer / Oksenfeld, verh. Urbach\", born 29 Feb 1906 [sic] in Szczucin; parents Mendel and Deborah Kampf",
+          "reason": "Szczucin, 29 Feb and both parents match; the year is a clerk's slip for 1904."
         }
       ]
     },
@@ -1028,7 +1036,7 @@
       "spouse": "reizel_urbach",
       "relation": "father's father's father's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'. Parents (probable, Dec 2026): Jakób Fluhr and Beile née Frisch; see their records. His own 1870 Bochnia birth may be indexed under FRISCH; his death (Kraków 1937–42 volumes, not online) would name his parents. Round 2: his 1870 Bochnia birth (ANK fond 29/4228) is neither scanned nor indexed online, and his 1930 civil marriage was excused from showing birth certificates, so the link to Jakób and Beile stays circumstantial. A probable uncle, Józef Flor of Bochnia, is noted under Jakób. A weak lead: a newborn \"Fluhr\" with no parents written died in a Kraków clinic on 12 Jun 1905 (Kraków deaths 1905, act 280); it could have been a child of Nuchem and Reizel.",
+      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'. Parents (probable, Dec 2026): Jakób Fluhr and Beile née Frisch; see their records. His own 1870 Bochnia birth may be indexed under FRISCH; his death (Kraków 1937–42 volumes, not online) would name his parents. Round 2: his 1870 Bochnia birth (ANK fond 29/4228) is neither scanned nor indexed online, and his 1930 civil marriage was excused from showing birth certificates, so the link to Jakób and Beile stays circumstantial. A probable uncle, Józef Flor of Bochnia, is noted under Jakób. A weak lead: a newborn \"Fluhr\" with no parents written died in a Kraków clinic on 12 Jun 1905 (Kraków deaths 1905, act 280); it could have been a child of Nuchem and Reizel. His birth record is not online and very probably never existed in civil form: at his 1930 civil marriage he and Reisla were both excused by the voivodeship from producing birth certificates (\"Dyspensa od przedstawienia metryk urodzin\", L. Ad. VI-55/1930), and his birth is given as \"allegedly in Bochnia, 21 Apr 1870\". The 1870 Bochnia main birth book does not survive online; the supplementary 1870–71 books have no entry for him. The parents Jakób Fluhr and Beile Frisch therefore remain probable (iron trade, the sandek role, the shared house at Starowiślna 36, naming), not proven. The record that would settle it is his Kraków death act (1937–42), not yet scanned. His son Zeev's gravestone calls him \"Nachum HaLevi\": the family were Levites.",
       "events": [
         {
           "date": "1910",
@@ -1336,23 +1344,29 @@
     },
     {
       "id": "zeev_flor",
-      "name": "Zeev Flor",
-      "hebrew": "זאב פלור",
+      "name": "Zeev Yehuda Flor (Fluhr)",
+      "hebrew": "הרב זאב יהודה פלוהר הלוי",
       "other_names": [
-        "Wolf Leib Urbach (1910 census)"
+        "Wolf Leib Urbach (1910 census)",
+        "Wolf Leib Urbach",
+        "Zeev Flor",
+        "זאב יהודה פלוהר"
       ],
       "sex": "M",
       "birth": {
         "date": "1903-04-27",
         "place": "Kraków, Plac Wolnica 6"
       },
-      "death": null,
+      "death": {
+        "date": "1963-10-04",
+        "place": "Haifa; buried Hof HaCarmel cemetery"
+      },
       "father": "chaim_nachum_flor",
       "mother": "reizel_urbach",
-      "spouse": "chana_flor",
+      "spouse": "chana_fluhr",
       "relation": "great-grand-uncle (Jacob's paternal uncle)",
       "confidence": "confirmed",
-      "notes": "Great-grand-uncle (jacob's paternal uncle). Described as 'Jacob's uncle on his father's side'; he is not in the tree diagram. His parentage is confirmed by his 1903 birth act (father Nachem Flühr, mother Reizel Urbach). The 1910 census gives b. 28 Apr 1903. [Shorashim p. 15]",
+      "notes": "Great-grand-uncle (jacob's paternal uncle). Described as 'Jacob's uncle on his father's side'; he is not in the tree diagram. His parentage is confirmed by his 1903 birth act (father Nachem Flühr, mother Reizel Urbach). The 1910 census gives b. 28 Apr 1903. [Shorashim p. 15] His gravestone at Hof HaCarmel, Haifa reads \"Rabbi Zeev Yehuda Fluhr, son of Nachum HaLevi\", died 16 Tishrei 5724 (4 Oct 1963) \"in his 60th year\", which fits his 1903 birth. The stone carries the Levite pitcher: Nuchem Fluhr's line were Levites. It calls him husband, father and grandfather.",
       "events": [
         {
           "date": "1939-40",
@@ -1365,6 +1379,12 @@
           "place": "Kraków, ul. Berka Joselewicza 9 (Kazimierz)",
           "type": "census",
           "text": "Listed as Wolf Leib Urbach in his mother Rozalia Urbach's household"
+        },
+        {
+          "date": "1963-10-04",
+          "place": "Haifa",
+          "type": "death",
+          "text": "Died (16 Tishrei 5724); buried at Hof HaCarmel"
         }
       ],
       "sources": [
@@ -1402,8 +1422,17 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-uncle (Jacob's paternal uncle)"
+        },
+        {
+          "source": "GRAVEZ, Hof HaCarmel cemetery, Haifa, plot ה row 48 no. 53",
+          "url": "https://gravez.me/en/deceased/61F069E3-E029-491E-9D45-5C9AC62A2F13",
+          "match": "strong",
+          "claim": "Death, Hebrew name, Levite, his father's name",
+          "data": "פ\"נ · [Levite pitcher] · בעלי אבינו וסבנו היקר · הרב זאב יהודה פלוהר ב\"ר נחום הלוי ז\"ל · נפטר ט\"ז תשרי תשכ\"ד · בשנת 60 לחייו",
+          "reason": "Zeev Yehuda = Wolf Leib; father Nachum; age fits b. 1903."
         }
-      ]
+      ],
+      "occupation": "Rabbi (so titled on his gravestone)"
     },
     {
       "id": "chana_flor",
@@ -6240,7 +6269,7 @@
       "spouse": "leah_klein",
       "relation": "2nd-great-grandfather (Yona's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images. The 1921 census gives his birth as May 1866 in Galicia, so he was a Galician immigrant to Ungvár. The village is faint; the best reading is Podkamień (Brody district), possibly Biały Kamień. Look there for Juta/Jotta births in the 1860s. A Jotte family of Podkamień supports the census reading: Dawid Jotte \"aus Podkamień\" (b. c. 1850) and Machle Schwadron had children at nearby Załoźce in 1877–1888, and Salamon Jotte and Sime Wolizer had a son in Podkamień in 1903 (scans read). They are probably Izrael's brothers or close kin. No Podkamień birth register from the 1860s survives, so Izrael's own birth cannot be found. He named a son Jozsef in 1891, so his father was probably a Yosef who had died by then. A Josef Jutte and Feige Ostern had sons in Tarnopol in 1867–69, a possible alternative. New route to his parents: his son Vilmos married Roza Katz (their son Lajos died at Oroszvég, Munkács, in Jan 1917, aged 7 months, JewishGen 1606/15/131), so Vilmos's civil marriage c. 1915 in Munkács should name Izrael and Léni as his parents. Vilmos is not under J in the Munkács marriage index 1908–25; the K section (Katz Roza) is still to read. Gesher Galicia adds a Załoźce child Sare Rachel Jotte (1890) and early Juttes at Brody (1820, 1825). Vilmos Jotta and Roza Katz's marriage is in neither the J nor the K section of the Munkács town marriage index 1908–25; it was probably registered at Oroszvég or Ungvár (on FamilySearch, which needs a login) or was religious only.",
+      "notes": "2nd-great-grandfather (yona's father). Haredi family of 8 (6 children), Ungvár; poor. [Shorashim p. 28, 29] The civil spelling was Jotta. The Ungvár index also lists Ignatz (1890, d. young), Jozsef (1891, d. infant) and Samuel (1894) Jotta, possibly his children; the index gives no parents. His parents are not named in any online record; the Orthodox Ungvár registers that would name them are not online. From the children's names his father may have been Yitzchak, Zev or Dov (Yosef and Shmuel may come from Leah's side). Lead: the 1921 Hungarian census sheets for Ungvár, Kapos utca (Hungaricana), should list the family at no. 27 with birth dates and places; not yet found among the 246 images. The 1921 census gives his birth as May 1866 in Galicia, so he was a Galician immigrant to Ungvár. The village is faint; the best reading is Podkamień (Brody district), possibly Biały Kamień. Look there for Juta/Jotta births in the 1860s. A Jotte family of Podkamień supports the census reading: Dawid Jotte \"aus Podkamień\" (b. c. 1850) and Machle Schwadron had children at nearby Załoźce in 1877–1888, and Salamon Jotte and Sime Wolizer had a son in Podkamień in 1903 (scans read). They are probably Izrael's brothers or close kin. No Podkamień birth register from the 1860s survives, so Izrael's own birth cannot be found. He named a son Jozsef in 1891, so his father was probably a Yosef who had died by then. A Josef Jutte and Feige Ostern had sons in Tarnopol in 1867–69, a possible alternative. New route to his parents: his son Vilmos married Roza Katz (their son Lajos died at Oroszvég, Munkács, in Jan 1917, aged 7 months, JewishGen 1606/15/131), so Vilmos's civil marriage c. 1915 in Munkács should name Izrael and Léni as his parents. Vilmos is not under J in the Munkács marriage index 1908–25; the K section (Katz Roza) is still to read. Gesher Galicia adds a Załoźce child Sare Rachel Jotte (1890) and early Juttes at Brody (1820, 1825). Vilmos Jotta and Roza Katz's marriage is in neither the J nor the K section of the Munkács town marriage index 1908–25; it was probably registered at Oroszvég or Ungvár (on FamilySearch, which needs a login) or was religious only. Search of the Galician registers for his 1866 birth: no Podkamień birth book survives before 1900 (Brody district), Brody births end in 1861 and Załoźce births begin in 1868, so his birth record cannot be read. A weak lead for his parents: Mindel Jutte, widow of Chaim Isel, died in Tarnopol in 1887 aged 55 (AGAD 300/1440, no. 375); Izrael named his first son Ignatz (Yitzchak/Isel) in 1890, which would fit a late father Chaim Isel. Nothing links them to Podkamień. The Tarnopol Jütte family of Josef and Feige née Austern (sons Jacob 1867, Salomon 1869, died 1871) is a different branch.",
       "events": [
         {
           "date": "1921-02",
@@ -7164,7 +7193,7 @@
       "father": "menachem_mendel_zinger",
       "mother": "dvora_kamp",
       "confidence": "probable",
-      "notes": "A brother of Frida not named in the family document. Married; lived in Mielec. Page of Testimony filed by his brother Shalom Yaakov Zinger. His Page of Testimony gives his age as 26 in 1942, which does not fit his 1907 birth (35).",
+      "notes": "A brother of Frida not named in the family document. Married; lived in Mielec. Page of Testimony filed by his brother Shalom Yaakov Zinger. His Page of Testimony gives his age as 26 in 1942, which does not fit his 1907 birth (35). His Page of Testimony says he was married and lived in Mielec, but names no wife or children; no record shows that any of his family survived.",
       "events": [
         {
           "date": "1942",
@@ -11115,6 +11144,45 @@
           "reason": "Corrects the JRI index (which reads 'Mojżesz' as her father and 'Salomon Fingerhut' as spouse): Neche was née Fingerhut and the WIFE of Mojżesz Flur, a scrap-iron dealer in Tarnów. She is the mother of Süsskind Flur (b. Tarnów 20 Mar 1837, parents Moses and Neche, witness Salomon Fingerhut = her father), and so the paternal grandmother of Markus Wolf Flur, who married in Bochnia in 1882. Three things tie her to Jakób and Józef of Bochnia: (1) the family trade, iron (Jakób 'iron dealer', Józef 'iron shop'); (2) she died in July 1880, and both Jakób (1885, Dobe Niche) and Józef (1887, Doba Nicha) named daughters 'Niche/Nicha' within seven years, as is done for a dead grandmother; (3) her age ("
         }
       ]
+    },
+    {
+      "id": "chana_fluhr",
+      "name": "Chana Fluhr",
+      "hebrew": "חנה פלוהר",
+      "sex": "F",
+      "birth": {
+        "date": "c. 1902",
+        "place": ""
+      },
+      "death": {
+        "date": "1992-03-07",
+        "place": "Haifa; buried Hof HaCarmel cemetery"
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "zeev_flor",
+      "relation": "Wife of Zeev Flor (great-grand-aunt by marriage)",
+      "confidence": "confirmed",
+      "notes": "Daughter of Yehuda and Rivka. Buried beside her husband Zeev Yehuda Fluhr; her stone reads \"my mother and our grandmother\".",
+      "sources": [],
+      "evidence": [
+        {
+          "source": "GRAVEZ, Hof HaCarmel cemetery, Haifa, plot ה row 48 no. 54",
+          "url": "https://gravez.me/en/deceased/BA38EE9C-B068-40A1-A121-473468CA928B",
+          "match": "strong",
+          "claim": "Death and parents",
+          "data": "חנה פלוהר ע\"ה · בת ר' יהודה ז\"ל · נפטרה ב' אדר ב' תשנ\"ב · בשנת 90 לחייה",
+          "reason": "Next grave to Zeev Yehuda Fluhr."
+        }
+      ],
+      "events": [
+        {
+          "date": "1992-03-07",
+          "place": "Haifa",
+          "type": "death",
+          "text": "Died (2 Adar II 5752); buried beside her husband"
+        }
+      ]
     }
   ],
   "sources": [
@@ -12767,6 +12835,70 @@
         {
           "text": "Noam",
           "id": "noam"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T09:49:27Z",
+      "text": "Flur: Nuchem's birth record will not be found. At his 1930 civil marriage he and Reisla were excused from producing birth certificates, and the marriage act gives his birth only as \"allegedly in Bochnia, 21 Apr 1870\". His parents Jakób Fluhr and Beile Frisch stay probable; his Kraków death act (1937–42, not online) would settle it.",
+      "links": [
+        {
+          "text": "Nuchem's",
+          "id": "chaim_nachum_flor"
+        },
+        {
+          "text": "Reisla",
+          "id": "reizel_urbach"
+        },
+        {
+          "text": "Jakób Fluhr",
+          "id": "jakob_fluhr"
+        },
+        {
+          "text": "Beile Frisch",
+          "id": "beile_frisch"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T09:49:46Z",
+      "text": "Yuta: Izrael Jota's 1866 birth can't be read, because no Podkamień birth register survives from before 1900. A weak lead for his parents is Chaim Isel and Mindel Jutte of Tarnopol (Mindel died in 1887); Izrael's first son was named Ignatz (Yitzchak), which would fit.",
+      "links": [
+        {
+          "text": "Izrael Jota",
+          "id": "azriel_yuta"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T09:52:15Z",
+      "text": "Zinger: the Szczucin birth index lists exactly seven children of Mendel Zinger and Dobra Kampf, so Frida had no siblings beyond those in the tree. Of them only Shalom Yaakov is known to have survived. Three Arolsen post-war tracing cards record Frida as \"Singer / Oksenfeld, married Urbach\", daughter of Mendel and Deborah Kampf.",
+      "links": [
+        {
+          "text": "Frida",
+          "id": "frida"
+        },
+        {
+          "text": "Shalom Yaakov",
+          "id": "yaakov_zinger"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T09:53:31Z",
+      "text": "Flur: Zeev Flor (Wolf Leib, born Kraków 1903) is buried in Haifa as \"Rabbi Zeev Yehuda Fluhr, son of Nachum HaLevi\"; he died on 4 Oct 1963. The Levite pitcher on his stone shows that Nuchem Fluhr's family were Levites. His wife Chana, daughter of Yehuda, lies beside him (died 1992).",
+      "links": [
+        {
+          "text": "Zeev Flor",
+          "id": "zeev_flor"
+        },
+        {
+          "text": "Nuchem Fluhr's",
+          "id": "chaim_nachum_flor"
+        },
+        {
+          "text": "Chana",
+          "id": "chana_fluhr"
         }
       ]
     }

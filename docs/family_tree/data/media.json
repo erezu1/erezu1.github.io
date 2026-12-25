@@ -2047,6 +2047,14 @@
      "caption": "Gesher Galicia All Galicia Database: search results for Urbach (Kraków 1910 residents). Scan of the original register: members only",
      "source": "Gesher Galicia AGD (index free; register scans for members only)",
      "evidence_source_contains": "Gesher Galicia AGD · Kraków (Kazimierz) Jewish Residents 1910 (Kraków State Archive), record 739:938"
+    },
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/61/61F069E3-E029-491E-9D45-5C9AC62A2F13.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/61/61F069E3-E029-491E-9D45-5C9AC62A2F13.jpg",
+     "link": "https://gravez.me/en/deceased/61F069E3-E029-491E-9D45-5C9AC62A2F13",
+     "caption": "Headstone of Rabbi Zeev Yehuda Fluhr, son of Nachum HaLevi, d. 16 Tishrei 5724 (1963), Hof HaCarmel, Haifa",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ, Hof HaCarmel cemetery, Haifa, plot ה row 48 no. 53"
     }
    ]
   },
@@ -2377,6 +2385,18 @@
      "caption": "Headstone of Rachel Freida Leiman (Ostroff), daughter of Abba Natan, d. 28 Nisan 5738 (1978), Holon cemetery",
      "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
      "evidence_source_contains": "GRAVEZ – Hevra Kadisha Tel Aviv, Holon cemetery"
+    }
+   ]
+  },
+  "chana_fluhr": {
+   "images": [
+    {
+     "src": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Medium/BA/BA38EE9C-B068-40A1-A121-473468CA928B.jpg",
+     "thumb": "https://s3-eu-west-1.amazonaws.com/coridotombimages/Small/BA/BA38EE9C-B068-40A1-A121-473468CA928B.jpg",
+     "link": "https://gravez.me/en/deceased/BA38EE9C-B068-40A1-A121-473468CA928B",
+     "caption": "Headstone of Chana Fluhr, daughter of Yehuda, d. 2 Adar II 5752 (1992), Hof HaCarmel, Haifa",
+     "source": "GRAVEZ grave locator (Israeli Chevra Kadisha); headstone photo hotlinked",
+     "evidence_source_contains": "GRAVEZ, Hof HaCarmel cemetery, Haifa, plot ה row 48 no. 54"
     }
    ]
   },
