@@ -285,7 +285,7 @@
     if (g === 0 && ch) {
       const fp = ch.family ? state.model.byId.get(ch.focus) : ch.root.p;
       if (ch.family) return ch.root.id !== ch.focus && ch.root.children.length > 1 ? `${givenName(fp)} & siblings` : givenName(fp);
-      if (rerooted()) return givenName(fp);
+      return givenName(fp);
     }
     return short ? genLabelShort(g) : genLabel(g);
   }
@@ -1264,6 +1264,15 @@
     for (const el of existing.values()) el.remove();
   }
 
+  // Clicking a card in the pedigree or fan draws that person's tree (a history entry, so Back
+  // returns); in the family view it selects.
+  function openCard(el) {
+    const id = el.dataset.id, key = el.dataset.key.includes('~') ? null : el.dataset.key;
+    select(id, { key, snap: 'peek', fromHistory: (state.mode === 'pedigree' || state.mode === 'fan') && id !== rootId() });
+    if ((state.mode === 'pedigree' || state.mode === 'fan') && id !== rootId()) {
+      setRoot(id, state.mode);
+    }
+  }
   // pointer handling: one finger / mouse pans, two fingers pinch, a tap selects
   const pointers = new Map();
   let drag = null, pinch = null;
@@ -1327,7 +1336,7 @@
       svg.classList.remove('dragging');
       if (!drag.moved && e.type === 'pointerup') {
         const el = drag.target && drag.target.closest && drag.target.closest('[data-key]');
-        if (el) select(el.dataset.id, { key: el.dataset.key.includes('~') ? null : el.dataset.key, snap: 'peek' });
+        if (el) openCard(el);
         else closePanel();
       }
       drag = null;
@@ -1357,7 +1366,7 @@
     const el = e.target.closest && e.target.closest('[data-key]');
     if (el && (e.key === 'Enter' || e.key === ' ')) {
       e.preventDefault();
-      select(el.dataset.id, { key: el.dataset.key.includes('~') ? null : el.dataset.key });
+      openCard(el);
     }
   });
 
@@ -1770,7 +1779,7 @@
       items.push(H('button', {
         class: `cr${last ? ' cur' : ''}`, type: 'button', style: n.line ? `--lc: var(--l-${n.line})` : null,
         title: displayName(n.p), onclick: () => select(n.id, { key: k, center: true }),
-      }, k === 'r' && !rerooted() ? 'You' : shortName(n.p)));
+      }, shortName(n.p)));
     }
     const line = ch.nodes.get(fk).line;
     put(box, 
@@ -1849,11 +1858,10 @@
   // ------------------------------------------------------------------ side panel
 
   // Relationship to the default root, for a key of its pedigree (state.home).
-  function relationLabel(key) {
-    const ch = state.home;
+  function relationLabel(key, ch = state.home) {
     if (!ch || !key) return { title: '', lineage: '' };
     const segs = key.split('.').slice(1);
-    if (!segs.length) return { title: 'You', lineage: '' };
+    if (!segs.length) return { title: 'Root of this tree', lineage: '' };
     const n = ch.nodes.get(key);
     if (!n) return { title: '', lineage: '' };
     const sx = sexKey(n.p);
@@ -2428,8 +2436,10 @@
     state.root = root;
     closeHighlights();
     history.pushState({ mode }, '', hashFor({ view: mode, person }));
-    if (mode !== state.mode) setMode(mode, { noHash: true });
-    else refreshChart();
+    if (mode !== state.mode) {
+      setMode(mode, { noHash: true });
+      if (state.panelMode === 'person' && state.selected && document.body.classList.contains('panel-open')) renderPanel();
+    } else refreshChart();
     renderRootChip();
     syncRootPills();
   }
@@ -2442,7 +2452,7 @@
     applyFocus();
     updateGenLabels();
     renderRootChip();
-    syncRootPills();
+    if (state.panelMode === 'person' && state.selected && document.body.classList.contains('panel-open')) renderPanel();
     if (fit) { state.userMoved = false; state.fitAll = true; fitView(true); }
   }
 
@@ -2473,7 +2483,7 @@
       H('button', { type: 'button', class: 'rc-name', title: `Open ${displayName(rp)}`, onclick: () => select(rid, { center: true, push: true }) }, shortName(rp)),
       up ? H('button', { type: 'button', class: 'rc-act', title: `The family of ${shortName(m.byId.get(head))}'s parents`, onclick: () => setRoot(head, 'family') }, '↑ Up', H('span', { class: 'rc-long' }, ' a generation')) : null,
       H('button', { type: 'button', class: 'rc-act rc-back', title: `Back to ${hp ? displayName(hp) : 'the main'} pedigree`,
-        onclick: () => setRoot(null, fam ? 'pedigree' : state.mode) }, rerooted() ? `Back to ${homeName}` : 'Back to the pedigree'));
+        onclick: () => setRoot(null, fam ? 'pedigree' : state.mode) }, rerooted() ? 'Back to start' : 'Back to the pedigree'));
     if (!wasShown) updateGenLabels();
   }
 
@@ -2584,6 +2594,15 @@
   function relInfo(id, key) {
     const h = state.home;
     if (!h) return { title: '', lineage: '', line: null };
+    if (rerooted() || state.mode === 'family') {
+      // relative to whoever the tree is drawn from: known for the people on its pedigree
+      const ch = state.chart;
+      if (state.mode !== 'family' && ch) {
+        const ck = key && ch.nodes.has(key) && ch.nodes.get(key).id === id ? key : ch.firstKey.get(id);
+        if (ck) return { ...relationLabel(ck, ch), line: homeLine(id) };
+      }
+      return { title: id === rootId() ? 'Root of this tree' : 'Relative', lineage: '', line: homeLine(id) };
+    }
     const k = key && state.chart === h && h.nodes.has(key) && h.nodes.get(key).id === id ? key : h.firstKey.get(id);
     if (k) return { ...relationLabel(k), line: lineOfKey(k) };
     const p = state.model && state.model.byId.get(id);
