@@ -82,6 +82,8 @@
   const nodesLayer = $('nodes');
   const fanLayer = $('fan');
   const SVGNS = 'http://www.w3.org/2000/svg';
+  // full tree at overview zoom: a labelled block per family cluster (over the cards)
+  const clusterLayer = S('g', { id: 'clusters' }, viewport);
   const isPhone = () => window.innerWidth <= 640;
 
   function S(tag, attrs, parent) {
@@ -621,26 +623,70 @@
     }
     return { root: null, nodes, firstKey, full: true, anchor: null, units: roots, fullLinks: links, gens: Math.max(...g.values()) + 1, xOfGen: (gen) => gen * COLW() };
   }
+  // Full tree layout. Each family unit's subtree is packed tightly: its children's subtrees
+  // are stacked as close as their outlines allow, generation by generation (so short
+  // branches tuck in beside long ones), and the couple is centred beside its children.
+  // Each top-level subtree is a cluster (a family band); the bands are stacked with a wider
+  // gap, so at overview zoom each reads as one block with its own label. Little clusters
+  // (a person or two with no family drawn) share one band at the end.
   function layoutFull(ch) {
-    const cursor = new Map();
-    const GAP = C.rowGap, UG = Math.round(C.rowGap * 2.2);
-    const hOf = (u) => u.members.length * (C.cardH + GAP) - GAP;
-    const at = (gen) => cursor.get(gen) ?? 0;
+    const GAP = C.rowGap, SIB = C.rowGap, FAM = Math.round(C.rowGap * 3.5);
+    const step = C.cardH + GAP;
+    const shiftFor = (acc, s, gap) => {
+      let off = -Infinity;
+      for (const [g, e] of s.cont) { const a = acc.get(g); if (a) off = Math.max(off, a.hi + gap - e.lo); }
+      return off;
+    };
+    const merge = (acc, s, off) => {
+      for (const [g, e] of s.cont) {
+        const a = acc.get(g);
+        if (a) { a.lo = Math.min(a.lo, e.lo + off); a.hi = Math.max(a.hi, e.hi + off); }
+        else acc.set(g, { lo: e.lo + off, hi: e.hi + off });
+      }
+    };
     function lay(u) {
-      // children start no higher than where their parents can go
-      for (const k of u.kids) cursor.set(k.gen, Math.max(at(k.gen), at(u.gen)));
-      const centers = u.kids.map(lay);
-      const h = hOf(u);
-      let top = at(u.gen);
-      if (centers.length) top = Math.max(top, (centers[0] + centers[centers.length - 1]) / 2 - h / 2);
-      u.members.forEach((id, i) => {
-        const n = ch.nodes.get(ch.firstKey.get(id));
-        n.x = ch.xOfGen(u.gen); n.y = top + i * (C.cardH + GAP) + C.cardH / 2;
-      });
-      cursor.set(u.gen, top + h + UG);
-      return top + h / 2;
+      const cont = new Map(), items = [], centers = [];
+      let last = 0;
+      for (const k of u.kids) {
+        const sub = lay(k);
+        let off = cont.size ? shiftFor(cont, sub, SIB) : 0;
+        if (off === -Infinity) off = last;
+        last = off;
+        merge(cont, sub, off);
+        for (const it of sub.items) items.push({ id: it.id, gen: it.gen, y: it.y + off });
+        centers.push(sub.center + off);
+      }
+      const h = u.members.length * step - GAP;
+      let top = centers.length ? (centers[0] + centers[centers.length - 1]) / 2 - h / 2 : 0;
+      const own = cont.get(u.gen);
+      if (own) top = Math.max(top, own.hi + SIB);
+      u.members.forEach((id, i) => items.push({ id, gen: u.gen, y: top + i * step }));
+      merge(cont, { cont: new Map([[u.gen, { lo: top, hi: top + h }]]) }, 0);
+      return { cont, items, center: top + h / 2 };
     }
-    for (const u of ch.units) lay(u);
+    // The clusters are packed like the branches: each as close below the ones before as
+    // their outlines allow, column by column (a cluster of old generations tucks in beside a
+    // cluster of young ones). The largest go first; little ones fill the gaps at the end.
+    const subs = ch.units.map(lay).sort((a, b) => (b.items.length >= 3) - (a.items.length >= 3));
+    const all = new Map(), clusters = [], small = { ids: [], cont: new Map() };
+    for (const sub of subs) {
+      let off = all.size ? shiftFor(all, sub, sub.items.length >= 3 ? FAM : SIB) : 0;
+      if (off === -Infinity) off = 0;
+      merge(all, sub, off);
+      for (const it of sub.items) {
+        const n = ch.nodes.get(ch.firstKey.get(it.id));
+        n.x = ch.xOfGen(it.gen); n.y = it.y + off + C.cardH / 2;
+      }
+      const cl = sub.items.length >= 3 ? { ids: [], cont: new Map() } : small;
+      for (const it of sub.items) cl.ids.push(it.id);
+      merge(cl.cont, sub, off);
+      if (cl !== small) clusters.push(cl);
+    }
+    // top at 0
+    const top = Math.min(...[...all.values()].map((e) => e.lo));
+    for (const n of ch.nodes.values()) n.y -= top;
+    for (const cl of clusters) for (const e of cl.cont.values()) { e.lo -= top; e.hi -= top; }
+    ch.clusters = clusters;
   }
 
   // The chart the current view draws: the full tree, or the tree of the current root
@@ -1089,6 +1135,7 @@
     const v = state.view;
     viewport.setAttribute('transform', `translate(${v.x.toFixed(2)},${v.y.toFixed(2)}) scale(${v.k.toFixed(4)})`);
     updateGenLabels();
+    sizeClusterLabels();
   }
   function setView(v) { state.view = clampView(v); applyView(); }
 
@@ -1327,16 +1374,17 @@
     const W = svg.clientWidth;
     const col = COLW() * v.k;
     const compact = col < 165;
+    const tiny = ch.full && col < 72;   // the full tree, zoomed out: "1", "2", … (overview draws its own)
     for (const g of want) {
       let el = existing.get(g);
       if (!el) { el = H('span', { class: 'gen-label', 'data-gen': g }); box.appendChild(el); }
       existing.delete(g);
-      const label = genText(g, compact);
+      const label = tiny ? String(g + 1) : genText(g, compact);
       if (el.textContent !== label) el.textContent = label;
       el.title = genText(g, false);
       const x = v.x + (ch.xOfGen(g) + C.cardW / 2) * v.k;
       el.style.left = x.toFixed(1) + 'px';
-      el.style.opacity = x < -80 || x > W + 80 || col < 60 ? 0 : 1;
+      el.style.opacity = x < -80 || x > W + 80 || (ch.full ? col < 22 || isOverview() : col < 60) ? 0 : 1;
     }
     for (const el of existing.values()) el.remove();
   }
@@ -1408,8 +1456,10 @@
     if (pointers.size === 0 && drag) {
       svg.classList.remove('dragging');
       if (!drag.moved && e.type === 'pointerup') {
+        const cl = isOverview() && drag.target && drag.target.closest && drag.target.closest('.cl-label[data-cluster]');
         const el = drag.target && drag.target.closest && drag.target.closest('[data-key]');
-        if (el) openCard(el);
+        if (cl) zoomToCluster(cl.dataset.cluster);
+        else if (el) openCard(el);
         else closePanel();
       }
       drag = null;
@@ -1478,6 +1528,124 @@
     if (x + tw > window.innerWidth - 8) x = e.clientX - tw - pad;
     if (y + th > window.innerHeight - 8) y = e.clientY - th - pad;
     tip.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
+  }
+
+  // ------------------------------------------------------------------ full tree: overview
+  // Below OVERVIEW_K the full tree's names would be specks: the cards become plain coloured
+  // bars, and each family cluster gets a block with one large label (its commonest surnames)
+  // and big generation numbers. Clicking a block zooms into it.
+  const OVERVIEW_K = 0.4;
+  const isOverview = () => state.mode === 'full' && state.view.k < OVERVIEW_K;
+  function renderClusters() {
+    clusterLayer.textContent = '';
+    const ch = state.chart, m = state.model;
+    if (!ch || !ch.full || !ch.clusters) return;
+    const blocks = S('g', { class: 'cl-blocks' }, clusterLayer);
+    const labels = S('g', { class: 'cl-labels' }, clusterLayer);
+    ch.clusters.forEach((cl, i) => {
+      if (cl.ids.length < 3) return;
+      const count = new Map(), lines = new Map();
+      for (const id of cl.ids) {
+        const sn = surnameOf(m.byId.get(id));
+        if (sn && /^\p{L}/u.test(sn) && !/^unknown$/i.test(sn)) count.set(sn, (count.get(sn) || 0) + 1);
+        const ln = homeLine(id);
+        if (ln) lines.set(ln, (lines.get(ln) || 0) + 1);
+      }
+      const names = [...count].sort((a, b) => b[1] - a[1]).filter((x, j) => j === 0 || x[1] >= 2).slice(0, 2).map((x) => x[0]);
+      const line = [...lines].sort((a, b) => b[1] - a[1])[0];
+      const label = (names.join(' / ') || 'Family') + ` · ${cl.ids.length}`;
+      // the block: one tinted strip per generation column the cluster occupies (adjacent
+      // columns touch, so the strips read as one shape)
+      const pad = 14, half = C.colGap / 2;
+      const segs = [...cl.cont].map(([g, e]) => ({ g, lo: e.lo - pad, hi: e.hi + pad })).sort((a, b) => a.g - b.g);
+      const g = S('g', { class: `cl ln-${line ? line[0] : 'side'}`, 'data-cluster': i }, blocks);
+      for (const sg of segs) S('rect', { class: 'cl-bg', x: ch.xOfGen(sg.g) - half, y: sg.lo, width: COLW(), height: sg.hi - sg.lo, rx: 10 }, g);
+      // the label: across the run of adjacent columns, at the height they share, where it can
+      // be largest
+      let best = null;
+      for (let a = 0; a < segs.length; a++) {
+        let L = segs[a].lo, Hh = segs[a].hi;
+        for (let b = a; b < segs.length; b++) {
+          if (b > a && segs[b].g !== segs[b - 1].g + 1) break;
+          L = Math.max(L, segs[b].lo); Hh = Math.min(Hh, segs[b].hi);
+          if (Hh - L < C.cardH) break;
+          const w = (b - a + 1) * COLW();
+          const fs = Math.min(w * 0.92 / (label.length * 0.56), (Hh - L) * 0.7);
+          if (!best || fs > best.fs) best = { fs, x: ch.xOfGen(segs[a].g) - half, w, y: L, h: Hh - L };
+        }
+      }
+      if (!best) return;
+      const box = { x: best.x, y: best.y, w: best.w, h: best.h };
+      const x0 = Math.min(...segs.map((sg) => ch.xOfGen(sg.g) - half)), x1 = Math.max(...segs.map((sg) => ch.xOfGen(sg.g) - half + COLW()));
+      cl.box = box;
+      cl.zoomBox = { x: x0, y: Math.min(...segs.map((sg) => sg.lo)), w: x1 - x0, h: Math.max(...segs.map((sg) => sg.hi)) - Math.min(...segs.map((sg) => sg.lo)) };
+      const tg = S('g', { class: `cl-label ln-${line ? line[0] : 'side'}`, 'data-cluster': i }, labels);
+      const t = S('text', { x: box.x + box.w / 2, y: box.y + box.h / 2, 'text-anchor': 'middle', 'dominant-baseline': 'central' }, tg);
+      t.textContent = label;
+      const tt = S('title', null, tg);
+      tt.textContent = `${label} people: zoom in`;
+      cl.label = t; cl.text = label;
+    });
+    // generation numbers along the top
+    const gl = S('g', { class: 'cl-gens' }, clusterLayer);
+    for (let g = 0; g < (ch.gens || 0); g++) {
+      const t = S('text', { x: ch.xOfGen(g) + C.cardW / 2, y: -40, 'text-anchor': 'middle' }, gl);
+      t.textContent = String(g + 1);
+      S('title', null, t).textContent = `Generation ${g + 1}`;
+    }
+    sizeClusterLabels();
+  }
+  // Labels keep a constant size on screen (and fit their block); generation numbers too.
+  function sizeClusterLabels() {
+    const ch = state.chart, k = state.view.k;
+    const ov = isOverview();
+    svg.classList.toggle('overview', ov);
+    if (!ov || !ch || !ch.clusters) return;
+    for (const cl of ch.clusters) {
+      if (!cl.label) continue;
+      const fs = Math.min(17 / k, cl.box.w * 0.92 / (cl.text.length * 0.56), cl.box.h * 0.8);
+      cl.label.setAttribute('font-size', fs.toFixed(1));
+      cl.label.setAttribute('stroke-width', (4 / k).toFixed(1));
+    }
+    const gfs = Math.min(15 / k, COLW() * 0.6);
+    for (const t of clusterLayer.querySelectorAll('.cl-gens text')) {
+      t.setAttribute('font-size', gfs.toFixed(1));
+      t.setAttribute('y', (-gfs * 0.9).toFixed(1));
+    }
+  }
+  function zoomToCluster(i) {
+    const cl = state.chart && state.chart.clusters && state.chart.clusters[+i];
+    if (!cl || !cl.zoomBox) return;
+    const F = fitFrame();
+    const zb = cl.zoomBox;
+    const b = { x0: zb.x, y0: zb.y, x1: zb.x + zb.w, y1: zb.y + zb.h };
+    const k = clamp(fitK(b, F), 0.62, 1.1);
+    const to = viewFor(b, k, F);
+    // a cluster taller than the screen: start at its top
+    if ((b.y1 - b.y0) * k > F.box.h - F.padTop - F.padBottom) to.y = F.padTop - b.y0 * k;
+    if ((b.x1 - b.x0) * k > F.box.w - 2 * F.padX) to.x = F.padX - b.x0 * k;
+    if (state.lod !== lodFor(k)) setLod(lodFor(k), null);
+    state.userMoved = true; state.fitAll = false;
+    animateView(to);
+  }
+  // The full tree opens at a readable zoom (compact names about 12px on screen), centred on
+  // the selected person, else on the default root's paternal grandfather's generation.
+  const READ_K = 0.62;
+  function readableFullView(animate = true) {
+    if (state.mode !== 'full' || !state.chart) { fitView(animate); return; }
+    if (state.lod !== 'compact') setLod('compact', null);
+    const h = state.home;
+    const anchor = h && (h.nodes.get('r.f.f') || h.nodes.get('r.f') || h.root);
+    const id = state.panelMode === 'person' && state.selected && document.body.classList.contains('panel-open') ? state.selected : anchor && anchor.id;
+    const t = id && state.targets.get(state.chart.firstKey.get(id));
+    if (!t) { fitView(animate); return; }
+    const box = stageBox();
+    const cy = sheetTop() != null ? (topInset() + box.h) / 2 : (topInset() + box.h) / 2;
+    const k = READ_K;
+    const to = { k, x: box.w / 2 - (t.x + t.w / 2) * k, y: cy - (t.y + t.h / 2) * k };
+    if (animate) animateView(to); else { stopViewAnim(); setView(to); }
+    state.userMoved = true; state.fitAll = false;
+    syncRelBtn();
   }
 
   // ------------------------------------------------------------------ fan chart
@@ -2027,17 +2195,21 @@
     return H('ul', { class: 'plist' }, items.map((it) => H('li', null, personLink(it.id, it.extra))));
   }
 
-  function vitalDD(o) {
+  // A birth or death value; `source_ref` (an index into p.evidence) adds a "source" chip.
+  function vitalDD(o, p) {
     o = lifeObj(o);
     const parts = [];
     const date = str(o.date), place = str(o.place);
     if (date) parts.push(H('span', { class: 'v-date' }, date));
     if (place) parts.push(H('span', { class: 'v-place' }, placeText(place)));
     for (const k of Object.keys(o)) {
-      if (k === 'date' || k === 'place' || o[k] == null || o[k] === '') continue;
+      if (k === 'date' || k === 'place' || k === 'source_ref' || o[k] == null || o[k] === '') continue;
       parts.push(H('span', { class: 'sub' }, `${prettyKey(k)}: ${typeof o[k] === 'object' ? JSON.stringify(o[k]) : o[k]}`));
     }
-    return parts.length ? parts : [H('span', { class: 'muted' }, 'unknown')];
+    if (!parts.length) return [H('span', { class: 'muted' }, 'unknown')];
+    const chip = p ? timelineRefs({ source_ref: o.source_ref }, p) : null;
+    if (chip) parts.push(chip);
+    return parts;
   }
   function prettyKey(k) { return String(k).replace(/[_-]+/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/^./, (c) => c.toUpperCase()); }
 
@@ -2456,11 +2628,12 @@
     const items = [];
     const evs = Array.isArray(p.events) ? p.events.filter((e) => e && typeof e === 'object') : [];
     const b = lifeObj(p.birth), d = lifeObj(p.death);
-    // A birth or death event fills in what it lacks from the vital record (and vice versa).
+    // A birth or death event fills in what it lacks from the vital record (and vice versa),
+    // its source included (the record's `source_ref`, as events have).
     const vital = (t, rec) => {
       const ev = evs.find((e) => str(e.type).toLowerCase() === t);
-      if (ev) return { ...ev, date: str(ev.date) || rec.date, place: str(ev.place) || rec.place, _ev: ev };
-      return rec.date || rec.place ? { date: rec.date, place: rec.place, type: t, text: '' } : null;
+      if (ev) return { ...ev, date: str(ev.date) || rec.date, place: str(ev.place) || rec.place, source_ref: Number.isInteger(ev.source_ref) ? ev.source_ref : rec.source_ref, _ev: ev };
+      return rec.date || rec.place ? { date: rec.date, place: rec.place, type: t, text: '', source_ref: rec.source_ref } : null;
     };
     const vb = vital('birth', b), vd = p.death != null ? vital('death', d) : null;
     if (vb) items.push(vb);
@@ -2492,7 +2665,6 @@
       undated.map(row));
   }
 
-  // "Show on map" in the tree views; "Show in tree" on the map.
   // The card's way to the other views: "Open tree" (the tree drawn from this person; left out
   // when it is already on screen) and "Open map" (their places and journey; left out on the
   // map, and for someone with no mapped places).
@@ -2679,8 +2851,8 @@
         fresh ? H('span', { class: 'pill fresh-pill' }, 'Just updated') : null),
 
       section('Vital records', H('dl', { class: 'p-dl' },
-        H('dt', null, 'Born'), H('dd', null, vitalDD(p.birth)),
-        H('dt', null, 'Died'), H('dd', null, p.death == null ? H('span', { class: 'muted' }, 'no record of death') : vitalDD(p.death)),
+        H('dt', null, 'Born'), H('dd', null, vitalDD(p.birth, p)),
+        H('dt', null, 'Died'), H('dd', null, p.death == null ? H('span', { class: 'muted' }, 'no record of death') : vitalDD(p.death, p)),
         occ ? [H('dt', null, 'Occupation'), H('dd', null, occ)] : null,
         H('dt', null, 'Sex'), H('dd', null, sexKey(p) === 'm' ? 'Male' : sexKey(p) === 'f' ? 'Female' : (str(p.sex) || H('span', { class: 'muted' }, 'unknown'))),
         H('dt', null, 'Record id'), H('dd', null, H('span', { class: 'muted mono' }, String(p.id))))),
@@ -3054,6 +3226,7 @@
     state.prevLinks = state.anim ? state.links.concat(state.prevLinks) : state.links;
     state.links = chartLinks(state.chart);
     state.targets = syncElements(state.chart);
+    renderClusters();
     if (state.selected) {
       state.selectedKey = state.chart.nodes.has(state.selectedKey || '') && state.chart.nodes.get(state.selectedKey).id === state.selected
         ? state.selectedKey : (state.chart.firstKey.get(state.selected) || null);
@@ -3077,7 +3250,8 @@
     state.model = buildModel(d);
     if (state.firstLoad && isCards()) {
       // decide the level of detail before the first draw, so cards enter in their final form
-      const plan = fitPlan();
+      // (the full tree opens at a readable zoom of compact cards)
+      const plan = state.mode === 'full' ? { lod: 'compact' } : fitPlan();
       if (plan) { state.lod = plan.lod; C = DIM[plan.lod]; }
     }
     const ok = relayout();
@@ -3093,7 +3267,7 @@
     updateGenLabels();
 
     if (state.firstLoad) {
-      fitView(false, true);
+      if (state.mode === 'full') readableFullView(false); else fitView(false, true);
       // restore the view from the address, then the person or place
       const hp = parseHash();
       const hs0 = history.state;
@@ -3210,6 +3384,7 @@
     const prev = state.mode;
     state.mode = mode;
     if (mode !== 'map') localStorage.setItem('tree.mode', mode);
+    else if (prev !== 'map') state.treeMode = prev;   // the tree the map was opened from (its root stays in state.root)
     // switching views rewrites the address in place (no new history entry)
     if (!opts.fromHistory && !opts.noHash) {
       const hp = parseHash();
@@ -3250,13 +3425,17 @@
       return;
     }
     applyFocus();
+    if (mode === 'full') { readableFullView(true); return; }
     state.userMoved = false; state.fitAll = true;
     fitView(true);
   }
   // A view button: from the Highlights page it is a new page (a history entry), so Back returns.
   // Tree ('full') is the full tree, also from inside a person's tree.
+  // Coming back from the map or Highlights, Tree returns to the tree that was left (full, or a
+  // person's chart or fan, with its root); pressed inside the tree, it goes to the full tree.
   function chooseView(mode) {
     if (mode === 'highlights') { openHighlights(); return; }
+    if (mode === 'full' && (state.hl || state.mode === 'map')) mode = state.mode !== 'map' ? state.mode : state.treeMode || 'full';
     if (!state.hl) { setMode(mode); return; }
     closeHighlights();
     if (mode !== state.mode) setMode(mode, { noHash: true });

@@ -407,7 +407,8 @@ body.panel-open .masthead { padding-right: calc(var(--panel-w) + 24px); }
   font: italic 17px var(--serif); color: var(--ink3);
   pointer-events: none; transition: opacity 0.4s;
 }
-.empty.hidden { opacity: 0; }
+/* gone at once when the data is in (a fading text showed through the tree) */
+.empty.hidden { display: none; }
 
 /* ---------------- Pedigree: links ---------------- */
 
@@ -1314,8 +1315,9 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 .timeline .t-thumb img { display: block; width: 100%; height: auto; }
 /* An event's "source" chip, which jumps to its evidence card (research/link_events.py). */
 .timeline .t-refs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 2px 0 1px; font: 500 12px/1.4 var(--sans); }
-.timeline .t-src { font: inherit; color: var(--ink2); background: none; border: 1px solid var(--line2); border-radius: 9px; padding: 0 7px; cursor: pointer; }
-.timeline .t-src:hover { color: var(--ink); border-color: var(--ink2); }
+.p-dl .t-refs { display: inline-flex; margin-left: 8px; font: 500 12px/1.4 var(--sans); vertical-align: 1px; }
+.timeline .t-src, .p-dl .t-src { font: inherit; color: var(--ink2); background: none; border: 1px solid var(--line2); border-radius: 9px; padding: 0 7px; cursor: pointer; }
+.timeline .t-src:hover, .p-dl .t-src:hover { color: var(--ink); border-color: var(--ink2); }
 .evidence li.flash { animation: fresh-bg 1.6s ease-out; }
 
 /* ---------------- Another person's tree (#root=…) ---------------- */
@@ -1411,3 +1413,18 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
   body.panel-open .toolbar { gap: 6px; padding-left: 12px; padding-right: 12px; }
   body.panel-open #relatives { padding-left: 7px; padding-right: 7px; }
 }
+
+/* Full tree at overview zoom (#view=full, zoomed out): cards become coloured bars, and each
+   family cluster is a tinted block with one large label (click: zoom into it). */
+#clusters { display: none; }
+.chart.overview #clusters { display: inline; }
+.cl-blocks { pointer-events: none; }
+.cl .cl-bg { fill: var(--lc, var(--ink3)); fill-opacity: 0.07; stroke: var(--lc, var(--ink3)); stroke-opacity: 0.4; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.cl-label { cursor: zoom-in; }
+.cl-label text { font-family: var(--sans); font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--canvas); stroke-linejoin: round; }
+.cl-label:hover text { fill: var(--lc, var(--ink)); }
+.cl-gens text { font-family: var(--sans); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; fill: var(--ink2); }
+.chart.overview .node .content, .chart.overview .node .ring { display: none; }
+.chart.overview .node.card .bg { fill: color-mix(in srgb, var(--lc, var(--ink3)) 32%, var(--bg)); stroke: none; }
+.chart.overview .node.card.selected .bg { fill: var(--ink); }
+.chart.overview .link { stroke-opacity: 0.22; }
