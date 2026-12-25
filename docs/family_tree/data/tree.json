@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T08:34:18Z",
+    "updated": "2026-12-25T08:50:37Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -2869,13 +2869,16 @@
         "date": "1912",
         "place": "Riga, Latvia (family lived in Riga)"
       },
-      "death": null,
+      "death": {
+        "date": "1985-03-08",
+        "place": "buried Netanya"
+      },
       "father": "ben_zion_katz",
       "mother": "gelika_katz",
       "spouse": "rivka_ostroff",
       "relation": "father's mother's father (great-grandfather)",
       "confidence": "probable",
-      "notes": "Father's mother's father (great-grandfather).  [Shorashim p. 12, 22, 23, 48]",
+      "notes": "Father's mother's father (great-grandfather).  [Shorashim p. 12, 22, 23, 48] His gravestone confirms his father as Chaim Ben Zion, the full Hebrew name of Ben Zion Katz.",
       "events": [
         {
           "date": "1930s",
@@ -2912,6 +2915,12 @@
           "place": "Pandėlys",
           "type": "residence",
           "text": "Listed as Izrael, aged about 3, in his grandfather Sholom's household among deportees who returned to Pandėlys"
+        },
+        {
+          "date": "1985-03-08",
+          "place": "Netanya",
+          "type": "death",
+          "text": "Died aged 72; buried in Netanya (Shikun Vatikim)"
         }
       ],
       "sources": [
@@ -2940,6 +2949,14 @@
           "claim": "Listed in 1915 in the household of his grandfather Sholom Kats, with his parents Bentsel and Glika, among deportees who returned to Pandelys (the index labels the whole household \"son of Sholom\")",
           "data": "KATS, Sholom, Head of Household, 'from Pašvitinys com.; returned from Pašvitinys'; KATS Bentsel son of Sholom, son; KATS Iudel son of Sholom, son; KATS Izrael son of Sholom, son; KATS Leyzer son of Sholom, son; KATS Glinke(?), wife.",
           "reason": "The household contains exactly our family: Bentsel (the Yiddish pet form of Ben Zion), wife 'Glinke ?' (= Glika/Gelika, the indexer was unsure of the reading), and sons Iudel (Yudel), Izrael (Israel, b.1912) and Leyzer (Eliezer, b. Dec 1913), all registered in the Pašvitinys community. The indexer attached every member to the head Sholom; the natural reading is that the family was registered under the family head Sholom (Shalom Katz, Ben Zion's father, who was alive until 1929), with Bentsel son of Sholom, his wife Glika and their sons Yudel, Israel and Leyzer. This is the first record that names Ben Zion and Glika together, places the whole family in the Pašvitinys community in 1915 (they were among the Jews expelled from Kovno gubernia in spring 1915 and later returned), and ties Ben Zion directly to his father Sholom. It also confirms Yudel as a real brother of Israel and Leyzer. Berni is not listed (perhaps born after 1915, or Berni = another name)."
+        },
+        {
+          "source": "BillionGraves 20021316 (via JOWBR J_ISRAEL_bg0681410), Netanya Shikun Vatikim cemetery",
+          "url": "https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_bg0681410",
+          "match": "strong",
+          "claim": "Death date, full name, his father's name",
+          "data": "ישראל אלכסנדר כץ בן חיים בן ציון · d. 15 Adar 5745 (8 Mar 1985), aged 72 · epitaph \"אוהב שלום ורודף שלום, אהב את הבריות ומקרבן לתורה\"",
+          "reason": "Double name Israel Alexander, father Chaim Ben Zion, and the shared stone with Rivka daughter of Shalom."
         }
       ],
       "occupation": "Lawyer (B.A., LL.B.), Johannesburg; president of the Sydenham Highlands North Hebrew Congregation"
@@ -2957,8 +2974,8 @@
         "place": "South Africa"
       },
       "death": {
-        "date": "2000 (aged 80)",
-        "place": "(Israel)"
+        "date": "2000-08-08",
+        "place": "Ramat Tamir, Jerusalem; buried Netanya"
       },
       "father": "shalom_ostroff",
       "mother": "rachel_yankelovich",
@@ -3014,6 +3031,24 @@
           "place": "Bar-Ilan University, Ramat Gan",
           "type": "event",
           "text": "Lectured as 'Mrs. Rivka Katz, Adv.' at a discussion held by the association Tzedek Middot Musar (צמ\"מ)"
+        },
+        {
+          "date": "c. 1960",
+          "place": "Savyon",
+          "type": "residence",
+          "text": "The family lives in Savyon (in 1965 \"for five years\")"
+        },
+        {
+          "date": "1965",
+          "place": "Savyon",
+          "type": "occupation",
+          "text": "Both she and Israel are lawyers (\"parents are both lawyers\", Belfast Jewish Record)"
+        },
+        {
+          "date": "2000-08-08",
+          "place": "Ramat Tamir, Jerusalem",
+          "type": "death",
+          "text": "Died aged 80; buried beside Israel in Netanya"
         }
       ],
       "sources": [
@@ -3059,6 +3094,22 @@
           "claim": "Unconfirmed: four ex parte court applications by a Rebecca Katz (1939, 1947, 1960, 1961); one may be her, but nothing names Ostroff or Israel",
           "data": "Four ex parte court applications by a Rebecca Katz (1939, 1947, 1960, 1961). · Ref: TAB WLD ref 9/1939; TAB WLD ref 307/1947; TAB TPD ref 1779/1960; TAB TPD ref 145/1961 (all 'EX PARTE APPLICATION. REBECCA KATZ.')",
           "reason": "Name only. The surname is common, and nothing in the descriptions names Ostroff or Israel. NAAIRS is session-based with no permalinks: search database TAB, keywords KATZ REBECCA."
+        },
+        {
+          "source": "JOWBR (JewishGen), Netanya Chevra Kadisha burial list, J_ISRAEL_0132875",
+          "url": "https://www.jewishgen.org/search/jowbr-record.php?rec=J_ISRAEL_0132875",
+          "match": "strong",
+          "claim": "Death date and place, burial",
+          "data": "Rivka Katz · father Shalom · born 1920 · died 8 Aug 2000 (7 Av 5760), aged 80, at Ramat Tamir, Jerusalem · Netanya cemetery, plot ב 6 1",
+          "reason": "Father Shalom, birth year 1920 and age 80 match exactly; the same stone names her husband Israel Alexander Katz."
+        },
+        {
+          "source": "BillionGraves 20021315 (via JOWBR J_ISRAEL_bg0681409), Netanya Shikun Vatikim cemetery",
+          "url": "https://billiongraves.com/grave/%D7%A8%D7%91%D7%A7%D7%94-%D7%9B%D7%A5/20021315",
+          "match": "strong",
+          "claim": "Shared gravestone with her husband",
+          "data": "רבקה כץ בת שלום · d. 7 Av 5760 · epitaph \"אשה יראת ה' היא תתהלל\" · husband Israel Alexander Katz buried here",
+          "reason": "Double stone with Israel Alexander Katz son of Chaim Ben Zion."
         }
       ],
       "occupation": "Lawyer (advocate, עו\"ד) in Israel; earlier a ballet teacher in Johannesburg"
@@ -3082,7 +3133,14 @@
       "relation": "great-aunt (Shoshana's sister)",
       "confidence": "probable",
       "notes": "Great-aunt (shoshana's sister).  [Shorashim p. 12, 23]",
-      "events": [],
+      "events": [
+        {
+          "date": "1965-11-24",
+          "place": "Belfast",
+          "type": "marriage",
+          "text": "Married Victor Shribman"
+        }
+      ],
       "sources": [
         "shorashim"
       ],
@@ -3093,6 +3151,22 @@
           "match": "document",
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-aunt (Shoshana's sister) · b. 1945"
+        },
+        {
+          "source": "Belfast Jewish Record, 24 Dec 1965 (NLI JPress)",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=belfastjr19651224-01.2.25",
+          "match": "strong",
+          "claim": "Marriage, residence, studies",
+          "data": "\"Miss Myra Katz, of Savyon, Israel\" married Victor Shribman in Belfast, 24 Nov 1965; born in South Africa, in Savyon five years, studying psychology at Queen's University Belfast; \"parents are both lawyers\"",
+          "reason": "Savyon, South African birth and lawyer parents fit Israel and Rivka Katz."
+        },
+        {
+          "source": "Belfast Jewish Record, 24 Dec 1965: wedding photo \"Mr. V. Shribman – Miss M. Katz\" (NLI JPress)",
+          "url": "https://www.nli.org.il/he/newspapers/?a=d&d=belfastjr19651224-01.2.21.2",
+          "match": "strong",
+          "claim": "Wedding photograph",
+          "data": "Photo captioned \"Mr. V. Shribman – Miss M. Katz\"",
+          "reason": "Same issue as the wedding report."
         }
       ]
     },
@@ -12339,6 +12413,28 @@
         {
           "text": "Nuchem's",
           "id": "chaim_nachum_flor"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T08:50:37Z",
+      "text": "Katz: Rivka and Israel Katz share a gravestone in Netanya. Rivka, daughter of Shalom, died on 8 Aug 2000 in Jerusalem; Israel Alexander Katz, son of Chaim Ben Zion, died on 8 Mar 1985. A 1965 Belfast Jewish Record report of Myra's wedding to Victor Shribman says the family had lived in Savyon for five years and that both parents were lawyers.",
+      "links": [
+        {
+          "text": "Rivka",
+          "id": "rivka_ostroff"
+        },
+        {
+          "text": "Israel Alexander Katz",
+          "id": "israel_katz"
+        },
+        {
+          "text": "Chaim Ben Zion",
+          "id": "ben_zion_katz"
+        },
+        {
+          "text": "Myra's",
+          "id": "mira_katz"
         }
       ]
     }
