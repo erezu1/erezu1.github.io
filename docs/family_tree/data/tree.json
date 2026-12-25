@@ -2,7 +2,7 @@
   "meta": {
     "title": "The Urbach Family",
     "root": "erez",
-    "updated": "2026-12-25T14:36:20Z",
+    "updated": "2026-12-25T15:09:00Z",
     "status": "Research in progress: 197 people across nine generations, each linked to the records behind it. Archive searches in Poland, Hungary, Latvia, the Netherlands and South Africa are still running."
   },
   "people": [
@@ -618,6 +618,14 @@
           "claim": "Context: in 1940 most refugees in Bolechów who refused Soviet citizenship were deported to Siberia by special train, the event the family document describes. The family is not named",
           "data": "Narrative: most refugees who had fled the Germans to Bolechów, and refused Soviet citizenship, were deported to Siberia by special train (1940).",
           "reason": "The family is not named; the page describes the event the family document reports."
+        },
+        {
+          "source": "Arolsen Archives post-war tracing card, folder 639900, case 639982 (doc 103541599)",
+          "url": "https://collections.arolsen-archives.org/en/document/103541599",
+          "match": "document",
+          "claim": "Born 12 Feb 1937 in Bolechów, son of Salomon and Frieda Singer",
+          "data": "URBACH Jakob · 12-FEB-1937 · Bolechow, Stanislaw · Polish · father Salomon · mother Frieda Singer · Jewish",
+          "reason": "Confirms his birth date and place independently of the family document."
         }
       ],
       "occupation": "Aircraft maintenance in the Israeli Air Force; Israel Electric Company; then IBM (pupil on his 1950 Polish ID)"
@@ -925,6 +933,14 @@
           "claim": "In Amsterdam with his brother Markus, from Antwerp 1 May 1915",
           "data": "Fluhr Markus, 20 j., broeder Salomon, 18 j., diamantklovers · Weesperstraat 2",
           "reason": "Confirms the family account that his older brother went with him."
+        },
+        {
+          "source": "Arolsen Archives post-war tracing card, folder 639900, case 639981 (doc 103541591)",
+          "url": "https://collections.arolsen-archives.org/en/document/103541591",
+          "match": "document",
+          "claim": "Post-war tracing case for Salomon Urbach of Kraków, son of Chaim Nuchim and Reisel",
+          "data": "URBACH Salomon · ?-?-1903 · Krakau · Polish · father Chaim Nuchim · mother Reisel · Jewish",
+          "reason": "Parents match exactly; filed next to his son Jakob's case 639982. The birth year 1903 is an error (it is his brother Wolf Leib's). Probably filed by Jacob or Frida after the war; the case file would name the enquirer."
         }
       ],
       "occupation": "Talmud student (\"Talmudist\", Amsterdam 1916); later editor of a Jewish newspaper in Holland and founder of Yesodei Torah schools in Galicia (family account)"
@@ -1069,6 +1085,14 @@
           "claim": "Post-war record naming her parents",
           "data": "\"Nomerbach / Singer / Oksenfeld, verh. Urbach\", born 29 Feb 1906 [sic] in Szczucin; parents Mendel and Deborah Kampf",
           "reason": "Szczucin, 29 Feb and both parents match; the year is a clerk's slip for 1904."
+        },
+        {
+          "source": "Arolsen Archives post-war card, case 637744 (doc 103442577)",
+          "url": "https://collections.arolsen-archives.org/en/document/103442577",
+          "match": "document",
+          "claim": "Frieda Oksenfeld, formerly Urbach, née Singer, Israeli citizen; parents Mendel and Deborah née Kampf",
+          "data": "Frieda Singer / Urbach / Oksenfeld · b. 29 Feb 1906, Szczucin · Israeli / Polish · father Mendel · mother Deborah née Kampf",
+          "reason": "Names and parents match. The year 1906 is an error: 1906 was not a leap year, and her Szczucin birth act gives 29 Feb 1904."
         }
       ]
     },
@@ -1214,7 +1238,7 @@
       "spouse": "reizel_urbach",
       "relation": "father's father's father's father (2nd-great-grandfather)",
       "confidence": "confirmed",
-      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'. Parents (probable, Dec 2026): Jakób Fluhr and Beile née Frisch; see their records. His own 1870 Bochnia birth may be indexed under FRISCH; his death (Kraków 1937–42 volumes, not online) would name his parents. Round 2: his 1870 Bochnia birth (ANK fond 29/4228) is neither scanned nor indexed online, and his 1930 civil marriage was excused from showing birth certificates, so the link to Jakób and Beile stays circumstantial. A probable uncle, Józef Flor of Bochnia, is noted under Jakób. A weak lead: a newborn \"Fluhr\" with no parents written died in a Kraków clinic on 12 Jun 1905 (Kraków deaths 1905, act 280); it could have been a child of Nuchem and Reizel. His birth record is not online and very probably never existed in civil form: at his 1930 civil marriage he and Reisla were both excused by the voivodeship from producing birth certificates (\"Dyspensa od przedstawienia metryk urodzin\", L. Ad. VI-55/1930), and his birth is given as \"allegedly in Bochnia, 21 Apr 1870\". The 1870 Bochnia main birth book does not survive online; the supplementary 1870–71 books have no entry for him. The parents Jakób Fluhr and Beile Frisch therefore remain probable (iron trade, the sandek role, the shared house at Starowiślna 36, naming), not proven. The record that would settle it is his Kraków death act (1937–42), not yet scanned. His son Zeev's gravestone calls him \"Nachum HaLevi\": the family were Levites.",
+      "notes": "Father's father's father's father (2nd-great-grandfather). Appears only in tree (p12) as father of Shlomo Reuven Urbach. Dates '????'. Note the different surname: suggests Shlomo Reuven bore his mother's surname Urbach (common in Galicia where religious marriages were not civilly registered). Consistent with Zeev Flor being Jacob's paternal uncle. [Shorashim p. 12] His own birth is not found in the Bochnia indexes. The original 1930 Kraków marriage act no. 122 should name his parents. Candidate kin (unproven): Józef Flur and Mindel Koss of Bochnia (children 1878–99, including a Chwula, b. 1892), and the Tarnów clan of Samuel Dawid Flur (d. 1891) and Chwula née Silber (d. 1890). Nuchem named his daughter Chwula Gitel in 1900, the same given name. The sandek at his son Salomon Riwen's circumcision in 1896 was a Jakób Fluhr, probably a close relative (father, brother or uncle). A Jakob Fluhr and Beile Frisch had children in Bochnia from c. 1877. In 1930 he and Reisla lived at ul. Starowiślna 36, Kraków. His 1930 civil marriage act (akt 122) gives his birth as 21 Apr 1870, Bochnia; the 1910 census gives 16 Apr 1870. In 1900 he gave his origin as 'Kopaliny [reading uncertain], Bochnia district'. Parents (probable, Dec 2026): Jakób Fluhr and Beile née Frisch; see their records. His own 1870 Bochnia birth may be indexed under FRISCH; his death (Kraków 1937–42 volumes, not online) would name his parents. Round 2: his 1870 Bochnia birth (ANK fond 29/4228) is neither scanned nor indexed online, and his 1930 civil marriage was excused from showing birth certificates, so the link to Jakób and Beile stays circumstantial. A probable uncle, Józef Flor of Bochnia, is noted under Jakób. A weak lead: a newborn \"Fluhr\" with no parents written died in a Kraków clinic on 12 Jun 1905 (Kraków deaths 1905, act 280); it could have been a child of Nuchem and Reizel. His birth record is not online and very probably never existed in civil form: at his 1930 civil marriage he and Reisla were both excused by the voivodeship from producing birth certificates (\"Dyspensa od przedstawienia metryk urodzin\", L. Ad. VI-55/1930), and his birth is given as \"allegedly in Bochnia, 21 Apr 1870\". The 1870 Bochnia main birth book does not survive online; the supplementary 1870–71 books have no entry for him. The parents Jakób Fluhr and Beile Frisch therefore remain probable (iron trade, the sandek role, the shared house at Starowiślna 36, naming), not proven. The record that would settle it is his Kraków death act (1937–42), not yet scanned. His son Zeev's gravestone calls him \"Nachum HaLevi\": the family were Levites. His double name Chaim Nuchim is confirmed by the post-war Arolsen tracing card for his son Salomon. Neither he nor Reizel appears on the Kraków list of Jewish residents of July–August 1940, so they had probably died or left Kraków by then.",
       "events": [
         {
           "date": "1910",
@@ -13926,6 +13950,28 @@
         {
           "text": "Yaakov Urbach",
           "id": "jacob"
+        }
+      ]
+    },
+    {
+      "time": "2026-12-25T15:09:00Z",
+      "text": "Urbach: post-war Arolsen tracing cards for Salomon Urbach of Kraków, son of Chaim Nuchim and Reisel, and for Jakob Urbach, born 12 Feb 1937 in Bolechów, son of Salomon and Frieda Singer. Frida has her own card as Frieda Oksenfeld, née Singer.",
+      "links": [
+        {
+          "text": "Salomon Urbach",
+          "id": "shlomo_reuven"
+        },
+        {
+          "text": "Jakob Urbach",
+          "id": "jacob"
+        },
+        {
+          "text": "Chaim Nuchim",
+          "id": "chaim_nachum_flor"
+        },
+        {
+          "text": "Frida",
+          "id": "frida"
         }
       ]
     }
