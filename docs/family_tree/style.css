@@ -1294,6 +1294,8 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 
 /* section tabs under the page title: small caps, the active one underlined */
 .hl-head-tabs { padding-bottom: 0; border-bottom: 0; }
+/* every tab is tall enough that a tab switch can keep the tabs at the top */
+.hl-page { min-height: calc(100vh + 360px); box-sizing: border-box; }
 /* the tabs stay pinned under the toolbar while the page scrolls */
 .hl-tabs {
   position: sticky; top: 0; z-index: 3; display: flex; gap: 26px;
@@ -1524,12 +1526,13 @@ button.nm-tip-go { all: unset; display: block; margin-top: 7px; padding: 4px 0; 
 }
 @media (max-width: 640px) {
   .hl { padding-top: 61px; }
-  /* scrolled into Highlights: only the tabs stay at the top */
-  .mode-hl.hl-compact .masthead, .mode-hl.hl-compact .rail, .mode-hl.hl-compact .toolbar { display: none; }
-  body.mode-hl.hl-compact { grid-template-rows: 1fr; }
-  .mode-hl.hl-compact .hl { padding-top: 0; }
-  .mode-hl.hl-compact .canvas { margin-top: 0; }
-  .mode-hl.hl-compact .hl-tabs { padding-top: calc(10px + env(safe-area-inset-top)); box-shadow: 0 -24px 0 var(--bg); }
+  /* Highlights scrolls as an ordinary page on phones: the masthead and toolbar scroll away
+     and only the sticky tabs stay (nothing between them and the page may clip) */
+  html.hl-on, html.hl-on body { height: auto; min-height: 100%; overflow: visible; }
+  html.hl-on body { overflow-x: clip; }
+  html.hl-on .stage, html.hl-on .canvas { overflow: visible; }
+  html.hl-on .toolbar { position: relative; }
+  html.hl-on .hl { position: relative; inset: auto; overflow: visible; padding-top: 0; z-index: auto; }
   .hl-page { --hlpx: 16px; padding: 18px var(--hlpx) calc(64px + env(safe-area-inset-bottom)); }
   .hl-title { font-size: 32px; }
   .hl-dek { font-size: 16.5px; }

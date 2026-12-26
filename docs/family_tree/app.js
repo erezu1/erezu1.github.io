@@ -88,6 +88,8 @@
   // full tree at overview zoom: a labelled block per family cluster (over the cards)
   const clusterLayer = S('g', { id: 'clusters' }, viewport);
   const isPhone = () => window.innerWidth <= 640;
+  // the app restores its own scroll offsets (Highlights scrolls the page on phones)
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
   function S(tag, attrs, parent) {
     const el = document.createElementNS(SVGNS, tag);
@@ -5175,9 +5177,12 @@
     // the toolbar opens Records; an address or history entry names its tab
     const tab = hlTabFor(opts.tab);
     const tabChanged = tab !== state.hlTab;
+    const prevScroll = was ? hlGetScroll() : 0;
     if (opts.fromHistory || !was) state.hlTab = tab;
     state.hl = true;
     document.body.classList.add('mode-hl');
+    document.documentElement.classList.add('hl-on');
+    hlDocWas = hlIsDoc();
     if (document.body.classList.contains('panel-open') && !opts.keepPanel) closePanel({ fromHistory: true });
     hideTip();
     closeRailOnPhone();
@@ -5188,54 +5193,50 @@
     // Back to the page restores where the reader was; a fresh visit starts at the top.
     // (`scroll`: the offset saved in the page's entry when a card was opened over it)
     const saved = Number.isFinite(opts.scroll) ? opts.scroll : null, left = (state.hlScrolls || {})[state.hlTab];
-    // (saved offsets are as with the masthead showing: hlScrollPos)
-    const setPos = (v) => { box.scrollTop = v + (hlIsCompact() ? state.hlShift || 0 : 0); };
-    if (!was) setPos(opts.fromHistory ? (Number.isFinite(left) ? left : saved || 0) : 0);
-    else if (tabChanged) { if (saved == null && hlIsCompact()) box.scrollTop = hlTabsTop(); else setPos(saved || 0); }
-    else if (saved != null && !state.hlNoScroll) setPos(saved);
+    if (!was) hlSetScroll(opts.fromHistory ? (Number.isFinite(left) ? left : saved || 0) : 0);
+    else if (tabChanged) { if (saved == null) hlKeepTabs(prevScroll); else hlSetScroll(saved); }
+    else if (saved != null && !state.hlNoScroll) hlSetScroll(saved);
     state.hlNoScroll = false;
     if (!opts.fromHistory && !opts.noPush && !was) history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
   }
 
-  // Phones: once the reader scrolls into Highlights, the masthead, the overview row and the
-  // toolbar give way and only the tabs stay at the top; back at the top they return. Each
-  // switch moves the scroll by what it adds or removes above the page, so the text stays put.
-  const hlIsCompact = () => document.body.classList.contains('hl-compact');
-  function hlSetCompact(on) {
-    on = !!on && state.hl && isPhone();
-    if (on === hlIsCompact()) return;
-    const box = $('hl'), page = box.firstElementChild;
-    const before = page ? page.getBoundingClientRect().top : 0;
-    document.body.classList.toggle('hl-compact', on);
-    const after = page ? page.getBoundingClientRect().top : 0;
-    state.hlShift = on ? after - before : 0;
-    box.scrollTop += after - before;
+  // On phones Highlights scrolls as an ordinary page (html.hl-on in the stylesheet): the
+  // masthead and toolbar scroll away with it and only the sticky tabs stay at the top, all
+  // done by the browser, so nothing jumps. Elsewhere the #hl box is the scroller.
+  const hlIsDoc = () => state.hl && isPhone();
+  let hlDocWas = false;
+  const hlGetScroll = () => (hlIsDoc() ? (document.scrollingElement || document.documentElement).scrollTop : $('hl').scrollTop);
+  function hlSetScroll(v) {
+    if (hlIsDoc()) (document.scrollingElement || document.documentElement).scrollTop = v;
+    else $('hl').scrollTop = v;
   }
-  // the offset as it would be with the masthead and toolbar showing (saved for Back)
-  const hlScrollPos = () => $('hl').scrollTop + (hlIsCompact() ? -(state.hlShift || 0) : 0);
-  // where the page sits with the tabs at the very top (a tab switch while compact keeps it)
-  function hlTabsTop() {
+  // the scroller's top edge on screen and the inset where the sticky tabs stop
+  const hlEdge = () => (hlIsDoc() ? { top: 0, pad: 0 }
+    : { top: $('hl').getBoundingClientRect().top, pad: parseFloat(getComputedStyle($('hl')).paddingTop) || 0 });
+  // After a tab switch the tabs stay where they were on screen: the same offset if the page
+  // had not scrolled past its header, otherwise the new tab starts just under the tabs.
+  function hlKeepTabs(prev) {
     const head = $('hl').querySelector('.hl-head');
-    return head ? head.offsetTop + head.offsetHeight : 0;
+    if (!head) { hlSetScroll(0); return; }
+    const e = hlEdge();
+    const stuck = head.getBoundingClientRect().bottom - e.top + hlGetScroll() - e.pad;
+    hlSetScroll(Math.max(0, Math.min(prev, Math.round(stuck))));
   }
-  function hlOnScroll() {
-    if (!state.hl) return;
-    const box = $('hl');
-    if (!isPhone()) { hlSetCompact(false); return; }
-    if (hlIsCompact()) { if (box.scrollTop <= 1) hlSetCompact(false); return; }
-    const shift = box.getBoundingClientRect().top + (parseFloat(getComputedStyle(box).paddingTop) || 0);
-    if (box.scrollTop > shift + 24) hlSetCompact(true);
-  }
-
-  $('hl').addEventListener('scroll', hlOnScroll, { passive: true });
-  window.addEventListener('resize', () => { if (state.hl && !isPhone()) hlSetCompact(false); });
+  window.addEventListener('resize', () => {
+    if (!state.hl || hlIsDoc() === hlDocWas) return;
+    const doc = (document.scrollingElement || document.documentElement);
+    const v = hlDocWas ? doc.scrollTop : $('hl').scrollTop;
+    hlDocWas = hlIsDoc();
+    if (hlDocWas) { $('hl').scrollTop = 0; doc.scrollTop = v; } else { doc.scrollTop = 0; $('hl').scrollTop = v; }
+  });
 
   function closeHighlights() {
     if (!state.hl) return false;
-    state.hlScrolls = { ...(state.hlScrolls || {}), [state.hlTab]: hlScrollPos() };
-    document.body.classList.remove('hl-compact');
+    state.hlScrolls = { ...(state.hlScrolls || {}), [state.hlTab]: hlGetScroll() };
     state.hl = false;
     document.body.classList.remove('mode-hl');
+    document.documentElement.classList.remove('hl-on');
+    (document.scrollingElement || document.documentElement).scrollTop = 0;
     $('hl').hidden = true;
     syncViewBtns();
     return true;
@@ -5331,9 +5332,10 @@
     tab = hlTabFor(tab);
     if (!state.hl || tab === state.hlTab) return;
     if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
+    const prev = hlGetScroll();
     state.hlTab = tab;
     renderHighlights();
-    $('hl').scrollTop = hlIsCompact() ? hlTabsTop() : 0;
+    hlKeepTabs(prev);
     history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
   }
 
@@ -5345,7 +5347,7 @@
     if (!state.hl) openHighlights({ tab, noPush: true });
     else {
       if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
-      if (!stay) { state.hlTab = tab; renderHighlights(); $('hl').scrollTop = hlIsCompact() ? hlTabsTop() : 0; }
+      if (!stay) { const prev = hlGetScroll(); state.hlTab = tab; renderHighlights(); hlKeepTabs(prev); }
     }
     history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights', ...target }));
     hlScrollToTarget(target, stay);
@@ -5360,11 +5362,11 @@
     const go = (beh) => {
       const el = document.getElementById(id);
       if (!el || !state.hl || box.hidden || !box.contains(el)) return null;
-      if (isPhone() && !hlIsCompact()) hlSetCompact(true);
       const tabs = box.querySelector('.hl-tabs');
-      const pad = parseFloat(getComputedStyle(box).paddingTop) || 0;
-      const top = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - pad - (tabs ? tabs.offsetHeight : 0) - 14;
-      box.scrollTo({ top: Math.max(0, Math.min(Math.round(top), box.scrollHeight - box.clientHeight)), behavior: beh });
+      const e = hlEdge();
+      const sc = hlIsDoc() ? (document.scrollingElement || document.documentElement) : box;
+      const top = el.getBoundingClientRect().top - e.top + sc.scrollTop - e.pad - (tabs ? tabs.offsetHeight : 0) - 14;
+      sc.scrollTo({ top: Math.max(0, Math.min(Math.round(top), sc.scrollHeight - sc.clientHeight)), behavior: beh });
       return el;
     };
     if (hlTargetOff) hlTargetOff();
@@ -5395,7 +5397,7 @@
     if (!state.model || !state.model.byId.has(id) || !state.hl) return;
     const hs = history.state || {};
     // the page's own entry keeps its scroll offset, for Back
-    if (!opts.fromHistory && !hs.hlp) history.replaceState({ ...hs, hlScroll: hlScrollPos() }, '');
+    if (!opts.fromHistory && !hs.hlp) history.replaceState({ ...hs, hlScroll: hlGetScroll() }, '');
     select(id, { keepHl: true, ev: Number.isInteger(ev) ? ev : null, fromHistory: opts.fromHistory });
     if (Number.isInteger(ev)) setTimeout(() => goToEvidence(ev), 120);
   }
@@ -6119,7 +6121,7 @@
     if (jrIO) jrIO.disconnect();
     jrIO = window.IntersectionObserver ? new IntersectionObserver((ents) => {
       for (const e of ents) if (e.isIntersecting) { jrIO.unobserve(e.target); playRoute(e.target); }
-    }, { root: $('hl'), threshold: 0.45 }) : null;
+    }, { root: hlIsDoc() ? null : $('hl'), threshold: 0.45 }) : null;
     for (const fig of list.querySelectorAll('.jr-map')) {
       const j = state.journeys.journeys[+fig.dataset.j];
       if (!j) continue;
