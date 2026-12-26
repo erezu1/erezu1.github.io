@@ -23,6 +23,8 @@
   const MEDIA_URL = 'data/media.json';
   const HL_URL = 'data/highlights.json';
   const PROF_URL = 'data/professions.json';
+  const NAMES_URL = 'data/names.json';
+  const JOURNEYS_URL = 'data/journeys.json';
   const POLL_MS = 3000;
   const ANIM_MS = 750;
   const FRESH_MS = 4500;
@@ -328,6 +330,8 @@
     highlights: null, hlText: null, hl: false,
     // the Highlights page's tab ('records' or 'professions') and data/professions.json
     hlTab: 'records', prof: null, profText: null,
+    // the Names and Journeys tabs: data/names.json and data/journeys.json
+    names: null, namesText: null, journeys: null, journeysText: null,
   };
 
   // ------------------------------------------------------------------ media
@@ -3074,7 +3078,7 @@
     const q = new URLSearchParams(String(h).replace(/^#/, ''));
     const v0 = q.get('view'), place = q.get('place') || null, person = q.get('person') || null, img = q.get('img') || null;
     const root = q.get('root') || null;
-    const tab = q.get('tab') === 'professions' ? 'professions' : null;   // Highlights page tab
+    const tab = ['professions', 'names', 'journeys'].includes(q.get('tab')) ? q.get('tab') : null;   // Highlights page tab
     const ev = /^\d+$/.test(q.get('ev') || '') ? parseInt(q.get('ev'), 10) : null;   // evidence card (Highlights)
     // a person's tree as a fan: view=tree&style=fan (old links: view=fan). Old links: the
     // pedigree and family views are now a person's tree; with no view, a place implies the
@@ -3088,7 +3092,7 @@
     if (view === 'highlights' && (place || (person && !hl))) view = place ? 'map' : state.mode;
     let h = '#view=' + (view === 'fan' ? 'tree' : view);
     if (root && view !== 'highlights') h += '&root=' + encodeURIComponent(root);
-    if (view === 'highlights' && state.hlTab === 'professions') h += '&tab=professions';
+    if (view === 'highlights' && state.hlTab && state.hlTab !== 'records') h += '&tab=' + state.hlTab;
     if (view === 'fan') h += '&style=fan';
     if (place) h += '&place=' + encodeURIComponent(place);
     else if (person) h += '&person=' + encodeURIComponent(person) + (view === 'highlights' && Number.isInteger(ev) ? '&ev=' + ev : '');
@@ -3394,6 +3398,8 @@
     try { if (await pollPlaces()) mediaChanged = true; } catch (_) { /* keep the last gazetteer */ }
     try { await pollHighlights(); } catch (_) { /* keep the last highlights */ }
     try { if (await pollProfessions() && state.hl) state.hlDirty = true; } catch (_) { /* keep the last professions */ }
+    try { if (await pollTabData('names') && state.hl) state.hlDirty = true; } catch (_) { /* keep the last names */ }
+    try { if (await pollTabData('journeys') && state.hl) state.hlDirty = true; } catch (_) { /* keep the last journeys */ }
     let treeChanged = false;
     try {
       const sep = DATA_URL.includes('?') ? '&' : '?';
@@ -5046,7 +5052,7 @@
     if (!state.highlights) return;
     const was = state.hl;
     // the toolbar opens Records; an address or history entry names its tab
-    const tab = opts.tab === 'professions' && state.prof ? 'professions' : 'records';
+    const tab = hlTabFor(opts.tab);
     const tabChanged = tab !== state.hlTab;
     if (opts.fromHistory || !was) state.hlTab = tab;
     state.hl = true;
@@ -5126,9 +5132,46 @@
     return true;
   }
 
+  // data/names.json (research/build_names.py) and data/journeys.json (research/build_journeys.py):
+  // the Names and Journeys tabs. A missing or empty file hides its tab.
+  async function pollTabData(kind) {
+    const url = kind === 'names' ? NAMES_URL : JOURNEYS_URL;
+    let text = '';
+    try {
+      const res = await fetch(`${url}?_=${Date.now()}`, { cache: 'no-store' });
+      text = res.ok ? await res.text() : '';
+    } catch (_) { return false; }
+    if (text === state[kind + 'Text']) return false;
+    let d = null;
+    if (text) {
+      try { d = JSON.parse(text); } catch (_) { return false; }   // mid-write: keep the last good copy
+    }
+    let ok = false;
+    if (d && typeof d === 'object') {
+      if (kind === 'names') {
+        d.nodes = Array.isArray(d.nodes) ? d.nodes.filter((n) => n && typeof n === 'object' && str(n.key) && str(n.label)) : [];
+        const keys = new Set(d.nodes.map((n) => str(n.key)));
+        d.links = Array.isArray(d.links) ? d.links.filter((l) => l && keys.has(str(l.from)) && keys.has(str(l.to)) && l.from !== l.to) : [];
+        ok = d.links.length > 0;
+      } else {
+        d.journeys = Array.isArray(d.journeys) ? d.journeys.filter((j) => j && typeof j === 'object' && Array.isArray(j.stops)
+          && j.stops.filter((x) => x && Number.isFinite(x.lat) && Number.isFinite(x.lon)).length >= 2) : [];
+        ok = d.journeys.length > 0;
+      }
+    }
+    state[kind + 'Text'] = text;
+    state[kind] = ok ? d : null;
+    if (!ok && state.hlTab === kind) state.hlTab = 'records';
+    return true;
+  }
+  // The Highlights tabs that have data, in order; and the tab an address may name.
+  const HL_TABS = [['records', 'Records'], ['professions', 'Professions'], ['names', 'Names'], ['journeys', 'Journeys']];
+  const hlTabHas = (k) => k === 'records' || (k === 'professions' ? !!state.prof : k === 'names' ? !!state.names : k === 'journeys' ? !!state.journeys : false);
+  const hlTabFor = (k) => (k && hlTabHas(k) ? k : 'records');
+
   // A tab of the Highlights page is its own history entry (#view=highlights&tab=professions).
   function setHlTab(tab) {
-    tab = tab === 'professions' && state.prof ? 'professions' : 'records';
+    tab = hlTabFor(tab);
     if (!state.hl || tab === state.hlTab) return;
     if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
     state.hlTab = tab;
@@ -5276,11 +5319,12 @@
     const hd = state.highlights;
     box.textContent = '';
     if (!hd) return;
-    if (state.hlTab === 'professions' && !state.prof) state.hlTab = 'records';
+    state.hlTab = hlTabFor(state.hlTab);
     const tab = state.hlTab;
-    const tabs = state.prof ? H('nav', { class: 'hl-tabs', 'aria-label': 'Highlights sections' },
-      [['records', 'Records'], ['professions', 'Professions']].map(([k, label]) => H('a', {
-        class: 'hl-tab', href: k === 'records' ? '#view=highlights' : '#view=highlights&tab=professions',
+    const avail = HL_TABS.filter(([k]) => hlTabHas(k));
+    const tabs = avail.length > 1 ? H('nav', { class: 'hl-tabs', 'aria-label': 'Highlights sections' },
+      avail.map(([k, label]) => H('a', {
+        class: 'hl-tab', href: k === 'records' ? '#view=highlights' : '#view=highlights&tab=' + k,
         'aria-current': k === tab ? 'page' : null,
         onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); setHlTab(k); },
       }, label))) : null;
@@ -5288,7 +5332,10 @@
       H('div', { class: 'hl-eyebrow' }, 'From the research'),
       H('h2', { class: 'hl-title' }, str(hd.title) || 'Highlights'),
       tabs);
-    put(box, H('div', { class: 'hl-page' }, head, tab === 'professions' ? professionsBody() : recordsBody(hd)));
+    const body = tab === 'professions' ? professionsBody() : tab === 'names' ? namesBody() : tab === 'journeys' ? journeysBody() : recordsBody(hd);
+    put(box, H('div', { class: `hl-page hl-page-${tab}` }, head, body));
+    if (tab === 'names') requestAnimationFrame(drawNames);
+    if (tab === 'journeys') requestAnimationFrame(drawJourneys);
   }
 
   function recordsBody(hd) {
@@ -5376,7 +5423,9 @@
     const pd = state.prof;
     const m = state.model;
     if (!pd || !m) return null;
-    const entry = (e) => {
+    // one person in a group: name, years, their own wording (if the group's label is not it),
+    // place and year, and the proof
+    const member = (e, label) => {
       const id = str(e.person);
       const p = m.byId.get(id);
       if (!p || !str(e.occupation)) return null;
@@ -5392,29 +5441,625 @@
         }, 'record')
         : H('span', { class: 'prof-fam' }, str(e.basis) === 'note' ? 'research note' : 'family account');
       return H('li', { class: 'prof-item' },
-        profIcon(e.icon),
-        H('div', { class: 'prof-text' },
-          H('div', { class: 'prof-occ' }, str(e.occupation)),
-          H('div', { class: 'prof-who' },
-            hlPersonAnchor(id, displayName(p), 'prof-name'),
-            lifespan(p) ? H('span', { class: 'prof-years' }, lifespan(p)) : null),
-          H('div', { class: 'prof-where' },
-            where.flatMap((w, i) => (i ? [', ', w] : [w])),
-            where.length ? H('span', { class: 'prof-sep', 'aria-hidden': 'true' }, ' · ') : null,
-            proof)));
+        H('div', { class: 'prof-who' },
+          hlPersonAnchor(id, displayName(p), 'prof-name'),
+          lifespan(p) ? H('span', { class: 'prof-years' }, lifespan(p)) : null),
+        // the person's own wording, unless it only repeats the group's label ("Shopkeeper" under "Shopkeepers")
+        ![label, label.replace(/s$/i, '')].some((x) => x.toLowerCase() === str(e.occupation).toLowerCase())
+          ? H('div', { class: 'prof-orig' }, str(e.occupation)) : null,
+        H('div', { class: 'prof-where' },
+          where.flatMap((w, i) => (i ? [', ', w] : [w])),
+          where.length ? H('span', { class: 'prof-sep', 'aria-hidden': 'true' }, ' · ') : null,
+          proof));
     };
     const sections = pd.categories.map((c) => {
-      const items = c.entries.map(entry).filter(Boolean);
-      if (!items.length) return null;
+      // groups of people with the same work (professions.json `groups`); without them, one per entry
+      const groups = Array.isArray(c.groups) && c.groups.length
+        ? c.groups.filter((g) => g && Array.isArray(g.members))
+        : c.entries.map((e, i) => ({ label: str(e.occupation), icon: e.icon, members: [i] }));
+      const people = new Set();
+      const blocks = groups.map((g) => {
+        const label = str(g.label);
+        const items = g.members.map((i) => c.entries[i]).filter((e) => e && typeof e === 'object')
+          .map((e) => { const li = member(e, label); if (li) people.add(str(e.person)); return li; }).filter(Boolean);
+        if (!items.length) return null;
+        return H('div', { class: 'prof-group' },
+          H('h4', { class: 'prof-group-h' }, profIcon(g.icon), H('span', null, label),
+            items.length > 1 ? H('span', { class: 'prof-count' }, String(items.length)) : null),
+          H('ul', { class: 'prof-list' }, items));
+      }).filter(Boolean);
+      if (!blocks.length) return null;
       return H('section', { class: 'prof-cat', id: 'prof-' + str(c.id) },
-        H('h3', { class: 'prof-cat-h' }, profIcon(c.icon), H('span', null, str(c.title)), H('span', { class: 'prof-count' }, String(items.length))),
-        H('ul', { class: 'prof-list' }, items));
+        H('h3', { class: 'prof-cat-h' }, profIcon(c.icon), H('span', null, str(c.title)), H('span', { class: 'prof-count' }, plural(people.size, 'person', 'people'))),
+        H('div', { class: 'prof-groups' }, blocks));
     });
     return [
       str(pd.intro) ? H('p', { class: 'hl-dek hl-dek-tab' }, str(pd.intro)) : null,
       str(pd.note) ? H('p', { class: 'prof-note' }, str(pd.note)) : null,
       H('div', { class: 'prof-cats' }, sections),
     ];
+  }
+
+  // ------------------------------------------------------------------ Highlights: Names (tab=names)
+  // data/names.json: who was named after whom. A vertical arc chart: names by year of birth,
+  // newest at the top; an arc runs from the person remembered to the child who took the name,
+  // its arrowhead at the child. Two namesakes of one child meet in one arrowhead; the namesakes
+  // of one ancestor fan out from one point; a chain (A named for B, who carries C's name) runs
+  // through B's dot. Hover or focus highlights a name's lineage; a click opens the card.
+
+  const NM_CONF = { proven: 'Proven', probable: 'Probable', possible: 'Possible' };
+  function namesBody() {
+    const nd = state.names;
+    if (!nd) return null;
+    const legend = H('div', { class: 'nm-legend', 'aria-hidden': 'true' },
+      ...['proven', 'probable', 'possible'].map((c) => H('span', { class: 'nm-lg' },
+        (() => { const s = S('svg', { width: 26, height: 8, viewBox: '0 0 26 8' }); S('path', { d: 'M1 4H25', class: `nm-lg-line nm-c-${c}` }, s); return s; })(),
+        NM_CONF[c])),
+      H('span', { class: 'nm-lg nm-lg-it' }, H('i', null, 'Italic'), ' names are known only from a record'));
+    return [
+      str(nd.intro) ? H('p', { class: 'hl-dek hl-dek-tab' }, str(nd.intro)) : null,
+      H('figure', { class: 'nm-fig', id: 'nm-fig' }, legend, H('div', { class: 'nm-chart', id: 'nm-chart' }),
+        H('div', { class: 'nm-tip', id: 'nm-tip', hidden: true, role: 'status' }),
+        H('ol', { class: 'nm-notes', id: 'nm-notes' })),
+    ];
+  }
+
+  let nmRO = null, nmW = 0;
+  function drawNames() {
+    const box = $('nm-chart');
+    const nd = state.names;
+    if (!box || !nd || !state.model) return;
+    if (!nmRO && window.ResizeObserver) {
+      nmRO = new ResizeObserver(() => {
+        const b = $('nm-chart');
+        if (b && state.hl && state.hlTab === 'names' && Math.abs(b.clientWidth - nmW) > 4) drawNames();
+      });
+    }
+    if (nmRO) { nmRO.disconnect(); nmRO.observe(box); }
+    const W = box.clientWidth;
+    if (!W) return;
+    nmW = W;
+    const m = state.model;
+    const wide = W >= 720;
+    const nodes = nd.nodes.map((n) => ({ ...n, key: str(n.key), person: n.person && m.byId.has(str(n.person)) ? str(n.person) : null }));
+    const byKey = new Map(nodes.map((n, i) => [n.key, Object.assign(n, { i })]));
+    const links = nd.links.map((l, i) => ({ ...l, i, a: byKey.get(str(l.from)), c: byKey.get(str(l.to)) })).filter((l) => l.a && l.c);
+    const deg = new Map();
+    for (const l of links) { deg.set(l.a.key, (deg.get(l.a.key) || 0) + 1); deg.set(l.c.key, (deg.get(l.c.key) || 0) + 1); }
+
+    // geometry
+    const rowH = wide ? 40 : 37, top = 14;
+    const nameR = wide ? Math.min(370, Math.round(W * 0.35)) : Math.round(W * 0.56);
+    const dotX = nameR + (wide ? 13 : 10);
+    const notesW = wide ? Math.min(260, Math.round(W * 0.25)) : 0;
+    const arcMax = wide ? Math.max(120, Math.min(290, W - dotX - notesW - 70)) : Math.max(60, W - dotX - 10);
+    const notesX = dotX + arcMax + 46;
+    const Hh = top * 2 + rowH * (nodes.length - 1) + 24;
+    const yOf = (n) => top + 6 + n.i * rowH;
+    const rOf = (n) => Math.min(6.5, 2.6 + 1.1 * (deg.get(n.key) || 0));
+    const spans = links.map((l) => Math.abs(l.a.i - l.c.i));
+    const maxSpan = Math.max(1, ...spans);
+    const fontName = wide ? 15.5 : 13.5;
+
+    const svg = S('svg', { class: 'nm-svg', width: W, height: Hh, viewBox: `0 0 ${W} ${Hh}`, role: 'group', 'aria-label': 'Who was named after whom' });
+    const gArcs = S('g', { class: 'nm-arcs' }, svg);
+    const gHeads = S('g', { class: 'nm-heads', 'aria-hidden': 'true' }, svg);
+    const gMarks = S('g', { class: 'nm-marks' }, svg);
+    const gNodes = S('g', { class: 'nm-nodes' }, svg);
+    const gNotes = S('g', { class: 'nm-annot', 'aria-hidden': 'true' }, svg);
+
+    // arcs: start at the ancestor's dot, end at the child's arrowhead tip
+    const geo = links.map((l) => {
+      const ya = yOf(l.a), yc = yOf(l.c);
+      const x0 = dotX + rOf(l.a) + 1.5, tip = dotX + rOf(l.c) + 2, x1 = tip + 0.5;
+      const span = Math.abs(l.a.i - l.c.i);
+      const w = 14 + (arcMax - 14) * Math.pow(span / maxSpan, 0.9);
+      const k = w / 0.75;
+      const d = `M${x0.toFixed(1)},${ya.toFixed(1)}C${(x0 + k).toFixed(1)},${ya.toFixed(1)} ${(x1 + k).toFixed(1)},${yc.toFixed(1)} ${x1.toFixed(1)},${yc.toFixed(1)}`;
+      return { l, d, apex: [(x0 + x1) / 2 + 0.75 * k, (ya + yc) / 2], ya, yc, tip };
+    });
+    const conf = (l) => (NM_CONF[str(l.confidence)] ? str(l.confidence) : 'possible');
+    const openLink = (l) => {
+      const ev = l.evidence && typeof l.evidence === 'object' ? l.evidence : null;
+      if (ev && m.byId.has(str(ev.person)) && Number.isInteger(ev.index)) { hlOpenPerson(str(ev.person), ev.index); return; }
+      const card = str(l.card) || l.a.person || l.c.person;
+      if (card && m.byId.has(card)) hlOpenPerson(card);
+    };
+    const linkTarget = (l) => {
+      const ev = l.evidence && typeof l.evidence === 'object' ? l.evidence : null;
+      if (ev && m.byId.has(str(ev.person))) return 'Open the record';
+      const card = str(l.card) || l.a.person || l.c.person;
+      return card && m.byId.has(card) ? `Open ${displayName(m.byId.get(card))}’s card` : '';
+    };
+    const els = { arcs: [], marks: [], heads: new Map(), nodes: new Map() };
+    const act = (el, fn) => {
+      el.addEventListener('click', (e) => { e.preventDefault(); fn(); });
+      el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } });
+    };
+    for (const g of geo) {
+      const c = conf(g.l);
+      const label = `${g.l.a.label} → ${g.l.c.label}. ${NM_CONF[c]}. ${str(g.l.basis)} ${linkTarget(g.l)}`;
+      const ga = S('g', { class: `nm-arc nm-c-${c}`, tabindex: 0, role: 'link', 'aria-label': label, 'data-a': g.l.a.key, 'data-c': g.l.c.key }, gArcs);
+      S('path', { d: g.d, class: 'nm-arc-hit' }, ga);
+      S('path', { d: g.d, class: 'nm-arc-line' }, ga);
+      g.el = ga;
+      els.arcs.push(g);
+      // a small record marker at the arc's outermost point
+      const mk = S('circle', { cx: g.apex[0].toFixed(1), cy: g.apex[1].toFixed(1), r: wide ? 3.4 : 3, class: `nm-mark nm-c-${c}` }, gMarks);
+      g.mark = mk;
+      const show = () => nmFocus({ arc: g });
+      ga.addEventListener('pointerenter', show); ga.addEventListener('focus', show);
+      mk.addEventListener('pointerenter', show);
+      ga.addEventListener('pointerleave', () => nmFocus(null)); ga.addEventListener('blur', () => nmFocus(null));
+      mk.addEventListener('pointerleave', () => nmFocus(null));
+      act(ga, () => { nmFocus(null); openLink(g.l); });
+      mk.addEventListener('click', () => { nmFocus(null); openLink(g.l); });
+    }
+    // one arrowhead per child, in the style of its strongest naming
+    const rank = { proven: 0, probable: 1, possible: 2 };
+    for (const g of geo) {
+      const key = g.l.c.key;
+      const cur = els.heads.get(key);
+      if (cur && rank[cur.c] <= rank[conf(g.l)]) continue;
+      if (cur) cur.el.remove();
+      const t = g.tip, y = g.yc;
+      const el = S('path', { d: `M${(t + 6.5).toFixed(1)},${(y - 4).toFixed(1)}L${t.toFixed(1)},${y.toFixed(1)}L${(t + 6.5).toFixed(1)},${(y + 4).toFixed(1)}`, class: 'nm-head', 'data-c': key }, gHeads);
+      els.heads.set(key, { el, c: conf(g.l) });
+    }
+    // names
+    for (const n of nodes) {
+      const y = yOf(n);
+      const tree = !!n.person;
+      const outs = links.filter((l) => l.a === n).map((l) => l.c.label), ins = links.filter((l) => l.c === n).map((l) => l.a.label);
+      const aria = [`${n.label}${str(n.years) ? ', ' + str(n.years) : ''}`, ins.length ? `named after ${ins.join(' and ')}` : '',
+        outs.length ? `remembered in the name of ${outs.join(' and ')}` : '', tree ? 'Open the card' : 'Known only from a record'].filter(Boolean).join('. ');
+      const g = S('g', { class: `nm-node${tree ? ' nm-tree' : ' nm-rec'}`, tabindex: 0, role: tree ? 'link' : 'note', 'aria-label': aria }, gNodes);
+      S('rect', { x: 0, y: y - rowH / 2 + 1, width: dotX + 8, height: rowH - 2, class: 'nm-hit' }, g);
+      const t = S('text', { x: nameR, y: y + 4.5, class: 'nm-name', 'font-size': fontName }, g);
+      t.textContent = fit(n.label, `${tree ? '' : 'italic '}${fontName}px Charter, Georgia, serif`, nameR - 4);
+      if (str(n.years)) { const yt = S('text', { x: nameR, y: y + 18, class: 'nm-year' }, g); yt.textContent = euroDates(str(n.years)); }
+      S('circle', { cx: dotX, cy: y, r: rOf(n), class: 'nm-dot' }, g);
+      els.nodes.set(n.key, g);
+      const show = () => nmFocus({ node: n });
+      g.addEventListener('pointerenter', show); g.addEventListener('focus', show);
+      g.addEventListener('pointerleave', () => nmFocus(null)); g.addEventListener('blur', () => nmFocus(null));
+      if (tree) act(g, () => { nmFocus(null); hlOpenPerson(n.person); });
+    }
+
+    // annotations: at the outermost point of the name's widest arc; beside the chart on wide
+    // screens, numbered and listed under it on phones
+    const notesList = $('nm-notes');
+    notesList.textContent = '';
+    const notes = (Array.isArray(nd.notes) ? nd.notes : []).map((x) => {
+      const n = byKey.get(str(x && x.node));
+      if (!n || !str(x.text)) return null;
+      const mine = geo.filter((g) => g.l.a === n || g.l.c === n).sort((p, q) => q.apex[0] - p.apex[0]);
+      return mine.length ? { n, text: str(x.text), g: mine[0] } : null;
+    }).filter(Boolean).sort((p, q) => p.g.apex[1] - q.g.apex[1]);
+    if (wide) {
+      let lastBottom = -Infinity;
+      const lh = 17, font = '400 13.5px Charter, Georgia, serif';
+      for (const nt of notes) {
+        const lines = wrapText(nt.text, font, notesW);
+        const h = lines.length * lh;
+        const ty = Math.max(nt.g.apex[1] - h / 2 + 4, lastBottom + 14);
+        lastBottom = ty + h - lh;
+        const [ax, ay] = nt.g.apex;
+        const ly = ty - 4 + (lines.length > 1 ? 0 : 0);
+        S('path', { d: `M${(ax + 6).toFixed(1)},${ay.toFixed(1)}H${(notesX - 22).toFixed(1)}L${(notesX - 8).toFixed(1)},${ly.toFixed(1)}`, class: 'nm-leader' }, gNotes);
+        const t = S('text', { x: notesX, y: ty, class: 'nm-note' }, gNotes);
+        lines.forEach((ln, i) => { const ts = S('tspan', { x: notesX, dy: i ? lh : 0 }, t); ts.textContent = ln; });
+      }
+      notesList.hidden = true;
+    } else {
+      notes.forEach((nt, i) => {
+        const [ax, ay] = nt.g.apex;
+        const cx = Math.min(W - 9, ax + 11);
+        S('circle', { cx, cy: ay, r: 7.5, class: 'nm-num-c' }, gNotes);
+        S('text', { x: cx, y: ay + 3.6, class: 'nm-num' }, gNotes).textContent = String(i + 1);
+        notesList.append(H('li', null, nt.text));
+      });
+      notesList.hidden = !notes.length;
+    }
+
+    box.textContent = '';
+    box.append(svg);
+
+    // focus: a name lights its lineage (the names it carries and the names that carry it,
+    // along chains); an arc lights itself and its two ends
+    function lineage(n) {
+      const keys = new Set([n.key]), arcs = new Set();
+      const walk = (k, dir) => {
+        for (const g of geo) {
+          const from = dir > 0 ? g.l.a.key : g.l.c.key, to = dir > 0 ? g.l.c.key : g.l.a.key;
+          if (from === k && !arcs.has(g)) { arcs.add(g); keys.add(to); walk(to, dir); }
+        }
+      };
+      walk(n.key, 1); walk(n.key, -1);
+      return { keys, arcs };
+    }
+    const tip = $('nm-tip');
+    function nmFocus(f) {
+      const fig = $('nm-fig');
+      if (!fig) return;
+      let keys = null, arcs = null;
+      if (f && f.node) ({ keys, arcs } = lineage(f.node));
+      if (f && f.arc) { keys = new Set([f.arc.l.a.key, f.arc.l.c.key]); arcs = new Set([f.arc]); }
+      fig.classList.toggle('nm-focus', !!f);
+      for (const [k, el] of els.nodes) el.classList.toggle('on', !!keys && keys.has(k));
+      for (const g of geo) { g.el.classList.toggle('on', !!arcs && arcs.has(g)); g.mark.classList.toggle('on', !!arcs && arcs.has(g)); }
+      for (const [k, h] of els.heads) h.el.classList.toggle('on', !!arcs && [...arcs].some((g) => g.l.c.key === k));
+      // the tip: an arc's evidence, or a record-only name's note
+      tip.hidden = true;
+      if (f && f.arc) {
+        const l = f.arc.l, c = conf(l);
+        tip.textContent = '';
+        put(tip,
+          H('div', { class: `nm-tip-k nm-tk-${c}` }, NM_CONF[c]),
+          H('div', { class: 'nm-tip-h' }, `${l.a.label} → ${l.c.label}`),
+          H('div', { class: 'nm-tip-b' }, str(l.basis)),
+          linkTarget(l) ? H('div', { class: 'nm-tip-go' }, linkTarget(l) + ' →') : null);
+        placeTip(f.arc.apex[0] + 12, f.arc.apex[1]);
+      } else if (f && f.node && !f.node.person && str(f.node.note)) {
+        tip.textContent = '';
+        put(tip,
+          H('div', { class: 'nm-tip-k' }, 'Known from a record'),
+          H('div', { class: 'nm-tip-h' }, f.node.label),
+          H('div', { class: 'nm-tip-b' }, str(f.node.note)));
+        placeTip(dotX + 14, yOf(f.node));
+      }
+    }
+    function placeTip(x, y) {
+      tip.hidden = false;
+      const fig = $('nm-fig'), chart = $('nm-chart');
+      const ox = chart.offsetLeft, oy = chart.offsetTop;
+      const tw = tip.offsetWidth, th = tip.offsetHeight, fw = fig.clientWidth;
+      let left = ox + x, topY = oy + y - th / 2;
+      if (left + tw > fw - 4) left = Math.max(4, ox + x - tw - 30);
+      if (!wide) { left = Math.max(4, Math.min(fw - tw - 4, ox + x - tw / 2)); topY = oy + y + 16; }
+      tip.style.transform = `translate(${Math.round(left)}px, ${Math.round(Math.max(0, topY))}px)`;
+    }
+  }
+  // Greedy word wrap for SVG text.
+  function wrapText(text, font, maxW) {
+    const words = str(text).split(/\s+/), lines = [];
+    let cur = '';
+    for (const w of words) {
+      const t = cur ? cur + ' ' + w : w;
+      if (cur && textW(t, font) > maxW) { lines.push(cur); cur = w; } else cur = t;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  }
+
+  // ------------------------------------------------------------------ Highlights: Journeys (tab=journeys)
+  // data/journeys.json: a list of journeys, each on its own small static map (no zoom or pan),
+  // drawn with the main map's projection and basemap (data/world.json). The route draws itself
+  // once, leg by leg, when the card scrolls into view.
+
+  function journeysBody() {
+    const jd = state.journeys;
+    const m = state.model;
+    if (!jd || !m) return null;
+    const cards = jd.journeys.map((j, ji) => {
+      const pid = str(j.person);
+      const p = m.byId.get(pid);
+      const stops = j.stops.filter((x) => x && Number.isFinite(x.lat) && Number.isFinite(x.lon));
+      const stopEl = (x) => {
+        const ev = x.evidence && typeof x.evidence === 'object' ? x.evidence : null;
+        const ok = ev && m.byId.has(str(ev.person)) && Number.isInteger(ev.index);
+        const name = ok ? H('a', {
+          class: 'jr-sn jr-sl', href: '#view=full&person=' + encodeURIComponent(str(ev.person)), title: 'Open the record',
+          onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); hlOpenPerson(str(ev.person), ev.index); },
+        }, str(x.label)) : H('span', { class: 'jr-sn' }, str(x.label));
+        return H('li', { class: 'jr-stop' },
+          H('div', { class: 'jr-sh' }, name, H('span', { class: 'jr-sd' }, str(x.date))),
+          str(x.note) ? H('div', { class: 'jr-snote' }, str(x.note)) : null);
+      };
+      return H('article', { class: 'jr-card', 'data-j': String(ji) },
+        H('header', { class: 'jr-head' },
+          H('h3', { class: 'jr-name' }, p ? hlPersonAnchor(pid, displayName(p), 'jr-plink') : str(j.name)),
+          str(j.years) || (p && lifespan(p)) ? H('span', { class: 'jr-years' }, str(j.years) || lifespan(p)) : null),
+        str(j.story) ? H('p', { class: 'jr-story' }, str(j.story)) : null,
+        H('figure', { class: 'jr-map', 'data-j': String(ji), role: 'img',
+          'aria-label': `Map of the journey: ${stops.map((x) => `${str(x.label)} ${str(x.date)}`).join(', then ')}` }),
+        H('ol', { class: 'jr-stops' }, stops.map(stopEl)));
+    });
+    return [
+      str(jd.intro) ? H('p', { class: 'hl-dek hl-dek-tab' }, str(jd.intro)) : null,
+      H('div', { class: 'jr-list' }, cards),
+    ];
+  }
+
+  async function getWorld() {
+    if (map.worldState === 'none') await loadWorld();
+    while (map.worldState === 'loading') await new Promise((r) => setTimeout(r, 60));
+    return map.worldState === 'ready' ? map.world : null;
+  }
+  const featBox = new WeakMap();
+  function featureBBox(f) {
+    let b = featBox.get(f);
+    if (b) return b;
+    b = [Infinity, Infinity, -Infinity, -Infinity];
+    const walk = (c) => { if (typeof c[0] === 'number') { b[0] = Math.min(b[0], c[0]); b[1] = Math.min(b[1], c[1]); b[2] = Math.max(b[2], c[0]); b[3] = Math.max(b[3], c[1]); } else c.forEach(walk); };
+    if (f.geometry) walk(f.geometry.coordinates);
+    featBox.set(f, b);
+    return b;
+  }
+
+  let jrRO = null, jrIO = null, jrW = 0;
+  async function drawJourneys() {
+    const list = document.querySelector('.jr-list');
+    if (!list || !state.journeys) return;
+    const world = await getWorld();
+    if (!document.body.contains(list)) return;
+    if (!jrRO && window.ResizeObserver) {
+      jrRO = new ResizeObserver(() => {
+        const l = document.querySelector('.jr-list');
+        if (l && state.hl && state.hlTab === 'journeys' && Math.abs(l.clientWidth - jrW) > 4) drawJourneys();
+      });
+    }
+    if (jrRO) { jrRO.disconnect(); jrRO.observe(list); }
+    jrW = list.clientWidth;
+    if (jrIO) jrIO.disconnect();
+    jrIO = window.IntersectionObserver ? new IntersectionObserver((ents) => {
+      for (const e of ents) if (e.isIntersecting) { jrIO.unobserve(e.target); playRoute(e.target); }
+    }, { root: $('hl'), threshold: 0.45 }) : null;
+    for (const fig of list.querySelectorAll('.jr-map')) {
+      const j = state.journeys.journeys[+fig.dataset.j];
+      if (!j) continue;
+      // redrawn (a resize): keep a route that has finished drawing; replay one cut short
+      const drawn = fig.classList.contains('jr-drawn') && Date.now() > +(fig.dataset.doneAt || 0);
+      if (!drawn) fig.classList.remove('jr-drawn', 'jr-play');
+      fig.textContent = '';
+      const svg = minimap(j, world, fig.clientWidth, fig.clientHeight);
+      if (!svg) continue;
+      fig.append(svg);
+      const still = REDUCED || drawn || !jrIO;
+      // dash lengths for the drawing animation (hidden until the card is in view)
+      for (const p of svg.querySelectorAll('.jr-leg')) {
+        const L = Math.ceil(p.getTotalLength()) + 2;
+        p.style.strokeDasharray = `${L} ${L}`;
+        if (!still) p.style.strokeDashoffset = String(L);
+      }
+      if (still) { fig.classList.add('jr-drawn', 'jr-static'); continue; }
+      jrIO.observe(fig);
+    }
+  }
+  function playRoute(fig) {
+    const legs = [...fig.querySelectorAll('.jr-leg')];
+    fig.classList.add('jr-play');
+    fig.dataset.doneAt = String(Date.now() + legs.length * 700 + 900);
+    void fig.getBoundingClientRect();     // start from the hidden state
+    legs.forEach((p) => {
+      const delay = +p.dataset.n * 0.7;
+      p.style.transition = `stroke-dashoffset 0.8s cubic-bezier(.45,.05,.35,1) ${delay}s`;
+      p.style.strokeDashoffset = '0';
+    });
+    for (const el of fig.querySelectorAll('[data-at]')) {
+      el.style.transitionDelay = `${(+el.dataset.at) * 0.7}s`;
+    }
+    requestAnimationFrame(() => fig.classList.add('jr-drawn'));
+  }
+
+  // A journey's map as an SVG of width W and height Hh (CSS pixels).
+  let jrSeq = 0;
+  function minimap(j, world, W, Hh) {
+    if (!W || !Hh) return null;
+    const uid = 'jr' + (++jrSeq);
+    const stops = j.stops.filter((x) => x && Number.isFinite(x.lat) && Number.isFinite(x.lon));
+    const near = stops.filter((x) => !x.far);
+    const phone = W < 520;
+    // fit the near stops, with room for their labels
+    const wx = near.map((x) => projX(x.lon)), wy = near.map((x) => projY(x.lat));
+    // a far stop pulls the frame a little its way, so its edge arrow clears the other stops
+    for (const f of stops.filter((x) => x.far)) {
+      const fx = projX(f.lon), fy = projY(f.lat);
+      let bi = 0, bd = Infinity;
+      wx.forEach((x, i) => { const d = Math.hypot(x - fx, wy[i] - fy); if (d < bd) { bd = d; bi = i; } });
+      const sx = Math.max(...wx) - Math.min(...wx), sy = Math.max(...wy) - Math.min(...wy);
+      const t = Math.min(0.5, 0.28 * Math.max(sx, sy, MAP_W * 8 / 360) / (bd || 1));
+      wx.push(wx[bi] + (fx - wx[bi]) * t); wy.push(wy[bi] + (fy - wy[bi]) * t);
+    }
+    let x0 = Math.min(...wx), x1 = Math.max(...wx), y0 = Math.min(...wy), y1 = Math.max(...wy);
+    const minSpan = MAP_W * 5 / 360;                      // never closer in than ~5° of longitude
+    if (x1 - x0 < minSpan) { const c = (x0 + x1) / 2; x0 = c - minSpan / 2; x1 = c + minSpan / 2; }
+    if (y1 - y0 < minSpan * 0.4) { const c = (y0 + y1) / 2; y0 = c - minSpan * 0.2; y1 = c + minSpan * 0.2; }
+    const padX = phone ? 50 : 88, padT = phone ? 22 : 26, padB = phone ? 30 : 34;
+    const k = Math.min((W - 2 * padX) / (x1 - x0), (Hh - padT - padB) / (y1 - y0));
+    const ox = W / 2 - (x0 + x1) / 2 * k, oy = padT + (Hh - padT - padB) / 2 - (y0 + y1) / 2 * k;
+    const P = (lon, lat) => [projX(lon) * k + ox, projY(lat) * k + oy];
+    const lonA = unprojX((0 - ox) / k) - 2, lonB = unprojX((W - ox) / k) + 2;
+    const latB = unprojY((0 - oy) / k) + 2, latA = unprojY((Hh - oy) / k) - 2;
+
+    const svg = S('svg', { class: 'jr-svg', width: W, height: Hh, viewBox: `0 0 ${W} ${Hh}`, 'aria-hidden': 'true' });
+    const defs = S('defs', null, svg);
+    S('rect', { x: 0, y: 0, width: W, height: Hh, class: 'jr-water' }, svg);
+    // basemap
+    if (world && Array.isArray(world.features)) {
+      const pt = (c) => { const p = P(c[0], c[1]); return p[0].toFixed(1) + ',' + p[1].toFixed(1); };
+      let land = '', lines = { _borders: '', _coast: '' };
+      for (const f of world.features) {
+        const g = f.geometry;
+        if (!g) continue;
+        const b = featureBBox(f);
+        if (b[2] < lonA || b[0] > lonB || b[3] < latA || b[1] > latB) continue;
+        const name = (f.properties && f.properties.name) || '';
+        if (g.type === 'MultiPolygon') land += g.coordinates.map((poly) => poly.map((r) => 'M' + r.map(pt).join('L') + 'Z').join('')).join('');
+        else if (g.type === 'MultiLineString') {
+          const segs = g.coordinates.filter((l) => l.some((c) => c[0] >= lonA && c[0] <= lonB && c[1] >= latA && c[1] <= latB));
+          lines[name in lines ? name : '_borders'] += segs.map((l) => 'M' + l.map(pt).join('L')).join('');
+        }
+      }
+      S('path', { d: land, class: 'jr-land' }, svg);
+      S('path', { d: lines._coast, class: 'jr-coast' }, svg);
+      S('path', { d: lines._borders, class: 'jr-border' }, svg);
+    }
+    const gLab = S('g', { class: 'jr-geo-labels' }, svg);
+    const gRoute = S('g', { class: 'jr-route' }, svg);
+    const gStops = S('g', { class: 'jr-stopmarks' }, svg);
+
+    // display points: stops that share a cluster, or sit within a few pixels, share a dot
+    const pts = [];
+    const seq = [];
+    for (const x of stops) {
+      if (x.far) { seq.push({ far: x }); continue; }
+      const [px, py] = P(x.lon, x.lat);
+      let d = pts.find((q) => (x.cluster && q.cluster === str(x.cluster)) || Math.hypot(q.x - px, q.y - py) < 5);
+      if (!d) { d = { x: px, y: py, cluster: str(x.cluster), names: [], dates: [], n: pts.length }; pts.push(d); }
+      if (x.cluster && d.cluster === str(x.cluster) && d.names.length) {
+        // a cluster's dot sits on its last stop
+        d.x = px; d.y = py;
+      }
+      if (!d.names.includes(str(x.label))) d.names.push(str(x.label));
+      if (str(x.date) && !d.dates.includes(str(x.date))) d.dates.push(str(x.date));
+      if (!seq.length || seq[seq.length - 1].pt !== d) seq.push({ pt: d });
+    }
+    // far stops: an arrow to the map's edge, toward the place
+    const edgePoint = (from, lon, lat) => {
+      const [tx, ty] = P(lon, lat);
+      const m = 14, dx = tx - from.x, dy = ty - from.y;
+      let t = Infinity;
+      if (dx > 0) t = Math.min(t, (W - m - from.x) / dx); if (dx < 0) t = Math.min(t, (m - from.x) / dx);
+      if (dy > 0) t = Math.min(t, (Hh - m - from.y) / dy); if (dy < 0) t = Math.min(t, (m - from.y) / dy);
+      return { x: from.x + dx * t, y: from.y + dy * t, edge: true };
+    };
+    const legs = [];
+    let prev = null;
+    for (let i = 0; i < seq.length; i++) {
+      const s = seq[i];
+      if (s.pt) {
+        if (prev && prev.edge) legs.push({ a: prev, b: s.pt, fromFar: true });
+        else if (prev) legs.push({ a: prev, b: s.pt });
+        prev = s.pt;
+      } else if (prev) {
+        const e = edgePoint(prev, s.far.lon, s.far.lat);
+        e.far = s.far;
+        legs.push({ a: prev, b: e, toFar: true });
+        // the way back starts beside the way out
+        const nx = -(e.y - prev.y), ny = e.x - prev.x, nl = Math.hypot(nx, ny) || 1;
+        prev = { x: e.x + nx / nl * 10, y: e.y + ny / nl * 10, edge: true, far: s.far };
+        e.back = prev;
+      }
+    }
+    // legs: gentle curves bowing north (as a great circle would); a leg that retraces an
+    // earlier one in reverse bows the other way, so a return trip draws a lens
+    const dotR = phone ? 3.2 : 3.6;
+    const samples = [];
+    const sides = new Map();
+    legs.forEach((lg, n) => {
+      const ax = lg.a.x, ay = lg.a.y, bx = lg.b.x, by = lg.b.y;
+      const len = Math.hypot(bx - ax, by - ay);
+      if (len < 2) return;
+      const bend = Math.min(0.18 * len, 64) * (lg.toFar || lg.fromFar ? 0.3 : 1);
+      const ux = (bx - ax) / len, uy = (by - ay) / len;
+      // (uy, -ux) is the left-hand normal; take the side that points up the map
+      let side = -ux <= 0 ? 1 : -1;
+      const back = sides.get(lg.b) && sides.get(lg.b).get(lg.a);
+      if (back) side = back;          // the same curve reversed lies on the other side of the chord
+      const there = sides.get(lg.a) || new Map(); there.set(lg.b, side); sides.set(lg.a, there);
+      const cx = (ax + bx) / 2 + uy * bend * side, cy = (ay + by) / 2 - ux * bend * side;
+      // trim the ends to the dots
+      const t0 = lg.a.edge ? 0 : (dotR + 2) / len, t1 = 1 - (lg.b.edge ? 0 : (dotR + 2.5) / len);
+      const q = (t) => [(1 - t) * (1 - t) * ax + 2 * (1 - t) * t * cx + t * t * bx, (1 - t) * (1 - t) * ay + 2 * (1 - t) * t * cy + t * t * by];
+      const [sx, sy] = q(t0), [ex, ey] = q(t1);
+      // control point of the trimmed curve (de Casteljau on [t0, t1])
+      const qc = (t) => [(1 - t) * ax + t * cx, (1 - t) * ay + t * cy];
+      const qd = (t) => [(1 - t) * cx + t * bx, (1 - t) * cy + t * by];
+      const c0 = qc(t0), c1 = qd(t0);
+      const mx = c0[0] + (c1[0] - c0[0]) * ((t1 - t0) / (1 - t0)), my = c0[1] + (c1[1] - c0[1]) * ((t1 - t0) / (1 - t0));
+      const ns = Math.max(4, Math.round(len / 7));
+      for (let s = 1; s < ns; s++) samples.push(q(s / ns));
+      const grad = S('linearGradient', { id: `${uid}-g${n}`, gradientUnits: 'userSpaceOnUse', x1: sx.toFixed(1), y1: sy.toFixed(1), x2: ex.toFixed(1), y2: ey.toFixed(1) }, defs);
+      S('stop', { offset: '0', class: 'jr-g0' }, grad);
+      S('stop', { offset: '0.75', class: 'jr-g1' }, grad);
+      const d = `M${sx.toFixed(1)},${sy.toFixed(1)}Q${mx.toFixed(1)},${my.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`;
+      const path = S('path', { d, class: 'jr-leg', stroke: `url(#${uid}-g${n})`, 'data-n': n }, gRoute);
+      // open chevron at the end, along the curve's final direction
+      const dx = ex - mx, dy = ey - my, dl = Math.hypot(dx, dy) || 1;
+      const vx = dx / dl, vy = dy / dl, a = 5.5, b = 3.6;
+      S('path', {
+        d: `M${(ex - vx * a + vy * b).toFixed(1)},${(ey - vy * a - vx * b).toFixed(1)}L${ex.toFixed(1)},${ey.toFixed(1)}L${(ex - vx * a - vy * b).toFixed(1)},${(ey - vy * a + vx * b).toFixed(1)}`,
+        class: 'jr-chev' + (lg.toFar ? ' jr-chev-far' : ''), 'data-at': n + 0.95,
+      }, gRoute);
+    });
+
+    // stop dots and labels: first stop at once, each later one as its leg arrives
+    const arrive = new Map();
+    legs.forEach((lg, n) => { if (!lg.b.edge && !arrive.has(lg.b)) arrive.set(lg.b, n + 0.9); });
+    const placed = [];
+    const fontL = `${phone ? 12.5 : 13.5}px Charter, Georgia, serif`, fontD = `${phone ? 10 : 10.5}px -apple-system, Helvetica, Arial, sans-serif`;
+    const hitsLabel = (r) => placed.some((q) => r.x < q.x + q.w + 2 && r.x + r.w + 2 > q.x && r.y < q.y + q.h + 1 && r.y + r.h + 1 > q.y);
+    const hitsDot = (r) => pts.filter((q) => q.x > r.x - 5 && q.x < r.x + r.w + 5 && q.y > r.y - 5 && q.y < r.y + r.h + 5).length;
+    const onRoute = (r) => samples.filter(([x, y]) => x > r.x - 2 && x < r.x + r.w + 2 && y > r.y - 2 && y < r.y + r.h + 2).length;
+    const last = seq.length && seq[seq.length - 1].pt;
+    // the most crowded dots choose first
+    const crowd = (d) => pts.filter((q) => q !== d && Math.hypot(q.x - d.x, q.y - d.y) < 70).length;
+    [...pts].sort((a, b) => crowd(b) - crowd(a) || a.n - b.n).forEach((d) => {
+      const name = d.cluster && d.names.length > 2 ? d.cluster : d.names.join(' · ');
+      const yr = (t) => t.replace(/^c\. /, '');
+      const lastD = d.dates.length ? yr(d.dates[d.dates.length - 1]) : '';
+      const date = d.dates.length > 2 ? `${d.dates[0]}–${/^\d{4}$/.test(lastD) && lastD.slice(0, 2) === d.dates[0].slice(0, 2) ? lastD.slice(2) : lastD}` : d.dates.join(', ');
+      const nw = textW(name, fontL), dw = textW(date, fontD), w = Math.max(nw, dw), h = phone ? 26 : 28;
+      const cands = [];
+      for (const o of [0, 9]) {
+        cands.push({ x: d.x + 8 + o, y: d.y - 10, anchor: 'start' }, { x: d.x - 8 - o - w, y: d.y - 10, anchor: 'end' },
+          { x: d.x - w / 2, y: d.y - h - 6 - o, anchor: 'middle' }, { x: d.x - w / 2, y: d.y + 7 + o, anchor: 'middle' },
+          { x: d.x + 5 + o, y: d.y - h - 1 - o, anchor: 'start' }, { x: d.x - 5 - o - w, y: d.y - h - 1 - o, anchor: 'end' },
+          { x: d.x + 5 + o, y: d.y + 3 + o, anchor: 'start' }, { x: d.x - 5 - o - w, y: d.y + 3 + o, anchor: 'end' });
+      }
+      let best = null, bestS = Infinity;
+      cands.forEach((c, ci) => {
+        const r = { x: c.x, y: c.y, w, h };
+        let sc = ci * 0.35 + onRoute(r) * 2.5 + (hitsLabel(r) ? 50 : 0) + hitsDot(r) * 30;
+        if (r.x < 3 || r.x + w > W - 3 || r.y < 3 || r.y + h > Hh - 3) sc += 60;
+        if (sc < bestS) { bestS = sc; best = { ...c, r }; }
+      });
+      placed.push(best.r);
+      const at = arrive.has(d) ? arrive.get(d) : 0;
+      const g = S('g', { class: 'jr-stopg' + (d === last ? ' jr-last' : '') + (d.n === 0 ? ' jr-first' : ''), 'data-at': at }, gStops);
+      S('circle', { cx: d.x.toFixed(1), cy: d.y.toFixed(1), r: d === last ? dotR + 0.8 : dotR, class: 'jr-dot' }, g);
+      const tx = best.anchor === 'start' ? best.r.x : best.anchor === 'end' ? best.r.x + w : best.r.x + w / 2;
+      const t1 = S('text', { x: tx.toFixed(1), y: (best.r.y + (phone ? 11 : 12)).toFixed(1), class: 'jr-lab', 'text-anchor': best.anchor }, g);
+      t1.textContent = name;
+      if (date) { const t2 = S('text', { x: tx.toFixed(1), y: (best.r.y + h - 3).toFixed(1), class: 'jr-date', 'text-anchor': best.anchor }, g); t2.textContent = euroDates(date); }
+    });
+    // far stops: a label by the edge arrow
+    for (const lg of legs) {
+      if (!lg.toFar) continue;
+      const e = lg.b, f = e.far;
+      const backs = stops.filter((x) => x.far && str(x.label) === str(f.label)).map((x) => str(x.date));
+      const name = 'to ' + str(f.label), date = backs.join(', ');
+      const w = Math.max(textW(name, fontL), textW(date, fontD)), h = 28;
+      const midx = e.back ? (e.x + e.back.x) / 2 : e.x;
+      let x = midx - w / 2, y = e.y - h - 8;
+      if (e.y < Hh / 2) y = e.y + 10;
+      if (e.x < 20 || e.x > W - 20) { x = e.x < 20 ? e.x + 12 : e.x - 12 - w; y = e.y - h / 2; }
+      x = Math.max(4, Math.min(W - w - 4, x));
+      placed.push({ x, y, w, h });
+      const at = legs.indexOf(lg) + 0.9;
+      const g = S('g', { class: 'jr-stopg jr-farg', 'data-at': at }, gStops);
+      const t1 = S('text', { x: (x + w / 2).toFixed(1), y: (y + 12).toFixed(1), class: 'jr-lab jr-lab-far', 'text-anchor': 'middle' }, g);
+      t1.textContent = name;
+      const t2 = S('text', { x: (x + w / 2).toFixed(1), y: (y + h - 3).toFixed(1), class: 'jr-date', 'text-anchor': 'middle' }, g);
+      t2.textContent = euroDates(date);
+    }
+    // country and sea names, where they do not crowd the route or a label
+    for (const lb of Array.isArray(j.labels) ? j.labels : []) {
+      if (!Array.isArray(lb) || lb.length < 3) continue;
+      const [text, lon, lat, kind] = lb;
+      const [x, y] = P(+lon, +lat);
+      const water = kind === 'w';
+      const font = water ? `italic ${phone ? 10.5 : 11.5}px Charter, Georgia, serif` : `500 ${phone ? 8.5 : 9.5}px -apple-system, Helvetica, Arial, sans-serif`;
+      const w = textW(str(text), font) + (water ? 0 : str(text).length * (phone ? 1.4 : 1.7));
+      const r = { x: x - w / 2, y: y - 8, w, h: 11 };
+      if (r.x < 6 || r.x + w > W - 6 || r.y < 6 || r.y + r.h > Hh - 6) continue;
+      if (placed.some((q) => r.x < q.x + q.w + 6 && r.x + r.w + 6 > q.x && r.y < q.y + q.h + 4 && r.y + r.h + 4 > q.y)) continue;
+      if (onRoute(r) || pts.some((q) => Math.abs(q.x - x) < w / 2 + 8 && Math.abs(q.y - y + 3) < 12)) continue;
+      placed.push(r);
+      S('text', { x: x.toFixed(1), y: y.toFixed(1), class: water ? 'jr-sea' : 'jr-country', 'text-anchor': 'middle' }, gLab).textContent = str(text);
+    }
+    return svg;
   }
 
   // ------------------------------------------------------------------ history (#person= / #place=)

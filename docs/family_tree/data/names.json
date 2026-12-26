@@ -1,0 +1,419 @@
+{
+ "title": "Named for the dead",
+ "intro": "Ashkenazi children were named after relatives who had died, so a name can carry a memory across a century. Each arrow runs from the person remembered to the child who took the name.",
+ "generated": "2026-12-26",
+ "nodes": [
+  {
+   "key": "ohad",
+   "person": "ohad",
+   "label": "Ohad Moshe Urbach",
+   "years": "2001",
+   "year": 2001
+  },
+  {
+   "key": "roi",
+   "person": "roi",
+   "label": "Roy Shalom Urbach",
+   "years": "1997",
+   "year": 1997
+  },
+  {
+   "key": "erez",
+   "person": "erez",
+   "label": "Erez Yosef Urbach",
+   "years": "1993",
+   "year": 1993
+  },
+  {
+   "key": "shlomo",
+   "person": "shlomo",
+   "label": "Shlomo Reuven Urbach",
+   "years": "1963",
+   "year": 1963
+  },
+  {
+   "key": "lea_eisland",
+   "person": null,
+   "label": "Lea Eisland",
+   "years": "1918",
+   "year": 1918,
+   "note": "Born in Tarnów, September 1918 (Tarnów births 1918 no. 169)"
+  },
+  {
+   "key": "yosef_f",
+   "person": "yosef_f",
+   "label": "Yosef (Yoshka) Friedman",
+   "years": "1913",
+   "year": 1913
+  },
+  {
+   "key": "israel_katz",
+   "person": "israel_katz",
+   "label": "Israel Katz",
+   "years": "1912",
+   "year": 1912
+  },
+  {
+   "key": "moshe_morris_kessler",
+   "person": "moshe_morris_kessler",
+   "label": "Moshe (Morris) Kessler",
+   "years": "",
+   "year": 1906
+  },
+  {
+   "key": "frida",
+   "person": "frida",
+   "label": "Frida Zinger",
+   "years": "1904",
+   "year": 1904
+  },
+  {
+   "key": "izak_jozef_balsam",
+   "person": null,
+   "label": "Izak Józef Balsam",
+   "years": "1902",
+   "year": 1902,
+   "note": "Born in Szczucin, 24 June 1902"
+  },
+  {
+   "key": "chaja_estera_urbach",
+   "person": "chaja_estera_urbach",
+   "label": "Chaja Estera Urbach",
+   "years": "1901",
+   "year": 1901
+  },
+  {
+   "key": "shlomo_reuven",
+   "person": "shlomo_reuven",
+   "label": "Shlomo Reuven Urbach",
+   "years": "1895",
+   "year": 1895
+  },
+  {
+   "key": "leibish_hersch_friedman",
+   "person": null,
+   "label": "Leibish Hersch Friedman",
+   "years": "1894",
+   "year": 1894,
+   "note": "Born in Kis Szolyva, 13 June 1894"
+  },
+  {
+   "key": "ephraim_farkas",
+   "person": "ephraim_farkas",
+   "label": "Ephraim (Ferenc) Farkas",
+   "years": "1890",
+   "year": 1890
+  },
+  {
+   "key": "dobe_niche_fluhr",
+   "person": "dobe_niche_fluhr",
+   "label": "Dobe Niche Flühr",
+   "years": "1885",
+   "year": 1885
+  },
+  {
+   "key": "rubin_kornreich",
+   "person": null,
+   "label": "Rubin Kornreich",
+   "years": "1879",
+   "year": 1879,
+   "note": "Born 1879 to Chawa Frisch of Kopaliny and Benjamin Kornreich"
+  },
+  {
+   "key": "chaim_ber_friedman",
+   "person": "chaim_ber_friedman",
+   "label": "Chaim Ber Friedman",
+   "years": "1878",
+   "year": 1878
+  },
+  {
+   "key": "shalom_ostroff",
+   "person": "shalom_ostroff",
+   "label": "Shalom Ostroff",
+   "years": "d. 1946",
+   "year": 1875
+  },
+  {
+   "key": "kampf_joske",
+   "person": "kampf_joske",
+   "label": "Josek Kampf",
+   "years": "1861",
+   "year": 1861
+  },
+  {
+   "key": "leib_hersch_friedman",
+   "person": "leib_hersch_friedman",
+   "label": "Leib Hersch Friedman",
+   "years": "c. 1850",
+   "year": 1850
+  },
+  {
+   "key": "lea_kamp",
+   "person": "lea_kamp",
+   "label": "Lea Kampf née Süsskind",
+   "years": "c. 1837",
+   "year": 1837
+  },
+  {
+   "key": "ferencz_farkas",
+   "person": null,
+   "label": "Ferencz Farkas",
+   "years": "c. 1836",
+   "year": 1836,
+   "note": "A farmer of Botrágy"
+  },
+  {
+   "key": "chaja_estera_wohlmuth",
+   "person": "chaja_estera_wohlmuth",
+   "label": "Chaja Estera Wohlmuth",
+   "years": "c. 1830s",
+   "year": 1835
+  },
+  {
+   "key": "chaim_ber_friedman_sr",
+   "person": "chaim_ber_friedman_sr",
+   "label": "Chaim Ber Friedman",
+   "years": "c. 1820s",
+   "year": 1825
+  },
+  {
+   "key": "rubin_frisch",
+   "person": "rubin_frisch",
+   "label": "Rubin Frisch",
+   "years": "c. 1820s",
+   "year": 1825
+  },
+  {
+   "key": "israel_katz_sr",
+   "person": "israel_katz_sr",
+   "label": "Israel Katz",
+   "years": "c. 1815–20",
+   "year": 1817
+  },
+  {
+   "key": "freida_susskind",
+   "person": "freida_susskind",
+   "label": "Freida Süsskind",
+   "years": "c. 1810s",
+   "year": 1815
+  },
+  {
+   "key": "neche_fingerhut",
+   "person": "neche_fingerhut",
+   "label": "Neche Fingerhut",
+   "years": "c. 1812",
+   "year": 1812
+  },
+  {
+   "key": "izak_susskind",
+   "person": "izak_susskind",
+   "label": "Izak Süsskind",
+   "years": "c. 1800–15",
+   "year": 1807
+  },
+  {
+   "key": "jozef_kampf",
+   "person": "jozef_kampf",
+   "label": "Józef Kampf",
+   "years": "c. 1800–15",
+   "year": 1807
+  }
+ ],
+ "links": [
+  {
+   "from": "yosef_f",
+   "to": "erez",
+   "confidence": "proven",
+   "basis": "Erez’s second name, Yosef, is for his great-grandfather Yosef (Yoshka) Friedman, who died in 1987.",
+   "evidence": {
+    "person": "erez",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "shalom_ostroff",
+   "to": "roi",
+   "confidence": "proven",
+   "basis": "Roy’s second name, Shalom, is for Shalom Ostroff, the father of his grandmother’s mother Rivka.",
+   "evidence": {
+    "person": "roi",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "moshe_morris_kessler",
+   "to": "ohad",
+   "confidence": "proven",
+   "basis": "Ohad’s second name, Moshe, is for Moshe (Morris) Kessler, the last husband of his great-grandmother Yona.",
+   "evidence": {
+    "person": "ohad",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "shlomo_reuven",
+   "to": "shlomo",
+   "confidence": "probable",
+   "basis": "Named, the family infers, after his grandfather Shlomo Reuven Urbach, who died in 1940.",
+   "evidence": {
+    "person": "shlomo",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "rubin_frisch",
+   "to": "shlomo_reuven",
+   "confidence": "probable",
+   "basis": "Nuchem Fluhr named his son Shlomo Reuven (Salomon Riwen) in 1895 after Rubin Frisch, very probably his grandfather, who was dead by 1883.",
+   "evidence": {
+    "person": "shlomo_reuven",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "rubin_frisch",
+   "to": "rubin_kornreich",
+   "confidence": "probable",
+   "basis": "Chawa Frisch of Kopaliny, very probably Rubin’s daughter, named her son Rubin in 1879.",
+   "evidence": null,
+   "card": "rubin_frisch"
+  },
+  {
+   "from": "chaja_estera_wohlmuth",
+   "to": "chaja_estera_urbach",
+   "confidence": "probable",
+   "basis": "Nuchem named a daughter Chaja Estera in 1901, which fits his grandmother Chaja Estera Frisch née Wohlmuth having died by then.",
+   "evidence": {
+    "person": "chaja_estera_urbach",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "neche_fingerhut",
+   "to": "dobe_niche_fluhr",
+   "confidence": "possible",
+   "basis": "Jakób Fluhr named a daughter Dobe Niche in 1885, five years after the death of Neche Flur née Fingerhut, probably his mother.",
+   "evidence": {
+    "person": "dobe_niche_fluhr",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "lea_kamp",
+   "to": "lea_eisland",
+   "confidence": "proven",
+   "basis": "Lea Eisland, born in Tarnów in September 1918, was named after her great-grandmother Lea Kampf née Süsskind.",
+   "evidence": null,
+   "card": "lea_kamp"
+  },
+  {
+   "from": "izak_susskind",
+   "to": "izak_jozef_balsam",
+   "confidence": "proven",
+   "basis": "Izak Józef Balsam, born in 1902, carries the names of both his great-grandfathers, Izak Süsskind and Józef Kampf.",
+   "evidence": {
+    "person": "kampf_raize",
+    "index": 3
+   },
+   "card": null
+  },
+  {
+   "from": "jozef_kampf",
+   "to": "izak_jozef_balsam",
+   "confidence": "proven",
+   "basis": "Izak Józef Balsam, born in 1902, carries the names of both his great-grandfathers, Izak Süsskind and Józef Kampf.",
+   "evidence": {
+    "person": "kampf_raize",
+    "index": 3
+   },
+   "card": null
+  },
+  {
+   "from": "jozef_kampf",
+   "to": "kampf_joske",
+   "confidence": "proven",
+   "basis": "The birth record of November 1861 names the boy Josek, son of Ela, “son of Josek Kampf”: Eliasz named his son after his father, already dead.",
+   "evidence": {
+    "person": "kampf_joske",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "freida_susskind",
+   "to": "frida",
+   "confidence": "probable",
+   "basis": "Dobra Kamp named her first surviving daughter Freida in 1904, probably after her grandmother Freida Süsskind.",
+   "evidence": {
+    "person": "frida",
+    "index": 9
+   },
+   "card": null
+  },
+  {
+   "from": "israel_katz_sr",
+   "to": "israel_katz",
+   "confidence": "probable",
+   "basis": "Israel Katz, born in 1912, was probably named after his great-grandfather Israel, the father of Shalom Katz.",
+   "evidence": {
+    "person": "israel_katz_sr",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "ferencz_farkas",
+   "to": "ephraim_farkas",
+   "confidence": "probable",
+   "basis": "Ephraim’s Hungarian name was Ferenc; he was probably named after Ferencz Farkas, a farmer of Botrágy who died in 1886, possibly his grandfather.",
+   "evidence": {
+    "person": "ephraim_farkas",
+    "index": 5
+   },
+   "card": null
+  },
+  {
+   "from": "chaim_ber_friedman_sr",
+   "to": "chaim_ber_friedman",
+   "confidence": "proven",
+   "basis": "Leib Hersch Friedman named a son Chaim Ber in 1878 after his own father, Chaim Ber, who had died by then.",
+   "evidence": {
+    "person": "chaim_ber_friedman_sr",
+    "index": 0
+   },
+   "card": null
+  },
+  {
+   "from": "leib_hersch_friedman",
+   "to": "leibish_hersch_friedman",
+   "confidence": "proven",
+   "basis": "Leib Hersch Friedman died in 1885; in June 1894 his eldest son Abraham Josef named a son Leibish Hersch after him.",
+   "evidence": {
+    "person": "leib_hersch_friedman",
+    "index": 1
+   },
+   "card": null
+  }
+ ],
+ "notes": [
+  {
+   "node": "izak_jozef_balsam",
+   "text": "One boy, two great-grandfathers: Izak from his mother’s side, Józef from the Kampfs."
+  },
+  {
+   "node": "rubin_frisch",
+   "text": "Rubin Frisch’s name passed to two grandsons, and on, through Shlomo Reuven, to his great-grandson Shlomo Reuven Urbach (1963)."
+  },
+  {
+   "node": "erez",
+   "text": "Erez’s second name is for his great-grandfather Yosef Friedman."
+  }
+ ]
+}

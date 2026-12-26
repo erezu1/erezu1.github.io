@@ -266,6 +266,90 @@
      "icon": "shop"
     }
    ],
+   "groups": [
+    {
+     "key": "iron",
+     "label": "Iron merchants",
+     "members": [
+      0,
+      1,
+      7
+     ],
+     "icon": "iron",
+     "plural": true
+    },
+    {
+     "key": "one:holder of a liquor lease (propinator)",
+     "label": "Holder of a liquor lease (propinator)",
+     "members": [
+      2
+     ],
+     "icon": "liquor",
+     "plural": false
+    },
+    {
+     "key": "trader",
+     "label": "Traders",
+     "members": [
+      3,
+      10,
+      13
+     ],
+     "icon": "trade",
+     "plural": true
+    },
+    {
+     "key": "inn",
+     "label": "Innkeepers",
+     "members": [
+      4,
+      9
+     ],
+     "icon": "inn",
+     "plural": true
+    },
+    {
+     "key": "merchant",
+     "label": "Merchants",
+     "members": [
+      5,
+      8,
+      12,
+      14,
+      16
+     ],
+     "icon": "trade",
+     "plural": true
+    },
+    {
+     "key": "shop",
+     "label": "Shopkeepers",
+     "members": [
+      6,
+      17
+     ],
+     "icon": "shop",
+     "plural": true
+    },
+    {
+     "key": "one:tea dealer (handlarz herbaty)",
+     "label": "Tea dealer (handlarz herbaty)",
+     "members": [
+      11
+     ],
+     "icon": "tea",
+     "plural": false
+    },
+    {
+     "key": "one:merchant's assistant (kereskedo seged)",
+     "label": "Merchant's assistant (kereskedő segéd)",
+     "members": [
+      15
+     ],
+     "icon": "ledger",
+     "plural": false
+    }
+   ],
    "icon": "trade"
   },
   {
@@ -446,6 +530,93 @@
      "icon": "seamstress"
     }
    ],
+   "groups": [
+    {
+     "key": "one:smallholder farmer (zseller)",
+     "label": "Smallholder farmer (zsellér)",
+     "members": [
+      0
+     ],
+     "icon": "farmer",
+     "plural": false
+    },
+    {
+     "key": "carrier",
+     "label": "Waggoners and carriers",
+     "members": [
+      1,
+      5
+     ],
+     "icon": "waggoner",
+     "plural": true
+    },
+    {
+     "key": "one:labourer / craftsman (wyrobnik)",
+     "label": "Labourer / craftsman (wyrobnik)",
+     "members": [
+      2
+     ],
+     "icon": "labour",
+     "plural": false
+    },
+    {
+     "key": "one:lubricant manufacturer (fabrykant smarowidła)",
+     "label": "Lubricant manufacturer (fabrykant smarowidła)",
+     "members": [
+      3
+     ],
+     "icon": "factory",
+     "plural": false
+    },
+    {
+     "key": "shoemaker",
+     "label": "Shoemakers",
+     "members": [
+      4,
+      8
+     ],
+     "icon": "shoemaker",
+     "plural": true
+    },
+    {
+     "key": "diamond",
+     "label": "Diamond cleavers",
+     "members": [
+      6,
+      7
+     ],
+     "icon": "diamond",
+     "plural": true
+    },
+    {
+     "key": "one:weaving-factory worker, from the age of eight",
+     "label": "Weaving-factory worker, from the age of eight",
+     "members": [
+      9
+     ],
+     "icon": "factory",
+     "plural": false
+    },
+    {
+     "key": "one:brush-maker",
+     "label": "Brush-maker",
+     "members": [
+      10
+     ],
+     "icon": "brush",
+     "plural": false
+    },
+    {
+     "key": "needle",
+     "label": "Tailors and seamstresses",
+     "members": [
+      11,
+      12
+     ],
+     "icon": "tailor",
+     "plural": true
+    }
+   ],
    "icon": "crafts"
   },
   {
@@ -556,6 +727,64 @@
      "icon": "rabbi"
     }
    ],
+   "groups": [
+    {
+     "key": "teacher",
+     "label": "Hebrew teacher (bakałarz)",
+     "members": [
+      0
+     ],
+     "icon": "teacher",
+     "plural": false
+    },
+    {
+     "key": "one:assessor of the rabbinate (assesor rabinatu)",
+     "label": "Assessor of the rabbinate (assesor rabinatu)",
+     "members": [
+      1
+     ],
+     "icon": "rabbi",
+     "plural": false
+    },
+    {
+     "key": "one:synagogue singer (cantor)",
+     "label": "Synagogue singer (cantor)",
+     "members": [
+      2
+     ],
+     "icon": "cantor",
+     "plural": false
+    },
+    {
+     "key": "rabbi",
+     "label": "Rabbis",
+     "members": [
+      3,
+      6,
+      7
+     ],
+     "icon": "rabbi",
+     "plural": true
+    },
+    {
+     "key": "one:talmud student (“talmudist”)",
+     "label": "Talmud student (“Talmudist”)",
+     "members": [
+      4
+     ],
+     "icon": "talmud",
+     "plural": false
+    },
+    {
+     "key": "one:founder of yesodei torah schools (poalei agudat israel)",
+     "label": "Founder of Yesodei Torah schools (Poalei Agudat Israel)",
+     "members": [
+      5
+     ],
+     "icon": "religious",
+     "plural": false
+    }
+   ],
    "icon": "religious"
   },
   {
@@ -586,6 +815,26 @@
      },
      "basis": "record",
      "icon": "teacher"
+    }
+   ],
+   "groups": [
+    {
+     "key": "one:academic; graduate of a higher school of economics and inter",
+     "label": "Academic; graduate of a higher school of economics and international trade",
+     "members": [
+      0
+     ],
+     "icon": "academic",
+     "plural": false
+    },
+    {
+     "key": "teacher",
+     "label": "Teacher",
+     "members": [
+      1
+     ],
+     "icon": "teacher",
+     "plural": false
     }
    ],
    "icon": "teaching"
@@ -620,6 +869,26 @@
      "icon": "accountant"
     }
    ],
+   "groups": [
+    {
+     "key": "one:attorney-at-law and sworn translator (english, hebrew, yiddi",
+     "label": "Attorney-at-law and sworn translator (English, Hebrew, Yiddish)",
+     "members": [
+      0
+     ],
+     "icon": "lawyer",
+     "plural": false
+    },
+    {
+     "key": "one:accountant at the central bank",
+     "label": "Accountant at the central bank",
+     "members": [
+      1
+     ],
+     "icon": "accountant",
+     "plural": false
+    }
+   ],
    "icon": "law"
   },
   {
@@ -638,6 +907,17 @@
      "icon": "military"
     }
    ],
+   "groups": [
+    {
+     "key": "one:soldier in the austro-hungarian army",
+     "label": "Soldier in the Austro-Hungarian army",
+     "members": [
+      0
+     ],
+     "icon": "military",
+     "plural": false
+    }
+   ],
    "icon": "military"
   },
   {
@@ -654,6 +934,17 @@
      "evidence": null,
      "basis": "family",
      "icon": "ballet"
+    }
+   ],
+   "groups": [
+    {
+     "key": "one:ballet teacher",
+     "label": "Ballet teacher",
+     "members": [
+      0
+     ],
+     "icon": "ballet",
+     "plural": false
     }
    ],
    "icon": "arts"

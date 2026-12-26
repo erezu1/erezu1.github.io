@@ -1,0 +1,671 @@
+{
+ "title": "Where they went",
+ "intro": "Diamond workshops in Antwerp, a law degree in Johannesburg, a ship from Venice to Haifa: the roads some of the family took, each traced from the records.",
+ "generated": "2026-12-26",
+ "journeys": [
+  {
+   "person": "markus_feiwel_urbach",
+   "name": "Markus Feiwel (Mottel-Mordechai) Urbach",
+   "years": "1894 – ?",
+   "story": "Left Kraków with his younger brother for the diamond trade of the Low Countries, and made his life there, ending up a shopkeeper in Rotterdam.",
+   "stops": [
+    {
+     "place": "chrzanow",
+     "label": "Chrzanów",
+     "country": "Poland",
+     "lat": 50.1355,
+     "lon": 19.4022,
+     "date": "1894",
+     "note": "Born",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 0
+     }
+    },
+    {
+     "place": "krakow",
+     "label": "Kraków",
+     "country": "Poland",
+     "lat": 50.0614,
+     "lon": 19.9366,
+     "date": "1910",
+     "note": "In his mother’s household, Kazimierz",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 0
+     }
+    },
+    {
+     "place": "amsterdam",
+     "label": "Amsterdam",
+     "country": "Netherlands",
+     "lat": 52.3676,
+     "lon": 4.9041,
+     "date": "1915",
+     "note": "Diamond cleaver, with his brother Salomon",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 1
+     }
+    },
+    {
+     "place": "antwerp",
+     "label": "Antwerp",
+     "country": "Belgium",
+     "lat": 51.2194,
+     "lon": 4.4025,
+     "date": "1916",
+     "note": "His own foreigners’ police file, to 1930",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 2
+     }
+    },
+    {
+     "place": null,
+     "label": "Rotterdam",
+     "country": "Netherlands",
+     "lat": 51.9244,
+     "lon": 4.4777,
+     "date": "1927",
+     "note": "Shopkeeper, Goudscheweg 152a",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 3
+     }
+    }
+   ],
+   "labels": [
+    [
+     "NETHERLANDS",
+     5.6,
+     52.75,
+     "c"
+    ],
+    [
+     "BELGIUM",
+     4.7,
+     50.55,
+     "c"
+    ],
+    [
+     "GERMANY",
+     10.4,
+     51.2,
+     "c"
+    ],
+    [
+     "POLAND",
+     18.2,
+     51.75,
+     "c"
+    ],
+    [
+     "North Sea",
+     3.0,
+     53.6,
+     "w"
+    ]
+   ]
+  },
+  {
+   "person": "shlomo_reuven",
+   "name": "Shlomo Reuven Urbach",
+   "years": "1895 – 1940",
+   "story": "A diamond cleaver and Talmud student who spent fifteen years between Antwerp and Amsterdam, then came back to Galicia to found religious schools.",
+   "stops": [
+    {
+     "place": "krakow",
+     "label": "Kraków",
+     "country": "Poland",
+     "lat": 50.0614,
+     "lon": 19.9366,
+     "date": "1895",
+     "note": "Born in Podgórze",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 0
+     }
+    },
+    {
+     "place": "antwerp",
+     "label": "Antwerp",
+     "country": "Belgium",
+     "lat": 51.2194,
+     "lon": 4.4025,
+     "date": "by 1915",
+     "note": "Kievitstraat 15",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 5
+     }
+    },
+    {
+     "place": "amsterdam",
+     "label": "Amsterdam",
+     "country": "Netherlands",
+     "lat": 52.3676,
+     "lon": 4.9041,
+     "date": "1915–17",
+     "note": "Diamond cleaver; registered as a “Talmudist”",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 5
+     }
+    },
+    {
+     "place": "antwerp",
+     "label": "Antwerp",
+     "country": "Belgium",
+     "lat": 51.2194,
+     "lon": 4.4025,
+     "date": "1917–30",
+     "note": "Foreigners’ police file",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 8
+     }
+    },
+    {
+     "place": "amsterdam",
+     "label": "Amsterdam",
+     "country": "Netherlands",
+     "lat": 52.3676,
+     "lon": 4.9041,
+     "date": "c. 1930",
+     "note": "Back in the population register",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 7
+     }
+    },
+    {
+     "place": "bolechow",
+     "label": "Bolechów",
+     "country": "Ukraine",
+     "lat": 49.0667,
+     "lon": 23.85,
+     "date": "c. 1936",
+     "note": "Married Frida Zinger and settled in Bolechów",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 4
+     }
+    }
+   ],
+   "labels": [
+    [
+     "NETHERLANDS",
+     5.6,
+     52.75,
+     "c"
+    ],
+    [
+     "BELGIUM",
+     4.6,
+     50.45,
+     "c"
+    ],
+    [
+     "GERMANY",
+     10.4,
+     51.2,
+     "c"
+    ],
+    [
+     "POLAND",
+     19.0,
+     52.2,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     25.6,
+     48.6,
+     "c"
+    ],
+    [
+     "North Sea",
+     3.0,
+     54.0,
+     "w"
+    ]
+   ]
+  },
+  {
+   "person": "yuta_regina",
+   "name": "Regina Yuta",
+   "years": "1903 – ?",
+   "story": "At seventeen she sailed alone on the S.S. Princess Matoika to New York, to join her uncle Abraham Mohr, a tailor in Manhattan.",
+   "stops": [
+    {
+     "place": "ungvar",
+     "label": "Ungvár",
+     "country": "Ukraine",
+     "lat": 48.6208,
+     "lon": 22.2879,
+     "date": "1903",
+     "note": "Born; in her parents’ household in the 1921 census",
+     "evidence": {
+      "person": "yuta_regina",
+      "index": 0
+     }
+    },
+    {
+     "place": "new_york",
+     "label": "New York",
+     "country": "United States",
+     "lat": 40.7128,
+     "lon": -74.006,
+     "date": "1921",
+     "note": "Arrived at Ellis Island, 3 September",
+     "evidence": {
+      "person": "yuta_regina",
+      "index": 1
+     }
+    }
+   ],
+   "labels": [
+    [
+     "UNITED STATES",
+     -84.0,
+     43.6,
+     "c"
+    ],
+    [
+     "Atlantic Ocean",
+     -40.0,
+     36.5,
+     "w"
+    ],
+    [
+     "UKRAINE",
+     31.5,
+     49.4,
+     "c"
+    ],
+    [
+     "FRANCE",
+     2.4,
+     46.7,
+     "c"
+    ],
+    [
+     "SPAIN",
+     -3.8,
+     40.0,
+     "c"
+    ]
+   ]
+  },
+  {
+   "person": "frida",
+   "name": "Frida Urbach née Zinger (later Oksenfeld)",
+   "years": "1904 – 1984",
+   "story": "Born in Szczucin, married into Bolechów, carried her son through the war years in Kazakhstan, and reached Haifa on the Galila in July 1950.",
+   "stops": [
+    {
+     "place": "szczucin",
+     "label": "Szczucin",
+     "country": "Poland",
+     "lat": 50.3093,
+     "lon": 21.0747,
+     "date": "1904",
+     "note": "Born at house no. 145",
+     "evidence": {
+      "person": "frida",
+      "index": 9
+     }
+    },
+    {
+     "place": "bolechow",
+     "label": "Bolechów",
+     "country": "Ukraine",
+     "lat": 49.0667,
+     "lon": 23.85,
+     "date": "c. 1936",
+     "note": "Married Shlomo Reuven Urbach",
+     "evidence": {
+      "person": "frida",
+      "index": 2
+     }
+    },
+    {
+     "place": "dzhusaly",
+     "label": "Dzhusaly",
+     "country": "Kazakhstan",
+     "lat": 45.4883,
+     "lon": 64.0786,
+     "date": "1942–46",
+     "note": "Sold soap and sardines from the suitcase brought from Poland",
+     "evidence": {
+      "person": "frida",
+      "index": 2
+     }
+    },
+    {
+     "place": "zabkowice",
+     "label": "Ząbkowice",
+     "country": "Poland",
+     "lat": 50.5897,
+     "lon": 16.8128,
+     "date": "1947",
+     "note": "Married Yehoshua Oksenfeld",
+     "evidence": {
+      "person": "frida",
+      "index": 2
+     }
+    },
+    {
+     "place": "haifa",
+     "label": "Haifa",
+     "country": "Israel",
+     "lat": 32.794,
+     "lon": 34.9896,
+     "date": "1950",
+     "note": "Aliyah with Yaakov and Yehoshua",
+     "evidence": {
+      "person": "frida",
+      "index": 3
+     }
+    }
+   ],
+   "labels": [
+    [
+     "POLAND",
+     19.2,
+     52.3,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     31.0,
+     49.0,
+     "c"
+    ],
+    [
+     "KAZAKHSTAN",
+     60.0,
+     48.6,
+     "c"
+    ],
+    [
+     "TURKEY",
+     33.5,
+     39.2,
+     "c"
+    ],
+    [
+     "Black Sea",
+     34.5,
+     43.3,
+     "w"
+    ],
+    [
+     "Caspian",
+     50.6,
+     42.0,
+     "w"
+    ]
+   ]
+  },
+  {
+   "person": "israel_katz",
+   "name": "Israel (Alexander) Katz",
+   "years": "1912 – 1985",
+   "story": "Born in a Lithuanian village and schooled in Riga, he took a law degree in Johannesburg and brought his family to Israel in 1961.",
+   "stops": [
+    {
+     "place": "pasvitinys",
+     "label": "Pašvitinys",
+     "country": "Lithuania",
+     "lat": 56.156,
+     "lon": 23.817,
+     "date": "1912",
+     "note": "Born",
+     "evidence": {
+      "person": "israel_katz",
+      "index": 4
+     },
+     "cluster": "Pašvitinys · Riga"
+    },
+    {
+     "place": "riga",
+     "label": "Riga",
+     "country": "Latvia",
+     "lat": 56.9496,
+     "lon": 24.1052,
+     "date": "1920s",
+     "note": "Hebrew Gymnasium; Hebrew teachers’ diploma",
+     "evidence": {
+      "person": "israel_katz",
+      "index": 4
+     },
+     "cluster": "Pašvitinys · Riga"
+    },
+    {
+     "place": "johannesburg",
+     "label": "Johannesburg",
+     "country": "South Africa",
+     "lat": -26.2041,
+     "lon": 28.0473,
+     "date": "1930s",
+     "note": "B.A. 1937, LL.B. 1939; attorney-at-law",
+     "evidence": {
+      "person": "israel_katz",
+      "index": 4
+     },
+     "far": true
+    },
+    {
+     "place": "netanya",
+     "label": "Netanya",
+     "country": "Israel",
+     "lat": 32.3215,
+     "lon": 34.8532,
+     "date": "1961",
+     "note": "Aliyah with his family",
+     "evidence": {
+      "person": "israel_katz",
+      "index": 0
+     }
+    }
+   ],
+   "labels": [
+    [
+     "LATVIA",
+     25.6,
+     57.4,
+     "c"
+    ],
+    [
+     "LITHUANIA",
+     23.9,
+     55.3,
+     "c"
+    ],
+    [
+     "BELARUS",
+     28.0,
+     53.4,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     31.5,
+     49.0,
+     "c"
+    ],
+    [
+     "TURKEY",
+     33.5,
+     39.2,
+     "c"
+    ],
+    [
+     "EGYPT",
+     30.0,
+     27.5,
+     "c"
+    ],
+    [
+     "Black Sea",
+     34.5,
+     43.3,
+     "w"
+    ],
+    [
+     "Mediterranean",
+     22.0,
+     34.2,
+     "w"
+    ]
+   ]
+  },
+  {
+   "person": "jacob",
+   "name": "Yaakov Urbach",
+   "years": "b. 1937",
+   "story": "A boy from Bolechów who grew up on the Syr Darya in Kazakhstan, went back to Poland at nine, and sailed from Venice to Haifa at thirteen.",
+   "stops": [
+    {
+     "place": "bolechow",
+     "label": "Bolechów",
+     "country": "Ukraine",
+     "lat": 49.0667,
+     "lon": 23.85,
+     "date": "1937",
+     "note": "Born",
+     "evidence": {
+      "person": "jacob",
+      "index": 2
+     }
+    },
+    {
+     "place": "dzhusaly",
+     "label": "Dzhusaly",
+     "country": "Kazakhstan",
+     "lat": 45.4883,
+     "lon": 64.0786,
+     "date": "1942–46",
+     "note": "Tutored in Hebrew by the Kuliks",
+     "evidence": {
+      "person": "jacob",
+      "index": 4
+     }
+    },
+    {
+     "place": "zabkowice",
+     "label": "Ząbkowice",
+     "country": "Poland",
+     "lat": 50.5897,
+     "lon": 16.8128,
+     "date": "1946",
+     "note": "Back in Poland with his mother; a Jewish school",
+     "evidence": {
+      "person": "jacob",
+      "index": 4
+     }
+    },
+    {
+     "place": "warsaw",
+     "label": "Warsaw",
+     "country": "Poland",
+     "lat": 52.2297,
+     "lon": 21.0122,
+     "date": "1950",
+     "note": "Exit identity card and Israeli visa",
+     "evidence": {
+      "person": "jacob",
+      "index": 3
+     }
+    },
+    {
+     "place": "venice",
+     "label": "Venice",
+     "country": "Italy",
+     "lat": 45.4408,
+     "lon": 12.3155,
+     "date": "1950",
+     "note": "Across Czechoslovakia and Austria to the port",
+     "evidence": {
+      "person": "jacob",
+      "index": 3
+     }
+    },
+    {
+     "place": "haifa",
+     "label": "Haifa",
+     "country": "Israel",
+     "lat": 32.794,
+     "lon": 34.9896,
+     "date": "1950",
+     "note": "Landed from the Galila, 6 July",
+     "evidence": {
+      "person": "jacob",
+      "index": 1
+     },
+     "cluster": "Haifa · Netanya"
+    },
+    {
+     "place": "netanya",
+     "label": "Netanya",
+     "country": "Israel",
+     "lat": 32.3215,
+     "lon": 34.8532,
+     "date": "c. 1952",
+     "note": "After two years at Beit Lid",
+     "evidence": {
+      "person": "jacob",
+      "index": 4
+     },
+     "cluster": "Haifa · Netanya"
+    }
+   ],
+   "labels": [
+    [
+     "POLAND",
+     19.2,
+     52.3,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     31.0,
+     49.0,
+     "c"
+    ],
+    [
+     "KAZAKHSTAN",
+     60.0,
+     48.6,
+     "c"
+    ],
+    [
+     "ITALY",
+     12.6,
+     42.6,
+     "c"
+    ],
+    [
+     "TURKEY",
+     33.5,
+     39.2,
+     "c"
+    ],
+    [
+     "Black Sea",
+     34.5,
+     43.3,
+     "w"
+    ],
+    [
+     "Caspian",
+     50.6,
+     42.0,
+     "w"
+    ]
+   ]
+  }
+ ]
+}

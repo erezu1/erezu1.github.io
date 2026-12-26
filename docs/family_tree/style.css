@@ -1298,21 +1298,24 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 /* Professions */
 .prof-note { margin: 8px 0 0; max-width: 44rem; font: 400 12.5px/1.45 var(--sans); color: var(--ink3); }
 .prof-cats { margin-top: 10px; }
-.prof-cat { padding: 22px 0 6px; border-top: 1px solid var(--line2); margin-top: 18px; }
+.prof-cat { padding: 22px 0 0; border-top: 1px solid var(--line2); margin-top: 14px; }
 .prof-cat:first-child { margin-top: 14px; }
 .prof-cat-h { display: flex; align-items: center; gap: 9px; margin: 0 0 4px; font: 700 22px/1.2 var(--serif); letter-spacing: -0.005em; }
 .prof-cat-h .prof-icon { width: 24px; height: 24px; color: var(--ink); }
 .prof-count { font: 600 12px/1 var(--sans); color: var(--ink3); letter-spacing: 0.02em; }
-.prof-list {
-  list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 0 40px;
-}
-.prof-item { display: flex; gap: 11px; align-items: flex-start; padding: 13px 0 14px; border-bottom: 1px solid var(--line); min-width: 0; }
-.prof-item .prof-icon { flex: none; width: 20px; height: 20px; margin-top: 2px; color: var(--ink2); }
+/* one block per group of people with the same work; separators only between people */
+.prof-groups { column-count: 2; column-gap: 56px; margin-top: 10px; }
+.prof-group { break-inside: avoid; padding: 12px 0 18px; }
+.prof-group-h { display: flex; align-items: center; gap: 9px; margin: 0 0 2px; font: 700 17px/1.3 var(--serif); color: var(--ink); text-wrap: pretty; }
+.prof-group-h .prof-icon { flex: none; width: 20px; height: 20px; color: var(--ink2); }
+.prof-group-h .prof-count { margin-left: 1px; }
+.prof-list { list-style: none; margin: 0 0 0 29px; padding: 0; }
+.prof-item { padding: 8px 0 9px; min-width: 0; }
+.prof-item + .prof-item { border-top: 1px solid var(--line); }
 .prof-icon { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
 .prof-text { min-width: 0; }
-.prof-occ { font: 600 16.5px/1.3 var(--serif); color: var(--ink); text-wrap: pretty; }
-.prof-who { margin-top: 4px; font: 400 13.5px/1.4 var(--sans); color: var(--ink2); }
+.prof-orig { margin-top: 2px; font: italic 400 14.5px/1.35 var(--serif); color: var(--dek); text-wrap: pretty; }
+.prof-who { font: 400 13.5px/1.4 var(--sans); color: var(--ink2); }
 .prof-name {
   color: var(--ink); font-weight: 600; text-decoration: underline dotted; text-decoration-color: var(--ink3);
   text-decoration-thickness: 1px; text-underline-offset: 3px;
@@ -1330,12 +1333,132 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 .prof-name:focus-visible, .prof-rec:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .prof-fam { font-style: italic; color: var(--ink3); }
 @media (max-width: 640px) {
-  .hl-tabs { gap: 22px; margin-top: 12px; }
-  .hl-tab { padding: 10px 0 11px; font-size: 12.5px; }
+  .hl-tabs { gap: 15px; margin-top: 12px; }
+  .hl-tab { flex: none; padding: 10px 0 11px; font-size: 11.5px; letter-spacing: 0.06em; }
   .prof-cat-h { font-size: 20px; }
-  .prof-list { grid-template-columns: minmax(0, 1fr); }
-  .prof-occ { font-size: 16px; }
+  .prof-groups { column-count: 1; }
+  .prof-group { padding: 10px 0 14px; }
+  .prof-list { margin-left: 29px; }
   .prof-rec { line-height: 22px; padding: 0 8px; }
+}
+
+/* Names: who was named after whom (an arc chart) */
+.hl-page-names, .hl-page-journeys { --acc: var(--live); }
+.nm-fig { position: relative; margin: 22px 0 0; }
+.nm-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font: 400 12px/1.3 var(--sans); color: var(--ink2); }
+.nm-lg { display: inline-flex; align-items: center; gap: 7px; }
+.nm-lg svg { display: block; overflow: visible; }
+.nm-lg-line { fill: none; stroke: var(--acc); stroke-width: 1.6; }
+.nm-lg-it { display: inline; }
+.nm-lg-it i { font: italic 13px var(--serif); color: var(--ink); }
+.nm-chart { margin-top: 8px; min-height: 200px; }
+.nm-svg { display: block; overflow: visible; }
+.nm-name { font-family: var(--serif); fill: var(--ink); text-anchor: end; transition: opacity 0.18s; }
+.nm-rec .nm-name { font-style: italic; fill: var(--ink2); }
+.nm-year { font: 400 11px var(--sans); fill: var(--ink3); text-anchor: end; letter-spacing: 0.02em; transition: opacity 0.18s; }
+.nm-dot { fill: var(--ink); transition: opacity 0.18s; }
+.nm-rec .nm-dot { fill: var(--bg); stroke: var(--ink2); stroke-width: 1.2; }
+.nm-hit { fill: transparent; }
+.nm-node { outline: none; }
+.nm-tree { cursor: pointer; }
+.nm-tree:hover .nm-name, .nm-tree:focus-visible .nm-name { fill: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.nm-node:focus-visible .nm-dot { stroke: var(--focus); stroke-width: 2; }
+.nm-arc { cursor: pointer; outline: none; }
+.nm-arc-hit { fill: none; stroke: transparent; stroke-width: 11; }
+.nm-arc-line { fill: none; stroke: var(--acc); stroke-width: 1.15; stroke-linecap: round; transition: opacity 0.18s, stroke-width 0.18s; opacity: 0.78; }
+.nm-c-probable .nm-arc-line, .nm-c-possible .nm-arc-line { opacity: 0.62; }
+.nm-c-probable .nm-arc-line, .nm-lg-line.nm-c-probable { stroke-dasharray: 5 3.5; stroke-linecap: butt; }
+.nm-c-possible .nm-arc-line, .nm-lg-line.nm-c-possible { stroke-dasharray: 1.4 3.2; }
+.nm-arc:hover .nm-arc-line, .nm-arc:focus-visible .nm-arc-line, .nm-arc.on .nm-arc-line { stroke-width: 2.1; opacity: 1; }
+.nm-head { fill: none; stroke: var(--acc); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: opacity 0.18s; }
+/* the record marker on an arc shows when the arc is lit (hover, focus, or its name's lineage) */
+.nm-mark { fill: var(--bg); stroke: var(--acc); stroke-width: 1.3; cursor: pointer; opacity: 0; transition: opacity 0.18s; }
+.nm-mark.on { opacity: 1; }
+.nm-mark:hover { fill: var(--acc); opacity: 1; }
+.nm-focus .nm-node:not(.on) .nm-name, .nm-focus .nm-node:not(.on) .nm-year, .nm-focus .nm-node:not(.on) .nm-dot { opacity: 0.22; }
+.nm-focus .nm-arc:not(.on) .nm-arc-line, .nm-focus .nm-head:not(.on) { opacity: 0.1; }
+.nm-focus .nm-arc.on .nm-arc-line { opacity: 1; }
+.nm-focus .nm-annot { opacity: 0.35; }
+.nm-annot { transition: opacity 0.18s; }
+.nm-leader { fill: none; stroke: var(--ink3); stroke-width: 0.8; }
+.nm-note { font: 400 13.5px var(--serif); fill: var(--dek); }
+.nm-num-c { fill: var(--ink); }
+.nm-num { font: 700 9.5px var(--sans); fill: var(--bg); text-anchor: middle; }
+.nm-notes { margin: 18px 0 0; padding: 12px 0 0 22px; border-top: 1px solid var(--line); font: 400 14.5px/1.45 var(--serif); color: var(--dek); }
+.nm-notes li { padding: 3px 0 4px; }
+.nm-notes li::marker { font: 700 11px var(--sans); color: var(--ink); }
+.nm-tip {
+  position: absolute; left: 0; top: 0; z-index: 3; width: max-content; max-width: 290px; pointer-events: none;
+  padding: 10px 12px 11px; background: var(--bg); border: 1px solid var(--line2); border-top: 2px solid var(--acc);
+  box-shadow: 0 6px 22px rgba(0,0,0,.09);
+}
+.nm-tip-k { font: 700 10.5px/1.2 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink2); }
+.nm-tk-proven { color: var(--acc); }
+.nm-tip-h { margin-top: 4px; font: 700 15px/1.3 var(--serif); color: var(--ink); }
+.nm-tip-b { margin-top: 4px; font: 400 13.5px/1.42 var(--serif); color: var(--dek); }
+.nm-tip-go { margin-top: 7px; font: 600 12px var(--sans); color: var(--link); }
+@media (max-width: 640px) {
+  .nm-legend { gap: 5px 14px; font-size: 11.5px; }
+  .nm-year { font-size: 10.5px; }
+  .nm-tip { max-width: min(290px, calc(100vw - 40px)); }
+}
+
+/* Journeys: one small static map per journey */
+.jr-list { margin-top: 8px; }
+.jr-card { padding: 30px 0 34px; border-top: 1px solid var(--line2); margin-top: 22px; }
+.jr-card + .jr-card { margin-top: 0; }
+.jr-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.jr-name { margin: 0; font: 700 25px/1.15 var(--serif); letter-spacing: -0.008em; }
+.jr-plink { color: var(--ink); text-decoration: none; }
+.jr-plink:hover { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.jr-plink:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.jr-years { font: 400 13px var(--sans); color: var(--ink3); letter-spacing: 0.02em; }
+.jr-story { margin: 8px 0 0; max-width: 44rem; font: 400 17px/1.5 var(--serif); color: var(--dek); text-wrap: pretty; }
+.jr-map { position: relative; margin: 18px 0 0; height: 252px; overflow: hidden; background: var(--jr-water); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.jr-svg { display: block; }
+.hl-page-journeys { --jr-water: #e8eef2; --jr-land: #f8f6f1; }
+@media (prefers-color-scheme: dark) { .hl-page-journeys { --jr-water: #1a1d20; --jr-land: #272725; } }
+.jr-water { fill: var(--jr-water); }
+.jr-land { fill: var(--jr-land); stroke: none; }
+.jr-coast { fill: none; stroke: var(--map-coast); stroke-width: 0.6; stroke-linejoin: round; }
+.jr-border { fill: none; stroke: var(--map-border); stroke-width: 0.5; stroke-linejoin: round; opacity: 0.85; }
+.jr-country { font: 500 9.5px var(--sans); letter-spacing: 0.17em; fill: var(--map-country); }
+.jr-sea { font: italic 11.5px var(--serif); fill: #8fa3b3; letter-spacing: 0.04em; }
+@media (prefers-color-scheme: dark) { .jr-sea { fill: #5d6f7d; } }
+.jr-leg { fill: none; stroke-width: 1.9; stroke-linecap: round; }
+.jr-g0 { stop-color: var(--acc); stop-opacity: 0.08; }
+.jr-g1 { stop-color: var(--acc); stop-opacity: 1; }
+.jr-chev { fill: none; stroke: var(--acc); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 0.25s; }
+.jr-dot { fill: var(--bg); stroke: var(--ink); stroke-width: 1.3; }
+.jr-first .jr-dot { fill: var(--ink); }
+.jr-last .jr-dot { stroke: var(--acc); stroke-width: 2; }
+.jr-lab { font: 400 13.5px var(--serif); fill: var(--ink); paint-order: stroke; stroke: var(--map-halo); stroke-width: 3.5px; stroke-linejoin: round; }
+.jr-last .jr-lab { font-weight: 700; }
+.jr-lab-far { font-style: italic; fill: var(--ink2); }
+.jr-date { font: 400 10.5px var(--sans); fill: var(--ink3); letter-spacing: 0.03em; paint-order: stroke; stroke: var(--map-halo); stroke-width: 3px; stroke-linejoin: round; }
+.jr-stopg { opacity: 0; transition: opacity 0.4s; }
+.jr-stopg.jr-first { opacity: 1; }
+.jr-drawn .jr-stopg, .jr-drawn .jr-chev { opacity: 1; }
+.jr-static .jr-stopg, .jr-static .jr-chev, .jr-static .jr-leg { transition: none !important; }
+.jr-stops { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px 26px; }
+.jr-stop { position: relative; min-width: 0; }
+.jr-sh { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 7px; }
+.jr-sn { font: 700 14.5px/1.3 var(--serif); color: var(--ink); }
+.jr-sl { text-decoration: underline dotted; text-decoration-color: var(--ink3); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.jr-sl:hover { color: var(--link); text-decoration-color: currentColor; }
+.jr-sl:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.jr-sd { font: 400 11.5px var(--sans); color: var(--ink3); letter-spacing: 0.02em; white-space: nowrap; }
+.jr-snote { margin-top: 2px; font: 400 12.5px/1.4 var(--sans); color: var(--ink2); text-wrap: pretty; }
+@media (max-width: 640px) {
+  .jr-card { padding: 24px 0 26px; }
+  .jr-name { font-size: 22px; }
+  .jr-story { font-size: 16px; }
+  .jr-map { height: 196px; margin-left: -16px; margin-right: -16px; }
+  .jr-lab { font-size: 12.5px; }
+  .jr-date { font-size: 10px; }
+  .jr-country { font-size: 8.5px; letter-spacing: 0.14em; }
+  .jr-sea { font-size: 10.5px; }
+  .jr-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; }
 }
 
 @container (min-width: 1560px) {
