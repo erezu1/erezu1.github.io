@@ -22,6 +22,7 @@
   const DATA_URL = safeDataUrl(params.get('data')) || 'data/tree.json';
   const MEDIA_URL = 'data/media.json';
   const HL_URL = 'data/highlights.json';
+  const PROF_URL = 'data/professions.json';
   const POLL_MS = 3000;
   const ANIM_MS = 750;
   const FRESH_MS = 4500;
@@ -325,6 +326,8 @@
     media: {}, mediaText: null, fanBounds: null,
     places: null, placesText: null, pIdx: null, placeSel: null, journey: null,
     highlights: null, hlText: null, hl: false,
+    // the Highlights page's tab ('records' or 'professions') and data/professions.json
+    hlTab: 'records', prof: null, profText: null,
   };
 
   // ------------------------------------------------------------------ media
@@ -3068,17 +3071,19 @@
     const q = new URLSearchParams(String(h).replace(/^#/, ''));
     const v0 = q.get('view'), place = q.get('place') || null, person = q.get('person') || null, img = q.get('img') || null;
     const root = q.get('root') || null;
+    const tab = q.get('tab') === 'professions' ? 'professions' : null;   // Highlights page tab
     // a person's tree as a fan: view=tree&style=fan (old links: view=fan). Old links: the
     // pedigree and family views are now a person's tree; with no view, a place implies the
     // map and a person or root a person's tree
     const v = v0 === 'pedigree' || v0 === 'family' ? 'tree' : v0 === 'tree' && q.get('style') === 'fan' ? 'fan' : v0;
-    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person || root ? 'tree' : null), place, person, img, root, explicit: VIEWS.includes(v) };
+    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person || root ? 'tree' : null), place, person, img, root, tab, explicit: VIEWS.includes(v) };
   }
   function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null, root = state.root } = {}) {
     // a person or place link always leads to a chart view, never to the Highlights page
     if (view === 'highlights' && (person || place)) view = place ? 'map' : state.mode;
     let h = '#view=' + (view === 'fan' ? 'tree' : view);
     if (root && view !== 'highlights') h += '&root=' + encodeURIComponent(root);
+    if (view === 'highlights' && state.hlTab === 'professions') h += '&tab=professions';
     if (view === 'fan') h += '&style=fan';
     if (place) h += '&place=' + encodeURIComponent(place);
     else if (person) h += '&person=' + encodeURIComponent(person);
@@ -3307,7 +3312,7 @@
       const hs0 = history.state;
       const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
       if (hp.place) openPlace(hp.place, { replace: true });
-      else if (hp.view === 'highlights' && state.highlights) openHighlights({ fromHistory: true });
+      else if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true, tab: hp.tab }); history.replaceState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' })); }
       else {
         if (hp.view === 'map') setMode('map', { noHash: true });
         if (pid) select(pid);
@@ -3366,6 +3371,7 @@
     try { mediaChanged = await pollMedia(); } catch (_) { mediaChanged = false; }
     try { if (await pollPlaces()) mediaChanged = true; } catch (_) { /* keep the last gazetteer */ }
     try { await pollHighlights(); } catch (_) { /* keep the last highlights */ }
+    try { if (await pollProfessions() && state.hl) state.hlDirty = true; } catch (_) { /* keep the last professions */ }
     let treeChanged = false;
     try {
       const sep = DATA_URL.includes('?') ? '&' : '?';
@@ -5015,24 +5021,29 @@
   function openHighlights(opts = {}) {
     if (!state.highlights) return;
     const was = state.hl;
+    // the toolbar opens Records; an address or history entry names its tab
+    const tab = opts.tab === 'professions' && state.prof ? 'professions' : 'records';
+    const tabChanged = tab !== state.hlTab;
+    if (opts.fromHistory || !was) state.hlTab = tab;
     state.hl = true;
     document.body.classList.add('mode-hl');
     if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
     hideTip();
     closeRailOnPhone();
     syncViewBtns();
-    if (!was || state.hlDirty) { state.hlDirty = false; renderHighlights(); }
+    if (!was || state.hlDirty || tabChanged) { state.hlDirty = false; renderHighlights(); }
     const box = $('hl');
     box.hidden = false;
     // Back to the page restores where the reader was; a fresh visit starts at the top.
-    if (!was) box.scrollTop = opts.fromHistory ? state.hlScroll || 0 : 0;
-    if (!opts.fromHistory && !was) history.pushState({ mode: state.mode, hl: true }, '', '#view=highlights');
+    if (!was) box.scrollTop = opts.fromHistory ? (state.hlScrolls || {})[state.hlTab] || 0 : 0;
+    else if (tabChanged) box.scrollTop = 0;
+    if (!opts.fromHistory && !was) history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
   }
 
   function closeHighlights() {
     if (!state.hl) return false;
     state.hl = false;
-    state.hlScroll = $('hl').scrollTop;
+    state.hlScrolls = { ...(state.hlScrolls || {}), [state.hlTab]: $('hl').scrollTop };
     document.body.classList.remove('mode-hl');
     $('hl').hidden = true;
     syncViewBtns();
@@ -5067,12 +5078,189 @@
     return pics;
   }
 
+  // data/professions.json (research/build_professions.py): the Professions tab.
+  async function pollProfessions() {
+    let text = '';
+    try {
+      const res = await fetch(`${PROF_URL}?_=${Date.now()}`, { cache: 'no-store' });
+      text = res.ok ? await res.text() : '';
+    } catch (_) { return false; }
+    if (text === state.profText) return false;
+    let pd = null;
+    if (text) {
+      try { pd = JSON.parse(text); } catch (_) { return false; }   // mid-write: keep the last good copy
+    }
+    const cats = pd && Array.isArray(pd.categories)
+      ? pd.categories.filter((c) => c && typeof c === 'object' && str(c.title) && Array.isArray(c.entries) && c.entries.length) : [];
+    state.profText = text;
+    state.prof = cats.length ? { ...pd, categories: cats } : null;
+    if (!state.prof && state.hlTab === 'professions') state.hlTab = 'records';
+    return true;
+  }
+
+  // A tab of the Highlights page is its own history entry (#view=highlights&tab=professions).
+  function setHlTab(tab) {
+    tab = tab === 'professions' && state.prof ? 'professions' : 'records';
+    if (!state.hl || tab === state.hlTab) return;
+    state.hlTab = tab;
+    renderHighlights();
+    $('hl').scrollTop = 0;
+    history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
+  }
+
+  // Leave the Highlights page for a person's card (and, with `ev`, one of their evidence cards).
+  function hlOpenPerson(id, ev = null) {
+    if (!state.model || !state.model.byId.has(id)) return;
+    closeHighlights();
+    if (state.mode === 'map') setMode('full', { noHash: true });
+    goToPerson(id, { push: true });
+    if (Number.isInteger(ev)) setTimeout(() => goToEvidence(ev), 120);
+  }
+  const plainClick = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.button);
+  function hlPersonAnchor(id, text, cls = 'hl-plink', ev = null) {
+    const p = state.model && state.model.byId.get(id);
+    if (!p) return text;
+    return H('a', {
+      class: cls, href: '#view=full&person=' + encodeURIComponent(id), title: `Open ${displayName(p)}`,
+      onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); hlOpenPerson(id, ev); },
+    }, text);
+  }
+
+  // The names a story may use for a person: full and short names, other names, and single
+  // given names (never a surname). Folded for matching.
+  const NAME_NOISE = /^(nee|nee|born|later|family|hungarian|nickname|from|the|and|grave|headstone|civil|spelling|married|name|yad|vashem|records?|act|index|census|birth|marriage|death|signature|recte|recta)$/;
+  function storyNames(p) {
+    // folded name -> weight: 2 for the person's own (display) name, 1 for other names
+    const out = new Map(), single = new Map(), surnames = new Set();
+    const raw = displayName(p);
+    const add = (x, w) => { const f = fold(cleanName(x)).replace(/\s+/g, ' ').trim(); if (f.length >= 3 && (out.get(f) || 0) < w) out.set(f, w); };
+    const add1 = (x, w) => { if ((single.get(x) || 0) < w) single.set(x, w); };
+    for (const v of nameVariants(p)) add(v, 2);
+    const others = (Array.isArray(p.other_names) ? p.other_names : []).map((o) => cleanName(str(o))).filter(Boolean);
+    const nee = cleanName(raw).match(/^(.*?)\s+(?:née|nee|born)\s+/i);
+    const toks = (nee ? nee[1] : cleanName(raw)).split(' ').filter((t) => !TITLES.test(t));
+    const given = toks.slice(0, Math.max(1, toks.length - 1));
+    const sur = surnameOf(p);
+    // "Menachem Mendel Zinger", "Chaja Estera" from "Menachem Mendel Gavriel Zinger", "Chaja Estera Frisch"
+    for (let k = 1; k <= given.length; k++) { if (sur && toks.length > 1) add(`${given.slice(0, k).join(' ')} ${sur}`, 2); if (k > 1) add(given.slice(0, k).join(' '), 2); }
+    given.forEach((t) => add1(t, 2));
+    for (const m of raw.matchAll(/\(([^)]*)\)/g)) for (const t of m[1].split(/[\s,/]+/)) add1(t.replace(/['"‘’“”]/g, ''), 2);
+    surnames.add(fold(sur));
+    for (const o of others) {
+      const w = o.split(' ');
+      if (w.length > 1) {
+        add(o, 1);
+        if (w.length > 2) add(w.slice(0, -1).join(' '), 1);   // "Wolf Leib" from "Wolf Leib Urbach"
+        surnames.add(fold(w[w.length - 1]));
+        add1(w[0], 1);
+      } else add1(o, 1);
+    }
+    for (const g of given) surnames.delete(fold(g));
+    for (const [t, w] of single) {
+      const f = fold(t);
+      if (f.length < 3 || !/^[a-z]+$/.test(f) || NAME_NOISE.test(f) || surnames.has(f) || !/^\p{Lu}/u.test(t)) continue;
+      add(t, w);
+    }
+    return out;
+  }
+  // A story's text with its people (the item's `people`) and places linked at their first
+  // mention. Returns the nodes and the people and places it could not find in the text.
+  function hlStory(text, it) {
+    const t = str(text);
+    const m = state.model;
+    const ids = (Array.isArray(it.people) ? it.people : []).map(String).filter((id) => m && m.byId.has(id));
+    // quotes and apostrophes fold to nothing; as spaces, "Yaakov's" still ends a name and a
+    // closing quote stays outside the link (same length, so offsets hold for `t`)
+    const tq = t.replace(/['’‘"“”`]/g, ' ');
+    const { s, map: mp } = foldMap(tq);
+    // a name two people of the story share is ambiguous: use it for neither
+    // (a person's own name beats someone's other name; an equal claim makes it ambiguous)
+    const names = new Map();
+    for (const id of ids) {
+      for (const [n, w] of storyNames(m.byId.get(id))) {
+        const cur = names.get(n);
+        if (!cur || w > cur.w) names.set(n, { id, w });
+        else if (w === cur.w && cur.id !== id) names.set(n, { id: null, w });
+      }
+    }
+    const hits = [];
+    for (const [n, { id }] of names) {
+      if (!id) continue;
+      const re = new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(n)}(?![\\p{L}\\p{N}])`, 'gu');
+      let mm;
+      while ((mm = re.exec(s))) hits.push({ id, start: mp[mm.index], end: mp[mm.index + n.length], len: n.length });
+    }
+    // drop a name inside a longer name of someone else ("Singer" in "Mendel Singer")
+    const live = hits.filter((h) => !hits.some((o) => o.id !== h.id && o.len > h.len && o.start <= h.start && o.end >= h.end));
+    live.sort((a, b) => a.start - b.start || b.len - a.len);
+    const ranges = [];
+    const free = (a, b) => !ranges.some((r) => a < r.end && b > r.start);
+    const order = [...new Set(live.map((h) => h.id))];
+    for (const id of order) {
+      const h = live.find((x) => x.id === id && free(x.start, x.end));
+      if (h) ranges.push({ ...h, kind: 'person' });
+    }
+    const seenPl = new Set();
+    for (const mt of matchPlaces(tq)) {
+      if (seenPl.has(mt.id) || !free(mt.start, mt.end)) continue;
+      seenPl.add(mt.id);
+      ranges.push({ ...mt, kind: 'place' });
+    }
+    ranges.sort((a, b) => a.start - b.start);
+    const nodes = [];
+    let i = 0;
+    for (const r of ranges) {
+      if (r.start > i) nodes.push(t.slice(i, r.start));
+      const seg = t.slice(r.start, r.end);
+      nodes.push(r.kind === 'person' ? hlPersonAnchor(r.id, seg) : placeAnchor(r.id, seg));
+      i = r.end;
+    }
+    if (i < t.length) nodes.push(t.slice(i));
+    const linked = new Set(ranges.filter((r) => r.kind === 'person').map((r) => r.id));
+    return {
+      nodes,
+      people: ids.filter((id) => !linked.has(id)),
+      places: (Array.isArray(it.places) ? it.places : []).map(String).filter((id) => placeById(id) && !seenPl.has(id)),
+    };
+  }
+  // The evidence card that holds a story's record: the first of the story's people (then
+  // anyone) with an evidence item whose url is the story's link.
+  function hlRecordRef(it) {
+    const link = str(it.link).trim();
+    const m = state.model;
+    if (!link || !m) return null;
+    const find = (id) => {
+      const p = m.byId.get(id);
+      const ev = p && Array.isArray(p.evidence) ? p.evidence : [];
+      const i = ev.findIndex((e) => e && typeof e === 'object' && str(e.url).trim() === link);
+      return i >= 0 ? { id, i } : null;
+    };
+    for (const id of Array.isArray(it.people) ? it.people.map(String) : []) { const r = find(id); if (r) return r; }
+    for (const id of m.byId.keys()) { const r = find(id); if (r) return r; }
+    return null;
+  }
+
   function renderHighlights() {
     const box = $('hl');
     const hd = state.highlights;
     box.textContent = '';
     if (!hd) return;
-    const m = state.model;
+    if (state.hlTab === 'professions' && !state.prof) state.hlTab = 'records';
+    const tab = state.hlTab;
+    const tabs = state.prof ? H('nav', { class: 'hl-tabs', 'aria-label': 'Highlights sections' },
+      [['records', 'Records'], ['professions', 'Professions']].map(([k, label]) => H('a', {
+        class: 'hl-tab', href: k === 'records' ? '#view=highlights' : '#view=highlights&tab=professions',
+        'aria-current': k === tab ? 'page' : null,
+        onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); setHlTab(k); },
+      }, label))) : null;
+    const head = H('header', { class: `hl-head${tabs ? ' hl-head-tabs' : ''}` },
+      H('div', { class: 'hl-eyebrow' }, 'From the research'),
+      H('h2', { class: 'hl-title' }, str(hd.title) || 'Highlights'),
+      tabs);
+    put(box, H('div', { class: 'hl-page' }, head, tab === 'professions' ? professionsBody() : recordsBody(hd)));
+  }
+
+  function recordsBody(hd) {
     const pics = [];
     const cards = hd.items.map((it, i) => {
       const img = hlImage(it);
@@ -5081,19 +5269,13 @@
     });
 
     const personChip = (id) => {
-      const p = m && m.byId.get(id);
+      const p = state.model && state.model.byId.get(id);
       if (!p) return null;
       const line = personLine(id);
       return H('a', {
         class: 'hl-chip hl-person', href: '#view=full&person=' + encodeURIComponent(id),
         style: `--lc: ${line ? `var(--l-${line})` : 'var(--ink3)'}`, title: `Open ${displayName(p)} in the tree`,
-        onclick: (e) => {
-          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
-          e.preventDefault();
-          closeHighlights();
-          if (state.mode === 'map') setMode('full', { noHash: true });
-          goToPerson(id, { push: true });
-        },
+        onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); hlOpenPerson(id); },
       }, H('i', { 'aria-hidden': 'true' }), displayName(p));
     };
     const placeChip = (id) => {
@@ -5101,18 +5283,29 @@
       if (!pl) return null;
       return H('a', {
         class: 'hl-chip hl-place', href: '#view=map&place=' + encodeURIComponent(id), title: `Show ${pl.name} on the map`,
-        onclick: (e) => {
-          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
-          e.preventDefault();
-          openPlace(id, { peek: isPhone() });
-        },
+        onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); openPlace(id, { peek: isPhone() }); },
       }, H('i', { 'aria-hidden': 'true' }), pl.name);
+    };
+    // the record: its evidence card on our site; the outside link only if no card has it
+    const recLink = (it) => {
+      const label = str(it.link_label);
+      const ref = hlRecordRef(it);
+      if (ref) {
+        const owner = state.model.byId.get(ref.id);
+        return H('a', {
+          class: 'hl-rec', href: '#view=full&person=' + encodeURIComponent(ref.id),
+          title: `Open the record on ${displayName(owner)}’s card`,
+          onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); hlOpenPerson(ref.id, ref.i); },
+        }, H('span', { class: 'hl-rec-go' }, 'See the record →'), label ? H('span', { class: 'hl-rec-src' }, label) : null);
+      }
+      const link = safeMediaUrl(it.link);
+      return link ? H('a', { class: 'hl-rec', href: link, target: '_blank', rel: 'noopener noreferrer' },
+        H('span', { class: 'hl-rec-go' }, 'See the record ↗'), label ? H('span', { class: 'hl-rec-src' }, label) : null) : null;
     };
 
     const card = ({ it, img, lead }) => {
-      const people = (Array.isArray(it.people) ? it.people : []).map((x) => personChip(String(x))).filter(Boolean);
-      const places = (Array.isArray(it.places) ? it.places : []).map((x) => placeChip(String(x))).filter(Boolean);
-      const link = safeMediaUrl(it.link);
+      const story = hlStory(it.body, it);
+      const extra = [...story.people.map(personChip), ...story.places.map(placeChip)].filter(Boolean);
       const fig = img ? H('figure', { class: 'hl-fig' },
         H('button', {
           type: 'button', class: 'hl-img-btn', 'aria-label': `Enlarge the image: ${img.caption || str(it.title)}`,
@@ -5128,28 +5321,76 @@
         H('div', { class: 'hl-text' },
           str(it.kicker) ? H('div', { class: 'hl-kicker' }, str(it.kicker)) : null,
           H(lead ? 'h2' : 'h3', { class: 'hl-h' }, str(it.title)),
-          str(it.body) ? H('p', { class: 'hl-body' }, str(it.body)) : null,
-          people.length ? H('div', { class: 'hl-chips' }, people) : null,
-          places.length ? H('div', { class: 'hl-chips hl-chips-pl' }, places) : null,
-          link ? H('a', { class: 'hl-rec', href: link, target: '_blank', rel: 'noopener noreferrer' },
-            H('span', { class: 'hl-rec-go' }, 'See the record ↗'),
-            str(it.link_label) ? H('span', { class: 'hl-rec-src' }, str(it.link_label)) : null) : null));
+          str(it.body) ? H('p', { class: 'hl-body' }, story.nodes) : null,
+          extra.length ? H('div', { class: 'hl-chips hl-also' }, H('span', { class: 'hl-also-k' }, 'Also'), extra) : null,
+          recLink(it)));
     };
 
-    put(box, H('div', { class: 'hl-page' },
-      H('header', { class: 'hl-head' },
-        H('div', { class: 'hl-eyebrow' }, 'From the research'),
-        H('h2', { class: 'hl-title' }, str(hd.title) || 'Highlights'),
-        str(hd.dek) ? H('p', { class: 'hl-dek' }, str(hd.dek)) : null),
+    return [
+      str(hd.dek) ? H('p', { class: 'hl-dek hl-dek-tab' }, str(hd.dek)) : null,
       cards.length ? card(cards[0]) : null,
-      cards.length > 1 ? H('div', { class: 'hl-grid' }, cards.slice(1).map(card)) : null));
+      cards.length > 1 ? H('div', { class: 'hl-grid' }, cards.slice(1).map(card)) : null,
+    ];
+  }
+
+  // A professions icon from the sprite (site/icons/professions.svg), if the entry has one.
+  function profIcon(key) {
+    const k = str(key);
+    if (!/^[\w-]+$/.test(k)) return null;
+    const svg = S('svg', { class: 'prof-icon', viewBox: '0 0 24 24', 'aria-hidden': 'true', focusable: 'false' });
+    S('use', { href: `icons/professions.svg#prof-${k}` }, svg);
+    return svg;
+  }
+  function professionsBody() {
+    const pd = state.prof;
+    const m = state.model;
+    if (!pd || !m) return null;
+    const entry = (e) => {
+      const id = str(e.person);
+      const p = m.byId.get(id);
+      if (!p || !str(e.occupation)) return null;
+      const ev = e.evidence && typeof e.evidence === 'object' ? e.evidence : null;
+      const owner = ev && m.byId.get(str(ev.person));
+      const okEv = owner && Number.isInteger(ev.index) && Array.isArray(owner.evidence) && owner.evidence[ev.index];
+      const where = [str(e.place) ? placeText(e.place) : null, str(e.year) || null].filter(Boolean);
+      const proof = okEv
+        ? H('a', {
+          class: 'prof-rec', href: '#view=full&person=' + encodeURIComponent(str(ev.person)),
+          title: owner === p ? 'Open the record' : `Open the record on ${displayName(owner)}’s card`,
+          onclick: (x) => { if (!plainClick(x)) return; x.preventDefault(); hlOpenPerson(str(ev.person), ev.index); },
+        }, 'record')
+        : H('span', { class: 'prof-fam' }, str(e.basis) === 'note' ? 'research note' : 'family account');
+      return H('li', { class: 'prof-item' },
+        profIcon(e.icon),
+        H('div', { class: 'prof-text' },
+          H('div', { class: 'prof-occ' }, str(e.occupation)),
+          H('div', { class: 'prof-who' },
+            hlPersonAnchor(id, displayName(p), 'prof-name'),
+            lifespan(p) ? H('span', { class: 'prof-years' }, lifespan(p)) : null),
+          H('div', { class: 'prof-where' },
+            where.flatMap((w, i) => (i ? [', ', w] : [w])),
+            where.length ? H('span', { class: 'prof-sep', 'aria-hidden': 'true' }, ' · ') : null,
+            proof)));
+    };
+    const sections = pd.categories.map((c) => {
+      const items = c.entries.map(entry).filter(Boolean);
+      if (!items.length) return null;
+      return H('section', { class: 'prof-cat', id: 'prof-' + str(c.id) },
+        H('h3', { class: 'prof-cat-h' }, profIcon(c.icon), H('span', null, str(c.title)), H('span', { class: 'prof-count' }, String(items.length))),
+        H('ul', { class: 'prof-list' }, items));
+    });
+    return [
+      str(pd.intro) ? H('p', { class: 'hl-dek hl-dek-tab' }, str(pd.intro)) : null,
+      str(pd.note) ? H('p', { class: 'prof-note' }, str(pd.note)) : null,
+      H('div', { class: 'prof-cats' }, sections),
+    ];
   }
 
   // ------------------------------------------------------------------ history (#person= / #place=)
 
   // Does an address name what is on screen now (view, and the open card's person or place)?
   function hashMatchesState(hp) {
-    if (state.hl) return hp.view === 'highlights';
+    if (state.hl) return hp.view === 'highlights' && (hp.tab || 'records') === state.hlTab;
     if (hp.view === 'highlights') return false;
     if ((hp.view || 'full') !== state.mode) return false;
     if (normRoot(hp.root) !== state.root) return false;
@@ -5181,7 +5422,7 @@
     history.replaceState(rest, '', lbHash(null));
   }
   function route(hs, hp) {
-    if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true }); return; }
+    if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true, tab: hp.tab }); return; }
     closeHighlights();
     if (hp.place) { openPlace(hp.place, { fromHistory: true }); return; }
     const view = hp.view || (hs.mode === 'pedigree' || hs.mode === 'family' ? 'tree' : hs.mode) || 'full';

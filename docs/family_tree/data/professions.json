@@ -1,0 +1,704 @@
+{
+ "title": "Professions",
+ "intro": "What the ancestors did for a living, from the great-grandparents back to the eighteenth century: iron merchants in Tarnów and Bochnia, innkeepers and traders in Galician towns, a cantor, a rabbinate assessor and a Hebrew teacher, shoemakers and waggoners in Munkács and Ungvár, and lawyers in Johannesburg.",
+ "note": "Great-grandparents and earlier, with their brothers, sisters and spouses. \"Record\" opens the document that names the occupation; \"family account\" is what the family remembered.",
+ "generated": "2026-12-26",
+ "counts": {
+  "people": 39,
+  "entries": 52,
+  "categories": 8
+ },
+ "categories": [
+  {
+   "id": "trade",
+   "title": "Trade & commerce",
+   "entries": [
+    {
+     "person": "markus_flur",
+     "name": "Markus (Marcus) Flur",
+     "years": "c. 1772 – 1848",
+     "occupation": "Iron-goods merchant (kupiec towarów żelaznych)",
+     "place": "Tarnów",
+     "year": "",
+     "evidence": {
+      "person": "markus_flur",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "mojzesz_flur",
+     "name": "Mojżesz (Moses) Flur",
+     "years": "c. 1812 – 1888",
+     "occupation": "Iron-goods merchant (kupiec towarów żelaznych); dealer in old iron (handlarz starem żelazem)",
+     "place": "Tarnów",
+     "year": "1880–1888",
+     "evidence": {
+      "person": "mojzesz_flur",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "rubin_frisch",
+     "name": "Rubin Frisch",
+     "years": "c. 1820 – 1883",
+     "occupation": "Holder of a liquor lease (propinator)",
+     "place": "",
+     "year": "before 1883",
+     "evidence": {
+      "person": "rubin_frisch",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "abram_simcha_laks",
+     "name": "Abram Simcha (Szymcha) Laks",
+     "years": "1829 – 1906",
+     "occupation": "Trader (handlarz)",
+     "place": "Pińczów",
+     "year": "1853",
+     "evidence": {
+      "person": "abram_simcha_laks",
+      "index": 2
+     },
+     "basis": "record"
+    },
+    {
+     "person": "eliyahu_kamp",
+     "name": "Eliyahu (Eliasz) Kamp",
+     "years": "c. 1837 – ?",
+     "occupation": "Innkeeper (szynkarz)",
+     "place": "Odmęt",
+     "year": "1863",
+     "evidence": {
+      "person": "eliyahu_kamp",
+      "index": 3
+     },
+     "basis": "record"
+    },
+    {
+     "person": "eliyahu_kamp",
+     "name": "Eliyahu (Eliasz) Kamp",
+     "years": "c. 1837 – ?",
+     "occupation": "Merchant (kupiec)",
+     "place": "Szczucin",
+     "year": "1902",
+     "evidence": {
+      "person": "dvora_kamp",
+      "index": 7
+     },
+     "basis": "record"
+    },
+    {
+     "person": "sprynca_urbach",
+     "name": "Sprynca (Sprince) Urbach",
+     "years": "c. 1840 – ?",
+     "occupation": "Mixed-goods shopkeeper (Gemischtwarenhändler)",
+     "place": "Chrzanów",
+     "year": "c. 1902",
+     "evidence": {
+      "person": "sprynca_urbach",
+      "index": 6
+     },
+     "basis": "record"
+    },
+    {
+     "person": "jakob_fluhr",
+     "name": "Jakób (Jakob) Fluhr",
+     "years": "c. 1845 – 1915",
+     "occupation": "Iron dealer (handlarz żelaza, Eisenhändler)",
+     "place": "Bochnia",
+     "year": "1881–1908",
+     "evidence": {
+      "person": "jakob_fluhr",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "samuel_urbach",
+     "name": "Samuel (Szmul) Urbach",
+     "years": "c. 1846 – 1912",
+     "occupation": "Merchant (kupiec)",
+     "place": "Chrzanów; later Kraków",
+     "year": "1900–1903",
+     "evidence": {
+      "person": "samuel_urbach",
+      "index": 4
+     },
+     "basis": "record"
+    },
+    {
+     "person": "leib_hersch_friedman",
+     "name": "Leib Hersch (Leibisch Hersch) Friedman",
+     "years": "c. 1850 – 1885",
+     "occupation": "Innkeeper (korcsmáros)",
+     "place": "Kis Szolyva",
+     "year": "",
+     "evidence": {
+      "person": "leib_hersch_friedman",
+      "index": 3
+     },
+     "basis": "record"
+    },
+    {
+     "person": "azriel_yuta",
+     "name": "Azriel Yuta",
+     "years": "1866 – 1944",
+     "occupation": "Market trader in vegetables",
+     "place": "Ungvár",
+     "year": "1921",
+     "evidence": {
+      "person": "azriel_yuta",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "chaim_nachum_flor",
+     "name": "Chaim Nachum Flor",
+     "years": "1870 – ?",
+     "occupation": "Tea dealer (handlarz herbaty)",
+     "place": "Kraków",
+     "year": "1900–1903",
+     "evidence": {
+      "person": "chaim_nachum_flor",
+      "index": 11
+     },
+     "basis": "record"
+    },
+    {
+     "person": "chaim_nachum_flor",
+     "name": "Chaim Nachum Flor",
+     "years": "1870 – ?",
+     "occupation": "Merchant (kupiec)",
+     "place": "Kraków",
+     "year": "1930",
+     "evidence": {
+      "person": "chaim_nachum_flor",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "reizel_urbach",
+     "name": "Reizel (Raizel) Urbach",
+     "years": "1870 – ?",
+     "occupation": "Trader (handlarka; reading uncertain)",
+     "place": "Kraków",
+     "year": "1901",
+     "evidence": {
+      "person": "chaja_estera_urbach",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "menachem_mendel_zinger",
+     "name": "Menachem Mendel Gavriel Zinger",
+     "years": "1875 – 1936",
+     "occupation": "Merchant (kupiec)",
+     "place": "Szczucin",
+     "year": "1904",
+     "evidence": {
+      "person": "menachem_mendel_zinger",
+      "index": 9
+     },
+     "basis": "record"
+    },
+    {
+     "person": "shmiel_f",
+     "name": "Shmiel (Samuel Wolf) Friedman",
+     "years": "1875 – 1944",
+     "occupation": "Merchant's assistant (kereskedő segéd)",
+     "place": "Munkács",
+     "year": "1916",
+     "evidence": {
+      "person": "shmiel_f",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "ben_zion_katz",
+     "name": "Chaim Ben Zion Katz",
+     "years": "c. 1876 – c. 1941",
+     "occupation": "Merchant",
+     "place": "Riga",
+     "year": "1927–1941",
+     "evidence": {
+      "person": "ben_zion_katz",
+      "index": 3
+     },
+     "basis": "record"
+    },
+    {
+     "person": "markus_feiwel_urbach",
+     "name": "Markus Feiwel (Mottel-Mordechai) Urbach",
+     "years": "1894 – ?",
+     "occupation": "Shopkeeper",
+     "place": "Rotterdam",
+     "year": "1927–1929",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 3
+     },
+     "basis": "record"
+    }
+   ]
+  },
+  {
+   "id": "crafts",
+   "title": "Crafts, manufacture & labour",
+   "entries": [
+    {
+     "person": "leba_szachin",
+     "name": "Izrael Leib (Leba) Szachin",
+     "years": "c. 1840 – ?",
+     "occupation": "Smallholder farmer (zsellér)",
+     "place": "Kuzmino",
+     "year": "",
+     "evidence": null,
+     "basis": "note"
+    },
+    {
+     "person": "shmuel_breshtz",
+     "name": "Shmuel (Shimel) Breshch",
+     "years": "c. 1847 – ?",
+     "occupation": "Carrier",
+     "place": "Pašvitinys",
+     "year": "1897",
+     "evidence": {
+      "person": "shmuel_breshtz",
+      "index": 2
+     },
+     "basis": "record"
+    },
+    {
+     "person": "shimon_zinger",
+     "name": "Rabbi Shimon (Szymon) Zinger",
+     "years": "c. 1854 – 1936",
+     "occupation": "Labourer / craftsman (wyrobnik)",
+     "place": "Szczucin",
+     "year": "1902",
+     "evidence": {
+      "person": "menachem_mendel_zinger",
+      "index": 8
+     },
+     "basis": "record"
+    },
+    {
+     "person": "chaim_nachum_flor",
+     "name": "Chaim Nachum Flor",
+     "years": "1870 – ?",
+     "occupation": "Lubricant manufacturer (fabrykant smarowidła)",
+     "place": "Podgórze",
+     "year": "1895",
+     "evidence": {
+      "person": "chaim_nachum_flor",
+      "index": 1
+     },
+     "basis": "record"
+    },
+    {
+     "person": "ephraim_farkas",
+     "name": "Ephraim Ferenc Farkas",
+     "years": "1890 – 1944",
+     "occupation": "Shoemaker's assistant (cipész segéd), later shoemaker",
+     "place": "Munkács",
+     "year": "1915",
+     "evidence": {
+      "person": "ephraim_farkas",
+      "index": 3
+     },
+     "basis": "record"
+    },
+    {
+     "person": "yuta_vilmos",
+     "name": "Vilmos Yuta",
+     "years": "1893 – 1944",
+     "occupation": "Waggoner",
+     "place": "Ungvár",
+     "year": "",
+     "evidence": {
+      "person": "yuta_vilmos",
+      "index": 2
+     },
+     "basis": "record"
+    },
+    {
+     "person": "markus_feiwel_urbach",
+     "name": "Markus Feiwel (Mottel-Mordechai) Urbach",
+     "years": "1894 – ?",
+     "occupation": "Diamond cleaver (diamantklover)",
+     "place": "Amsterdam",
+     "year": "1915",
+     "evidence": {
+      "person": "markus_feiwel_urbach",
+      "index": 1
+     },
+     "basis": "record"
+    },
+    {
+     "person": "shlomo_reuven",
+     "name": "Shlomo Reuven Urbach",
+     "years": "1895 – 1940",
+     "occupation": "Diamond cleaver (diamantklover)",
+     "place": "Amsterdam",
+     "year": "1915",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 9
+     },
+     "basis": "record"
+    },
+    {
+     "person": "yuta_dov",
+     "name": "Dov Yuta",
+     "years": "1902 – 1944",
+     "occupation": "Shoemaker",
+     "place": "Ungvár",
+     "year": "",
+     "evidence": {
+      "person": "yuta_dov",
+      "index": 1
+     },
+     "basis": "record"
+    },
+    {
+     "person": "yona_yuta",
+     "name": "Yona (Antonia) Kessler née Yuta",
+     "years": "1906 – 1982",
+     "occupation": "Weaving-factory worker, from the age of eight",
+     "place": "Ungvár",
+     "year": "c. 1914",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "zinger_brother_murdered",
+     "name": "Eliyahu Zinger",
+     "years": "1913 – 1939",
+     "occupation": "Brush-maker",
+     "place": "Szczucin",
+     "year": "1939",
+     "evidence": {
+      "person": "zinger_brother_murdered",
+      "index": 1
+     },
+     "basis": "record"
+    },
+    {
+     "person": "yosef_f",
+     "name": "Yosef (Yoshka) Friedman",
+     "years": "1913 – 1987",
+     "occupation": "Tailor",
+     "place": "Munkács",
+     "year": "before 1944",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "malci_feierberger",
+     "name": "Malci (Amalie) Friedman née Feuerwerker",
+     "years": "1915 – 1944",
+     "occupation": "Seamstress",
+     "place": "Munkács",
+     "year": "",
+     "evidence": {
+      "person": "malci_feierberger",
+      "index": 1
+     },
+     "basis": "record"
+    }
+   ]
+  },
+  {
+   "id": "religion",
+   "title": "Religious life & learning",
+   "entries": [
+    {
+     "person": "mendel_laks",
+     "name": "Mendel Laks (Lax)",
+     "years": "c. 1786 – 1849",
+     "occupation": "Hebrew teacher (bakałarz)",
+     "place": "Pińczów",
+     "year": "1829",
+     "evidence": {
+      "person": "mendel_laks",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "salomon_fingerhut",
+     "name": "Salomon Fingerhut",
+     "years": "",
+     "occupation": "Assessor of the rabbinate (assesor rabinatu)",
+     "place": "Tarnów",
+     "year": "",
+     "evidence": {
+      "person": "salomon_fingerhut",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "ezryel_miodownik",
+     "name": "Ezryel (Izrael) Miodownik",
+     "years": "c. 1811 – 1878",
+     "occupation": "Synagogue singer (cantor)",
+     "place": "Pacanów",
+     "year": "1878",
+     "evidence": {
+      "person": "ezryel_miodownik",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "shimon_zinger",
+     "name": "Rabbi Shimon (Szymon) Zinger",
+     "years": "c. 1854 – 1936",
+     "occupation": "Rabbi (remembered so by the family; no record calls him one)",
+     "place": "Szczucin",
+     "year": "",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "shlomo_reuven",
+     "name": "Shlomo Reuven Urbach",
+     "years": "1895 – 1940",
+     "occupation": "Talmud student (“Talmudist”)",
+     "place": "Amsterdam",
+     "year": "1916",
+     "evidence": {
+      "person": "shlomo_reuven",
+      "index": 5
+     },
+     "basis": "record"
+    },
+    {
+     "person": "shlomo_reuven",
+     "name": "Shlomo Reuven Urbach",
+     "years": "1895 – 1940",
+     "occupation": "Founder of Yesodei Torah schools (Poalei Agudat Israel)",
+     "place": "Galicia",
+     "year": "c. 1930–1936",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "zeev_flor",
+     "name": "Zeev Yehuda Flor (Fluhr)",
+     "years": "1903 – 1963",
+     "occupation": "Rabbi (הרב on his gravestone)",
+     "place": "",
+     "year": "",
+     "evidence": {
+      "person": "zeev_flor",
+      "index": 4
+     },
+     "basis": "record"
+    },
+    {
+     "person": "eliezer_katz",
+     "name": "Eliezer Katz",
+     "years": "1913 – c. 1941",
+     "occupation": "Rabbi and mathematician",
+     "place": "Riga",
+     "year": "",
+     "evidence": null,
+     "basis": "family"
+    }
+   ]
+  },
+  {
+   "id": "teaching",
+   "title": "Teaching & scholarship",
+   "entries": [
+    {
+     "person": "hillel_k",
+     "name": "Hillel Kessler",
+     "years": "1903 – 1966",
+     "occupation": "Academic; graduate of a higher school of economics and international trade",
+     "place": "",
+     "year": "",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "eliezer_katz",
+     "name": "Eliezer Katz",
+     "years": "1913 – c. 1941",
+     "occupation": "Teacher",
+     "place": "Riga",
+     "year": "",
+     "evidence": {
+      "person": "eliezer_katz",
+      "index": 0
+     },
+     "basis": "record"
+    },
+    {
+     "person": "rivka_ostroff",
+     "name": "Rivka (Rebecca) Katz née Ostroff",
+     "years": "1920 – 2000",
+     "occupation": "Lecturer for a values-education association (Tzedek Middot Musar)",
+     "place": "Israel",
+     "year": "1978–1984",
+     "evidence": {
+      "person": "rivka_ostroff",
+      "index": 1
+     },
+     "basis": "record"
+    },
+    {
+     "person": "rivka_ostroff",
+     "name": "Rivka (Rebecca) Katz née Ostroff",
+     "years": "1920 – 2000",
+     "occupation": "English teacher, Bar-Ilan University law faculty",
+     "place": "Israel",
+     "year": "after 1961",
+     "evidence": null,
+     "basis": "family"
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "title": "Law, finance & the professions",
+   "entries": [
+    {
+     "person": "israel_katz",
+     "name": "Israel (Alexander) Katz",
+     "years": "1912 – 1985",
+     "occupation": "Attorney-at-law and sworn translator (English, Hebrew, Yiddish); later a lawyer in Israel",
+     "place": "Johannesburg",
+     "year": "",
+     "evidence": {
+      "person": "israel_katz",
+      "index": 4
+     },
+     "basis": "record"
+    },
+    {
+     "person": "rivka_ostroff",
+     "name": "Rivka (Rebecca) Katz née Ostroff",
+     "years": "1920 – 2000",
+     "occupation": "Lawyer (advocate, עו\"ד)",
+     "place": "Israel",
+     "year": "1965",
+     "evidence": {
+      "person": "rivka_ostroff",
+      "index": 8
+     },
+     "basis": "record"
+    },
+    {
+     "person": "farkas_piroska",
+     "name": "Piroska Farkas",
+     "years": "1922 – 1995",
+     "occupation": "Accountant at the central bank",
+     "place": "Budapest",
+     "year": "",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "ostroff_morris",
+     "name": "Maurice (Morris, Moshe) Ostroff",
+     "years": "1925 – 2015",
+     "occupation": "Engineer and company director (General Plumbing Supplies)",
+     "place": "Johannesburg",
+     "year": "1967–1968",
+     "evidence": {
+      "person": "ostroff_morris",
+      "index": 0
+     },
+     "basis": "record"
+    }
+   ]
+  },
+  {
+   "id": "military",
+   "title": "Military service",
+   "entries": [
+    {
+     "person": "ephraim_farkas",
+     "name": "Ephraim Ferenc Farkas",
+     "years": "1890 – 1944",
+     "occupation": "Soldier in the Austro-Hungarian army",
+     "place": "",
+     "year": "1916–1918",
+     "evidence": null,
+     "basis": "family"
+    },
+    {
+     "person": "ostroff_morris",
+     "name": "Maurice (Morris, Moshe) Ostroff",
+     "years": "1925 – 2015",
+     "occupation": "Machal volunteer: built and commanded Israel's first radar station",
+     "place": "Israel",
+     "year": "1948",
+     "evidence": {
+      "person": "ostroff_morris",
+      "index": 1
+     },
+     "basis": "record"
+    }
+   ]
+  },
+  {
+   "id": "arts",
+   "title": "Arts",
+   "entries": [
+    {
+     "person": "rivka_ostroff",
+     "name": "Rivka (Rebecca) Katz née Ostroff",
+     "years": "1920 – 2000",
+     "occupation": "Ballet teacher",
+     "place": "Johannesburg",
+     "year": "before 1961",
+     "evidence": null,
+     "basis": "family"
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "Home",
+   "entries": [
+    {
+     "person": "roza_markovich",
+     "name": "Roza (Reizel) Farkas née Markovich",
+     "years": "1889 – 1923",
+     "occupation": "Housewife",
+     "place": "Munkács",
+     "year": "",
+     "evidence": {
+      "person": "roza_markovich",
+      "index": 1
+     },
+     "basis": "record"
+    },
+    {
+     "person": "rachel_yankelovich",
+     "name": "Rachel Freida Ostroff-Leiman née Yankelovich",
+     "years": "1892 – 1978",
+     "occupation": "Housewife",
+     "place": "Johannesburg",
+     "year": "1967–1968",
+     "evidence": {
+      "person": "rachel_yankelovich",
+      "index": 0
+     },
+     "basis": "record"
+    }
+   ]
+  }
+ ]
+}
