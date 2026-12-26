@@ -3080,13 +3080,16 @@
     const root = q.get('root') || null;
     const tab = ['professions', 'names', 'journeys'].includes(q.get('tab')) ? q.get('tab') : null;   // Highlights page tab
     const ev = /^\d+$/.test(q.get('ev') || '') ? parseInt(q.get('ev'), 10) : null;   // evidence card (Highlights)
+    // a Professions group or a Records story to scroll to (Highlights)
+    const prof = /^[\w-]+$/.test(q.get('prof') || '') ? q.get('prof') : null;
+    const story = /^[\w-]+$/.test(q.get('story') || '') ? q.get('story') : null;
     // a person's tree as a fan: view=tree&style=fan (old links: view=fan). Old links: the
     // pedigree and family views are now a person's tree; with no view, a place implies the
     // map and a person or root a person's tree
     const v = v0 === 'pedigree' || v0 === 'family' ? 'tree' : v0 === 'tree' && q.get('style') === 'fan' ? 'fan' : v0;
-    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person || root ? 'tree' : null), place, person, img, root, tab, ev, explicit: VIEWS.includes(v) };
+    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person || root ? 'tree' : null), place, person, img, root, tab, ev, prof, story, explicit: VIEWS.includes(v) };
   }
-  function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null, root = state.root, ev = null, hl = false } = {}) {
+  function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null, root = state.root, ev = null, hl = false, prof = null, story = null } = {}) {
     // a person or place link leads to a chart view, not the Highlights page; only a card
     // opened over the page (`hl`) keeps it: #view=highlights[&tab=…]&person=…[&ev=N]
     if (view === 'highlights' && (place || (person && !hl))) view = place ? 'map' : state.mode;
@@ -3096,6 +3099,8 @@
     if (view === 'fan') h += '&style=fan';
     if (place) h += '&place=' + encodeURIComponent(place);
     else if (person) h += '&person=' + encodeURIComponent(person) + (view === 'highlights' && Number.isInteger(ev) ? '&ev=' + ev : '');
+    else if (view === 'highlights' && prof && state.hlTab === 'professions') h += '&prof=' + encodeURIComponent(prof);
+    else if (view === 'highlights' && story && state.hlTab === 'records') h += '&story=' + encodeURIComponent(story);
     return h;
   }
   function initialMode() {
@@ -3333,7 +3338,8 @@
         openHighlights({ fromHistory: true, tab: hp.tab, scroll: hs0 && hs0.hlScroll });
         const reload = !!(hs0 && hs0.hlp);
         // a card over the page: a shared link gets the page as an entry first, so Back closes the card
-        if (!(pid && reload)) history.replaceState({ mode: state.mode, hl: true, hlScroll: hs0 && hs0.hlScroll }, '', hashFor({ view: 'highlights' }));
+        if (!(pid && reload)) history.replaceState({ mode: state.mode, hl: true, hlScroll: hs0 && hs0.hlScroll }, '', hashFor({ view: 'highlights', prof: pid ? null : hp.prof, story: pid ? null : hp.story }));
+        if (!pid && !(hs0 && Number.isFinite(hs0.hlScroll))) hlScrollToTarget(hp, false);
         if (pid) {
           hlOpenPerson(pid, hp.ev, { fromHistory: reload });
           if (reload) history.replaceState({ ...hs0, mode: state.mode }, '', hashFor({ view: 'highlights', person: pid, ev: hp.ev, hl: true }));
@@ -3432,6 +3438,7 @@
   function syncRelBtn() {
     relBtn.setAttribute('aria-pressed', String(state.showRelatives));
     relBtn.disabled = !isCards() || state.mode === 'full';
+    relBtn.style.display = relBtn.disabled ? 'none' : '';   // hidden where it does nothing (full tree, fan)
     relBtn.classList.toggle('latent', isCards() && state.lod === 'compact');
     const what = 'spouses, and brothers and sisters of ancestors';
     relBtn.title = state.mode === 'fan' ? 'Siblings and spouses appear in the chart (switch from Fan to Chart)'
@@ -3589,15 +3596,38 @@
   }
   const fold = (s) => foldMap(s).s;
 
-  const KIND_W = { name: 10, hebrew: 8, aka: 8, place: 3, pname: 9, palias: 7 };
-  let searchIdx = null, searchIdxModel = null, searchIdxPlaces = null;
+  // occ: a person's own occupation text; prof / pocc: a Professions group's label / its
+  // people's wording; stitle / skick / sbody: a Highlights story's title, kicker and text
+  const KIND_W = { name: 10, hebrew: 8, aka: 8, place: 3, occ: 2, pname: 9, palias: 7, prof: 6, pocc: 3, stitle: 5, skick: 3, sbody: 1 };
+  let searchIdx = null, searchIdxModel = null, searchIdxPlaces = null, searchIdxProf = null, searchIdxHl = null;
   function searchIndex() {
     const m = state.model;
     if (!m) return [];
-    if (searchIdxModel === m && searchIdxPlaces === state.places) return searchIdx;
+    if (searchIdxModel === m && searchIdxPlaces === state.places && searchIdxProf === state.prof && searchIdxHl === state.highlights) return searchIdx;
     searchIdxModel = m;
     searchIdxPlaces = state.places;
+    searchIdxProf = state.prof;
+    searchIdxHl = state.highlights;
     searchIdx = [];
+    // Highlights → Professions groups and Records stories (both live on the Highlights page)
+    if (state.highlights) {
+      for (const g of profGroups()) {
+        const fields = [];
+        const add = (kind, text) => { const t = str(text).trim(); if (t && !fields.some((f) => f.f === fold(t))) fields.push({ kind, text: t, f: fold(t) }); };
+        add('prof', g.label);
+        for (const e of g.entries) add('pocc', e.occupation);
+        searchIdx.push({ kind: 'prof', id: g.id, label: g.label, icon: g.icon, cat: g.cat, n: g.people, fields });
+      }
+      for (const it of state.highlights.items) {
+        if (!hlStoryId(it)) continue;
+        const fields = [];
+        const add = (kind, text) => { const t = str(text).trim(); if (t) fields.push({ kind, text: t, f: fold(t) }); };
+        add('stitle', it.title);
+        add('skick', it.kicker);
+        add('sbody', it.body);
+        searchIdx.push({ kind: 'story', id: hlStoryId(it), title: str(it.title), body: str(it.body), fields });
+      }
+    }
     // Places from the gazetteer that someone is linked to: "Place" rows that open the map.
     const pidx = placeIndex();
     if (pidx) for (const [id, b] of pidx.byPlace) {
@@ -3622,6 +3652,7 @@
       addPlace(lifeObj(p.birth).place, 'Born');
       if (p.death != null) addPlace(lifeObj(p.death).place, 'Died');
       for (const e of Array.isArray(p.events) ? p.events : []) if (e && typeof e === 'object') addPlace(e.place, cap(str(e.type) || 'Event'));
+      if (typeof p.occupation === 'string') add('occ', p.occupation, 'Work');
       searchIdx.push({ id, p, fields });
     }
     return searchIdx;
@@ -3663,6 +3694,20 @@
         if (score) out.push({ kind: 'place', id: e.id, pl: e.pl, n: e.n, line: e.line, score: score + Math.min(e.n, 20) / 10, toks, alias });
         continue;
       }
+      if (e.kind === 'prof' || e.kind === 'story') {
+        // a profession: the group's label, or one of its people's own wording (shown under it);
+        // a story: its title, kicker or text (a snippet around the first hit in the text)
+        let score = 0, sub = null;
+        for (const t of toks) {
+          let best = 0, bestF = null;
+          for (const fd of e.fields) { const sc = scoreField(fd, t); if (sc > best) { best = sc; bestF = fd; } }
+          if (!best) { score = 0; break; }
+          score += best;
+          if ((bestF.kind === 'pocc' || bestF.kind === 'sbody') && !sub) sub = bestF.text;
+        }
+        if (score) out.push({ ...e, fields: undefined, score: score + (e.kind === 'prof' ? Math.min(e.n, 10) / 20 : 0), toks, sub });
+        continue;
+      }
       let score = 0, place = null, nameHit = false;
       let ok = true;
       for (const t of toks) {
@@ -3670,20 +3715,41 @@
         for (const fd of e.fields) { const s = scoreField(fd, t); if (s > best) { best = s; bestF = fd; } }
         if (!best) { ok = false; break; }
         score += best;
-        if (bestF.kind === 'place') { if (!place) place = bestF; } else nameHit = true;
+        if (bestF.kind === 'place' || bestF.kind === 'occ') { if (!place) place = bestF; } else nameHit = true;
       }
       if (!ok) continue;
       const key = ch ? ch.firstKey.get(e.id) : null;
       if (key) score += 2;
       out.push({ id: e.id, p: e.p, score, key, place: nameHit && !place ? null : place, toks });
     }
-    const label = (r) => (r.kind === 'place' ? r.pl.name : displayName(r.p));
+    const label = (r) => (r.kind === 'place' ? r.pl.name : r.kind === 'prof' ? r.label : r.kind === 'story' ? r.title : displayName(r.p));
+    // people, places, professions, stories: each kind ranks among its own by score; a kind's
+    // rows follow the people and places unless their match is as strong (a label that starts
+    // with the query outranks people who only lived there or worked so)
+    const RANK = { place: 0, prof: 1, story: 2 };
     out.sort((a, b) => b.score - a.score
+      || (RANK[a.kind] ?? -1) - (RANK[b.kind] ?? -1)
       || (a.key ? a.key.split('.').length : 99) - (b.key ? b.key.split('.').length : 99)
       || label(a).localeCompare(label(b)));
-    const places = out.filter((r) => r.kind === 'place').slice(0, 4);
-    const people = out.filter((r) => r.kind !== 'place').slice(0, 12 - places.length);
-    return out.filter((r) => places.includes(r) || people.includes(r));
+    const kind = (k) => out.filter((r) => (r.kind || 'person') === k);
+    const places = kind('place').slice(0, 4), profs = kind('prof').slice(0, 3), stories = kind('story').slice(0, 3);
+    const people = kind('person').slice(0, Math.max(6, 13 - places.length - profs.length - stories.length));
+    return out.filter((r) => places.includes(r) || people.includes(r) || profs.includes(r) || stories.includes(r));
+  }
+
+  // A short stretch of a story's text around the first hit (whole words, with ellipses).
+  function snippet(text, toks, len = 110) {
+    const t = str(text).replace(/\s+/g, ' ').trim();
+    const { s, map } = foldMap(t);
+    let at = -1;
+    for (const k of toks) { const i = s.indexOf(k); if (i >= 0 && (at < 0 || i < at)) at = i; }
+    if (at < 0 || t.length <= len) return t.length <= len ? t : t.slice(0, t.lastIndexOf(' ', len)) + ' …';
+    const c = map[at];
+    let a = Math.max(0, c - Math.round(len * 0.35));
+    if (a > 0) { const sp = t.indexOf(' ', a); a = sp >= 0 && sp < c ? sp + 1 : a; }
+    let b = Math.min(t.length, a + len);
+    if (b < t.length) { const sp = t.lastIndexOf(' ', b); b = sp > c ? sp : b; }
+    return (a > 0 ? '… ' : '') + t.slice(a, b) + (b < t.length ? ' …' : '');
   }
 
   // Wrap the folded-matching parts of `text` in <mark>.
@@ -3806,6 +3872,25 @@
       return;
     }
     search.results.forEach((r, i) => {
+      if (r.kind === 'prof' || r.kind === 'story') {
+        const prof = r.kind === 'prof';
+        const sub = prof
+          ? (r.sub && fold(r.sub) !== fold(r.label) ? H('span', { class: 'sr-place' }, highlight(r.sub, r.toks)) : null)
+          : H('span', { class: 'sr-snip' }, highlight(snippet(r.sub || r.body, r.toks), r.toks));
+        put(list, H('li', {
+          class: `sr-item sr-hlrow sr-${r.kind}row`, role: 'option', id: 'sr-opt-' + i, 'aria-selected': 'false',
+          style: '--lc: var(--ink2)',
+          onmousedown: (e) => e.preventDefault(),
+          onclick: () => openResult(i),
+          onmousemove: () => { if (search.active !== i) setActive(i); },
+        },
+          prof ? (profIcon(r.icon) || H('i', { class: 'sr-prof', 'aria-hidden': 'true' })) : H('i', { class: 'sr-story', 'aria-hidden': 'true' }),
+          H('span', { class: 'sr-main' },
+            H('span', { class: 'sr-name' }, highlight(prof ? r.label : r.title, r.toks)),
+            H('span', { class: 'sr-meta' }, prof ? ['Profession', r.cat, plural(r.n, 'person', 'people')].filter(Boolean).join(' · ') : 'Story · Highlights'),
+            sub)));
+        return;
+      }
       if (r.kind === 'place') {
         const today = r.pl.modern_name && fold(r.pl.modern_name) !== fold(r.pl.name) ? `today ${r.pl.modern_name}` : '';
         put(list, H('li', {
@@ -3866,6 +3951,8 @@
     search.input.blur();
     if (isPhone()) collapseSearch();
     if (r.kind === 'place') { openPlace(r.id); return; }
+    if (r.kind === 'prof') { hlGoTo('professions', { prof: r.id }); return; }
+    if (r.kind === 'story') { hlGoTo('records', { story: r.id }); return; }
     goToPerson(r.id, { push: true });
   }
 
@@ -4384,13 +4471,43 @@
       console.warn('Basemap unavailable', e);
     }
   }
+  // The West Bank and Gaza (Natural Earth's "Palestine") have provisional boundaries, drawn
+  // dashed rather than as country borders. A border line is one of theirs when nearly all
+  // its points lie on that outline (exactly at 1:50m, within ~5 km at 1:10m).
+  let dspWorld = null, dspSegs = [];
+  function isDisputed(line, world) {
+    if (!world || !line || line.length < 2) return false;
+    if (dspWorld !== world) {
+      dspWorld = world; dspSegs = [];
+      const f = (world.features || []).find((x) => x.properties && x.properties.name === 'Palestine');
+      if (f && f.geometry && f.geometry.type === 'MultiPolygon') {
+        for (const poly of f.geometry.coordinates) {
+          const r = poly[0];
+          for (let i = 1; i < r.length; i++) dspSegs.push([r[i - 1], r[i]]);
+        }
+      }
+    }
+    if (!dspSegs.length) return false;
+    const T = 0.05;
+    const near = (p) => {
+      if (p[0] < 34.1 || p[0] > 35.7 || p[1] < 31.1 || p[1] > 32.65) return false;
+      return dspSegs.some(([a, b]) => {
+        const dx = b[0] - a[0], dy = b[1] - a[1], L = dx * dx + dy * dy;
+        const t = L ? clamp(((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / L, 0, 1) : 0;
+        return Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy) < T;
+      });
+    };
+    let n = 0;
+    for (const p of line) if (near(p)) n++;
+    return n >= 0.85 * line.length;
+  }
   function buildLand(world) {
     mapLand.textContent = '';
     const pt = (c) => `${projX(c[0]).toFixed(2)},${projY(c[1]).toFixed(2)}`;
     const land = S('g', { class: 'm-land' }, mapLand);
     // Land is fill only (no strokes, so clip edges never show); coasts and borders are
     // separate line layers.
-    const lines = { _borders: '', _coast: '' };
+    const lines = { _borders: '', _coast: '', _dsp: '' };
     for (const f of world.features || []) {
       const g = f.geometry;
       if (!g) continue;
@@ -4399,11 +4516,13 @@
         const d = g.coordinates.map((poly) => poly.map((r) => 'M' + r.map(pt).join('L') + 'Z').join('')).join('');
         S('path', { d, class: name === '_land110' ? 'm-land110' : 'm-country' }, land);
       } else if (g.type === 'MultiLineString') {
-        lines[name in lines ? name : '_borders'] += g.coordinates.map((l) => 'M' + l.map(pt).join('L')).join('');
+        const key = name === '_coast' ? '_coast' : '_borders';
+        for (const l of g.coordinates) lines[key === '_borders' && isDisputed(l, world) ? '_dsp' : key] += 'M' + l.map(pt).join('L');
       }
     }
     S('path', { d: lines._coast, class: 'm-coast' }, mapLand);
     S('path', { d: lines._borders, class: 'm-border' }, mapLand);
+    S('path', { d: lines._dsp, class: 'm-border m-dsp' }, mapLand);
   }
 
   // ------------------------------------------------------------------ map: zoomed-in detail (1:10m)
@@ -4452,7 +4571,9 @@
       S('path', { class: 'm-river ' + cls, d: d.rivers.filter(([rk]) => bucket(rk) === cls).map(([, l]) => line(l)).join('') }, g);
     }
     S('path', { class: 'm-coast10', d: d.coast.map(line).join('') }, g);
-    S('path', { class: 'm-border10', d: d.borders.map(line).join('') }, g);
+    const dsp = d.borders.map((l) => isDisputed(l, map.world));
+    S('path', { class: 'm-border10', d: d.borders.filter((l, i) => !dsp[i]).map(line).join('') }, g);
+    S('path', { class: 'm-border10 m-dsp', d: d.borders.filter((l, i) => dsp[i]).map(line).join('') }, g);
   }
   const unprojX = (x) => x / MAP_W * 360 - 180;
   const unprojY = (y) => (2 * Math.atan(Math.exp(Math.PI - y * 2 * Math.PI / MAP_W)) - Math.PI / 2) * 180 / Math.PI;
@@ -5071,7 +5192,7 @@
     else if (tabChanged) box.scrollTop = saved || 0;
     else if (saved != null && !state.hlNoScroll) box.scrollTop = saved;
     state.hlNoScroll = false;
-    if (!opts.fromHistory && !was) history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
+    if (!opts.fromHistory && !opts.noPush && !was) history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
   }
 
   function closeHighlights() {
@@ -5178,6 +5299,57 @@
     renderHighlights();
     $('hl').scrollTop = 0;
     history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
+  }
+
+  // Open the Highlights page at one Professions group or Records story (from the search):
+  // its own history entry (#view=highlights&tab=professions&prof=… / &story=…).
+  function hlGoTo(tab, target) {
+    if (!state.highlights || !hlTabHas(tab)) return;
+    const stay = state.hl && state.hlTab === tab;
+    if (!state.hl) openHighlights({ tab, noPush: true });
+    else {
+      if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
+      if (!stay) { state.hlTab = tab; renderHighlights(); $('hl').scrollTop = 0; }
+    }
+    history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights', ...target }));
+    hlScrollToTarget(target, stay);
+  }
+  // Scroll the Highlights page to a group or story (clear of the toolbar over the page's top
+  // padding and of the sticky tabs) and flash it.
+  let hlTargetOff = null;
+  function hlScrollToTarget(t, smooth) {
+    const id = t.prof ? 'prof-g-' + t.prof : t.story ? 'hl-' + t.story : null;
+    if (!id || !state.hl) return;
+    const box = $('hl');
+    const go = (beh) => {
+      const el = document.getElementById(id);
+      if (!el || !state.hl || box.hidden || !box.contains(el)) return null;
+      const tabs = box.querySelector('.hl-tabs');
+      const pad = parseFloat(getComputedStyle(box).paddingTop) || 0;
+      const top = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - pad - (tabs ? tabs.offsetHeight : 0) - 14;
+      box.scrollTo({ top: Math.max(0, Math.min(Math.round(top), box.scrollHeight - box.clientHeight)), behavior: beh });
+      return el;
+    };
+    if (hlTargetOff) hlTargetOff();
+    requestAnimationFrame(() => {
+      const el = go(smooth ? 'smooth' : 'auto');
+      if (!el) return;
+      el.classList.remove('flash');
+      void el.offsetWidth;
+      el.classList.add('flash');
+      setTimeout(() => el.classList.remove('flash'), 1800);
+      // pictures may still be loading and move it (scroll anchoring does not hold it in
+      // place): follow it for a moment, until the reader scrolls or presses anything
+      const onLoad = () => go(smooth ? 'smooth' : 'auto');
+      const ro = window.ResizeObserver && box.firstElementChild ? new ResizeObserver(onLoad) : null;
+      const UI = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+      const stop = () => { box.removeEventListener('load', onLoad, true); for (const t of UI) window.removeEventListener(t, stop, true); if (ro) ro.disconnect(); hlTargetOff = null; };
+      if (ro) ro.observe(box.firstElementChild);
+      box.addEventListener('load', onLoad, true);
+      for (const t of UI) window.addEventListener(t, stop, { capture: true, passive: true });
+      hlTargetOff = stop;
+      setTimeout(() => { if (hlTargetOff === stop) stop(); }, smooth ? 2500 : 2000);
+    });
   }
 
   // Open a person's card over the Highlights page (and, with `ev`, scroll to and flash one of
@@ -5393,7 +5565,7 @@
         H('figcaption', null,
           img.caption ? H('span', { class: 'hl-cap' }, img.caption) : null,
           img.source || img.credit ? H('span', { class: 'hl-src' }, img.source || img.credit) : null)) : null;
-      return H('article', { class: `hl-card${lead ? ' hl-lead' : ''}${img ? '' : ' hl-noimg'}`, id: it.id ? 'hl-' + str(it.id) : null },
+      return H('article', { class: `hl-card${lead ? ' hl-lead' : ''}${img ? '' : ' hl-noimg'}`, id: hlStoryId(it) ? 'hl-' + hlStoryId(it) : null },
         fig,
         H('div', { class: 'hl-text' },
           str(it.kicker) ? H('div', { class: 'hl-kicker' }, str(it.kicker)) : null,
@@ -5418,6 +5590,35 @@
     S('use', { href: `icons/professions.svg#prof-${k}` }, svg);
     return svg;
   }
+  // A stable id for a Professions group (#…&prof=<id>, element prof-g-<id>): category and group key.
+  const slug = (x) => fold(str(x)).replace(/^one:/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  function profGroupId(c, g, i) {
+    const k = (slug(g.key) || slug(g.label)).slice(0, 48).replace(/-+$/, '');
+    return slug(c.id) + '-' + (k || 'g' + i);
+  }
+  // The groups of professions.json as the tab shows them: id, label, icon, category, its
+  // entries (with a person in the tree) and how many people.
+  function profGroupsOf(c) {
+    return Array.isArray(c.groups) && c.groups.length
+      ? c.groups.filter((g) => g && Array.isArray(g.members))
+      : c.entries.map((e, i) => ({ label: str(e.occupation), icon: e && e.icon, members: [i] }));
+  }
+  function profGroups() {
+    const pd = state.prof, m = state.model;
+    if (!pd || !m) return [];
+    const out = [];
+    for (const c of pd.categories) {
+      profGroupsOf(c).forEach((g, gi) => {
+        const entries = g.members.map((i) => c.entries[i])
+          .filter((e) => e && typeof e === 'object' && str(e.occupation) && m.byId.has(str(e.person)));
+        if (entries.length) out.push({ id: profGroupId(c, g, gi), label: str(g.label), icon: g.icon, cat: str(c.title), entries, people: new Set(entries.map((e) => str(e.person))).size });
+      });
+    }
+    return out;
+  }
+  // A story's id on the Records tab (#…&story=<id>, element hl-<id>).
+  const hlStoryId = (it) => (/^[\w-]+$/.test(str(it && it.id)) ? str(it.id) : null);
+
   function professionsBody() {
     const pd = state.prof;
     const m = state.model;
@@ -5453,16 +5654,14 @@
     };
     const sections = pd.categories.map((c) => {
       // groups of people with the same work (professions.json `groups`); without them, one per entry
-      const groups = Array.isArray(c.groups) && c.groups.length
-        ? c.groups.filter((g) => g && Array.isArray(g.members))
-        : c.entries.map((e, i) => ({ label: str(e.occupation), icon: e.icon, members: [i] }));
+      const groups = profGroupsOf(c);
       const people = new Set();
-      const blocks = groups.map((g) => {
+      const blocks = groups.map((g, gi) => {
         const label = str(g.label);
         const items = g.members.map((i) => c.entries[i]).filter((e) => e && typeof e === 'object')
           .map((e) => { const li = member(e, label); if (li) people.add(str(e.person)); return li; }).filter(Boolean);
         if (!items.length) return null;
-        return H('div', { class: 'prof-group' },
+        return H('div', { class: 'prof-group', id: 'prof-g-' + profGroupId(c, g, gi) },
           H('h4', { class: 'prof-group-h' }, profIcon(g.icon), H('span', null, label),
             items.length > 1 ? H('span', { class: 'prof-count' }, String(items.length)) : null),
           H('ul', { class: 'prof-list' }, items));
@@ -5757,6 +5956,8 @@
       tip.classList.add('nm-tip-pin');
       put(tip, H('button', { type: 'button', class: 'nm-tip-x', 'aria-label': 'Close', onclick: () => { pinned = false; nmFocus(null); } }, '×'), ...parts);
       placeTip(x, y);
+      // bring the whole popup into view (it opens below the tapped name, often off-screen)
+      requestAnimationFrame(() => tip.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
     }
     function placeTip(x, y) {
       tip.hidden = false;
@@ -5970,7 +6171,7 @@
     // basemap
     if (world && Array.isArray(world.features)) {
       const pt = (c) => { const p = P(c[0], c[1]); return p[0].toFixed(1) + ',' + p[1].toFixed(1); };
-      let land = '', lines = { _borders: '', _coast: '' };
+      let land = '', lines = { _borders: '', _coast: '', _dsp: '' };
       for (const f of world.features) {
         const g = f.geometry;
         if (!g) continue;
@@ -5980,12 +6181,14 @@
         if (g.type === 'MultiPolygon') land += g.coordinates.map((poly) => poly.map((r) => 'M' + r.map(pt).join('L') + 'Z').join('')).join('');
         else if (g.type === 'MultiLineString') {
           const segs = g.coordinates.filter((l) => l.some((c) => c[0] >= lonA && c[0] <= lonB && c[1] >= latA && c[1] <= latB));
-          lines[name in lines ? name : '_borders'] += segs.map((l) => 'M' + l.map(pt).join('L')).join('');
+          const key = name === '_coast' ? '_coast' : '_borders';
+          for (const l of segs) lines[key === '_borders' && isDisputed(l, world) ? '_dsp' : key] += 'M' + l.map(pt).join('L');
         }
       }
       S('path', { d: land, class: 'jr-land' }, svg);
       S('path', { d: lines._coast, class: 'jr-coast' }, svg);
       S('path', { d: lines._borders, class: 'jr-border' }, svg);
+      S('path', { d: lines._dsp, class: 'jr-border jr-dsp' }, svg);
     }
     const gLab = S('g', { class: 'jr-geo-labels' }, svg);
     const gRoute = S('g', { class: 'jr-route' }, svg);
@@ -6238,8 +6441,12 @@
       const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
       const open = document.body.classList.contains('panel-open') && state.panelMode === 'person' ? state.selected : null;
       const same = !!pid && state.hl && open === pid && (hp.tab || 'records') === state.hlTab;
+      // Back to a group or story the search opened: scroll to it again, unless returning
+      // from another view to where the reader had scrolled
+      const toTarget = !pid && !Number.isFinite(hs.hlScroll) && (state.hl || !Number.isFinite((state.hlScrolls || {})[hlTabFor(hp.tab)]));
       openHighlights({ fromHistory: true, tab: hp.tab, scroll: hs.hlScroll, keepPanel: same });
       if (pid && !same) hlOpenPerson(pid, hp.ev, { fromHistory: true });
+      else if (toTarget) hlScrollToTarget(hp, false);
       return;
     }
     closeHighlights();

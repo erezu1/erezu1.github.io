@@ -1144,6 +1144,15 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 
 /* Search: place rows */
 .sr-pin { flex: none; width: 10px; height: 10px; margin: 4px 0 0; border: 2px solid var(--lc); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); }
+/* Search: Highlights rows (a profession group, a story) */
+.sr-hlrow .prof-icon { flex: none; width: 16px; height: 16px; margin: 1px -3px 0 -3px; color: var(--ink2); }
+.sr-prof { flex: none; width: 9px; height: 9px; margin-top: 5px; border: 1.5px solid var(--ink2); border-radius: 50%; }
+.sr-story { flex: none; position: relative; width: 10px; height: 12px; margin-top: 3px; border: 1.5px solid var(--ink2); border-radius: 1px; }
+.sr-story::after { content: ""; position: absolute; left: 1.5px; right: 1.5px; top: 2.5px; height: 4px; border-top: 1.5px solid var(--ink2); border-bottom: 1.5px solid var(--ink2); }
+.sr-snip { font: 400 13px/1.4 var(--serif); color: var(--ink2); overflow-wrap: anywhere; }
+/* the group or story the search opened, flashed on arrival */
+.prof-group.flash, .hl-card.flash { animation: hl-target 1.8s ease-out; }
+@keyframes hl-target { 0% { background: var(--hl); box-shadow: 0 0 0 8px var(--hl); } 100% { background: transparent; box-shadow: 0 0 0 8px transparent; } }
 
 @media (max-width: 640px) {
   .seg button { padding: 4px 10px; letter-spacing: 0.04em; }
@@ -1175,6 +1184,8 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 .m-land10 { fill: var(--map-land); stroke: none; display: none; }
 .m-coast10 { fill: none; stroke: var(--map-coast); stroke-width: 0.7; vector-effect: non-scaling-stroke; stroke-linejoin: round; display: none; }
 .m-border10 { fill: none; stroke: var(--map-border); stroke-width: 0.7; vector-effect: non-scaling-stroke; stroke-linejoin: round; display: none; }
+/* West Bank and Gaza: provisional boundaries, dashed */
+.m-dsp { stroke-dasharray: 3 2.5; stroke-linecap: butt; }
 .map.hi .m-land10, .map.hi .m-coast10, .map.hi .m-border10 { display: inline; }
 .map.hi .m-country, .map.hi .m-land110, .map.hi .m-coast, .map.hi .m-border { display: none; }
 .m-lake { fill: var(--map-water); stroke: var(--map-river); stroke-width: 0.5; vector-effect: non-scaling-stroke; display: none; }
@@ -1436,6 +1447,7 @@ button.nm-tip-go { all: unset; display: block; margin-top: 7px; padding: 4px 0; 
 .jr-land { fill: var(--jr-land); stroke: none; }
 .jr-coast { fill: none; stroke: var(--map-coast); stroke-width: 0.6; stroke-linejoin: round; }
 .jr-border { fill: none; stroke: var(--map-border); stroke-width: 0.5; stroke-linejoin: round; opacity: 0.85; }
+.jr-dsp { stroke-dasharray: 2.5 2; }
 .jr-country { font: 500 9.5px var(--sans); letter-spacing: 0.17em; fill: var(--map-country); }
 .jr-sea { font: italic 11.5px var(--serif); fill: #8fa3b3; letter-spacing: 0.04em; }
 @media (prefers-color-scheme: dark) { .jr-sea { fill: #5d6f7d; } }
