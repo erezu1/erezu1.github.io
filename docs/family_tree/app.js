@@ -2571,7 +2571,7 @@
     const key = hp.img;
     if (!key) return null;
     const n = /^\d+$/.test(key) ? parseInt(key, 10) - 1 : -1;
-    if (hp.view === 'highlights') { const pics = highlightPics(); return n >= 0 && n < pics.length ? { items: pics, i: n } : null; }
+    if (hp.view === 'highlights' && !hp.person) { const pics = highlightPics(); return n >= 0 && n < pics.length ? { items: pics, i: n } : null; }
     const pid = hp.person;
     if (!pid || !state.model || !state.model.byId.has(pid)) return null;
     const t = /^t(\d+)$/.exec(key);
@@ -2710,10 +2710,10 @@
     const pidx = placeIndex();
     const mapped = !!(pidx && (pidx.byPerson.get(id) || []).length);
     return [
-      id === rootId() && (state.mode === 'tree' || state.mode === 'fan') ? null
+      id === rootId() && (state.mode === 'tree' || state.mode === 'fan') && !state.hl ? null
         : H('button', { type: 'button', class: 'pill pill-root', title: 'Open the tree drawn from this person: their ancestors, brothers and sisters, spouses and descendants',
           onclick: () => viewTreeOf(id) }, ico('M1.5 4.5h3v3h-3zM7.5 1.5h3v3h-3zM7.5 7.5h3v3h-3zM4.5 6H6M6 3v6M6 3h1.5M6 9h1.5'), 'Open tree'),
-      !mapped || state.mode === 'map' ? null
+      !mapped || (state.mode === 'map' && !state.hl) ? null
         : H('button', { type: 'button', class: 'pill pill-map', title: 'Show their places and journey on the map', onclick: () => showOnMap(id) }, H('i', { 'aria-hidden': 'true' }), 'Open map'),
     ].filter(Boolean);
   }
@@ -2776,7 +2776,7 @@
     const root = normRoot(id);
     const person = opts.person !== undefined ? opts.person
       : state.panelMode === 'person' && document.body.classList.contains('panel-open') ? state.selected : null;
-    if (root === state.root && mode === state.mode) return;
+    if (root === state.root && mode === state.mode && !state.hl) return;
     state.root = root;
     closeHighlights();
     history.pushState({ mode }, '', hashFor({ view: mode, person }));
@@ -3061,7 +3061,10 @@
     for (const el of state.els.values()) el.classList.remove('selected');
     applyFocus();
     if (state.mode === 'map') scheduleMapOverlay();
-    if (!opts.fromHistory) history.replaceState({ mode: state.mode }, '', location.pathname + location.search + hashFor({}));
+    if (opts.fromHistory) return;
+    // a card over the Highlights page: closing it is Back to the page's own entry
+    if (state.hl && (history.state || {}).hlp) { state.hlNoScroll = true; history.back(); return; }
+    history.replaceState({ mode: state.mode }, '', location.pathname + location.search + hashFor({}));
   }
 
   // ------------------------------------------------------------------ address: #view=…&person=… / &place=…
@@ -3072,21 +3075,23 @@
     const v0 = q.get('view'), place = q.get('place') || null, person = q.get('person') || null, img = q.get('img') || null;
     const root = q.get('root') || null;
     const tab = q.get('tab') === 'professions' ? 'professions' : null;   // Highlights page tab
+    const ev = /^\d+$/.test(q.get('ev') || '') ? parseInt(q.get('ev'), 10) : null;   // evidence card (Highlights)
     // a person's tree as a fan: view=tree&style=fan (old links: view=fan). Old links: the
     // pedigree and family views are now a person's tree; with no view, a place implies the
     // map and a person or root a person's tree
     const v = v0 === 'pedigree' || v0 === 'family' ? 'tree' : v0 === 'tree' && q.get('style') === 'fan' ? 'fan' : v0;
-    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person || root ? 'tree' : null), place, person, img, root, tab, explicit: VIEWS.includes(v) };
+    return { view: VIEWS.includes(v) ? v : place ? 'map' : (person || root ? 'tree' : null), place, person, img, root, tab, ev, explicit: VIEWS.includes(v) };
   }
-  function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null, root = state.root } = {}) {
-    // a person or place link always leads to a chart view, never to the Highlights page
-    if (view === 'highlights' && (person || place)) view = place ? 'map' : state.mode;
+  function hashFor({ view = state.hl ? 'highlights' : state.mode, person = null, place = null, root = state.root, ev = null, hl = false } = {}) {
+    // a person or place link leads to a chart view, not the Highlights page; only a card
+    // opened over the page (`hl`) keeps it: #view=highlights[&tab=…]&person=…[&ev=N]
+    if (view === 'highlights' && (place || (person && !hl))) view = place ? 'map' : state.mode;
     let h = '#view=' + (view === 'fan' ? 'tree' : view);
     if (root && view !== 'highlights') h += '&root=' + encodeURIComponent(root);
     if (view === 'highlights' && state.hlTab === 'professions') h += '&tab=professions';
     if (view === 'fan') h += '&style=fan';
     if (place) h += '&place=' + encodeURIComponent(place);
-    else if (person) h += '&person=' + encodeURIComponent(person);
+    else if (person) h += '&person=' + encodeURIComponent(person) + (view === 'highlights' && Number.isInteger(ev) ? '&ev=' + ev : '');
     return h;
   }
   function initialMode() {
@@ -3098,7 +3103,8 @@
 
   function select(id, opts = {}) {
     if (!state.model || !state.model.byId.has(id)) return;
-    closeHighlights();
+    // `keepHl`: the card opens over the Highlights page, which stays underneath
+    const leftHl = opts.keepHl ? false : closeHighlights();
     state.panelMode = 'person';
     state.placeSel = null;
     state.selected = id;
@@ -3112,7 +3118,14 @@
     $('panel-body').scrollTop = 0;
     $('panel').classList.remove('scrolled');
     openPanel(opts.snap);
-    if (!opts.fromHistory) history[opts.push ? 'pushState' : 'replaceState']({ mode: state.mode }, '', hashFor({ person: id }));
+    if (opts.keepHl) {
+      // one card entry above the page's own entry: a second card replaces the first
+      const hs = history.state || {};
+      if (!opts.fromHistory) history[hs.hlp ? 'replaceState' : 'pushState']({ mode: state.mode, hl: true, hlp: true, hlScroll: hs.hlScroll },
+        '', hashFor({ view: 'highlights', person: id, ev: opts.ev, hl: true }));
+      return;
+    }
+    if (!opts.fromHistory) history[opts.push || leftHl ? 'pushState' : 'replaceState']({ mode: state.mode }, '', hashFor({ person: id }));
     if (state.mode === 'map') { setJourney(id, { fit: true }); return; }
     if (!opts.center && key) setTimeout(() => ensureVisible(key), 60);
     if (opts.center) {
@@ -3312,7 +3325,16 @@
       const hs0 = history.state;
       const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
       if (hp.place) openPlace(hp.place, { replace: true });
-      else if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true, tab: hp.tab }); history.replaceState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' })); }
+      else if (hp.view === 'highlights' && state.highlights) {
+        openHighlights({ fromHistory: true, tab: hp.tab, scroll: hs0 && hs0.hlScroll });
+        const reload = !!(hs0 && hs0.hlp);
+        // a card over the page: a shared link gets the page as an entry first, so Back closes the card
+        if (!(pid && reload)) history.replaceState({ mode: state.mode, hl: true, hlScroll: hs0 && hs0.hlScroll }, '', hashFor({ view: 'highlights' }));
+        if (pid) {
+          hlOpenPerson(pid, hp.ev, { fromHistory: reload });
+          if (reload) history.replaceState({ ...hs0, mode: state.mode }, '', hashFor({ view: 'highlights', person: pid, ev: hp.ev, hl: true }));
+        }
+      }
       else {
         if (hp.view === 'map') setMode('map', { noHash: true });
         if (pid) select(pid);
@@ -3477,6 +3499,7 @@
     if (mode === 'highlights') { openHighlights(); return; }
     if (mode === 'full' && (state.hl || state.mode === 'map')) mode = state.mode !== 'map' ? state.mode : state.treeMode || 'full';
     if (!state.hl) { setMode(mode); return; }
+    if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
     closeHighlights();
     if (mode !== state.mode) setMode(mode, { noHash: true });
     history.pushState({ mode: state.mode }, '', hashFor({}));
@@ -3518,7 +3541,7 @@
     }
     if (e.key === '/') { e.preventDefault(); focusSearch(); }
     else if (e.key === 'h' || e.key === 'H') { if (state.highlights) chooseView(state.hl ? state.mode : 'highlights'); }
-    else if (state.hl) { if (/^[mt]$/i.test(e.key)) chooseView(/m/i.test(e.key) ? 'map' : 'full'); else if (e.key === 'l' || e.key === 'L') $('log-toggle').click(); }
+    else if (state.hl) { if (/^[mt]$/i.test(e.key)) chooseView(/m/i.test(e.key) ? 'map' : 'full'); else if (e.key === 'l' || e.key === 'L') $('log-toggle').click(); else if (e.key === 'Escape') closePanel(); }
     else if (e.key === 'Escape') closePanel();
     else if (e.key === 'f' || e.key === 'F') doFit();
     else if (e.key === 'r' || e.key === 'R') toggleRelatives();
@@ -4864,6 +4887,7 @@
   }
 
   function showOnMap(pid) {
+    if (closeHighlights()) scheduleMapOverlay();
     history.pushState({ mode: 'map' }, '', hashFor({ view: 'map', person: pid }));
     setPeek(true);
     setMode('map', { noHash: true });
@@ -5027,7 +5051,7 @@
     if (opts.fromHistory || !was) state.hlTab = tab;
     state.hl = true;
     document.body.classList.add('mode-hl');
-    if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
+    if (document.body.classList.contains('panel-open') && !opts.keepPanel) closePanel({ fromHistory: true });
     hideTip();
     closeRailOnPhone();
     syncViewBtns();
@@ -5035,8 +5059,12 @@
     const box = $('hl');
     box.hidden = false;
     // Back to the page restores where the reader was; a fresh visit starts at the top.
-    if (!was) box.scrollTop = opts.fromHistory ? (state.hlScrolls || {})[state.hlTab] || 0 : 0;
-    else if (tabChanged) box.scrollTop = 0;
+    // (`scroll`: the offset saved in the page's entry when a card was opened over it)
+    const saved = Number.isFinite(opts.scroll) ? opts.scroll : null, left = (state.hlScrolls || {})[state.hlTab];
+    if (!was) box.scrollTop = opts.fromHistory ? (Number.isFinite(left) ? left : saved || 0) : 0;
+    else if (tabChanged) box.scrollTop = saved || 0;
+    else if (saved != null && !state.hlNoScroll) box.scrollTop = saved;
+    state.hlNoScroll = false;
     if (!opts.fromHistory && !was) history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
   }
 
@@ -5102,18 +5130,21 @@
   function setHlTab(tab) {
     tab = tab === 'professions' && state.prof ? 'professions' : 'records';
     if (!state.hl || tab === state.hlTab) return;
+    if (document.body.classList.contains('panel-open')) closePanel({ fromHistory: true });
     state.hlTab = tab;
     renderHighlights();
     $('hl').scrollTop = 0;
     history.pushState({ mode: state.mode, hl: true }, '', hashFor({ view: 'highlights' }));
   }
 
-  // Leave the Highlights page for a person's card (and, with `ev`, one of their evidence cards).
-  function hlOpenPerson(id, ev = null) {
-    if (!state.model || !state.model.byId.has(id)) return;
-    closeHighlights();
-    if (state.mode === 'map') setMode('full', { noHash: true });
-    goToPerson(id, { push: true });
+  // Open a person's card over the Highlights page (and, with `ev`, scroll to and flash one of
+  // their evidence cards). The page stays underneath; Back (or closing the card) returns to it.
+  function hlOpenPerson(id, ev = null, opts = {}) {
+    if (!state.model || !state.model.byId.has(id) || !state.hl) return;
+    const hs = history.state || {};
+    // the page's own entry keeps its scroll offset, for Back
+    if (!opts.fromHistory && !hs.hlp) history.replaceState({ ...hs, hlScroll: $('hl').scrollTop }, '');
+    select(id, { keepHl: true, ev: Number.isInteger(ev) ? ev : null, fromHistory: opts.fromHistory });
     if (Number.isInteger(ev)) setTimeout(() => goToEvidence(ev), 120);
   }
   const plainClick = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.button);
@@ -5390,7 +5421,11 @@
 
   // Does an address name what is on screen now (view, and the open card's person or place)?
   function hashMatchesState(hp) {
-    if (state.hl) return hp.view === 'highlights' && (hp.tab || 'records') === state.hlTab;
+    if (state.hl) {
+      if (hp.view !== 'highlights' || (hp.tab || 'records') !== state.hlTab) return false;
+      const card = document.body.classList.contains('panel-open') && state.panelMode === 'person' ? state.selected : null;
+      return (hp.person || null) === card;
+    }
     if (hp.view === 'highlights') return false;
     if ((hp.view || 'full') !== state.mode) return false;
     if (normRoot(hp.root) !== state.root) return false;
@@ -5422,7 +5457,14 @@
     history.replaceState(rest, '', lbHash(null));
   }
   function route(hs, hp) {
-    if (hp.view === 'highlights' && state.highlights) { openHighlights({ fromHistory: true, tab: hp.tab }); return; }
+    if (hp.view === 'highlights' && state.highlights) {
+      const pid = hp.person && state.model.byId.has(hp.person) ? hp.person : null;
+      const open = document.body.classList.contains('panel-open') && state.panelMode === 'person' ? state.selected : null;
+      const same = !!pid && state.hl && open === pid && (hp.tab || 'records') === state.hlTab;
+      openHighlights({ fromHistory: true, tab: hp.tab, scroll: hs.hlScroll, keepPanel: same });
+      if (pid && !same) hlOpenPerson(pid, hp.ev, { fromHistory: true });
+      return;
+    }
     closeHighlights();
     if (hp.place) { openPlace(hp.place, { fromHistory: true }); return; }
     const view = hp.view || (hs.mode === 'pedigree' || hs.mode === 'family' ? 'tree' : hs.mode) || 'full';
