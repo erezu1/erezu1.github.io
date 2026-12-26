@@ -5330,10 +5330,9 @@
       }, label))) : null;
     const head = H('header', { class: `hl-head${tabs ? ' hl-head-tabs' : ''}` },
       H('div', { class: 'hl-eyebrow' }, 'From the research'),
-      H('h2', { class: 'hl-title' }, str(hd.title) || 'Highlights'),
-      tabs);
+      H('h2', { class: 'hl-title' }, str(hd.title) || 'Highlights'));
     const body = tab === 'professions' ? professionsBody() : tab === 'names' ? namesBody() : tab === 'journeys' ? journeysBody() : recordsBody(hd);
-    put(box, H('div', { class: `hl-page hl-page-${tab}` }, head, body));
+    put(box, H('div', { class: `hl-page hl-page-${tab}` }, head, tabs, body));
     if (tab === 'names') requestAnimationFrame(drawNames);
     if (tab === 'journeys') requestAnimationFrame(drawJourneys);
   }
