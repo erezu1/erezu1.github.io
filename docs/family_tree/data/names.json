@@ -98,26 +98,11 @@
    "note": "Born in Kis Szolyva, 13 June 1894"
   },
   {
-   "key": "ephraim_farkas",
-   "person": "ephraim_farkas",
-   "label": "Ephraim (Ferenc) Farkas",
-   "years": "1890",
-   "year": 1890
-  },
-  {
    "key": "dobe_niche_fluhr",
    "person": "dobe_niche_fluhr",
    "label": "Dobe Niche Flühr",
    "years": "1885",
    "year": 1885
-  },
-  {
-   "key": "rubin_kornreich",
-   "person": null,
-   "label": "Rubin Kornreich",
-   "years": "1879",
-   "year": 1879,
-   "note": "Born 1879 to Chawa Frisch of Kopaliny and Benjamin Kornreich"
   },
   {
    "key": "chaim_ber_friedman",
@@ -153,14 +138,6 @@
    "label": "Lea Kampf née Süsskind",
    "years": "c. 1837",
    "year": 1837
-  },
-  {
-   "key": "ferencz_farkas",
-   "person": null,
-   "label": "Ferencz Farkas",
-   "years": "c. 1836",
-   "year": 1836,
-   "note": "A farmer of Botrágy"
   },
   {
    "key": "chaja_estera_wohlmuth",
@@ -276,18 +253,10 @@
    "card": null
   },
   {
-   "from": "rubin_frisch",
-   "to": "rubin_kornreich",
-   "confidence": "probable",
-   "basis": "Chawa Frisch of Kopaliny, very probably Rubin’s daughter, named her son Rubin in 1879.",
-   "evidence": null,
-   "card": "rubin_frisch"
-  },
-  {
    "from": "chaja_estera_wohlmuth",
    "to": "chaja_estera_urbach",
-   "confidence": "probable",
-   "basis": "Nuchem named a daughter Chaja Estera in 1901, which fits his grandmother Chaja Estera Frisch née Wohlmuth having died by then.",
+   "confidence": "possible",
+   "basis": "Nuchem named a daughter Chaja Estera in 1901, perhaps after his grandmother Chaja Estera Frisch née Wohlmuth; no record yet shows she had died by then.",
    "evidence": {
     "person": "chaja_estera_urbach",
     "index": 0
@@ -308,16 +277,16 @@
   {
    "from": "lea_kamp",
    "to": "lea_eisland",
-   "confidence": "proven",
-   "basis": "Lea Eisland, born in Tarnów in September 1918, was named after her great-grandmother Lea Kampf née Süsskind.",
+   "confidence": "probable",
+   "basis": "Lea Eisland, born in Tarnów in September 1918, was very probably named after her great-grandmother Lea Kampf née Süsskind.",
    "evidence": null,
    "card": "lea_kamp"
   },
   {
    "from": "izak_susskind",
    "to": "izak_jozef_balsam",
-   "confidence": "proven",
-   "basis": "Izak Józef Balsam, born in 1902, carries the names of both his great-grandfathers, Izak Süsskind and Józef Kampf.",
+   "confidence": "probable",
+   "basis": "Izak Józef Balsam, born in 1902, carries the names of his two great-grandfathers, Izak Süsskind and Józef Kampf.",
    "evidence": {
     "person": "kampf_raize",
     "index": 3
@@ -327,8 +296,8 @@
   {
    "from": "jozef_kampf",
    "to": "izak_jozef_balsam",
-   "confidence": "proven",
-   "basis": "Izak Józef Balsam, born in 1902, carries the names of both his great-grandfathers, Izak Süsskind and Józef Kampf.",
+   "confidence": "probable",
+   "basis": "Izak Józef Balsam, born in 1902, carries the names of his two great-grandfathers, Izak Süsskind and Józef Kampf.",
    "evidence": {
     "person": "kampf_raize",
     "index": 3
@@ -369,17 +338,6 @@
    "card": null
   },
   {
-   "from": "ferencz_farkas",
-   "to": "ephraim_farkas",
-   "confidence": "probable",
-   "basis": "Ephraim’s Hungarian name was Ferenc; he was probably named after Ferencz Farkas, a farmer of Botrágy who died in 1886, possibly his grandfather.",
-   "evidence": {
-    "person": "ephraim_farkas",
-    "index": 5
-   },
-   "card": null
-  },
-  {
    "from": "chaim_ber_friedman_sr",
    "to": "chaim_ber_friedman",
    "confidence": "proven",
@@ -402,18 +360,5 @@
    "card": null
   }
  ],
- "notes": [
-  {
-   "node": "izak_jozef_balsam",
-   "text": "One boy, two great-grandfathers: Izak from his mother’s side, Józef from the Kampfs."
-  },
-  {
-   "node": "rubin_frisch",
-   "text": "Rubin Frisch’s name passed to two grandsons, and on, through Shlomo Reuven, to his great-grandson Shlomo Reuven Urbach (1963)."
-  },
-  {
-   "node": "erez",
-   "text": "Erez’s second name is for his great-grandfather Yosef Friedman."
-  }
- ]
+ "notes": []
 }

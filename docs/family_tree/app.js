@@ -5737,6 +5737,16 @@
   // drawn with the main map's projection and basemap (data/world.json). The route draws itself
   // once, leg by leg, when the card scrolls into view.
 
+  const jrStops = (list) => (Array.isArray(list) ? list : []).filter((x) => x && Number.isFinite(x.lat) && Number.isFinite(x.lon));
+  // a journey's optional second route: { from: index of the main stop where it leaves, stops }
+  function jrBranch(j, stops) {
+    const b = j && j.branch;
+    if (!b || typeof b !== 'object' || !Number.isInteger(b.from) || b.from < 0 || b.from >= stops.length) return null;
+    const bs = jrStops(b.stops);
+    return bs.length ? { from: b.from, stops: bs } : null;
+  }
+  const JR_REPLAY_ICON = ['M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8', 'M3 3v5h5'];
+
   function journeysBody() {
     const jd = state.journeys;
     const m = state.model;
@@ -5744,26 +5754,44 @@
     const cards = jd.journeys.map((j, ji) => {
       const pid = str(j.person);
       const p = m.byId.get(pid);
-      const stops = j.stops.filter((x) => x && Number.isFinite(x.lat) && Number.isFinite(x.lon));
-      const stopEl = (x) => {
+      const stops = jrStops(j.stops);
+      const br = jrBranch(j, stops);
+      const stopEl = (x, alt) => {
         const ev = x.evidence && typeof x.evidence === 'object' ? x.evidence : null;
         const ok = ev && m.byId.has(str(ev.person)) && Number.isInteger(ev.index);
         const name = ok ? H('a', {
           class: 'jr-sn jr-sl', href: '#view=full&person=' + encodeURIComponent(str(ev.person)), title: 'Open the record',
           onclick: (e) => { if (!plainClick(e)) return; e.preventDefault(); hlOpenPerson(str(ev.person), ev.index); },
         }, str(x.label)) : H('span', { class: 'jr-sn' }, str(x.label));
-        return H('li', { class: 'jr-stop' },
+        return H('li', { class: 'jr-stop' + (alt ? ' jr-stop-alt' : '') },
           H('div', { class: 'jr-sh' }, name, H('span', { class: 'jr-sd' }, str(x.date))),
-          str(x.note) ? H('div', { class: 'jr-snote' }, str(x.note)) : null);
+          str(x.note) || str(x.tag) ? H('div', { class: 'jr-snote' }, str(x.tag) ? H('span', { class: 'jr-who' }, str(x.tag)) : null, str(x.note)) : null);
       };
+      // the list: the main route up to the parting, the second route, then the rest of the main one
+      const items = br
+        ? [...stops.slice(0, br.from + 1).map((x) => stopEl(x)), ...br.stops.map((x) => stopEl(x, true)), ...stops.slice(br.from + 1).map((x) => stopEl(x))]
+        : stops.map((x) => stopEl(x));
+      // one person, or two told on one card ("A and B", each linked to its card)
+      const people = (Array.isArray(j.people) ? j.people : []).filter((q) => q && str(q.id));
+      const title = people.length > 1
+        ? people.map((q, i) => [i ? (i === people.length - 1 ? ' and ' : ', ') : null,
+          m.byId.has(str(q.id)) ? hlPersonAnchor(str(q.id), str(q.name) || displayName(m.byId.get(str(q.id))), 'jr-plink') : str(q.name)])
+        : p ? hlPersonAnchor(pid, displayName(p), 'jr-plink') : str(j.name);
+      const said = (list) => list.map((x) => `${str(x.label)} ${str(x.date)}`).join(', then ');
+      const fig = H('figure', { class: 'jr-map', 'data-j': String(ji), role: 'img',
+        'aria-label': `Map of the journey: ${said(stops)}` + (br ? `. ${str(br.stops[0].tag) || 'The other'}: from ${str(stops[br.from].label)} to ${said(br.stops)}` : '') });
+      const replay = H('button', { type: 'button', class: 'jr-replay', 'aria-label': 'Replay route', title: 'Replay route',
+        onclick: () => { replay.classList.remove('jr-spin'); void replay.offsetWidth; replay.classList.add('jr-spin'); replayRoute(fig); } });
+      replay.addEventListener('animationend', () => replay.classList.remove('jr-spin'));
+      const icon = S('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true', focusable: 'false' }, replay);
+      for (const d of JR_REPLAY_ICON) S('path', { d }, icon);
       return H('article', { class: 'jr-card', 'data-j': String(ji) },
         H('header', { class: 'jr-head' },
-          H('h3', { class: 'jr-name' }, p ? hlPersonAnchor(pid, displayName(p), 'jr-plink') : str(j.name)),
+          H('h3', { class: 'jr-name' }, title),
           str(j.years) || (p && lifespan(p)) ? H('span', { class: 'jr-years' }, str(j.years) || lifespan(p)) : null),
         str(j.story) ? H('p', { class: 'jr-story' }, str(j.story)) : null,
-        H('figure', { class: 'jr-map', 'data-j': String(ji), role: 'img',
-          'aria-label': `Map of the journey: ${stops.map((x) => `${str(x.label)} ${str(x.date)}`).join(', then ')}` }),
-        H('ol', { class: 'jr-stops' }, stops.map(stopEl)));
+        H('div', { class: 'jr-mapwrap' }, fig, replay),
+        H('ol', { class: 'jr-stops' }, items));
     });
     return [
       str(jd.intro) ? H('p', { class: 'hl-dek hl-dek-tab' }, str(jd.intro)) : null,
@@ -5819,6 +5847,7 @@
       // dash lengths for the drawing animation (hidden until the card is in view)
       for (const p of svg.querySelectorAll('.jr-leg')) {
         const L = Math.ceil(p.getTotalLength()) + 2;
+        p.dataset.len = String(L);
         p.style.strokeDasharray = `${L} ${L}`;
         if (!still) p.style.strokeDashoffset = String(L);
       }
@@ -5828,8 +5857,9 @@
   }
   function playRoute(fig) {
     const legs = [...fig.querySelectorAll('.jr-leg')];
+    const span = Math.max(0, ...legs.map((p) => +p.dataset.n + 1));
     fig.classList.add('jr-play');
-    fig.dataset.doneAt = String(Date.now() + legs.length * 700 + 900);
+    fig.dataset.doneAt = String(Date.now() + span * 700 + 900);
     void fig.getBoundingClientRect();     // start from the hidden state
     legs.forEach((p) => {
       const delay = +p.dataset.n * 0.7;
@@ -5841,14 +5871,27 @@
     }
     requestAnimationFrame(() => fig.classList.add('jr-drawn'));
   }
+  // the replay button: hide the route at once, then draw it again
+  function replayRoute(fig) {
+    if (!fig || !fig.querySelector('.jr-svg')) return;
+    if (jrIO) jrIO.unobserve(fig);
+    const els = [...fig.querySelectorAll('.jr-leg, [data-at]')];
+    for (const el of els) el.style.transition = 'none';
+    fig.classList.remove('jr-drawn', 'jr-play', 'jr-static');
+    for (const p of fig.querySelectorAll('.jr-leg')) p.style.strokeDashoffset = p.dataset.len || '0';
+    void fig.getBoundingClientRect();
+    for (const el of els) el.style.transition = '';
+    playRoute(fig);
+  }
 
   // A journey's map as an SVG of width W and height Hh (CSS pixels).
   let jrSeq = 0;
   function minimap(j, world, W, Hh) {
     if (!W || !Hh) return null;
     const uid = 'jr' + (++jrSeq);
-    const stops = j.stops.filter((x) => x && Number.isFinite(x.lat) && Number.isFinite(x.lon));
-    const near = stops.filter((x) => !x.far);
+    const stops = jrStops(j.stops);
+    const br = jrBranch(j, stops);
+    const near = stops.concat(br ? br.stops : []).filter((x) => !x.far);
     const phone = W < 520;
     // fit the near stops, with room for their labels
     const wx = near.map((x) => projX(x.lon)), wy = near.map((x) => projY(x.lat));
@@ -5900,21 +5943,32 @@
     const gStops = S('g', { class: 'jr-stopmarks' }, svg);
 
     // display points: stops that share a cluster, or sit within a few pixels, share a dot
+    // (the second route's dots are shared with the main route's where they meet)
     const pts = [];
-    const seq = [];
-    for (const x of stops) {
-      if (x.far) { seq.push({ far: x }); continue; }
+    const ptOf = (x, quiet) => {
       const [px, py] = P(x.lon, x.lat);
       let d = pts.find((q) => (x.cluster && q.cluster === str(x.cluster)) || Math.hypot(q.x - px, q.y - py) < 5);
       if (!d) { d = { x: px, y: py, cluster: str(x.cluster), names: [], dates: [], n: pts.length }; pts.push(d); }
+      if (quiet) return d;
       if (x.cluster && d.cluster === str(x.cluster) && d.names.length) {
         // a cluster's dot sits on its last stop
         d.x = px; d.y = py;
       }
       if (!d.names.includes(str(x.label))) d.names.push(str(x.label));
       if (str(x.date) && !d.dates.includes(str(x.date))) d.dates.push(str(x.date));
-      if (!seq.length || seq[seq.length - 1].pt !== d) seq.push({ pt: d });
-    }
+      return d;
+    };
+    // a route as a sequence of dots and far stops; sis: the stop indices each entry stands for
+    const seqOf = (list, quietFirst) => {
+      const seq = [];
+      list.forEach((x, i) => {
+        if (x.far) { seq.push({ far: x, sis: [i] }); return; }
+        const d = ptOf(x, quietFirst && i === 0);
+        if (seq.length && seq[seq.length - 1].pt === d) seq[seq.length - 1].sis.push(i);
+        else seq.push({ pt: d, sis: [i] });
+      });
+      return seq;
+    };
     // far stops: an arrow to the map's edge, toward the place
     const edgePoint = (from, lon, lat) => {
       const [tx, ty] = P(lon, lat);
@@ -5924,24 +5978,33 @@
       if (dy > 0) t = Math.min(t, (Hh - m - from.y) / dy); if (dy < 0) t = Math.min(t, (m - from.y) / dy);
       return { x: from.x + dx * t, y: from.y + dy * t, edge: true };
     };
-    const legs = [];
-    let prev = null;
-    for (let i = 0; i < seq.length; i++) {
-      const s = seq[i];
-      if (s.pt) {
-        if (prev && prev.edge) legs.push({ a: prev, b: s.pt, fromFar: true });
-        else if (prev) legs.push({ a: prev, b: s.pt });
-        prev = s.pt;
-      } else if (prev) {
-        const e = edgePoint(prev, s.far.lon, s.far.lat);
-        e.far = s.far;
-        legs.push({ a: prev, b: e, toFar: true });
-        // the way back starts beside the way out
-        const nx = -(e.y - prev.y), ny = e.x - prev.x, nl = Math.hypot(nx, ny) || 1;
-        prev = { x: e.x + nx / nl * 10, y: e.y + ny / nl * 10, edge: true, far: s.far };
-        e.back = prev;
+    // a route's legs; t is when a leg starts drawing (in legs), reach the time each stop is reached
+    const legsOf = (seq, alt, t0) => {
+      const out = [], reach = new Map();
+      let prev = null;
+      for (const s of seq) {
+        if (s.pt) {
+          if (prev) out.push({ a: prev, b: s.pt, fromFar: !!prev.edge, alt, t: t0 + out.length });
+          prev = s.pt;
+          for (const i of s.sis) reach.set(i, t0 + out.length);
+        } else if (prev) {
+          const e = edgePoint(prev, s.far.lon, s.far.lat);
+          e.far = s.far;
+          out.push({ a: prev, b: e, toFar: true, alt, t: t0 + out.length });
+          // the way back starts beside the way out
+          const nx = -(e.y - prev.y), ny = e.x - prev.x, nl = Math.hypot(nx, ny) || 1;
+          prev = { x: e.x + nx / nl * 10, y: e.y + ny / nl * 10, edge: true, far: s.far };
+          e.back = prev;
+        }
       }
-    }
+      return { legs: out, reach };
+    };
+    const seqM = seqOf(stops, false);
+    const main = legsOf(seqM, false, 0);
+    // the second route leaves its dot when the main route gets there, and draws alongside it
+    const seqB = br ? seqOf([stops[br.from], ...br.stops], true) : [];
+    const second = br ? legsOf(seqB, true, main.reach.get(br.from) || 0) : { legs: [] };
+    const legs = main.legs.concat(second.legs);
     // legs: gentle curves bowing north (as a great circle would); a leg that retraces an
     // earlier one in reverse bows the other way, so a return trip draws a lens
     const dotR = phone ? 3.2 : 3.6;
@@ -5949,6 +6012,7 @@
     const sides = new Map();
     legs.forEach((lg, n) => {
       const ax = lg.a.x, ay = lg.a.y, bx = lg.b.x, by = lg.b.y;
+      const alt = lg.alt ? ' jr-alt' : '';
       const len = Math.hypot(bx - ax, by - ay);
       if (len < 2) return;
       const bend = Math.min(0.18 * len, 64) * (lg.toFar || lg.fromFar ? 0.3 : 1);
@@ -5957,6 +6021,20 @@
       let side = -ux <= 0 ? 1 : -1;
       const back = sides.get(lg.b) && sides.get(lg.b).get(lg.a);
       if (back) side = back;          // the same curve reversed lies on the other side of the chord
+      else {
+        // bow the other way if this side would run over another stop's dot
+        const clear = (sd) => {
+          const qx = (ax + bx) / 2 + uy * bend * sd, qy = (ay + by) / 2 - ux * bend * sd;
+          let mn = Infinity;
+          const nk = Math.max(12, Math.round(len / 5));
+          for (let i = 1; i < nk; i++) {
+            const t = i / nk, x = (1 - t) * (1 - t) * ax + 2 * (1 - t) * t * qx + t * t * bx, y = (1 - t) * (1 - t) * ay + 2 * (1 - t) * t * qy + t * t * by;
+            for (const q of pts) if (q !== lg.a && q !== lg.b) mn = Math.min(mn, Math.hypot(q.x - x, q.y - y));
+          }
+          return mn;
+        };
+        if (clear(side) < 10 && clear(-side) > clear(side)) side = -side;
+      }
       const there = sides.get(lg.a) || new Map(); there.set(lg.b, side); sides.set(lg.a, there);
       const cx = (ax + bx) / 2 + uy * bend * side, cy = (ay + by) / 2 - ux * bend * side;
       // trim the ends to the dots
@@ -5974,25 +6052,28 @@
       S('stop', { offset: '0', class: 'jr-g0' }, grad);
       S('stop', { offset: '0.75', class: 'jr-g1' }, grad);
       const d = `M${sx.toFixed(1)},${sy.toFixed(1)}Q${mx.toFixed(1)},${my.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`;
-      const path = S('path', { d, class: 'jr-leg', stroke: `url(#${uid}-g${n})`, 'data-n': n }, gRoute);
+      // (the second route is a plain thin line: a fade would lose its short legs)
+      S('path', { d, class: 'jr-leg' + alt, stroke: lg.alt ? null : `url(#${uid}-g${n})`, 'data-n': lg.t }, gRoute);
       // open chevron at the end, along the curve's final direction
       const dx = ex - mx, dy = ey - my, dl = Math.hypot(dx, dy) || 1;
       const vx = dx / dl, vy = dy / dl, a = 5.5, b = 3.6;
       S('path', {
         d: `M${(ex - vx * a + vy * b).toFixed(1)},${(ey - vy * a - vx * b).toFixed(1)}L${ex.toFixed(1)},${ey.toFixed(1)}L${(ex - vx * a - vy * b).toFixed(1)},${(ey - vy * a + vx * b).toFixed(1)}`,
-        class: 'jr-chev' + (lg.toFar ? ' jr-chev-far' : ''), 'data-at': n + 0.95,
+        class: 'jr-chev' + alt + (lg.toFar ? ' jr-chev-far' : ''), 'data-at': lg.t + 0.95,
       }, gRoute);
     });
 
     // stop dots and labels: first stop at once, each later one as its leg arrives
     const arrive = new Map();
-    legs.forEach((lg, n) => { if (!lg.b.edge && !arrive.has(lg.b)) arrive.set(lg.b, n + 0.9); });
-    const placed = [];
+    legs.forEach((lg) => { if (!lg.b.edge && !(arrive.get(lg.b) <= lg.t + 0.9)) arrive.set(lg.b, lg.t + 0.9); });
+    // keep the replay button's corner clear
+    const placed = [{ x: W - (phone ? 46 : 50), y: 0, w: phone ? 46 : 50, h: phone ? 44 : 48 }];
     const fontL = `${phone ? 12.5 : 13.5}px Charter, Georgia, serif`, fontD = `${phone ? 10 : 10.5}px -apple-system, Helvetica, Arial, sans-serif`;
     const hitsLabel = (r) => placed.some((q) => r.x < q.x + q.w + 2 && r.x + r.w + 2 > q.x && r.y < q.y + q.h + 1 && r.y + r.h + 1 > q.y);
     const hitsDot = (r) => pts.filter((q) => q.x > r.x - 5 && q.x < r.x + r.w + 5 && q.y > r.y - 5 && q.y < r.y + r.h + 5).length;
     const onRoute = (r) => samples.filter(([x, y]) => x > r.x - 2 && x < r.x + r.w + 2 && y > r.y - 2 && y < r.y + r.h + 2).length;
-    const last = seq.length && seq[seq.length - 1].pt;
+    const last = seqM.length && seqM[seqM.length - 1].pt;
+    const lastAlt = seqB.length > 1 && seqB[seqB.length - 1].pt !== last ? seqB[seqB.length - 1].pt : null;
     // the most crowded dots choose first
     const crowd = (d) => pts.filter((q) => q !== d && Math.hypot(q.x - d.x, q.y - d.y) < 70).length;
     [...pts].sort((a, b) => crowd(b) - crowd(a) || a.n - b.n).forEach((d) => {
@@ -6011,13 +6092,16 @@
       let best = null, bestS = Infinity;
       cands.forEach((c, ci) => {
         const r = { x: c.x, y: c.y, w, h };
-        let sc = ci * 0.35 + onRoute(r) * 2.5 + (hitsLabel(r) ? 50 : 0) + hitsDot(r) * 30;
+        let sc = ci * 0.35 + onRoute(r) * 2.5 + (hitsLabel(r) ? 50 : 0) + hitsDot(r) * 70;
+        // a label nearer another stop's dot than its own reads as that stop's
+        const cxm = r.x + w / 2, cym = r.y + h / 2, own = Math.hypot(cxm - d.x, cym - d.y);
+        if (pts.some((q) => q !== d && Math.hypot(cxm - q.x, cym - q.y) < own - 2)) sc += 40;
         if (r.x < 3 || r.x + w > W - 3 || r.y < 3 || r.y + h > Hh - 3) sc += 60;
         if (sc < bestS) { bestS = sc; best = { ...c, r }; }
       });
       placed.push(best.r);
       const at = arrive.has(d) ? arrive.get(d) : 0;
-      const g = S('g', { class: 'jr-stopg' + (d === last ? ' jr-last' : '') + (d.n === 0 ? ' jr-first' : ''), 'data-at': at }, gStops);
+      const g = S('g', { class: 'jr-stopg' + (d === last ? ' jr-last' : d === lastAlt ? ' jr-last-alt' : '') + (d.n === 0 ? ' jr-first' : ''), 'data-at': at }, gStops);
       S('circle', { cx: d.x.toFixed(1), cy: d.y.toFixed(1), r: d === last ? dotR + 0.8 : dotR, class: 'jr-dot' }, g);
       const tx = best.anchor === 'start' ? best.r.x : best.anchor === 'end' ? best.r.x + w : best.r.x + w / 2;
       const t1 = S('text', { x: tx.toFixed(1), y: (best.r.y + (phone ? 11 : 12)).toFixed(1), class: 'jr-lab', 'text-anchor': best.anchor }, g);
@@ -6037,8 +6121,7 @@
       if (e.x < 20 || e.x > W - 20) { x = e.x < 20 ? e.x + 12 : e.x - 12 - w; y = e.y - h / 2; }
       x = Math.max(4, Math.min(W - w - 4, x));
       placed.push({ x, y, w, h });
-      const at = legs.indexOf(lg) + 0.9;
-      const g = S('g', { class: 'jr-stopg jr-farg', 'data-at': at }, gStops);
+      const g = S('g', { class: 'jr-stopg jr-farg', 'data-at': lg.t + 0.9 }, gStops);
       const t1 = S('text', { x: (x + w / 2).toFixed(1), y: (y + 12).toFixed(1), class: 'jr-lab jr-lab-far', 'text-anchor': 'middle' }, g);
       t1.textContent = name;
       const t2 = S('text', { x: (x + w / 2).toFixed(1), y: (y + h - 3).toFixed(1), class: 'jr-date', 'text-anchor': 'middle' }, g);
@@ -6049,7 +6132,7 @@
       if (!Array.isArray(lb) || lb.length < 3) continue;
       const [text, lon, lat, kind] = lb;
       const [x, y] = P(+lon, +lat);
-      const water = kind === 'w';
+      const water = kind === 'w' || kind === 'm';
       const font = water ? `italic ${phone ? 10.5 : 11.5}px Charter, Georgia, serif` : `500 ${phone ? 8.5 : 9.5}px -apple-system, Helvetica, Arial, sans-serif`;
       const w = textW(str(text), font) + (water ? 0 : str(text).length * (phone ? 1.4 : 1.7));
       const r = { x: x - w / 2, y: y - 8, w, h: 11 };
@@ -6057,7 +6140,7 @@
       if (placed.some((q) => r.x < q.x + q.w + 6 && r.x + r.w + 6 > q.x && r.y < q.y + q.h + 4 && r.y + r.h + 4 > q.y)) continue;
       if (onRoute(r) || pts.some((q) => Math.abs(q.x - x) < w / 2 + 8 && Math.abs(q.y - y + 3) < 12)) continue;
       placed.push(r);
-      S('text', { x: x.toFixed(1), y: y.toFixed(1), class: water ? 'jr-sea' : 'jr-country', 'text-anchor': 'middle' }, gLab).textContent = str(text);
+      S('text', { x: x.toFixed(1), y: y.toFixed(1), class: kind === 'm' ? 'jr-sea jr-range' : water ? 'jr-sea' : 'jr-country', 'text-anchor': 'middle' }, gLab).textContent = str(text);
     }
     return svg;
   }

@@ -4,24 +4,116 @@
  "generated": "2026-12-26",
  "journeys": [
   {
-   "person": "markus_feiwel_urbach",
-   "name": "Markus Feiwel (Mottel-Mordechai) Urbach",
-   "years": "1894 – ?",
-   "story": "Left Kraków with his younger brother for the diamond trade of the Low Countries, and made his life there, ending up a shopkeeper in Rotterdam.",
+   "person": "ruchel_friedman",
+   "people": [
+    {
+     "id": "ruchel_friedman",
+     "name": "Ruchel"
+    },
+    {
+     "id": "shmiel_f",
+     "name": "Shmiel Friedman"
+    }
+   ],
+   "name": "Ruchel and Shmiel Friedman",
+   "years": "Mother and son",
+   "story": "Ruchel left Stryj in Galicia for Kis Szolyva, a village over the Carpathians where her husband kept the inn; their son Shmiel went down the valley to Munkács and raised his family there.",
    "stops": [
     {
-     "place": "chrzanow",
-     "label": "Chrzanów",
-     "country": "Poland",
-     "lat": 50.1355,
-     "lon": 19.4022,
-     "date": "1894",
-     "note": "Born",
+     "place": "stryj",
+     "label": "Stryj",
+     "country": "Ukraine",
+     "lat": 49.261,
+     "lon": 23.851,
+     "date": "c. 1848",
+     "note": "Ruchel born",
      "evidence": {
-      "person": "markus_feiwel_urbach",
-      "index": 0
+      "person": "ruchel_friedman",
+      "index": 2
      }
     },
+    {
+     "place": "kis_szolyva",
+     "label": "Kis Szolyva",
+     "country": "Ukraine",
+     "lat": 48.69,
+     "lon": 23.12,
+     "date": "1872–78",
+     "note": "Her sons born; her husband the village innkeeper",
+     "evidence": {
+      "person": "ruchel_friedman",
+      "index": 3
+     }
+    },
+    {
+     "place": "munkacs",
+     "label": "Munkács",
+     "country": "Ukraine",
+     "lat": 48.4392,
+     "lon": 22.7178,
+     "date": "by 1905",
+     "note": "Shmiel’s children born here; civil marriage 1916",
+     "evidence": {
+      "person": "shmiel_f",
+      "index": 0
+     }
+    }
+   ],
+   "labels": [
+    [
+     "POLAND",
+     21.4,
+     49.58,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     25.4,
+     49.15,
+     "c"
+    ],
+    [
+     "SLOVAKIA",
+     20.2,
+     48.75,
+     "c"
+    ],
+    [
+     "HUNGARY",
+     21.3,
+     48.12,
+     "c"
+    ],
+    [
+     "ROMANIA",
+     24.9,
+     47.85,
+     "c"
+    ],
+    [
+     "Carpathians",
+     24.35,
+     48.55,
+     "m"
+    ]
+   ]
+  },
+  {
+   "person": "markus_feiwel_urbach",
+   "people": [
+    {
+     "id": "markus_feiwel_urbach",
+     "name": "Markus Feiwel"
+    },
+    {
+     "id": "shlomo_reuven",
+     "name": "Shlomo Reuven Urbach"
+    }
+   ],
+   "name": "Markus Feiwel and Shlomo Reuven Urbach",
+   "years": "Brothers",
+   "story": "The two brothers left Kraków together for the diamond workshops of Antwerp and Amsterdam; Markus stayed in the Low Countries and ended up a shopkeeper in Rotterdam, while Shlomo Reuven went home to Galicia to found religious schools.",
+   "stops": [
     {
      "place": "krakow",
      "label": "Kraków",
@@ -29,10 +121,10 @@
      "lat": 50.0614,
      "lon": 19.9366,
      "date": "1910",
-     "note": "In his mother’s household, Kazimierz",
+     "note": "Both in their mother’s household in Kazimierz",
      "evidence": {
-      "person": "markus_feiwel_urbach",
-      "index": 0
+      "person": "shlomo_reuven",
+      "index": 2
      }
     },
     {
@@ -41,8 +133,8 @@
      "country": "Netherlands",
      "lat": 52.3676,
      "lon": 4.9041,
-     "date": "1915",
-     "note": "Diamond cleaver, with his brother Salomon",
+     "date": "1915–17",
+     "note": "Diamond cleavers together, arrived from Antwerp",
      "evidence": {
       "person": "markus_feiwel_urbach",
       "index": 1
@@ -54,129 +146,11 @@
      "country": "Belgium",
      "lat": 51.2194,
      "lon": 4.4025,
-     "date": "1916",
-     "note": "His own foreigners’ police file, to 1930",
+     "date": "1916–30",
+     "note": "Each with his own foreigners’ police file",
      "evidence": {
       "person": "markus_feiwel_urbach",
       "index": 2
-     }
-    },
-    {
-     "place": null,
-     "label": "Rotterdam",
-     "country": "Netherlands",
-     "lat": 51.9244,
-     "lon": 4.4777,
-     "date": "1927",
-     "note": "Shopkeeper, Goudscheweg 152a",
-     "evidence": {
-      "person": "markus_feiwel_urbach",
-      "index": 3
-     }
-    }
-   ],
-   "labels": [
-    [
-     "NETHERLANDS",
-     5.6,
-     52.75,
-     "c"
-    ],
-    [
-     "BELGIUM",
-     4.7,
-     50.55,
-     "c"
-    ],
-    [
-     "GERMANY",
-     10.4,
-     51.2,
-     "c"
-    ],
-    [
-     "POLAND",
-     18.2,
-     51.75,
-     "c"
-    ],
-    [
-     "North Sea",
-     3.0,
-     53.6,
-     "w"
-    ]
-   ]
-  },
-  {
-   "person": "shlomo_reuven",
-   "name": "Shlomo Reuven Urbach",
-   "years": "1895 – 1940",
-   "story": "A diamond cleaver and Talmud student who spent fifteen years between Antwerp and Amsterdam, then came back to Galicia to found religious schools.",
-   "stops": [
-    {
-     "place": "krakow",
-     "label": "Kraków",
-     "country": "Poland",
-     "lat": 50.0614,
-     "lon": 19.9366,
-     "date": "1895",
-     "note": "Born in Podgórze",
-     "evidence": {
-      "person": "shlomo_reuven",
-      "index": 0
-     }
-    },
-    {
-     "place": "antwerp",
-     "label": "Antwerp",
-     "country": "Belgium",
-     "lat": 51.2194,
-     "lon": 4.4025,
-     "date": "by 1915",
-     "note": "Kievitstraat 15",
-     "evidence": {
-      "person": "shlomo_reuven",
-      "index": 5
-     }
-    },
-    {
-     "place": "amsterdam",
-     "label": "Amsterdam",
-     "country": "Netherlands",
-     "lat": 52.3676,
-     "lon": 4.9041,
-     "date": "1915–17",
-     "note": "Diamond cleaver; registered as a “Talmudist”",
-     "evidence": {
-      "person": "shlomo_reuven",
-      "index": 5
-     }
-    },
-    {
-     "place": "antwerp",
-     "label": "Antwerp",
-     "country": "Belgium",
-     "lat": 51.2194,
-     "lon": 4.4025,
-     "date": "1917–30",
-     "note": "Foreigners’ police file",
-     "evidence": {
-      "person": "shlomo_reuven",
-      "index": 8
-     }
-    },
-    {
-     "place": "amsterdam",
-     "label": "Amsterdam",
-     "country": "Netherlands",
-     "lat": 52.3676,
-     "lon": 4.9041,
-     "date": "c. 1930",
-     "note": "Back in the population register",
-     "evidence": {
-      "person": "shlomo_reuven",
-      "index": 7
      }
     },
     {
@@ -186,18 +160,19 @@
      "lat": 49.0667,
      "lon": 23.85,
      "date": "c. 1936",
-     "note": "Married Frida Zinger and settled in Bolechów",
+     "note": "After a last spell in Amsterdam, c. 1930; married Frida Zinger",
      "evidence": {
       "person": "shlomo_reuven",
-      "index": 4
-     }
+      "index": 3
+     },
+     "tag": "Shlomo Reuven"
     }
    ],
    "labels": [
     [
      "NETHERLANDS",
-     5.6,
-     52.75,
+     5.9,
+     52.85,
      "c"
     ],
     [
@@ -230,10 +205,35 @@
      54.0,
      "w"
     ]
-   ]
+   ],
+   "branch": {
+    "from": 2,
+    "stops": [
+     {
+      "place": null,
+      "label": "Rotterdam",
+      "country": "Netherlands",
+      "lat": 51.9244,
+      "lon": 4.4777,
+      "date": "1927",
+      "note": "Shopkeeper, Goudscheweg 152a",
+      "evidence": {
+       "person": "markus_feiwel_urbach",
+       "index": 3
+      },
+      "tag": "Markus"
+     }
+    ]
+   }
   },
   {
    "person": "yuta_regina",
+   "people": [
+    {
+     "id": "yuta_regina",
+     "name": "Regina Yuta"
+    }
+   ],
    "name": "Regina Yuta",
    "years": "1903 – ?",
    "story": "At seventeen she sailed alone on the S.S. Princess Matoika to New York, to join her uncle Abraham Mohr, a tailor in Manhattan.",
@@ -300,9 +300,19 @@
   },
   {
    "person": "frida",
-   "name": "Frida Urbach née Zinger (later Oksenfeld)",
-   "years": "1904 – 1984",
-   "story": "Born in Szczucin, married into Bolechów, carried her son through the war years in Kazakhstan, and reached Haifa on the Galila in July 1950.",
+   "people": [
+    {
+     "id": "frida",
+     "name": "Frida Zinger"
+    },
+    {
+     "id": "jacob",
+     "name": "Yaakov Urbach"
+    }
+   ],
+   "name": "Frida Zinger and Yaakov Urbach",
+   "years": "Mother and son",
+   "story": "Born in Szczucin, Frida married into Bolechów, where Yaakov was born; mother and son lived out the war on the Syr Darya in Kazakhstan, came back to Poland, and sailed from Venice to Haifa on the Galila in July 1950.",
    "stops": [
     {
      "place": "szczucin",
@@ -311,7 +321,7 @@
      "lat": 50.3093,
      "lon": 21.0747,
      "date": "1904",
-     "note": "Born at house no. 145",
+     "note": "Frida born, house no. 145",
      "evidence": {
       "person": "frida",
       "index": 9
@@ -323,10 +333,10 @@
      "country": "Ukraine",
      "lat": 49.0667,
      "lon": 23.85,
-     "date": "c. 1936",
-     "note": "Married Shlomo Reuven Urbach",
+     "date": "1936–40",
+     "note": "Married Shlomo Reuven Urbach; Yaakov born 1937",
      "evidence": {
-      "person": "frida",
+      "person": "jacob",
       "index": 2
      }
     },
@@ -337,7 +347,7 @@
      "lat": 45.4883,
      "lon": 64.0786,
      "date": "1942–46",
-     "note": "Sold soap and sardines from the suitcase brought from Poland",
+     "note": "She sold soap and sardines; he learned Hebrew from the Kuliks",
      "evidence": {
       "person": "frida",
       "index": 2
@@ -349,11 +359,24 @@
      "country": "Poland",
      "lat": 50.5897,
      "lon": 16.8128,
-     "date": "1947",
-     "note": "Married Yehoshua Oksenfeld",
+     "date": "1946–50",
+     "note": "Back in Poland; Frida married Yehoshua Oksenfeld, 1947",
      "evidence": {
-      "person": "frida",
+      "person": "jacob",
       "index": 2
+     }
+    },
+    {
+     "place": "venice",
+     "label": "Venice",
+     "country": "Italy",
+     "lat": 45.4408,
+     "lon": 12.3155,
+     "date": "1950",
+     "note": "By train across Czechoslovakia and Austria to the port",
+     "evidence": {
+      "person": "jacob",
+      "index": 3
      }
     },
     {
@@ -363,18 +386,33 @@
      "lat": 32.794,
      "lon": 34.9896,
      "date": "1950",
-     "note": "Aliyah with Yaakov and Yehoshua",
+     "note": "Landed from the Galila, 6 July",
      "evidence": {
       "person": "frida",
       "index": 3
-     }
+     },
+     "cluster": "Haifa · Netanya"
+    },
+    {
+     "place": "netanya",
+     "label": "Netanya",
+     "country": "Israel",
+     "lat": 32.3215,
+     "lon": 34.8532,
+     "date": "c. 1952",
+     "note": "Yaakov’s home after two years at Beit Lid",
+     "evidence": {
+      "person": "jacob",
+      "index": 4
+     },
+     "cluster": "Haifa · Netanya"
     }
    ],
    "labels": [
     [
      "POLAND",
-     19.2,
-     52.3,
+     19.6,
+     52.4,
      "c"
     ],
     [
@@ -387,6 +425,12 @@
      "KAZAKHSTAN",
      60.0,
      48.6,
+     "c"
+    ],
+    [
+     "ITALY",
+     12.6,
+     42.6,
      "c"
     ],
     [
@@ -411,6 +455,12 @@
   },
   {
    "person": "israel_katz",
+   "people": [
+    {
+     "id": "israel_katz",
+     "name": "Israel (Alexander) Katz"
+    }
+   ],
    "name": "Israel (Alexander) Katz",
    "years": "1912 – 1985",
    "story": "Born in a Lithuanian village and schooled in Riga, he took a law degree in Johannesburg and brought his family to Israel in 1961.",
@@ -458,16 +508,16 @@
      "far": true
     },
     {
-     "place": "netanya",
-     "label": "Netanya",
+     "place": "savyon",
+     "label": "Savyon",
      "country": "Israel",
-     "lat": 32.3215,
-     "lon": 34.8532,
+     "lat": 32.0497,
+     "lon": 34.8775,
      "date": "1961",
-     "note": "Aliyah with his family",
+     "note": "Aliyah; the family’s home, both parents lawyers",
      "evidence": {
-      "person": "israel_katz",
-      "index": 0
+      "person": "rivka_ostroff",
+      "index": 8
      }
     }
    ],
@@ -518,151 +568,6 @@
      "Mediterranean",
      22.0,
      34.2,
-     "w"
-    ]
-   ]
-  },
-  {
-   "person": "jacob",
-   "name": "Yaakov Urbach",
-   "years": "b. 1937",
-   "story": "A boy from Bolechów who grew up on the Syr Darya in Kazakhstan, went back to Poland at nine, and sailed from Venice to Haifa at thirteen.",
-   "stops": [
-    {
-     "place": "bolechow",
-     "label": "Bolechów",
-     "country": "Ukraine",
-     "lat": 49.0667,
-     "lon": 23.85,
-     "date": "1937",
-     "note": "Born",
-     "evidence": {
-      "person": "jacob",
-      "index": 2
-     }
-    },
-    {
-     "place": "dzhusaly",
-     "label": "Dzhusaly",
-     "country": "Kazakhstan",
-     "lat": 45.4883,
-     "lon": 64.0786,
-     "date": "1942–46",
-     "note": "Tutored in Hebrew by the Kuliks",
-     "evidence": {
-      "person": "jacob",
-      "index": 4
-     }
-    },
-    {
-     "place": "zabkowice",
-     "label": "Ząbkowice",
-     "country": "Poland",
-     "lat": 50.5897,
-     "lon": 16.8128,
-     "date": "1946",
-     "note": "Back in Poland with his mother; a Jewish school",
-     "evidence": {
-      "person": "jacob",
-      "index": 4
-     }
-    },
-    {
-     "place": "warsaw",
-     "label": "Warsaw",
-     "country": "Poland",
-     "lat": 52.2297,
-     "lon": 21.0122,
-     "date": "1950",
-     "note": "Exit identity card and Israeli visa",
-     "evidence": {
-      "person": "jacob",
-      "index": 3
-     }
-    },
-    {
-     "place": "venice",
-     "label": "Venice",
-     "country": "Italy",
-     "lat": 45.4408,
-     "lon": 12.3155,
-     "date": "1950",
-     "note": "Across Czechoslovakia and Austria to the port",
-     "evidence": {
-      "person": "jacob",
-      "index": 3
-     }
-    },
-    {
-     "place": "haifa",
-     "label": "Haifa",
-     "country": "Israel",
-     "lat": 32.794,
-     "lon": 34.9896,
-     "date": "1950",
-     "note": "Landed from the Galila, 6 July",
-     "evidence": {
-      "person": "jacob",
-      "index": 1
-     },
-     "cluster": "Haifa · Netanya"
-    },
-    {
-     "place": "netanya",
-     "label": "Netanya",
-     "country": "Israel",
-     "lat": 32.3215,
-     "lon": 34.8532,
-     "date": "c. 1952",
-     "note": "After two years at Beit Lid",
-     "evidence": {
-      "person": "jacob",
-      "index": 4
-     },
-     "cluster": "Haifa · Netanya"
-    }
-   ],
-   "labels": [
-    [
-     "POLAND",
-     19.2,
-     52.3,
-     "c"
-    ],
-    [
-     "UKRAINE",
-     31.0,
-     49.0,
-     "c"
-    ],
-    [
-     "KAZAKHSTAN",
-     60.0,
-     48.6,
-     "c"
-    ],
-    [
-     "ITALY",
-     12.6,
-     42.6,
-     "c"
-    ],
-    [
-     "TURKEY",
-     33.5,
-     39.2,
-     "c"
-    ],
-    [
-     "Black Sea",
-     34.5,
-     43.3,
-     "w"
-    ],
-    [
-     "Caspian",
-     50.6,
-     42.0,
      "w"
     ]
    ]
