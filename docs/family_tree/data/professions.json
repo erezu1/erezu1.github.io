@@ -1,12 +1,12 @@
 {
  "title": "Professions",
- "intro": "What the ancestors did for a living, from the great-grandparents back to the eighteenth century: iron merchants in Tarnów and Bochnia, innkeepers and traders in Galician towns, a cantor, a rabbinate assessor and a Hebrew teacher, shoemakers and waggoners in Munkács and Ungvár, and lawyers in Johannesburg.",
+ "intro": "What the ancestors did for a living, from the great-grandparents back to the eighteenth century: iron merchants in Tarnów and Bochnia, innkeepers and traders in Galician towns, a cantor, a rabbinate assessor and a Hebrew teacher, shoemakers and waggoners in Munkács and Ungvár, and an attorney and sworn translator in Johannesburg.",
  "note": "Great-grandparents and earlier, with their brothers, sisters and spouses. \"Record\" opens the document that names the occupation; \"family account\" is what the family remembered.",
  "generated": "2026-12-26",
  "counts": {
-  "people": 39,
-  "entries": 52,
-  "categories": 8
+  "people": 36,
+  "entries": 45,
+  "categories": 7
  },
  "categories": [
   {
@@ -586,31 +586,6 @@
      },
      "basis": "record",
      "icon": "teacher"
-    },
-    {
-     "person": "rivka_ostroff",
-     "name": "Rivka (Rebecca) Katz née Ostroff",
-     "years": "1920 – 2000",
-     "occupation": "Lecturer for a values-education association (Tzedek Middot Musar)",
-     "place": "Israel",
-     "year": "1978–1984",
-     "evidence": {
-      "person": "rivka_ostroff",
-      "index": 1
-     },
-     "basis": "record",
-     "icon": "academic"
-    },
-    {
-     "person": "rivka_ostroff",
-     "name": "Rivka (Rebecca) Katz née Ostroff",
-     "years": "1920 – 2000",
-     "occupation": "English teacher, Bar-Ilan University law faculty",
-     "place": "Israel",
-     "year": "after 1961",
-     "evidence": null,
-     "basis": "family",
-     "icon": "law"
     }
    ],
    "icon": "teaching"
@@ -623,26 +598,12 @@
      "person": "israel_katz",
      "name": "Israel (Alexander) Katz",
      "years": "1912 – 1985",
-     "occupation": "Attorney-at-law and sworn translator (English, Hebrew, Yiddish); later a lawyer in Israel",
+     "occupation": "Attorney-at-law and sworn translator (English, Hebrew, Yiddish)",
      "place": "Johannesburg",
      "year": "",
      "evidence": {
       "person": "israel_katz",
       "index": 4
-     },
-     "basis": "record",
-     "icon": "lawyer"
-    },
-    {
-     "person": "rivka_ostroff",
-     "name": "Rivka (Rebecca) Katz née Ostroff",
-     "years": "1920 – 2000",
-     "occupation": "Lawyer (advocate, עו\"ד)",
-     "place": "Israel",
-     "year": "1965",
-     "evidence": {
-      "person": "rivka_ostroff",
-      "index": 8
      },
      "basis": "record",
      "icon": "lawyer"
@@ -657,20 +618,6 @@
      "evidence": null,
      "basis": "family",
      "icon": "accountant"
-    },
-    {
-     "person": "ostroff_morris",
-     "name": "Maurice (Morris, Moshe) Ostroff",
-     "years": "1925 – 2015",
-     "occupation": "Engineer and company director (General Plumbing Supplies)",
-     "place": "Johannesburg",
-     "year": "1967–1968",
-     "evidence": {
-      "person": "ostroff_morris",
-      "index": 0
-     },
-     "basis": "record",
-     "icon": "engineer"
     }
    ],
    "icon": "law"
@@ -688,20 +635,6 @@
      "year": "1916–1918",
      "evidence": null,
      "basis": "family",
-     "icon": "military"
-    },
-    {
-     "person": "ostroff_morris",
-     "name": "Maurice (Morris, Moshe) Ostroff",
-     "years": "1925 – 2015",
-     "occupation": "Machal volunteer: built and commanded Israel's first radar station",
-     "place": "Israel",
-     "year": "1948",
-     "evidence": {
-      "person": "ostroff_morris",
-      "index": 1
-     },
-     "basis": "record",
      "icon": "military"
     }
    ],
@@ -724,41 +657,6 @@
     }
    ],
    "icon": "arts"
-  },
-  {
-   "id": "home",
-   "title": "Home",
-   "entries": [
-    {
-     "person": "roza_markovich",
-     "name": "Roza (Reizel) Farkas née Markovich",
-     "years": "1889 – 1923",
-     "occupation": "Housewife",
-     "place": "Munkács",
-     "year": "",
-     "evidence": {
-      "person": "roza_markovich",
-      "index": 1
-     },
-     "basis": "record",
-     "icon": "home"
-    },
-    {
-     "person": "rachel_yankelovich",
-     "name": "Rachel Freida Ostroff-Leiman née Yankelovich",
-     "years": "1892 – 1978",
-     "occupation": "Housewife",
-     "place": "Johannesburg",
-     "year": "1967–1968",
-     "evidence": {
-      "person": "rachel_yankelovich",
-      "index": 0
-     },
-     "basis": "record",
-     "icon": "home"
-    }
-   ],
-   "icon": "home"
   }
  ]
 }
