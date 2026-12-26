@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<!-- Occupation icons for the Professions page. 24x24 monoline, stroke 1.5, currentColor.
+     Use: <svg class="prof-ico" width="24" height="24" aria-hidden="true"><use href="icons/professions.svg#prof-KEY"/></svg>
+     Keyword -> key mapping: professions-map.json. Drawn for this site; no third-party icon sources. -->
+<symbol id="prof-trade" viewBox="0 0 24 24"><title>Trade</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 3.5v16.5M8.5 20.5h7M4.5 6.5h15"/>
+<circle cx="12" cy="3.5" r=".9" fill="currentColor" stroke="none"/>
+<path d="M2.5 13l2-6.5 2 6.5M17.5 13l2-6.5 2 6.5"/>
+<path d="M2.5 13h4a2 2 0 0 1-4 0zM17.5 13h4a2 2 0 0 1-4 0z"/>
+</g></symbol>
+<symbol id="prof-crafts" viewBox="0 0 24 24"><title>Crafts</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(45 12 12)"><path d="M12 7v14"/><rect x="6.5" y="2.5" width="11" height="4.5" rx="1"/></g>
+<g transform="rotate(-45 12 12)"><path d="M12 2.5v10"/><rect x="10.25" y="12.5" width="3.5" height="8.5" rx="1.75"/></g>
+</g></symbol>
+<symbol id="prof-religious" viewBox="0 0 24 24"><title>Religious life</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3.5" y="5" width="4" height="14" rx="2"/>
+<rect x="16.5" y="5" width="4" height="14" rx="2"/>
+<path d="M5.5 2.5V5M5.5 19v2.5M18.5 2.5V5M18.5 19v2.5"/>
+<path d="M7.5 7h9M7.5 17h9M10 10.5h4M10 13.5h4"/>
+</g></symbol>
+<symbol id="prof-teaching" viewBox="0 0 24 24"><title>Teaching</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3.5" y="3.5" width="17" height="11" rx="1"/>
+<path d="M8 14.5l-2 6.5M16 14.5l2 6.5M12 14.5v3"/>
+<path d="M6.5 7.5h5M6.5 10.5h3"/>
+<path d="M14 11.5l4-4"/>
+</g></symbol>
+<symbol id="prof-law" viewBox="0 0 24 24"><title>Law</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M11 20.5H6.5A1.5 1.5 0 0 1 5 19V4.5A1.5 1.5 0 0 1 6.5 3H14l5 5v3"/>
+<path d="M14 3v5h5"/>
+<path d="M8 8h3M8 11h6M8 14h3"/>
+<circle cx="16" cy="16" r="3"/>
+<path d="M14.4 18.5l-.9 3 1.7-.8M17.6 18.5l.9 3-1.7-.8"/>
+</g></symbol>
+<symbol id="prof-finance" viewBox="0 0 24 24"><title>Finance</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="9" cy="6.5" rx="5.5" ry="2.25"/>
+<path d="M3.5 6.5v10.5c0 1.25 2.46 2.25 5.5 2.25s5.5-1 5.5-2.25V6.5"/>
+<path d="M3.5 10c0 1.25 2.46 2.25 5.5 2.25s5.5-1 5.5-2.25M3.5 13.5c0 1.25 2.46 2.25 5.5 2.25s5.5-1 5.5-2.25"/>
+<circle cx="18.25" cy="16.25" r="3.25"/>
+</g></symbol>
+<symbol id="prof-engineering" viewBox="0 0 24 24"><title>Engineering</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18.69 9.93L21.12 10.44L21.12 13.56L18.69 14.07L18.19 15.27L19.55 17.34L17.34 19.55L15.27 18.19L14.07 18.69L13.56 21.12L10.44 21.12L9.93 18.69L8.73 18.19L6.66 19.55L4.45 17.34L5.81 15.27L5.31 14.07L2.88 13.56L2.88 10.44L5.31 9.93L5.81 8.73L4.45 6.66L6.66 4.45L8.73 5.81L9.93 5.31L10.44 2.88L13.56 2.88L14.07 5.31L15.27 5.81L17.34 4.45L19.55 6.66L18.19 8.73Z"/>
+<circle cx="12" cy="12" r="2.75"/>
+</g></symbol>
+<symbol id="prof-military" viewBox="0 0 24 24"><title>Military service</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 2.75l7.5 3v5.5c0 4.75-3.2 8.25-7.5 10c-4.3-1.75-7.5-5.25-7.5-10v-5.5z"/>
+<path d="M8 12l4-2.75 4 2.75M8 16l4-2.75 4 2.75"/>
+</g></symbol>
+<symbol id="prof-arts" viewBox="0 0 24 24"><title>Arts</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 3.5c-5 0-8.5 3.5-8.5 8 0 4.3 3.4 8.5 8 8.5 1.4 0 2-1 1.6-2.1-.5-1.3.2-2.4 1.7-2.4h2.2c2.2 0 3.5-1.5 3.5-3.6 0-4.6-3.9-8.4-8.5-8.4z"/>
+<circle cx="7.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="7.75" r="1" fill="currentColor" stroke="none"/><circle cx="13.5" cy="6.75" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="9.5" r="1" fill="currentColor" stroke="none"/>
+</g></symbol>
+<symbol id="prof-farming" viewBox="0 0 24 24"><title>Farming</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 21V7M12 14L8 7.5M12 14l4-6.5M12 14l-3 7M12 14l3 7"/>
+<path d="M10 13.25h4"/>
+<path d="M12 2c1.25 1.25 1.25 3.75 0 5-1.25-1.25-1.25-3.75 0-5z"/>
+<path d="M12 2c1.25 1.25 1.25 3.75 0 5-1.25-1.25-1.25-3.75 0-5z" transform="rotate(-32 8 7.5) translate(-4 .5)"/>
+<path d="M12 2c1.25 1.25 1.25 3.75 0 5-1.25-1.25-1.25-3.75 0-5z" transform="rotate(32 16 7.5) translate(4 .5)"/>
+</g></symbol>
+<symbol id="prof-labour" viewBox="0 0 24 24"><title>Labour</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(40 12 12)">
+<path d="M9.5 1.75h5M12 1.75v11.5"/>
+<path d="M8 13.25h8v4L12 22l-4-4.75z"/>
+</g>
+</g></symbol>
+<symbol id="prof-iron" viewBox="0 0 24 24"><title>Iron &amp; smithing</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 7h16v3h-2.5c-1.5 0-2.5 1.5-2.5 3.5V15h-4v-1.5c0-2-1.5-3.5-3.5-3.5C4.8 10 3.7 8.8 3 7z"/>
+<path d="M8.5 15h7l1.5 4.5H7z"/>
+</g></symbol>
+<symbol id="prof-tea" viewBox="0 0 24 24"><title>Tea</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5.5 10.5h11v2.5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/>
+<path d="M8 10.5a3 3 0 0 1 6 0"/>
+<circle cx="11" cy="6.25" r=".9" fill="currentColor" stroke="none"/>
+<path d="M5.6 13.5C4 13.5 3 11.5 2.5 9.5"/>
+<path d="M16.5 11.5h.75a2 2 0 0 1 0 4h-1.25"/>
+<path d="M4.5 20.5h13"/>
+</g></symbol>
+<symbol id="prof-inn" viewBox="0 0 24 24"><title>Inn &amp; tavern</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 8h10v10.5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/>
+<path d="M15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/>
+<path d="M5 8c-.8-2.2.9-3.8 2.7-3.2.8-1.6 3.3-1.7 4.3 0 1.8-.6 3.6 1 3 3.2"/>
+<path d="M8.5 11.5v6M11.5 11.5v6"/>
+</g></symbol>
+<symbol id="prof-liquor" viewBox="0 0 24 24"><title>Liquor lease (propinacja)</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 3.5h10c1.6 3.2 1.6 13.8 0 17H7c-1.6-3.2-1.6-13.8 0-17z"/>
+<path d="M6.05 8h11.9M6.05 16h11.9"/>
+<circle cx="12" cy="12" r="1.1"/>
+</g></symbol>
+<symbol id="prof-vegetables" viewBox="0 0 24 24"><title>Market produce</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 11.5h18M4.5 11.5l1.8 8h11.4l1.8-8"/>
+<path d="M9.5 11.5l.4 8M14.5 11.5l-.4 8"/>
+<path d="M5.5 11.5a3.25 3.25 0 0 1 6.5 0"/>
+<path d="M14 11.5c0-2.8 1.2-4.9 4-6.5M16.5 11.5c0-1.8.9-3.3 3-4.3"/>
+</g></symbol>
+<symbol id="prof-shoemaker" viewBox="0 0 24 24"><title>Shoemaker</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 3h5.5v8.5l5.3 2.4c1.6.7 2.7 2.1 2.7 3.6V20.5H6z"/>
+<path d="M6 17.5h13.5"/>
+<path d="M11.5 7H9.5M11.5 9.75H9.5"/>
+</g></symbol>
+<symbol id="prof-tailor" viewBox="0 0 24 24"><title>Tailor</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="6" cy="7" r="2.75"/><circle cx="6" cy="17" r="2.75"/>
+<path d="M8.4 8.4L20.5 16.5M8.4 15.6L20.5 7.5"/>
+</g></symbol>
+<symbol id="prof-seamstress" viewBox="0 0 24 24"><title>Seamstress</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 20L15.6 8.4"/>
+<path d="M15.6 8.4l3.1-3.1a1.4 1.4 0 0 1 2 2l-3.1 3.1z"/>
+<path d="M18.9 6.9c2.6 1.3 2.6 5.4-.7 6.7-2.6 1-5.4 2.4-4.4 6.4"/>
+</g></symbol>
+<symbol id="prof-brush" viewBox="0 0 24 24"><title>Brush-maker</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="8.5" width="14" height="3.75" rx="1"/>
+<path d="M17 10.4h3.75"/>
+<path d="M5.5 12.25v6.25M8.5 12.25v6.25M11.5 12.25v6.25M14.5 12.25v6.25"/>
+</g></symbol>
+<symbol id="prof-diamond" viewBox="0 0 24 24"><title>Diamond trade</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 4h10l4 5-9 11L3 9z"/>
+<path d="M3 9h18M9.5 9L12 20l2.5-11M7 4l2.5 5L12 4l2.5 5L17 4"/>
+</g></symbol>
+<symbol id="prof-glazier" viewBox="0 0 24 24"><title>Glazier</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="4" y="3" width="16" height="18" rx="1"/>
+<path d="M12 3v18M4 12h16"/>
+<path d="M6.5 8.5l2.5-2.5M14.5 17.5l2.5-2.5"/>
+</g></symbol>
+<symbol id="prof-waggoner" viewBox="0 0 24 24"><title>Waggoner</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="8.75"/>
+<circle cx="12" cy="12" r="2"/>
+<path d="M14 12h6.75M13.41 13.41l4.78 4.78M12 14v6.75M10.59 13.41l-4.78 4.78M10 12H3.25M10.59 10.59L5.81 5.81M12 10V3.25M13.41 10.59l4.78-4.78"/>
+</g></symbol>
+<symbol id="prof-cantor" viewBox="0 0 24 24"><title>Cantor</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 15.5c3-1 6-.7 9 1 3-1.7 6-2 9-1v5c-3-1-6-.7-9 1-3-1.7-6-2-9-1z"/>
+<path d="M12 16.5v5"/>
+<path d="M9.75 11V4.5l6-1.5v6.5"/>
+<ellipse cx="8.4" cy="11" rx="1.6" ry="1.2" fill="currentColor" stroke="none"/>
+<ellipse cx="14.4" cy="9.5" rx="1.6" ry="1.2" fill="currentColor" stroke="none"/>
+</g></symbol>
+<symbol id="prof-rabbi" viewBox="0 0 24 24"><title>Rabbi</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 13.5c3-1 6-.7 9 1 3-1.7 6-2 9-1v7c-3-1-6-.7-9 1-3-1.7-6-2-9-1z"/>
+<path d="M12 14.5v7"/>
+<path d="M19.5 3L13 9.5"/>
+<path d="M13 9.5l-1.6.4-1.4 1.4M13 9.5l-.4 1.6"/>
+<circle cx="20" cy="2.5" r=".9" fill="currentColor" stroke="none"/>
+</g></symbol>
+<symbol id="prof-talmud" viewBox="0 0 24 24"><title>Talmud study</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3.5" y="16" width="17" height="4.5" rx=".75"/>
+<rect x="5.5" y="11.5" width="14" height="4.5" rx=".75"/>
+<rect x="4.5" y="7" width="14" height="4.5" rx=".75" transform="rotate(-6 11.5 9.25)"/>
+<path d="M7 16v4.5M16.5 11.5v4.5M8 7.2v4.5"/>
+</g></symbol>
+<symbol id="prof-teacher" viewBox="0 0 24 24"><title>Teacher</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8.5 5.5L12 2.5l3.5 3"/>
+<rect x="3" y="5.5" width="18" height="14" rx="1.5"/>
+<path d="M6.75 16l2.25-6.5 2.25 6.5M7.6 13.75h2.8"/>
+<path d="M13.5 13c.8-1.4 1.6-1.4 2.25 0s1.45 1.4 2.25 0"/>
+</g></symbol>
+<symbol id="prof-translator" viewBox="0 0 24 24"><title>Translator</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4.5 3h7a2 2 0 0 1 2 2v3.5a2 2 0 0 1-2 2H8.5l-3 3v-3h-1a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/>
+<path d="M12.5 12h7a2 2 0 0 1 2 2v3.5a2 2 0 0 1-2 2h-1v3l-3-3h-3a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z"/>
+<path d="M5.5 6.75h5M13.5 15.75h5"/>
+</g></symbol>
+<symbol id="prof-lawyer" viewBox="0 0 24 24"><title>Lawyer</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-40 11 9)">
+<rect x="6" y="3.5" width="10" height="5" rx="1.25"/>
+<path d="M8.5 3.5v5M13.5 3.5v5M11 8.5v9.5"/>
+</g>
+<path d="M12 18h7.5v2.5H12zM10.5 20.5h10.5"/>
+</g></symbol>
+<symbol id="prof-accountant" viewBox="0 0 24 24"><title>Accountant</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="3.5" width="18" height="17" rx="1.5"/>
+<path d="M3 8h18M3 12h18M3 16h18"/>
+<circle cx="7" cy="8" r="1.1" fill="currentColor" stroke="none"/><circle cx="9.6" cy="8" r="1.1" fill="currentColor" stroke="none"/><circle cx="17" cy="8" r="1.1" fill="currentColor" stroke="none"/><circle cx="7" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="14.4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="17" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="9.6" cy="16" r="1.1" fill="currentColor" stroke="none"/><circle cx="12.2" cy="16" r="1.1" fill="currentColor" stroke="none"/><circle cx="17" cy="16" r="1.1" fill="currentColor" stroke="none"/>
+</g></symbol>
+<symbol id="prof-engineer" viewBox="0 0 24 24"><title>Engineer</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="4.75" r="1.75"/>
+<path d="M12 3V1.75M11.2 6.3L6 20.5M12.8 6.3L18 20.5"/>
+<path d="M7.6 15.5c2.9 1.5 5.9 1.5 8.8 0"/>
+</g></symbol>
+<symbol id="prof-violin" viewBox="0 0 24 24"><title>Violin</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(35 12 12)">
+<path d="M12 7.475c-2.875 0-4.37 1.15-4.37 2.99 0 1.38 1.035 1.84 1.035 2.76s-1.84 1.61-1.84 4.37c0 3.22 2.3 4.83 5.175 4.83s5.175-1.61 5.175-4.83c0-2.76-1.84-3.45-1.84-4.37s1.035-1.38 1.035-2.76C16.37 8.625 14.875 7.475 12 7.475z"/>
+<path d="M12 7.475V2.1M10 14.85v2.875M14 14.85v2.875M10.56 19.55h2.88"/>
+<circle cx="12" cy="1.4" r=".9" fill="currentColor" stroke="none"/>
+</g>
+</g></symbol>
+<symbol id="prof-ballet" viewBox="0 0 24 24"><title>Ballet</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="3.75" r="1.75"/>
+<path d="M5.5 5.5c1.8 2.4 4 3.5 6.5 3.5s4.7-1.1 6.5-3.5"/>
+<path d="M12 9v3.5"/>
+<path d="M6.5 15l2.5-2.5h6l2.5 2.5z"/>
+<path d="M11 15l-.5 6.5M13 15l2.5 2.5-2.5 1.5"/>
+</g></symbol>
+<symbol id="prof-author" viewBox="0 0 24 24"><title>Author</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 3.5C13 4.5 8 11 6 18c6.5-1.5 12.5-7 14-14.5z"/>
+<path d="M4 20.5L13.5 11"/>
+<path d="M12.5 20.5H20"/>
+</g></symbol>
+<symbol id="prof-farmer" viewBox="0 0 24 24"><title>Farmer</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 21V6"/>
+<path d="M12 6c-1.1-1.1-1.1-2.9 0-4 1.1 1.1 1.1 2.9 0 4z"/>
+<path d="M12 9.5c-2.4 0-3.5-1.3-3.5-3.5 2.2 0 3.5 1.1 3.5 3.5zM12 9.5c2.4 0 3.5-1.3 3.5-3.5-2.2 0-3.5 1.1-3.5 3.5z"/>
+<path d="M12 13.5c-2.4 0-3.5-1.3-3.5-3.5 2.2 0 3.5 1.1 3.5 3.5zM12 13.5c2.4 0 3.5-1.3 3.5-3.5-2.2 0-3.5 1.1-3.5 3.5z"/>
+<path d="M12 17.5c2.4-.3 4.3-1.7 5-4"/>
+</g></symbol>
+<symbol id="prof-shop" viewBox="0 0 24 24"><title>Shopkeeper</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4.5 3.5h15L21 9H3z"/>
+<path d="M3 9c0 1.3 1 2.25 2.25 2.25S7.5 10.3 7.5 9c0 1.3 1 2.25 2.25 2.25S12 10.3 12 9c0 1.3 1 2.25 2.25 2.25S16.5 10.3 16.5 9c0 1.3 1 2.25 2.25 2.25S21 10.3 21 9"/>
+<path d="M5 11.25v9.25h14v-9.25M10 20.5v-5h4v5"/>
+</g></symbol>
+<symbol id="prof-ledger" viewBox="0 0 24 24"><title>Clerk &amp; bookkeeping</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6.5 3.5H19v17H6.5A1.5 1.5 0 0 1 5 19V5a1.5 1.5 0 0 1 1.5-1.5z"/>
+<path d="M8.5 3.5v17M5 7h3.5M5 17h3.5"/>
+<path d="M11.5 8h5M11.5 11h5M11.5 14h3"/>
+</g></symbol>
+<symbol id="prof-factory" viewBox="0 0 24 24"><title>Manufacturer</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 20.5V10.5l5 3v-3l5 3v-3l4 2.4V3.5h3.5v17z"/>
+<path d="M2.5 20.5h19"/>
+<path d="M6.5 17h2M11 17h2"/>
+</g></symbol>
+<symbol id="prof-press" viewBox="0 0 24 24"><title>Editor &amp; press</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 20H5.5A1.5 1.5 0 0 1 4 18.5V4.5h13V18.5a1.5 1.5 0 0 0 3 0V8h-3"/>
+<path d="M7 8h7M7 11.5h3M7 14.5h3"/>
+<rect x="12" y="11.5" width="2.5" height="3"/>
+</g></symbol>
+<symbol id="prof-academic" viewBox="0 0 24 24"><title>Academic</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 4.5l10 4.5-10 4.5L2 9z"/>
+<path d="M6 11v4.5c0 1.5 3 2.75 6 2.75s6-1.25 6-2.75V11"/>
+<path d="M22 9v5.5"/>
+</g></symbol>
+<symbol id="prof-medicine" viewBox="0 0 24 24"><title>Medicine &amp; pharmacy</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3.5 11h17"/>
+<path d="M4.5 11a7.5 7.5 0 0 0 15 0"/>
+<path d="M9 21h6M10.5 18.3v2.7M13.5 18.3v2.7"/>
+<path d="M13 9.5l6-6.5"/>
+</g></symbol>
+<symbol id="prof-butcher" viewBox="0 0 24 24"><title>Butcher &amp; shochet</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-35 12 12)">
+<path d="M2.5 9.5H14v4.5H8.5C5.8 14 3.6 12.3 2.5 9.5z"/>
+<path d="M14 8.75v6"/>
+<path d="M14 10.5h6a1.25 1.25 0 0 1 0 2.5h-6"/>
+</g>
+</g></symbol>
+<symbol id="prof-baker" viewBox="0 0 24 24"><title>Baker</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 15c-1-1.5-.8-3.5.7-4.4 1-2.8 3.8-4.3 7.3-4.3s6.3 1.5 7.3 4.3c1.5.9 1.7 2.9.7 4.4-1 1.6-3.8 2.5-8 2.5S5 16.6 4 15z"/>
+<path d="M8 8.5c.6 2.5.6 5.5 0 8M12 7.5c.6 2.8.6 6.3 0 9.5M16 8.5c.6 2.5.6 5.5 0 8"/>
+</g></symbol>
+<symbol id="prof-home" viewBox="0 0 24 24"><title>Household</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3.5 11L12 4l8.5 7"/>
+<path d="M5.5 9.5v11h13v-11"/>
+<path d="M10 20.5v-5.5h4v5.5"/>
+</g></symbol>
+<symbol id="prof-generic" viewBox="0 0 24 24"><title>Occupation</title><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="7.5" width="18" height="12.5" rx="1.5"/>
+<path d="M9 7.5V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5v2"/>
+<path d="M3 12.5h18M10.5 12.5v2h3v-2"/>
+</g></symbol>
+</svg>
