@@ -5571,6 +5571,23 @@
       return card && m.byId.has(card) ? `Open ${displayName(m.byId.get(card))}’s card` : '';
     };
     const els = { arcs: [], marks: [], heads: new Map(), nodes: new Map() };
+    // Touch screens have no hover: a tap pins a popup with the name's namings, whose names and
+    // records are links; a tap outside it (or on its ×) closes it.
+    let pinned = false;
+    const figEl = $('nm-fig');
+    const isTouch = () => (figEl && figEl._nmPT === 'touch') || !!(window.matchMedia && matchMedia('(hover: none)').matches);
+    const hoverOk = (e) => !pinned && !(e && e.pointerType === 'touch') && !(e && e.type === 'focus' && isTouch());
+    if (figEl) {
+      figEl._nmClose = () => { if (pinned) { pinned = false; nmFocus(null); } };
+      if (!figEl._nmBound) {
+        figEl._nmBound = true;
+        figEl.addEventListener('pointerdown', (e) => { figEl._nmPT = e.pointerType; }, true);
+        figEl.addEventListener('click', (e) => {
+          if (e.target.closest('.nm-tip, .nm-node, .nm-arc, .nm-mark')) return;
+          if (figEl._nmClose) figEl._nmClose();
+        });
+      }
+    }
     const act = (el, fn) => {
       el.addEventListener('click', (e) => { e.preventDefault(); fn(); });
       el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } });
@@ -5586,13 +5603,14 @@
       // a small record marker at the arc's outermost point
       const mk = S('circle', { cx: g.apex[0].toFixed(1), cy: g.apex[1].toFixed(1), r: wide ? 3.4 : 3, class: `nm-mark nm-c-${c}` }, gMarks);
       g.mark = mk;
-      const show = () => nmFocus({ arc: g });
+      const show = (e) => { if (hoverOk(e)) nmFocus({ arc: g }); };
+      const hide = () => { if (!pinned) nmFocus(null); };
       ga.addEventListener('pointerenter', show); ga.addEventListener('focus', show);
       mk.addEventListener('pointerenter', show);
-      ga.addEventListener('pointerleave', () => nmFocus(null)); ga.addEventListener('blur', () => nmFocus(null));
-      mk.addEventListener('pointerleave', () => nmFocus(null));
-      act(ga, () => { nmFocus(null); openLink(g.l); });
-      mk.addEventListener('click', () => { nmFocus(null); openLink(g.l); });
+      ga.addEventListener('pointerleave', hide); ga.addEventListener('blur', hide);
+      mk.addEventListener('pointerleave', hide);
+      act(ga, () => { if (isTouch()) { nmPin({ arc: g }); return; } nmFocus(null); openLink(g.l); });
+      mk.addEventListener('click', (e) => { e.stopPropagation(); if (isTouch()) { nmPin({ arc: g }); return; } nmFocus(null); openLink(g.l); });
     }
     // one arrowhead per child, in the style of its strongest naming
     const rank = { proven: 0, probable: 1, possible: 2 };
@@ -5619,10 +5637,11 @@
       if (str(n.years)) { const yt = S('text', { x: nameR, y: y + 18, class: 'nm-year' }, g); yt.textContent = euroDates(str(n.years)); }
       S('circle', { cx: dotX, cy: y, r: rOf(n), class: 'nm-dot' }, g);
       els.nodes.set(n.key, g);
-      const show = () => nmFocus({ node: n });
+      const show = (e) => { if (hoverOk(e)) nmFocus({ node: n }); };
+      const hide = () => { if (!pinned) nmFocus(null); };
       g.addEventListener('pointerenter', show); g.addEventListener('focus', show);
-      g.addEventListener('pointerleave', () => nmFocus(null)); g.addEventListener('blur', () => nmFocus(null));
-      if (tree) act(g, () => { nmFocus(null); hlOpenPerson(n.person); });
+      g.addEventListener('pointerleave', hide); g.addEventListener('blur', hide);
+      act(g, () => { if (isTouch()) { nmPin({ node: n }); return; } if (tree) { nmFocus(null); hlOpenPerson(n.person); } });
     }
 
     // annotations: at the outermost point of the name's widest arc; beside the chart on wide
@@ -5690,6 +5709,7 @@
       for (const [k, h] of els.heads) h.el.classList.toggle('on', !!arcs && [...arcs].some((g) => g.l.c.key === k));
       // the tip: an arc's evidence, or a record-only name's note
       tip.hidden = true;
+      tip.classList.remove('nm-tip-pin');
       if (f && f.arc) {
         const l = f.arc.l, c = conf(l);
         tip.textContent = '';
@@ -5707,6 +5727,36 @@
           H('div', { class: 'nm-tip-b' }, str(f.node.note)));
         placeTip(dotX + 14, yOf(f.node));
       }
+    }
+    function nmPin(f) {
+      nmFocus(f);
+      pinned = true;
+      const who = (n) => n.person && m.byId.has(n.person)
+        ? H('button', { type: 'button', class: 'nm-tip-p', onclick: () => { pinned = false; nmFocus(null); hlOpenPerson(n.person); } }, n.label)
+        : H('i', null, n.label);
+      const yr = (n) => str(n.years) ? H('span', { class: 'nm-tip-y' }, ' ' + euroDates(str(n.years))) : null;
+      const entry = (l) => {
+        const c = conf(l);
+        return H('div', { class: 'nm-tip-e' },
+          H('div', { class: `nm-tip-k nm-tk-${c}` }, NM_CONF[c]),
+          H('div', { class: 'nm-tip-h' }, who(l.a), yr(l.a), ' → ', who(l.c), yr(l.c)),
+          H('div', { class: 'nm-tip-b' }, str(l.basis)),
+          linkTarget(l) ? H('button', { type: 'button', class: 'nm-tip-go', onclick: () => { pinned = false; nmFocus(null); openLink(l); } }, linkTarget(l) + ' →') : null);
+      };
+      let parts, x, y;
+      if (f.arc) { parts = [entry(f.arc.l)]; x = f.arc.apex[0] + 12; y = f.arc.apex[1]; }
+      else {
+        const n = f.node;
+        const mine = links.filter((l) => l.c === n).concat(links.filter((l) => l.a === n));
+        parts = [H('div', { class: 'nm-tip-h nm-tip-top' }, who(n), str(n.years) ? H('span', { class: 'nm-tip-y' }, ' ' + euroDates(str(n.years))) : null)];
+        if (!n.person && str(n.note)) parts.push(H('div', { class: 'nm-tip-b' }, str(n.note)));
+        parts.push(...mine.map(entry));
+        x = dotX + 14; y = yOf(n);
+      }
+      tip.textContent = '';
+      tip.classList.add('nm-tip-pin');
+      put(tip, H('button', { type: 'button', class: 'nm-tip-x', 'aria-label': 'Close', onclick: () => { pinned = false; nmFocus(null); } }, '×'), ...parts);
+      placeTip(x, y);
     }
     function placeTip(x, y) {
       tip.hidden = false;

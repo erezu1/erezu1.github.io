@@ -1401,6 +1401,15 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
 .nm-tip-h { margin-top: 4px; font: 700 15px/1.3 var(--serif); color: var(--ink); }
 .nm-tip-b { margin-top: 4px; font: 400 13.5px/1.42 var(--serif); color: var(--dek); }
 .nm-tip-go { margin-top: 7px; font: 600 12px var(--sans); color: var(--link); }
+/* the pinned popup on touch screens: tappable names and records */
+.nm-tip.nm-tip-pin { pointer-events: auto; max-height: 60vh; overflow-y: auto; padding-right: 30px; }
+.nm-tip-e + .nm-tip-e, .nm-tip-top + .nm-tip-e { margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); }
+.nm-tip-top { margin-top: 0; font-size: 17px; }
+.nm-tip-y { font: 400 12px var(--sans); color: var(--ink3); }
+.nm-tip-p { all: unset; cursor: pointer; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.nm-tip-p:focus-visible, .nm-tip-go:focus-visible, .nm-tip-x:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+button.nm-tip-go { all: unset; display: block; margin-top: 7px; padding: 4px 0; font: 600 12.5px var(--sans); color: var(--link); cursor: pointer; }
+.nm-tip-x { all: unset; position: absolute; top: 4px; right: 6px; width: 28px; height: 28px; text-align: center; font: 400 20px/28px var(--sans); color: var(--ink2); cursor: pointer; }
 @media (max-width: 640px) {
   .nm-legend { gap: 5px 14px; font-size: 11.5px; }
   .nm-year { font-size: 10.5px; }
