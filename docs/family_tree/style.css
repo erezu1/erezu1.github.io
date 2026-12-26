@@ -1394,7 +1394,7 @@ body.panel-open .root-chip { max-width: calc(100% - var(--panel-w) - 36px); }
    beside it when there is room and wraps under it when there is not (truncating with …). */
 .masthead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; }
 .mh-main { flex: 1 1 auto; min-width: min(100%, 22rem); max-width: 46rem; }
-.mh-status { flex: 1 1 240px; min-width: 0; max-width: 520px; overflow: hidden; }
+.mh-status { flex: 1 1 240px; min-width: 0; max-width: 520px; }
 .masthead { min-width: 0; max-width: 100%; }
 @media (max-width: 640px) {
   .mh-main, .mh-status { flex-basis: 100%; max-width: 100%; }
