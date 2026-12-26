@@ -24,7 +24,8 @@
       "person": "markus_flur",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "iron"
     },
     {
      "person": "mojzesz_flur",
@@ -37,7 +38,8 @@
       "person": "mojzesz_flur",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "iron"
     },
     {
      "person": "rubin_frisch",
@@ -50,7 +52,8 @@
       "person": "rubin_frisch",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "liquor"
     },
     {
      "person": "abram_simcha_laks",
@@ -63,7 +66,8 @@
       "person": "abram_simcha_laks",
       "index": 2
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "eliyahu_kamp",
@@ -76,7 +80,8 @@
       "person": "eliyahu_kamp",
       "index": 3
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "inn"
     },
     {
      "person": "eliyahu_kamp",
@@ -89,7 +94,8 @@
       "person": "dvora_kamp",
       "index": 7
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "sprynca_urbach",
@@ -102,7 +108,8 @@
       "person": "sprynca_urbach",
       "index": 6
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "shop"
     },
     {
      "person": "jakob_fluhr",
@@ -115,7 +122,8 @@
       "person": "jakob_fluhr",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "iron"
     },
     {
      "person": "samuel_urbach",
@@ -128,7 +136,8 @@
       "person": "samuel_urbach",
       "index": 4
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "leib_hersch_friedman",
@@ -141,7 +150,8 @@
       "person": "leib_hersch_friedman",
       "index": 3
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "inn"
     },
     {
      "person": "azriel_yuta",
@@ -154,7 +164,8 @@
       "person": "azriel_yuta",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "vegetables"
     },
     {
      "person": "chaim_nachum_flor",
@@ -167,7 +178,8 @@
       "person": "chaim_nachum_flor",
       "index": 11
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "tea"
     },
     {
      "person": "chaim_nachum_flor",
@@ -180,7 +192,8 @@
       "person": "chaim_nachum_flor",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "reizel_urbach",
@@ -193,7 +206,8 @@
       "person": "chaja_estera_urbach",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "menachem_mendel_zinger",
@@ -206,7 +220,8 @@
       "person": "menachem_mendel_zinger",
       "index": 9
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "shmiel_f",
@@ -219,7 +234,8 @@
       "person": "shmiel_f",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "ledger"
     },
     {
      "person": "ben_zion_katz",
@@ -232,7 +248,8 @@
       "person": "ben_zion_katz",
       "index": 3
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "trade"
     },
     {
      "person": "markus_feiwel_urbach",
@@ -245,9 +262,11 @@
       "person": "markus_feiwel_urbach",
       "index": 3
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "shop"
     }
-   ]
+   ],
+   "icon": "trade"
   },
   {
    "id": "crafts",
@@ -261,7 +280,8 @@
      "place": "Kuzmino",
      "year": "",
      "evidence": null,
-     "basis": "note"
+     "basis": "note",
+     "icon": "farmer"
     },
     {
      "person": "shmuel_breshtz",
@@ -274,7 +294,8 @@
       "person": "shmuel_breshtz",
       "index": 2
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "waggoner"
     },
     {
      "person": "shimon_zinger",
@@ -287,7 +308,8 @@
       "person": "menachem_mendel_zinger",
       "index": 8
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "labour"
     },
     {
      "person": "chaim_nachum_flor",
@@ -300,7 +322,8 @@
       "person": "chaim_nachum_flor",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "factory"
     },
     {
      "person": "ephraim_farkas",
@@ -313,7 +336,8 @@
       "person": "ephraim_farkas",
       "index": 3
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "shoemaker"
     },
     {
      "person": "yuta_vilmos",
@@ -326,7 +350,8 @@
       "person": "yuta_vilmos",
       "index": 2
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "waggoner"
     },
     {
      "person": "markus_feiwel_urbach",
@@ -339,7 +364,8 @@
       "person": "markus_feiwel_urbach",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "diamond"
     },
     {
      "person": "shlomo_reuven",
@@ -352,7 +378,8 @@
       "person": "shlomo_reuven",
       "index": 9
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "diamond"
     },
     {
      "person": "yuta_dov",
@@ -365,7 +392,8 @@
       "person": "yuta_dov",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "shoemaker"
     },
     {
      "person": "yona_yuta",
@@ -375,7 +403,8 @@
      "place": "Ungvár",
      "year": "c. 1914",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "factory"
     },
     {
      "person": "zinger_brother_murdered",
@@ -388,7 +417,8 @@
       "person": "zinger_brother_murdered",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "brush"
     },
     {
      "person": "yosef_f",
@@ -398,7 +428,8 @@
      "place": "Munkács",
      "year": "before 1944",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "tailor"
     },
     {
      "person": "malci_feierberger",
@@ -411,9 +442,11 @@
       "person": "malci_feierberger",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "seamstress"
     }
-   ]
+   ],
+   "icon": "crafts"
   },
   {
    "id": "religion",
@@ -430,7 +463,8 @@
       "person": "mendel_laks",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "teacher"
     },
     {
      "person": "salomon_fingerhut",
@@ -443,7 +477,8 @@
       "person": "salomon_fingerhut",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "rabbi"
     },
     {
      "person": "ezryel_miodownik",
@@ -456,7 +491,8 @@
       "person": "ezryel_miodownik",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "cantor"
     },
     {
      "person": "shimon_zinger",
@@ -466,7 +502,8 @@
      "place": "Szczucin",
      "year": "",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "rabbi"
     },
     {
      "person": "shlomo_reuven",
@@ -479,7 +516,8 @@
       "person": "shlomo_reuven",
       "index": 5
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "talmud"
     },
     {
      "person": "shlomo_reuven",
@@ -489,7 +527,8 @@
      "place": "Galicia",
      "year": "c. 1930–1936",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "religious"
     },
     {
      "person": "zeev_flor",
@@ -502,7 +541,8 @@
       "person": "zeev_flor",
       "index": 4
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "rabbi"
     },
     {
      "person": "eliezer_katz",
@@ -512,9 +552,11 @@
      "place": "Riga",
      "year": "",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "rabbi"
     }
-   ]
+   ],
+   "icon": "religious"
   },
   {
    "id": "teaching",
@@ -528,7 +570,8 @@
      "place": "",
      "year": "",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "academic"
     },
     {
      "person": "eliezer_katz",
@@ -541,7 +584,8 @@
       "person": "eliezer_katz",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "teacher"
     },
     {
      "person": "rivka_ostroff",
@@ -554,7 +598,8 @@
       "person": "rivka_ostroff",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "academic"
     },
     {
      "person": "rivka_ostroff",
@@ -564,9 +609,11 @@
      "place": "Israel",
      "year": "after 1961",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "law"
     }
-   ]
+   ],
+   "icon": "teaching"
   },
   {
    "id": "law",
@@ -583,7 +630,8 @@
       "person": "israel_katz",
       "index": 4
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "lawyer"
     },
     {
      "person": "rivka_ostroff",
@@ -596,7 +644,8 @@
       "person": "rivka_ostroff",
       "index": 8
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "lawyer"
     },
     {
      "person": "farkas_piroska",
@@ -606,7 +655,8 @@
      "place": "Budapest",
      "year": "",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "accountant"
     },
     {
      "person": "ostroff_morris",
@@ -619,9 +669,11 @@
       "person": "ostroff_morris",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "engineer"
     }
-   ]
+   ],
+   "icon": "law"
   },
   {
    "id": "military",
@@ -635,7 +687,8 @@
      "place": "",
      "year": "1916–1918",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "military"
     },
     {
      "person": "ostroff_morris",
@@ -648,9 +701,11 @@
       "person": "ostroff_morris",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "military"
     }
-   ]
+   ],
+   "icon": "military"
   },
   {
    "id": "arts",
@@ -664,9 +719,11 @@
      "place": "Johannesburg",
      "year": "before 1961",
      "evidence": null,
-     "basis": "family"
+     "basis": "family",
+     "icon": "ballet"
     }
-   ]
+   ],
+   "icon": "arts"
   },
   {
    "id": "home",
@@ -683,7 +740,8 @@
       "person": "roza_markovich",
       "index": 1
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "home"
     },
     {
      "person": "rachel_yankelovich",
@@ -696,9 +754,11 @@
       "person": "rachel_yankelovich",
       "index": 0
      },
-     "basis": "record"
+     "basis": "record",
+     "icon": "home"
     }
-   ]
+   ],
+   "icon": "home"
   }
  ]
 }
