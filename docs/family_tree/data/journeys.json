@@ -1,0 +1,431 @@
+{
+ "title": "Where they went",
+ "intro": "Over the Carpathians to Munkács, from Tarnów to the diamond workshops of Antwerp, a ship from Venice to Haifa: the roads some of the family took.",
+ "generated": "2026-12-28",
+ "journeys": [
+  {
+   "person": "ruchel_friedman",
+   "people": [
+    {
+     "id": "ruchel_friedman",
+     "name": "Ruchel"
+    },
+    {
+     "id": "shmiel_f",
+     "name": "Shmiel"
+    },
+    {
+     "id": "shifra_schwimmer",
+     "name": "Shifra"
+    },
+    {
+     "id": "yosef_f",
+     "name": "Yosef"
+    }
+   ],
+   "name": "Yosef Friedman’s roots: from Galicia to Munkács",
+   "years": "c. 1848–1913",
+   "story": "Both of Yosef’s roots were in Galicia, the Austrian province whose eastern half is now western Ukraine, and both ran over the Carpathians to Munkács: his grandmother Ruchel left Stryj for Kis Szolyva, where her husband kept the inn, and her son Shmiel went down the valley to Munkács; his mother Shifra came from Czepiele near Brody. Yosef was born in Munkács in 1913.",
+   "stops": [
+    {
+     "place": "stryj",
+     "label": "Stryj",
+     "country": "Ukraine",
+     "lat": 49.261,
+     "lon": 23.851,
+     "date": "c. 1848",
+     "note": "Ruchel born",
+     "evidence": {
+      "person": "ruchel_friedman",
+      "index": 2
+     },
+     "tag": "Ruchel"
+    },
+    {
+     "place": "kis_szolyva",
+     "label": "Kis Szolyva",
+     "country": "Ukraine",
+     "lat": 48.69,
+     "lon": 23.12,
+     "date": "1872–78",
+     "note": "Her sons born; her husband the village innkeeper",
+     "evidence": {
+      "person": "ruchel_friedman",
+      "index": 3
+     },
+     "tag": "Ruchel"
+    },
+    {
+     "place": "munkacs",
+     "label": "Munkács",
+     "country": "Ukraine",
+     "lat": 48.4392,
+     "lon": 22.7178,
+     "date": "1905–16",
+     "note": "Shmiel and Shifra’s children born here, Yosef in 1913; civil marriage 1916",
+     "evidence": {
+      "person": "yosef_f",
+      "index": 0
+     },
+     "tag": "Shmiel · Shifra · Yosef"
+    }
+   ],
+   "labels": [
+    [
+     "POLAND",
+     21.4,
+     49.58,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     25.4,
+     49.15,
+     "c"
+    ],
+    [
+     "SLOVAKIA",
+     20.2,
+     48.75,
+     "c"
+    ],
+    [
+     "HUNGARY",
+     21.3,
+     48.12,
+     "c"
+    ],
+    [
+     "ROMANIA",
+     24.9,
+     47.85,
+     "c"
+    ],
+    [
+     "Carpathians",
+     24.35,
+     48.55,
+     "m"
+    ]
+   ],
+   "title": "Yosef Friedman’s roots: from Galicia to Munkács",
+   "join": {
+    "to": 2,
+    "stops": [
+     {
+      "place": "czepiele",
+      "label": "Czepiele",
+      "country": "Ukraine",
+      "lat": 49.88,
+      "lon": 25.02,
+      "date": "1880",
+      "note": "Shifra born, daughter of Jozsef and Golde Rifke Schwartz",
+      "evidence": {
+       "person": "shifra_schwimmer",
+       "index": 4
+      },
+      "tag": "Shifra"
+     }
+    ]
+   }
+  },
+  {
+   "person": "frida",
+   "people": [
+    {
+     "id": "frida",
+     "name": "Frida Zinger"
+    },
+    {
+     "id": "jacob",
+     "name": "Yaakov Urbach"
+    }
+   ],
+   "name": "Frida Zinger and Yaakov Urbach",
+   "years": "Mother and son",
+   "story": "Born in Szczucin, Frida married into Bolechów, where Yaakov was born; mother and son lived out the war on the Syr Darya in Kazakhstan, came back to Poland, and sailed from Venice to Haifa on the Galila in July 1950.",
+   "stops": [
+    {
+     "place": "szczucin",
+     "label": "Szczucin",
+     "country": "Poland",
+     "lat": 50.3093,
+     "lon": 21.0747,
+     "date": "1904",
+     "note": "Frida born, house no. 145",
+     "evidence": {
+      "person": "frida",
+      "index": 9
+     }
+    },
+    {
+     "place": "bolechow",
+     "label": "Bolechów",
+     "country": "Ukraine",
+     "lat": 49.0667,
+     "lon": 23.85,
+     "date": "1936–40",
+     "note": "Married Shlomo Reuven Urbach; Yaakov born 1937",
+     "evidence": {
+      "person": "jacob",
+      "index": 2
+     }
+    },
+    {
+     "place": "dzhusaly",
+     "label": "Dzhusaly",
+     "country": "Kazakhstan",
+     "lat": 45.4883,
+     "lon": 64.0786,
+     "date": "1942–46",
+     "note": "She sold soap and sardines; he learned Hebrew from the Kuliks",
+     "evidence": {
+      "person": "frida",
+      "index": 2
+     }
+    },
+    {
+     "place": "zabkowice",
+     "label": "Ząbkowice",
+     "country": "Poland",
+     "lat": 50.5897,
+     "lon": 16.8128,
+     "date": "1946–50",
+     "note": "Back in Poland; Frida married Yehoshua Oksenfeld, 1947",
+     "evidence": {
+      "person": "jacob",
+      "index": 2
+     }
+    },
+    {
+     "place": "venice",
+     "label": "Venice",
+     "country": "Italy",
+     "lat": 45.4408,
+     "lon": 12.3155,
+     "date": "1950",
+     "note": "By train across Czechoslovakia and Austria to the port",
+     "evidence": {
+      "person": "jacob",
+      "index": 3
+     }
+    },
+    {
+     "place": "haifa",
+     "label": "Haifa",
+     "country": "Israel",
+     "lat": 32.794,
+     "lon": 34.9896,
+     "date": "1950",
+     "note": "Landed from the Galila, 6 July",
+     "evidence": {
+      "person": "frida",
+      "index": 3
+     },
+     "cluster": "Haifa · Netanya"
+    },
+    {
+     "place": "netanya",
+     "label": "Netanya",
+     "country": "Israel",
+     "lat": 32.3215,
+     "lon": 34.8532,
+     "date": "c. 1952",
+     "note": "Yaakov’s home after two years at Beit Lid",
+     "evidence": {
+      "person": "jacob",
+      "index": 4
+     },
+     "cluster": "Haifa · Netanya"
+    }
+   ],
+   "labels": [
+    [
+     "POLAND",
+     19.6,
+     52.4,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     31.0,
+     49.0,
+     "c"
+    ],
+    [
+     "KAZAKHSTAN",
+     60.0,
+     48.6,
+     "c"
+    ],
+    [
+     "ITALY",
+     12.6,
+     42.6,
+     "c"
+    ],
+    [
+     "TURKEY",
+     33.5,
+     39.2,
+     "c"
+    ],
+    [
+     "Black Sea",
+     34.5,
+     43.3,
+     "w"
+    ],
+    [
+     "Caspian",
+     50.6,
+     42.0,
+     "w"
+    ]
+   ]
+  },
+  {
+   "person": "markus_flur",
+   "people": [
+    {
+     "id": "markus_flur",
+     "name": "Markus"
+    },
+    {
+     "id": "jakob_fluhr",
+     "name": "Jakób"
+    },
+    {
+     "id": "chaim_nachum_flor",
+     "name": "Nuchem"
+    },
+    {
+     "id": "zeev_flor",
+     "name": "Zeev"
+    }
+   ],
+   "name": "Where the Flur name travelled",
+   "years": "c. 1772–1940",
+   "story": "The Flur name runs from an iron-trading family of Tarnów to Jakób, an iron dealer in Bochnia and possibly of the same family, and to his son Nuchem in Kraków, whose children were registered as Urbachs; two of them signed in the Low Countries as “Urbach recte Fluhr”, and the youngest, Zeev, still went by Flor.",
+   "stops": [
+    {
+     "place": "tarnow",
+     "label": "Tarnów",
+     "country": "Poland",
+     "lat": 50.0121,
+     "lon": 20.9858,
+     "date": "1833–88",
+     "note": "Markus and his son Mojżesz, iron-goods merchants, of house 73",
+     "evidence": {
+      "person": "markus_flur",
+      "index": 0
+     },
+     "tag": "Markus · Mojżesz"
+    },
+    {
+     "place": "bochnia",
+     "label": "Bochnia",
+     "country": "Poland",
+     "lat": 49.969,
+     "lon": 20.43,
+     "date": "1870–89",
+     "note": "Jakób, iron dealer, possibly Mojżesz’s son; Nuchem born 1870",
+     "evidence": {
+      "person": "jakob_fluhr",
+      "index": 5
+     },
+     "tag": "Jakób"
+    },
+    {
+     "place": "krakow",
+     "label": "Kraków",
+     "country": "Poland",
+     "lat": 50.0614,
+     "lon": 19.9366,
+     "date": "1895–1930",
+     "note": "Nuchem, a tea dealer; his children registered under their mother’s name, Urbach",
+     "evidence": {
+      "person": "chaim_nachum_flor",
+      "index": 3
+     },
+     "tag": "Nuchem"
+    },
+    {
+     "place": "bolechow",
+     "label": "Bolechów",
+     "country": "Ukraine",
+     "lat": 49.0667,
+     "lon": 23.85,
+     "date": "1939–40",
+     "note": "A refugee from the German zone, with his wife and daughter",
+     "evidence": {
+      "person": "zeev_flor",
+      "index": 3
+     },
+     "tag": "Zeev"
+    }
+   ],
+   "labels": [
+    [
+     "NETHERLANDS",
+     5.6,
+     52.75,
+     "c"
+    ],
+    [
+     "GERMANY",
+     10.4,
+     51.2,
+     "c"
+    ],
+    [
+     "POLAND",
+     19.4,
+     52.4,
+     "c"
+    ],
+    [
+     "UKRAINE",
+     26.5,
+     49.6,
+     "c"
+    ]
+   ],
+   "title": "Where the Flur name travelled",
+   "group": "surname",
+   "branch": {
+    "from": 2,
+    "stops": [
+     {
+      "place": "antwerp",
+      "label": "Antwerp",
+      "country": "Belgium",
+      "lat": 51.2194,
+      "lon": 4.4025,
+      "date": "by 1915",
+      "note": "Nuchem’s sons in the diamond trade",
+      "evidence": {
+       "person": "shlomo_reuven",
+       "index": 5
+      },
+      "tag": "Shlomo Reuven · Markus"
+     },
+     {
+      "place": "amsterdam",
+      "label": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3676,
+      "lon": 4.9041,
+      "date": "1915–17",
+      "note": "Registered as “Urbach recte Fluhr”: Urbach, properly Fluhr",
+      "evidence": {
+       "person": "shlomo_reuven",
+       "index": 5
+      },
+      "tag": "Shlomo Reuven · Markus"
+     }
+    ]
+   }
+  }
+ ]
+}

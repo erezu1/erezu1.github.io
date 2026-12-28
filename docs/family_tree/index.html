@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>The Urbach Family Tree</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=cfb6ac2e53">
+</head>
+<body>
+  <header class="masthead">
+    <div class="mh-main">
+      <a id="home-link" href="./#view=full" title="Back to the main view"><h1 id="title">The Urbach Family Tree</h1></a>
+      <p class="dek" id="dek"></p>
+    </div>
+    <div class="mh-status">
+      <button type="button" class="status" id="status" aria-controls="log" aria-label="Live research status: open the research log">
+        <span class="live-tag" aria-hidden="true"><i class="dot"></i><span class="live-word">Live</span></span>
+        <span class="status-text" id="status-text">Connecting&hellip;</span>
+      </button>
+      <div class="updated" id="updated"></div>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <aside class="rail" id="rail" aria-label="Overview and research log">
+      <button class="rail-toggle" id="log-toggle" type="button" aria-expanded="true" title="Show / hide the overview and research log (L)">
+        <span class="chev" aria-hidden="true"></span><span class="rail-toggle-text">Overview &amp; log</span>
+      </button>
+      <div class="rail-body">
+        <section class="r-sec">
+          <div class="tiles" id="tiles"></div>
+        </section>
+        <section class="r-sec">
+          <h2 class="r-title">How far back each line goes</h2>
+          <div class="lines" id="lines"></div>
+        </section>
+        <section class="r-sec r-log" id="log">
+          <h2 class="r-title">Research log <span class="log-count" id="log-count"></span></h2>
+          <ol class="log-list" id="log-list"></ol>
+        </section>
+      </div>
+    </aside>
+
+    <div class="canvas" id="canvas">
+      <div class="toolbar" role="toolbar" aria-label="Chart controls">
+        <div class="seg" role="group" aria-label="View">
+          <button type="button" id="view-full" aria-pressed="false" title="Tree: everyone, on equal footing (T). A person's own tree opens from their card.">Tree</button>
+          <button type="button" id="view-map" aria-pressed="false" title="Map of the places in the family's records (M)">Map</button>
+          <button type="button" id="view-records" aria-pressed="false" title="Records: every document the tree cites, in one list" hidden>Records</button>
+          <button type="button" id="view-highlights" aria-pressed="false" title="Highlights: the most striking records and discoveries (H)" aria-label="Highlights" hidden><svg class="hl-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8l1.85 3.95 4.3.5-3.18 2.95.85 4.25L8 11.3l-3.82 2.15.85-4.25L1.85 6.25l4.3-.5z"/></svg><span class="hl-lbl">Highlights</span></button>
+        </div>
+        <div class="line-legend" id="line-legend" aria-label="Family lines"></div>
+        <div class="tb-spacer"></div>
+        <div class="search" id="search">
+          <button type="button" class="tb-btn search-btn" id="search-open" aria-label="Search names and places" title="Search names and places (/)" aria-expanded="false" aria-controls="search-box"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.6 3.6"/></svg></button>
+          <div class="search-box" id="search-box">
+            <svg class="search-ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.6 3.6"/></svg>
+            <input type="text" id="search-input" class="search-input" placeholder="Search names, places" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"
+              role="combobox" aria-label="Search names and places" aria-autocomplete="list" aria-expanded="false" aria-controls="search-list" aria-keyshortcuts="/">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <button type="button" class="search-close" id="search-close" aria-label="Close search"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+            <ul class="search-list" id="search-list" role="listbox" aria-label="Search results" hidden></ul>
+          </div>
+          <div class="sr-only" id="search-status" role="status" aria-live="polite"></div>
+        </div>
+        <button type="button" id="relatives" class="tb-btn toggle" title="Show siblings and spouses (R)" aria-pressed="true">Relatives</button>
+        <div class="zoom" role="group" aria-label="Zoom">
+          <button type="button" id="zoom-out" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 16 16"><path d="M3.5 8h9"/></svg></button>
+          <button type="button" id="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 16 16"><path d="M3.5 8h9M8 3.5v9"/></svg></button>
+          <button type="button" id="fit" class="fit" title="Fit the whole tree (F)">Fit</button>
+        </div>
+      </div>
+
+      <div class="gen-labels" id="gen-labels" aria-hidden="true"></div>
+      <div class="root-chip" id="root-chip" role="group" aria-label="Whose tree is shown" hidden></div>
+
+      <svg id="chart" class="chart" role="img" aria-label="Family tree chart">
+        <defs>
+          <clipPath id="clip-circle" clipPathUnits="objectBoundingBox"><circle cx="0.5" cy="0.5" r="0.5"/></clipPath>
+        </defs>
+        <g id="viewport">
+          <g id="links"></g>
+          <g id="nodes"></g>
+          <g id="fan"></g>
+        </g>
+      </svg>
+
+      <svg id="map" class="map" role="group" aria-label="Map of places linked to the family">
+        <defs>
+          <marker id="m-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M1.5 1.8L8.5 5L1.5 8.2"/></marker>
+        </defs>
+        <g id="map-land"></g>
+        <g id="map-over"></g>
+      </svg>
+      <div class="map-ui" id="map-ui">
+        <div class="map-journey" id="map-journey" hidden></div>
+        <div class="map-extent" role="group" aria-label="Map extent">
+          <button type="button" data-extent="europe" aria-pressed="true" title="Europe and Israel">Europe</button>
+          <button type="button" data-extent="all" aria-pressed="false" title="Every place on record, from New York to Novosibirsk and Johannesburg">All places</button>
+        </div>
+        <div class="map-size" id="map-size"></div>
+        <div class="map-credit">Basemap: Natural Earth</div>
+      </div>
+
+      <div class="hl" id="hl" role="region" aria-label="Highlights" hidden></div>
+
+      <div class="empty" id="empty">Waiting for the first records&hellip;</div>
+
+      <div class="crumbs" id="crumbs" hidden></div>
+
+      <div class="legend" id="legend" aria-label="Legend">
+        <span class="lg-head">Confidence</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-confirmed" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Confirmed</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-probable" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Probable</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-possible" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Possible</span>
+        <span class="legend-item"><svg width="20" height="12"><rect class="lg conf-hypothesis" x="1" y="1" width="18" height="10" rx="1.5"/></svg>Hypothesis</span>
+        <span class="legend-sep"></span>
+        <span class="legend-item"><svg width="12" height="10"><rect class="lg-bar on" x="0" y="6" width="2.5" height="4"/><rect class="lg-bar on" x="4" y="3" width="2.5" height="7"/><rect class="lg-bar on" x="8" y="0" width="2.5" height="10"/></svg>Strength of best record</span>
+        <span class="legend-item"><svg width="10" height="12"><path class="lg-page" d="M0.5 0.5h5.5l3 3v8h-8.5z M6 0.5v3h3"/></svg>Documents &amp; photos</span>
+      </div>
+    </div>
+  </main>
+
+  <aside class="panel" id="panel" aria-hidden="true">
+    <button type="button" class="panel-close" id="panel-close" aria-label="Close">&times;</button>
+    <div class="sheet-head" id="sheet-head">
+      <div class="panel-grip" aria-hidden="true"></div>
+      <div class="sheet-title" id="sheet-title" aria-hidden="true"><span class="sheet-kicker" id="sheet-kicker"></span><span class="sheet-name" id="sheet-name"></span></div>
+    </div>
+    <div class="panel-body" id="panel-body"></div>
+  </aside>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <script src="app.js?v=cfb6ac2e53"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>What happened to them · The Urbach Family Tree</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    :root {
+      --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+      --bg: #ffffff; --ink: #121212; --ink2: #5c5c5c; --ink3: #8b8b8b; --dek: #363636;
+      --line: #e4e4e4; --line2: #c9c9c9; --paper: #f3f3f1; --link: #1f5c99;
+      --doc: #2f7d4f; --prob: #b7791f; --rep: #b0533c; --open: #6f6f6f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121212; --ink: #ececec; --ink2: #a9a9a9; --ink3: #7c7c7c; --dek: #d2d2d2;
+        --line: #2c2c2c; --line2: #474747; --paper: #1d1d1d; --link: #8cb8ef;
+        --doc: #5fb883; --prob: #e0a84a; --rep: #e07e66; --open: #9a9a9a; }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 18px/1.6 var(--serif); }
+    a { color: inherit; text-decoration: underline; text-decoration-color: var(--line2); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--link); text-decoration-color: currentColor; }
+    nav.toc a, .masthead a { text-decoration: none; }
+
+    .masthead { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px;
+      padding: 18px 32px 14px; border-bottom: 1px solid var(--ink); }
+    .masthead h1 { margin: 0; font: 700 26px/1.1 var(--serif); letter-spacing: -0.01em; color: var(--ink); }
+    .masthead a:hover { text-decoration: none; }
+    .masthead .back { font: 500 13px/1 var(--sans); color: var(--ink2); white-space: nowrap; }
+
+    article { max-width: 720px; margin: 0 auto; padding: 36px 24px 80px; }
+    .kicker { font: 700 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); margin: 0 0 12px; }
+    h2.title { font: 700 40px/1.12 var(--serif); letter-spacing: -0.015em; margin: 0 0 14px; }
+    .dek { font: 400 21px/1.45 var(--serif); color: var(--dek); margin: 0 0 18px; }
+    .byline { font: 400 13px/1.5 var(--sans); color: var(--ink2); padding-bottom: 22px; border-bottom: 1px solid var(--line); margin-bottom: 26px; }
+
+    nav.toc { font: 400 15px/1.5 var(--sans); background: var(--paper); padding: 16px 20px; margin: 0 0 34px; }
+    nav.toc b { display: block; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--ink2); margin-bottom: 6px; }
+    nav.toc ol { margin: 0; padding-left: 20px; }
+    nav.toc li { margin: 3px 0; }
+    nav.toc .v { font-size: 12px; margin-left: 6px; }
+
+    h3.part { font: 700 13px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink2);
+      border-top: 3px solid var(--ink); padding-top: 12px; margin: 56px 0 6px; }
+    h2.family { font: 700 32px/1.15 var(--serif); margin: 4px 0 16px; }
+    .bg { color: var(--dek); }
+    .bg h4 { font: 700 15px/1.3 var(--sans); margin: 22px 0 4px; color: var(--ink); }
+
+    section.person { border-top: 1px solid var(--line2); margin-top: 44px; padding-top: 22px; }
+    section.person h2 { font: 700 28px/1.2 var(--serif); margin: 0 0 4px; }
+    .meta { font: 400 14px/1.5 var(--sans); color: var(--ink2); margin: 0 0 14px; }
+    .meta a { color: var(--ink2); }
+    .verdict { font: 400 16px/1.5 var(--sans); border-left: 4px solid var(--open); background: var(--paper); padding: 12px 16px; margin: 0 0 20px; }
+    .verdict b.lbl { display: block; font: 700 11px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+    .v-doc { border-color: var(--doc); } .v-doc b.lbl, .tag.v-doc { color: var(--doc); }
+    .v-prob { border-color: var(--prob); } .v-prob b.lbl, .tag.v-prob { color: var(--prob); }
+    .v-rep { border-color: var(--rep); } .v-rep b.lbl, .tag.v-rep { color: var(--rep); }
+    .v-open { border-color: var(--open); } .v-open b.lbl, .tag.v-open { color: var(--open); }
+    .tag { font: 700 11px/1 var(--sans); letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; }
+
+    section.person h4 { font: 700 13px/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink2); margin: 24px 0 6px; }
+    ul.ev { list-style: none; padding: 0; margin: 0; }
+    ul.ev > li { position: relative; padding: 0 0 12px 18px; }
+    ul.ev > li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 7px; height: 7px; border-radius: 50%; background: var(--ink3); }
+    ul.ev.no > li::before { background: none; border: 1.5px solid var(--ink3); width: 5px; height: 5px; }
+    .src { display: block; font: 400 13px/1.45 var(--sans); color: var(--ink2); margin-top: 2px; }
+
+    figure { margin: 14px 0 20px; }
+    figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); background: #fff; cursor: zoom-in; }
+    figcaption { font: 400 13px/1.45 var(--sans); color: var(--ink2); margin-top: 6px; }
+
+    .legend { font: 400 14px/1.6 var(--sans); color: var(--ink2); margin: 0 0 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .legend span { display: inline-block; margin-right: 14px; }
+    .note { font: italic 400 16px/1.55 var(--serif); color: var(--ink2); }
+    footer { font: 400 13px/1.5 var(--sans); color: var(--ink2); border-top: 1px solid var(--line); margin-top: 60px; padding-top: 16px; }
+
+    #lb { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: none; align-items: center; justify-content: center; z-index: 10; cursor: zoom-out; padding: 16px; }
+    #lb.on { display: flex; }
+    #lb img { max-width: 100%; max-height: 100%; background: #fff; }
+
+    @media (max-width: 640px) {
+      body { font-size: 17px; }
+      .masthead { padding: 12px 16px 10px; }
+      .masthead h1 { font-size: 21px; }
+      article { padding: 24px 16px 60px; }
+      h2.title { font-size: 30px; }
+      .dek { font-size: 18px; }
+      h2.family { font-size: 26px; }
+      section.person h2 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <a href="./#view=full"><h1>The Urbach Family Tree</h1></a>
+    <a class="back" href="./#view=full">← Back to the tree</a>
+  </header>
+
+  <article>
+    <p class="kicker">Research report · December 2026</p>
+    <h2 class="title">What happened to them</h2>
+    <p class="dek">The fates of seven Holocaust victims from Ungvár and Munkács, traced through camp registers, civil records and testimony: what the records show, what they rule out, and what is still open.</p>
+
+    <p class="legend">
+      <span><b class="tag v-doc">Documented</b> a contemporary record says it</span>
+      <span><b class="tag v-prob">Probable</b> records point to it, one link unproven</span>
+      <span><b class="tag v-rep">Family account</b> only testimony</span>
+    </p>
+
+    <nav class="toc" aria-label="Contents">
+      <b>Contents</b>
+      <ol>
+        <li><a href="#yuta">The Yuta family of Ungvár</a>
+          <ol>
+            <li><a href="#vilmos">Vilmos</a><span class="v tag v-doc">Documented</span></li>
+            <li><a href="#dov">Dov (Bernát)</a><span class="v tag v-prob">Probable</span></li>
+            <li><a href="#chana">Chana (Háni)</a><span class="v tag v-rep">Family account</span></li>
+            <li><a href="#mina">Mina</a><span class="v tag v-prob">Probable</span></li>
+          </ol></li>
+        <li><a href="#farkas">The Farkas family of Munkács</a>
+          <ol>
+            <li><a href="#etta">Etta (Etelka)</a><span class="v tag v-prob">Probable</span></li>
+            <li><a href="#lajos">Lajos</a><span class="v tag v-rep">Family account</span></li>
+            <li><a href="#ignac">Ignác</a><span class="v tag v-rep">Family account</span></li>
+          </ol></li>
+        <li><a href="#lessons">What we learned, and what is left to try</a></li>
+      </ol>
+    </nav>
+
+    <p>Most of what the family knew came from <b>Pages of Testimony</b>, the forms survivors filed at Yad Vashem from the 1950s on, naming relatives who did not return. They are precious, but they were written years later, often by people who had been separated from the person they describe. Twice in this research the records showed a Page to be wrong in an important way: Vilmos did not die in Auschwitz in 1944 but in Ebensee in January 1945, and Etta did not die in Auschwitz but in Balf in March 1945. For the Yutas there is a likely reason. Four of their Pages, for Dov, Vilmos, Chana and Mina, were filed in 1957 by Dov's daughter <a href="./#view=full&amp;person=dov_daughter_yehudit">Irén (Yehudit Noiman)</a>, who had left Budapest alone on the Kasztner train in June 1944 and was apart from her family for the rest of the war. She would have known they were deported, but probably not where each of them died. So a Page on its own is treated here as the family's account, not as proof.</p>
+
+    <!-- ========================= YUTA ========================= -->
+    <h3 class="part" id="yuta">Part one</h3>
+    <h2 class="family">The Yuta family of Ungvár</h2>
+    <div class="bg">
+      <p><a href="./#view=full&person=azriel_yuta">Azriel (Izrael) Jotta</a>, a Galician-born Jew, and <a href="./#view=full&person=leah_klein">Leah (Léni) née Klein</a> of Ungvár raised their children in a poor, religious household at Kapos utca (Kapušanská) 27 in <a href="./#view=map&amp;place=ungvar">Ungvár</a>, today Uzhhorod in Ukraine. The civil records spell the name <i>Jotta</i>; the family wrote יוטה. Both parents died before the war, Leah in 1932 and Azriel in 1934. <a href="./#view=full&person=yuta_regina">Regina</a> had emigrated to New York in 1921, and <a href="./#view=full&person=yona_yuta">Yona</a> survived Auschwitz and <a href="./#view=map&amp;place=stutthof">Stutthof</a>. Four siblings remained.</p>
+      <h4>The background</h4>
+      <p>Ungvár belonged to Czechoslovakia from 1919 and was annexed by Hungary in November 1938. In the summer of 1941 Hungary expelled from the region the Jews it regarded as foreign, mostly families counted as Polish, and drove them across the border into occupied eastern Galicia and Ukraine; on 27–28 August 1941 about 23,600 Jews were shot near Kamianets-Podilskyi, most of them these deportees. After Germany occupied Hungary in March 1944, the Jews of Ungvár were confined in a ghetto in the town's brickyard and timber yard in April and deported to Auschwitz in the second half of May 1944. Men and women judged fit for work were sent on to labour camps in Germany and Austria; most others were murdered on arrival.</p>
+    </div>
+
+    <!-- VILMOS -->
+    <section class="person" id="vilmos">
+      <h2>Vilmos Yuta</h2>
+      <p class="meta">ווילמוש יוטה · Vilmos Jotta, Wolf Juta · born 15 October 1893, Ungvár · <a href="./#view=full&person=yuta_vilmos">open his card</a></p>
+      <div class="verdict v-doc"><b class="lbl">Verdict: documented</b>Died at <a href="./#view=map&amp;place=ebensee">Ebensee</a>, a sub-camp of <a href="./#view=map&amp;place=mauthausen">Mauthausen</a> in Austria, on 6 January 1945, together with his sons Miklós and Zoltán.</div>
+
+      <h4>What the family believed</h4>
+      <p>His two Pages of Testimony say he died in 1944, one in Uzhhorod and the other in Auschwitz, after the Ungvár ghetto.</p>
+
+      <h4>What the records show</h4>
+      <ul class="ev">
+        <li>On 8 June 1944 the Mauthausen register lists prisoner 69999, Jotta Vilmos, born 15.10.93, beside his son 69998, <a href="./#view=full&amp;person=vilmos_son_miklos">Jotta Miklós</a>, born 6.1.24. They had been selected for work at Auschwitz and sent on.<span class="src"><a href="./#record=register-of-prisoner-numbers-8-june-1944-p-176">Mauthausen register of prisoner numbers, 8 June 1944, p. 176 (Yad Vashem 13885735)</a></span></li>
+        <li>The Ebensee camp hospital card for U 69999 records his admission on 18 December 1944 and his death on 6 January 1945.<span class="src"><a href="./#record=ebensee-mauthausen-sub-camp-prisoners-hospital-card-u-69999">Ebensee prisoners' hospital card (Yad Vashem 7578919)</a></span></li>
+        <li>The Mauthausen Memorial's Room of Names and the Hungarian Holocaust Memorial Center both list Vilmos, Miklós and Zoltán Jotta of Uzhhorod as dead at Ebensee.<span class="src"><a href="./#record=room-of-names">Mauthausen Memorial, Room of Names</a> · <a href="./#record=victims-database-jotta-vilmos">Hungarian Holocaust Memorial Center</a></span></li>
+        <li>His daughters <a href="./#view=full&amp;person=vilmos_daughter_flora">Flora</a> and Ibolya survived Auschwitz and Stutthof.</li>
+      </ul>
+      <figure><img src="media/archives/mauthausen_numbers_list_p176_8jun1944_vilmos_miklos_marked.jpg" alt="Mauthausen register entries for Vilmos and Miklós Jotta" loading="lazy"><figcaption>Mauthausen register, 8 June 1944: 69999 Jotta Vilmos and 69998 Jotta Miklós.</figcaption></figure>
+      <figure><img src="media/archives/vilmos_jotta_ebensee_hospital_card_front_marked.jpg" alt="Ebensee hospital card of Vilmos Jotta" loading="lazy"><figcaption>Ebensee camp hospital card: U 69999, Jotta Vilmos, born 15.10.93.</figcaption></figure>
+
+      <h4>Still to check</h4>
+      <ul class="ev no">
+        <li>The Arolsen index lists post-war papers for a Rosalie Jotta née Katz together with "Wilhelm" Jotta. If she is his wife Róza, she survived the war. The file has not been opened.</li>
+      </ul>
+    </section>
+
+    <!-- DOV -->
+    <section class="person" id="dov">
+      <h2>Dov (Bernát) Yuta</h2>
+      <p class="meta">דוב יוטה · civil name Bernát Jotta, also Béla · born 1898, Ungvár · shoemaker · <a href="./#view=full&person=yuta_dov">open his card</a></p>
+      <div class="verdict v-prob"><b class="lbl">Verdict: probable, close to certain</b>Died at <a href="./#view=map&amp;place=flossenburg">Flossenbürg</a> concentration camp in Bavaria on 11 March 1945, after <a href="./#view=map&amp;place=auschwitz">Auschwitz</a> and Gross-Rosen.</div>
+
+      <h4>What the family believed</h4>
+      <p>His children's Pages of Testimony say he was killed at Auschwitz in 1944. They give his birth year as 1902 and 1877.</p>
+
+      <h4>What the records show</h4>
+      <ul class="ev">
+        <li>He married Regina (Rezin) Ebert in Ungvár in 1920.<span class="src"><a href="./#record=uzhhorod-civil-marriage-index-1920-1930-jotta-bernath-ebert">Uzhhorod civil marriage index 1920–30, no. 214/1920 (FamilySearch)</a></span></li>
+        <li>On his son's birth entry of November 1924 he is "Jotta Bernard, shoemaker, aged 26", so he was born in 1897 or 1898, not 1902.<span class="src"><a href="./#record=uzhhorod-civil-birth-register-may-1923-sep-1925-familysearch-3">Uzhhorod births 1924, no. 692 (FamilySearch DGS 124519683, image 408)</a></span></li>
+        <li>The Flossenbürg prisoner number book lists 83091, Jotta Béla, born 19 May 1898, Hungarian Jew, died 11 March 1945. The next number, 83092, is Jotta Lajos, born 1928, who survived. Both arrived on the same transport from Gross-Rosen on 25 February 1945.<span class="src"><a href="./#record=kz-flossenburg-prisoner-number-book-nos-83076-83094">Flossenbürg prisoner number book (Arolsen Archives 1.1.8.1)</a> · <a href="./#record=book-of-the-dead-bela-jotta-prisoner-83091">Flossenbürg Book of the Dead</a></span></li>
+        <li>That Lajos is Dov's son: his 1945 survivor registration in Budapest gives his mother as Regina Ebert.<span class="src"><a href="./#view=full&person=dov_son_lajos">Lajos's card</a></span></li>
+      </ul>
+      <figure><img src="media/archives/flossenburg_numberbook_83091_bela_83092_lajos_jotta_marked.png" alt="Flossenbürg number book entries for Béla and Lajos Jotta" loading="lazy"><figcaption>Flossenbürg prisoner number book: 83091 Jotta Béla (born 19.5.98, died 11.3.45) and 83092 Jotta Lajos.</figcaption></figure>
+      <figure><img src="media/archives/uzhhorod_births_1924_no692_parents_jotta_bernard_26_ebert_rezin_marked.png" alt="Uzhhorod 1924 birth entry showing the parents Jotta Bernard and Ebert Rezin" loading="lazy"><figcaption>Uzhhorod births 1924, no. 692: the parents, Jotta Bernard, shoemaker, aged 26, and Ebert Rezin.</figcaption></figure>
+
+      <h4>Ruled out</h4>
+      <ul class="ev no">
+        <li><b>That he survived.</b> A 1949 Arolsen list has "Jotta Bernát, 1898, and family, Ungvár". It is one of the UN lists of people living in Hungary in 1943–46, a register of family heads, not of survivors. Its page was compared with the Kasztner-train passenger list: Bernát, Regina and their sons are not on the train, and most other names on that page are not either.<span class="src"><a href="./#record=arolsen-archives-3-1-1-3-registration-of-liberated-former">Arolsen 3.1.1.3, list 8800700.1, page 3</a> · <a href="./#record=yad-vashem-9394013-p-54-file-51-list-of-jews-transported-from">Kasztner-train passenger list (Yad Vashem 9394013)</a></span></li>
+        <li><b>The birth year 1902.</b> His own age in 1924 settles it.</li>
+      </ul>
+      <p>His daughter <a href="./#view=full&person=dov_daughter_yehudit">Irén (Yehudit)</a> is on the Kasztner-train list, travelling alone. The train left Budapest on 30 June 1944 for <a href="./#view=map&amp;place=bergen_belsen">Bergen-Belsen</a>, and its passengers were released to Switzerland in groups. <a href="./#record=jewish-arrivals-in-switzerland-1938-1945-jotta-irene">Swiss refugee lists</a> record "Jotta Irene, born 25 January 1922, Czechoslovak, Jewish, seamstress", arriving on 27 January 1945. That is how she survived.</p>
+
+      <h4>Why "probable" and not "documented"</h4>
+      <p>Numbers in the Flossenbürg book run alphabetically within a transport, so being next to Lajos proves the same transport, not by itself father and son. Béla Jotta's own prisoner card, which would name his parents and wife, has not been seen. The Pages' "Auschwitz 1944" fits as the first stage of his route: Auschwitz in May 1944, then Gross-Rosen, then Flossenbürg.</p>
+
+      <h4>Leads</h4>
+      <ul class="ev no">
+        <li>Béla Jotta's Flossenbürg prisoner card, through a request to the Arolsen Archives.</li>
+        <li>His full 1920 marriage entry, which would give his exact birth date and his parents. It is held in the Zakarpattia regional archive in Uzhhorod and is not online.</li>
+      </ul>
+    </section>
+
+    <!-- CHANA -->
+    <section class="person" id="chana">
+      <h2>Chana (Háni) Ickowicz née Yuta</h2>
+      <p class="meta">חנה יוטה · Háni Jota, Hani Ickowicz · born 1901, Ungvár · <a href="./#view=full&person=yuta_chana">open her card</a></p>
+      <div class="verdict v-rep"><b class="lbl">Verdict: family account</b>Murdered at <a href="./#view=map&amp;place=auschwitz">Auschwitz</a> in 1944 with her husband Lajos Ickowicz and their son Zalman. No camp record confirms it, and none contradicts it.</div>
+
+      <h4>What the family believed</h4>
+      <p>The family remembered that Chana and Mina married Polish men and moved to Poland before the war. Her Page of Testimony, filed in 1957 by a niece, says she, her husband Lajos, a merchant of Ungvár born 1898, and their son Zalman, born 1939, were taken to Auschwitz in 1944.</p>
+
+      <h4>What the records show</h4>
+      <ul class="ev">
+        <li>She was born in 1901: the Ungvár birth index has "Jota Háni, 1901, no. 94" and no Jotta birth at all in 1909–11. The 1921 census says 3 June 1910, almost certainly the same date with the digits of the year swapped.<span class="src"><a href="./#record=uzhhorod-civil-birth-index-1895-1944-jota-hani-1901-no-94">Uzhhorod birth index 1895–1944 (FamilySearch)</a> · <a href="./#record=1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos">1921 census, Kapos utca 27 (Hungaricana)</a></span></li>
+        <li>Her husband was born in Ungvár and was a Czechoslovak citizen, by his own Page, so for Chana the memory of a Polish husband does not fit. It fits her sister Mina.<span class="src"><a href="./#record=page-of-testimony-980593">Page of Testimony 980593 (Yad Vashem)</a></span></li>
+      </ul>
+      <figure><img src="media/archives/FS_Uzhhorod_birth_index_1895-1944_Jota_Hani_1901_no94_DGS124801488_img176_marked.png" alt="Uzhhorod birth index entry Jota Háni 1901" loading="lazy"><figcaption>Uzhhorod birth index: Jota Háni, 1901, no. 94.</figcaption></figure>
+
+      <h4>Searched without result</h4>
+      <ul class="ev no">
+        <li>Yad Vashem's camp and transport lists, Arolsen and the Hungarian victims database, under Ickowicz, Ickovics, Itzkovitz, Jotta and Juta.</li>
+      </ul>
+      <p class="note">Most of those deported from Ungvár in May 1944 were murdered on arrival at Auschwitz without being registered, so the absence of a camp record is what one would expect for a mother with a five-year-old child.</p>
+
+      <h4>Leads</h4>
+      <ul class="ev no">
+        <li>Her civil marriage to Lajos Ickowicz, probably in Ungvár in the 1930s; not online.</li>
+      </ul>
+    </section>
+
+    <!-- MINA -->
+    <section class="person" id="mina">
+      <h2>Mina Farb née Yuta</h2>
+      <p class="meta">מינה יוטה · Mina Jotta, perhaps also Sima · born about 1900, Ungvár · <a href="./#view=full&person=yuta_mina">open her card</a></p>
+      <div class="verdict v-prob"><b class="lbl">Verdict: almost certainly murdered; place and year uncertain</b>Two independent sources say she died, and no trace of her as a survivor has been found. They disagree on how: shot at <a href="./#view=map&amp;place=kamianets">Kamianets-Podilskyi</a> in 1941, or deported from <a href="./#view=map&amp;place=ungvar">Ungvár</a> in 1944. The 1944 account is better supported.</div>
+
+      <h4>Who she was</h4>
+      <p>The family remembered that she married a Polish man and moved to Poland. The civil records give a clearer picture. She stayed in Ungvár, and her husband was <b>Ludvík (Lazar) Farb</b>, a shoemaker's assistant about eleven years older than her, who could not write. Farb is a Galician name, which is probably where the memory of a "Polish" husband comes from.</p>
+      <ul class="ev">
+        <li>On the 1924 birth entry of their daughter Magdalena, the mother is "Jotta Mina, housewife, aged 24", so she was born about 1900, not 1895 as her Page says. The child was born in Mina's parents' house at Kapušanská 27, and Ludvík Farb, 35, acknowledged her in the margin.<span class="src"><a href="./#record=uzhhorod-civil-birth-register-may-1923-sep-1925-familysearch">Uzhhorod births 1924, no. 632</a> · <a href="./#record=uzhhorod-civil-birth-register-may-1923-sep-1925-familysearch-2">facing page</a></span></li>
+        <li>They had seven children, born 1921 to 1932 and registered under her surname with a cross-reference to Farb: Jenő, Rezi, Magdalena (died 1925), Jolán, Aladár, Desider and Andor. In 1932 the index notes "acknowledged by Lazar Farb". Children registered under the mother's name point to a religious marriage without a civil one.<span class="src"><a href="./#record=uzhhorod-civil-birth-index-1920-1930-jotta-children-cross">Uzhhorod birth index 1920–30</a> · <a href="./#record=uzhhorod-civil-birth-index-1931-1935-jotta-andor-1932-no-7">1932 index</a></span></li>
+      </ul>
+      <figure><img src="media/archives/uzhhorod_births_1924_no632_jotta_magdalena_mother_mina_24_marked.png" alt="Uzhhorod 1924 birth entry of Magdalena, mother Jotta Mina aged 24" loading="lazy"><figcaption>Uzhhorod births 1924, no. 632: Magdalena, mother Jotta Mina, housewife, aged 24.</figcaption></figure>
+      <figure><img src="media/archives/uzhhorod_births_1924_no632_farb_ludvik_35_acknowledges_marked.png" alt="Margin note: Ludvík Farb acknowledges the child" loading="lazy"><figcaption>The same entry, facing page: Ludvík Farb, 35, shoemaker's assistant, acknowledges the child as his own.</figcaption></figure>
+
+      <h4>How she died: two accounts</h4>
+      <ul class="ev">
+        <li><b>Shot at Kamianets-Podilskyi, August 1941.</b> This is what her Page of Testimony says, filed in 1957 by her niece Irén, who had been apart from the family since June 1944. It names four children, Zuzana, Shlomo, Yehudit and Zalman, which may be home names for some of the seven. It fits the family's memory: as the wife of a Galician, Mina could have been counted as foreign and expelled in the summer of 1941.<span class="src"><a href="./#record=page-of-testimony-1095740">Page of Testimony 1095740</a></span></li>
+        <li><b>Deported from Ungvár, 1944.</b> A Soviet-era list of Uzhhorod Jews who perished names Dezider Jotta, born 30 March 1930, a pupil, and directly below him Sima Jotta, born 1900, both deported in 1944. Dezider is her son Desider, born that year. Sima is very probably Mina herself: the birth year matches, she is listed with her son, and the two names look alike in Cyrillic handwriting. Most of the Jews deported from Ungvár in May 1944 were murdered on arrival at Auschwitz.<span class="src"><a href="./#record=list-of-jews-from-uzhgorod-who-perished-during-the-holocaust">List of Jews from Uzhgorod who perished (Yad Vashem 9600184, 9600201)</a></span></li>
+      </ul>
+      <figure><img src="media/archives/yv_uzhgorod_perished_list_p37_yotta_dezider_1930_sima_1900_marked.png" alt="Soviet-era list with Dezider and Sima Jotta" loading="lazy"><figcaption>Soviet-era list of Uzhhorod Jews who perished: Йотта Дезидерий, born 30.03.1930, and Йотта Сима, born 1900, both deported in 1944.</figcaption></figure>
+      <p>The second account is the stronger one: it comes from a list of the dead compiled close to the events, and her son is on it with her. Part of each may also be true: some of the family may have been expelled in 1941 while others stayed in Ungvár.</p>
+
+      <h4>Searched without result</h4>
+      <ul class="ev no">
+        <li>No record of her surviving, under Farb or Jotta, in the 1945 survivor registrations (DEGOB), the Arolsen Archives, the Hungarian Holocaust Memorial Center database or the Uzhhorod Jewish cemetery.</li>
+      </ul>
+
+      <h4>Leads</h4>
+      <ul class="ev no">
+        <li>The 1941 expulsion lists from Ungvár, if they survive in Hungarian or Ukrainian archives, would show whether the Farbs were expelled.</li>
+        <li>The full birth entries of the other children (1921, 1923, 1926–32), held in the Zakarpattia regional archive and not online.</li>
+      </ul>
+    </section>
+
+    <!-- ========================= FARKAS ========================= -->
+    <h3 class="part" id="farkas">Part two</h3>
+    <h2 class="family">The Farkas family of Munkács</h2>
+    <div class="bg">
+      <p><a href="./#view=full&person=ephraim_farkas">Ephraim (Ferenc) Farkas</a> and <a href="./#view=full&person=roza_markovich">Róza (Reizel) née Markovich</a> had five children in <a href="./#view=map&amp;place=munkacs">Munkács</a>, today Mukachevo in Ukraine: Lajos (1911), Ignác (1914), Etta (1917), <a href="./#view=full&person=charlotte">Charlotte (Sarolta)</a> (1919) and <a href="./#view=full&person=farkas_piroska">Piroska</a> (1922). Róza died in 1923, and Ephraim remarried. Charlotte was deported from the Munkács ghetto with her father and stepmother and survived Auschwitz and Ravensbrück; Ephraim did not return. Piroska, living in Budapest, survived forced labour in Austria.</p>
+      <h4>The background</h4>
+      <p>From 1939 Hungary drafted Jewish men not into the army but into labour service (<i>munkaszolgálat</i>): unarmed companies under Hungarian officers who dug trenches, built roads and cleared mines. In 1942 tens of thousands of them were sent to the Eastern Front with the Hungarian Second Army, which held the Don in southern Russia, and to occupied Ukraine behind it; most never came back, killed by cold, hunger and abuse, in the Soviet offensive of January 1943, or in captivity. In 1944 the Jews of Munkács were confined in ghettos in April and deported to Auschwitz in mid-May. In Budapest, Jewish women were marched west from November 1944 to build fortifications on the Austrian border, at camps such as Balf near Sopron.</p>
+    </div>
+
+    <!-- ETTA -->
+    <section class="person" id="etta">
+      <h2>Etta (Etelka) Farkas</h2>
+      <p class="meta">אטה פרקאש · Esther, Etelka, Etel · born 1 April 1917, Munkács · <a href="./#view=full&person=farkas_etta">open her card</a></p>
+      <div class="verdict v-prob"><b class="lbl">Verdict: probable</b>Died at the <a href="./#view=map&amp;place=balf">Balf</a> labour camp near Sopron, on the Austrian border, on 31 March 1945.</div>
+
+      <h4>What the family believed</h4>
+      <p>Charlotte's Page of Testimony says Etta died at Auschwitz in 1944.</p>
+
+      <h4>What the records show</h4>
+      <ul class="ev">
+        <li>In 1944 Etta was living in <a href="./#view=map&amp;place=budapest">Budapest</a>, as was Piroska. Charlotte's own 1945 testimony says only she, their father and stepmother went into the Munkács ghetto, so Etta was not on the Munkács transports to Auschwitz.<span class="src"><a href="./#record=degob-protocol-no-2956-recorded-30-july-1945-in-budapest">DEGOB protocol 2956 (Charlotte, Budapest, July 1945)</a></span></li>
+        <li>A Hungarian 1945 loss-list card records Farkas Etelka, born 1917, mother Markovits Róza, of Budapest, died at Balf on 31 March 1945, cause of death "execution" (<i>kivégzés</i>). The mother's name and the birth year match.<span class="src"><a href="./#record=hungarian-1945-loss-list-card-catalogue-m-34-farkas-etelka">Loss-list card (Yad Vashem 6598793)</a></span></li>
+        <li>Two more lists agree: a World Jewish Congress card (born 1917, mother Markovics Róza) and a list of the victims of the Balf camp.<span class="src"><a href="./#record=world-jewish-congress-hungarian-section-card-file-1945-46">WJC card (Yad Vashem 7336057)</a> · <a href="./#record=list-of-victims-of-the-balf-camp-farkas-etelka-1917">Balf victims (Yad Vashem 8155757)</a></span></li>
+      </ul>
+      <figure><img src="media/archives/yv_6598793_m34_card_farkas_etelka_1917_balf_1945-03-31_marked.jpg" alt="Hungarian loss-list card for Farkas Etelka" loading="lazy"><figcaption>Hungarian loss-list card: Farkas Etelka, 1917, mother Markovits Róza; died at Balf, 31 March 1945.</figcaption></figure>
+      <p>The card does not say how or why she died. The camp was evacuated in the last days of March 1945, as the Soviet army approached, and a survivor's testimony describes sick prisoners being shot before the camp was cleared. That may be what happened to Etta, but no record says so.</p>
+
+      <h4>Why "probable"</h4>
+      <p>Three independent lists name a Farkas Etelka, born 1917, with her mother's maiden name. What is missing is a record that names her birthplace or father, and Farkas was a common name.</p>
+    </section>
+
+    <!-- LAJOS -->
+    <section class="person" id="lajos">
+      <h2>Lajos Farkas</h2>
+      <p class="meta">ליואש פרקאש · Leibe · born 1911, Munkács · waiter · <a href="./#view=full&person=farkas_lajos">open his card</a></p>
+      <div class="verdict v-rep"><b class="lbl">Verdict: family account, on public memorials</b>Died in Hungarian labour service in Ukraine; no date, place or unit is known.</div>
+
+      <h4>What the family believed</h4>
+      <p>Charlotte's Page of Testimony describes him as single, a waiter, who died in Ukraine in the labour service, date unknown. The Shorashim project gives 1944.</p>
+
+      <h4>What the records show</h4>
+      <ul class="ev">
+        <li>He is named among the Jewish labour servicemen of Munkács who died, in the Ukrainian <i>Book of Sorrow</i> for the Zakarpattia region, as printed in György Dupka's <i>Halottaink</i> (2014): "Farkas Lajos, father Ferenc, 1911, died on Ukrainian territory".<span class="src"><a href="./#record=dupka-gyorgy-halottaink-1944-1959-2014-p-129-quoting-the">Dupka, Halottaink, p. 129</a></span></li>
+        <li>His name is on the Munkács plaques at the <a href="./#view=map&amp;place=szolyva_memorial">Szolyva (Svaliava) memorial park</a><span class="src"><a href="./#record=dupka-gyorgy-a-szolyvai-emlekpark-nevlistaja-2017-p-96-names-on">Dupka, A szolyvai emlékpark névlistája (2017), p. 96</a></span></li>
+      </ul>
+      <figure><img src="media/archives/halottaink_p123-129_munkacs_farkas_lajos_marked.png" alt="Book of Sorrow list with Farkas Lajos" loading="lazy"><figcaption>The Book of Sorrow's Munkács list, as printed in Halottaink: "Farkas Lajos, apja Ferenc (1911 – UA területén)".</figcaption></figure>
+      <p>These memorials confirm that he was counted among the dead, but they give no date or place, and they were probably compiled from Pages of Testimony, perhaps Charlotte's own. They are not independent proof.</p>
+
+      <h4>Ruled out</h4>
+      <ul class="ev no">
+        <li>Leibisch (Laibis) Farkas, born 30 December 1910 in Munkács, who died at Feldafing in May 1945: his Dachau card names his parents as Elias and Sali and his wife as Fani.</li>
+        <li>Soviet captivity: he is not among the 682,000 Hungarian prisoner-of-war cards of the Soviet era.</li>
+      </ul>
+
+      <h4>Searched without result</h4>
+      <ul class="ev no">
+        <li>The Hungarian war-dead database, the Hungarian Holocaust Memorial Center, Yad Vashem's lists, the Arolsen Archives and DEGOB, under every spelling.</li>
+      </ul>
+    </section>
+
+    <!-- IGNAC -->
+    <section class="person" id="ignac">
+      <h2>Ignác Farkas</h2>
+      <p class="meta">איגנאץ פרקאש · Ignatz, Itzik · born 1914, Munkács · cook · <a href="./#view=full&person=farkas_ignac">open his card</a></p>
+      <div class="verdict v-rep"><b class="lbl">Verdict: family account only</b>Died in Hungarian labour service in Ukraine, by his sister's account. No record of any kind has been found.</div>
+
+      <h4>What the family believed</h4>
+      <p>Charlotte's Page of Testimony describes him as single, a cook, who died in Ukraine in the labour service, date unknown.</p>
+
+      <h4>Ruled out</h4>
+      <ul class="ev no">
+        <li><b>Buchenwald prisoner 57337,</b> Ignác Farkas: born 15 July 1913 in Urmező, a married labourer with one child from Kosszó Polyana in the Rahó district. His card names his wife, Sarolta, as being in Auschwitz; the coincidence with Charlotte's Hungarian name is only that.<span class="src"><a href="https://collections.arolsen-archives.org/en/document/5837315">Prisoner card (Arolsen Archives)</a></span></li>
+        <li><b>Buchenwald prisoner 107591,</b> Ignác Farkas: born 18 May 1915 in "Kermes", sent from Ohrdruf to Bergen-Belsen in March 1945.<span class="src"><a href="https://collections.arolsen-archives.org/en/document/5836286">Office card (Arolsen Archives)</a></span></li>
+        <li><b>"Farkas Ignacz, Munkács"</b> on a 1945 list of deportees at Melk in Austria waiting to be sent home. He is probably the other Ignác Farkas of Munkács, a baker born 1921 in Herincse, who registered in Budapest on 28 June 1945; the same list has a Farkas Sándor of Herincse, born 1921.<span class="src"><a href="./#record=list-of-foreign-deportees-at-the-melk-camp-austria-awaiting">Melk list (Yad Vashem 11153234)</a> · <a href="https://collections.yadvashem.org/en/names/7116886">the Herincse man (Yad Vashem 7116886)</a></span></li>
+        <li>The four Mauthausen prisoners named Ignác Farkas, born 1903, 1924, 1926 and 1927.</li>
+      </ul>
+      <figure><img src="media/archives/arolsen_57337_haeftlingspersonalkarte_5837315_marked.jpg" alt="Buchenwald prisoner card 57337, Farkos Ignác" loading="lazy"><figcaption>Buchenwald prisoner card 57337: Farkos Ignác, born 15 July 1913 in Urmező, married, one child; next of kin his wife Sarolta, in Auschwitz. Not Charlotte's brother.</figcaption></figure>
+      <figure><img src="media/archives/arolsen_107591_list_birthplace_5287671_marked.jpg" alt="Transport list entry for prisoner 107591" loading="lazy"><figcaption>Buchenwald to Bergen-Belsen transport list, March 1945: 107591 Farkas Ignaz, born 18.5.15 in Kermes.</figcaption></figure>
+      <figure><img src="media/archives/yv_7116886_degob_torzslap_farkas_ignac_1921_herincse_marked.png" alt="DEGOB registration of Ignác Farkas born 1921 in Herincse" loading="lazy"><figcaption>Budapest, 28 June 1945: the other Ignác Farkas of Munkács, a baker born 1921 in Herincse, registering on his return; probably the man on the Melk list.</figcaption></figure>
+      <figure><img src="media/archives/yv_11153234_melk_list_farkas_ignacz_munkacs_detail_marked.png" alt="Melk list entry Farkas Ignacz, Munkacs" loading="lazy"><figcaption>Melk, 1945: "43. Farkas Ignacz, Munkacs", with no birth year; probably the younger Ignác from Herincse.</figcaption></figure>
+
+      <h4>Searched without result</h4>
+      <ul class="ev no">
+        <li>Yad Vashem under Ignác, Ignatz, Izidor, Izsák, Itzik and Eizik, and in Hebrew; every Farkas born in 1914 at Arolsen; the Hungarian war-dead and Holocaust databases; the Soviet prisoner-of-war cards; DEGOB; the Buchenwald and Mauthausen death books; the Book of Sorrow and the Szolyva plaques, where his brother is named but he is not.</li>
+      </ul>
+      <p class="note">This is what one would expect for a labour serviceman who died on the Eastern Front in 1942–43: the companies' records were largely lost, and such men appear in no camp list.</p>
+
+      <h4>Leads</h4>
+      <ul class="ev no">
+        <li>The Hungarian Military History Archive (Hadtörténelmi Levéltár) in Budapest holds labour-service registers that may give his company and the date he was reported dead or missing. A request was sent in December 2026, asking about both brothers.</li>
+        <li>His birth entry in the Munkács registers for 1914, not online, which would give his exact birth date and sometimes a later note.</li>
+      </ul>
+    </section>
+
+    <!-- ========================= LESSONS ========================= -->
+    <h3 class="part" id="lessons">Summing up</h3>
+    <h2 class="family">What we learned, and what is left to try</h2>
+    <ul class="ev">
+      <li><b>The Pages of Testimony were right that they died, but often wrong about where and when.</b> Vilmos and Dov survived Auschwitz and died months later in camps in Austria and Germany; Etta was never in Auschwitz.</li>
+      <li><b>Civil records changed the story of the Yuta sisters.</b> Chana married a man from Ungvár; it was Mina who married a Galician, Ludvík Farb, which is probably where "married a Polish man" comes from.</li>
+      <li><b>The brothers Lajos and Ignác remain the hardest case.</b> Labour servicemen who died in Ukraine left almost no trace, and the one archive likely to hold their records has been asked.</li>
+    </ul>
+    <h4 style="font: 700 15px/1.3 var(--sans); margin: 24px 0 6px;">Requests that would settle the open questions</h4>
+    <ul class="ev no">
+      <li><b>Hungarian Military History Archive:</b> labour-service records for Lajos and Ignác Farkas (sent December 2026).</li>
+      <li><b>Zakarpattia regional archive, Uzhhorod:</b> the 1920 marriage of Bernát Jotta, the births of Mina's children, Ignác's birth, and the Ungvár marriage of Chana and Lajos Ickowicz.</li>
+      <li><b>Arolsen Archives:</b> Béla Jotta's Flossenbürg prisoner card, and the post-war file of Rosalie Jotta née Katz.</li>
+    </ul>
+
+    <footer>Compiled from the research behind <a href="./#view=full">The Urbach Family Tree</a>, December 2026. Sources: Yad Vashem, the Arolsen Archives, FamilySearch, JewishGen, Hungaricana, DEGOB, the Mauthausen and Flossenbürg memorials, and the family's Shorashim project. Corrections and memories are welcome.</footer>
+  </article>
+
+  <div id="lb" role="dialog" aria-label="Enlarged image"><img alt=""></div>
+  <script>
+    const lb = document.getElementById('lb'), lbi = lb.querySelector('img');
+    document.querySelectorAll('figure img').forEach(i => i.addEventListener('click', () => { lbi.src = i.src; lbi.alt = i.alt; lb.classList.add('on'); }));
+    lb.addEventListener('click', () => lb.classList.remove('on'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+  </script>
+</body>
+</html>
