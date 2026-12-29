@@ -16679,7 +16679,7 @@
       "relation": "3rd-great-grandfather (father of Roza Markovics)",
       "confidence": "confirmed",
       "occupation": "Farmer (zsellér) in Kuzmino",
-      "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven). Two Szachjen children died in Kuzmino, Markusz (1868, aged 1) and Eszter (1869, aged 5), possibly his and Eszter's first children; if so he was born c. 1835–40. Possible parents or close relatives: the two Szachin households of Kuzmino in his generation, Jonás and Szure Spiegel, and Herskó and Rifke Leie Weinberger. He named a son Zalman Hersko in 1879, which by custom points to a late relative named Hersko. Not proven. Probable brother: Szachje Szachin, farmer at Kuzmino no. 50, with wife Eidel Hartstein (two of their children died in 1886 and 1888). Herskó Szachin of Kuzmino was alive in Jan 1876 and probably died in 1876–79, before Leba named a son Zalman Hersko; he may be Leba's father.",
+      "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven). Two Szachjen children died in Kuzmino, Markusz (1868, aged 1) and Eszter (1869, aged 5), possibly his and Eszter's first children; if so he was born c. 1835–40. Possible parents or close relatives: the two Szachin households of Kuzmino in his generation, Jonás and Szure Spiegel, and Herskó and Rifke Leie Weinberger. He named a son Zalman Hersko in 1879, which by custom points to a late relative named Hersko. Not proven. Probable brother: Szachje Szachin, farmer at Kuzmino no. 50, with wife Eidel Hartstein (two of their children died in 1886 and 1888). Herskó Szachin of Kuzmino was alive in Jan 1876 and probably died in 1876–79, before Leba named a son Zalman Hersko; he may be Leba's father. The 1884 marriage entry of his probable brother Szachje, read from the register, names Szachje's parents as Herskó Szachin and Rifke Weinberger of Kuzmino, so they are Leba's probable parents if the two men were brothers.",
       "events": [],
       "sources": [
         "jg_hungary"
@@ -16730,6 +16730,13 @@
           "reason": "First original register entry naming the couple together, at the family house Kuzmino 24.",
           "status": "documented",
           "record": "benedikovce-jewish-deaths-1886-1895-dazo-1606-16-71-mislabelled"
+        },
+        {
+          "source": "Benedike district Jewish marriages, 1884 no. 6: Száchin Száchje and Hártstein Eidel (DAZO 1606-17-456, p. 42)",
+          "url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%90%D0%97%D0%BA%D0%9E_1606-17-456._1863-1895_%D1%80%D0%BE%D0%BA%D0%B8._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D1%96_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8_%D1%94%D0%B2%D1%80%D0%B5%D1%97%D0%B2_%D1%81%D1%96%D0%BB_%D0%9C%D1%83%D0%BA%D0%B0%D1%87%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D1%83._%D0%9E%D0%B4%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf?page=42",
+          "match": "possible",
+          "data": "Married at Rákos on 4 Mar 1884. Groom: Száchin Száchje, farmer, born and living at Kuzmino no. 48, aged 26, single; his parents Száchin Herskó and Weinberger Rifke, of Kuzmino. Bride: Hártstein Eidel of Rákos, aged 17, daughter of Hártstein Berko and Chaje Sure. Szachje is Leba's probable brother, so this names Leba's probable parents.",
+          "record": "benedike-district-jewish-marriages-1884-no-6-szachin-szachje"
         }
       ],
       "claims": {
@@ -21842,6 +21849,20 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-29T11:43+01:00",
+      "text": "Szachin: the 1884 marriage of Szachje Szachin, probable brother of Leba, read from the Benedike register, names his parents as Herskó Szachin and Rifke Weinberger of Kuzmino, so they are probably Leba's parents too.",
+      "links": [
+        {
+          "text": "Leba",
+          "id": "leba_szachin"
+        },
+        {
+          "text": "1884 marriage",
+          "record": "benedike-district-jewish-marriages-1884-no-6-szachin-szachje"
+        }
+      ]
+    },
     {
       "time": "2026-12-24T00:00:00Z",
       "text": "Seeded tree with what Erez provided: himself and grandfather Jacob Urbach (Poland → Israel, 1950).",
