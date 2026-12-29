@@ -16778,8 +16778,8 @@
         "status": "documented",
         "status_why": "Her civil death entry, read from the register."
       },
-      "father": null,
-      "mother": null,
+      "father": "chanina_markovics",
+      "mother": "ziszel_markovics",
       "spouse": "leba_szachin",
       "relation": "3rd-great-grandmother (mother of Roza Markovics)",
       "confidence": "confirmed",
@@ -16840,10 +16840,10 @@
           "source": "Sobrance Jewish deaths 1857–1895 (DAZO 1606/16/7), 1873 no. 179",
           "url": "https://commons.wikimedia.org/wiki/File:ДАЗО_Ф._1606,_оп._16,_спр_7._1857-1895._Собранце._Смерть.pdf?page=12",
           "match": "probable",
-          "claim": "Possible father: Markovits Chanina of Prekopa died of cholera in 1873, aged 60 (born c.1813)",
+          "claim": "Her father: Markovits Chanina of Prekopa died of cholera in 1873, aged 60 (born c.1813)",
           "data": "no.179 'Markovits Chanina, Prekopa, 60 év', cholera, 1873; no.182 'Markovits Abr. Jakob, Prekopa, 14 (or 18) év', 1873. Later page (c.1874) no.262 'Markovits Chanina, Prekopa, ?0' (10 or 60).",
-          "reason": "Probably the Chanina of the Chanina and Ziszel Markovics couple with children in Prekopa in 1855 and 1860; Eszter's home was Prekopa.",
-          "status": "possible",
+          "reason": "Her 1902 civil death entry names her father as the late Chanine Markovics, smallholder of Prikopa; this is the only Chanina Markovits of Prekopa in the records.",
+          "status": "probable",
           "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1873-no-179"
         },
         {
@@ -21735,6 +21735,91 @@
           "record": "degob-registration-sheet-budapest-21-jul-1945"
         }
       ]
+    },
+    {
+      "id": "chanina_markovics",
+      "name": "Chanina (Chanine) Markovics",
+      "hebrew": "חנינא מרקוביץ",
+      "sex": "M",
+      "birth": {
+        "date": "c. 1813",
+        "place": "",
+        "source_ref": 1,
+        "status": "probable",
+        "status_why": "From his age (60) at death in 1873."
+      },
+      "death": {
+        "date": "1873",
+        "place": "Prikopa (Prekopa), Ung county",
+        "source_ref": 1,
+        "status": "probable",
+        "status_why": "The 1873 Sobrance Jewish death entry of a Chanina Markovits of Prekopa, aged 60, almost certainly him."
+      },
+      "father": null,
+      "mother": null,
+      "spouse": "ziszel_markovics",
+      "relation": "4th-great-grandfather (father of Eszter Markovics)",
+      "confidence": "probable",
+      "occupation": "Smallholder (kisbirtokos) in Prikopa",
+      "sources": [
+        "jg_hungary"
+      ],
+      "notes": "Named as Eszter's late father, 'néhai Markovics Chanine, néhai kisbirtokos, Prikopa', in her 1902 civil death entry. Almost certainly the Chanina Markovits of Prekopa who died of cholera in 1873 aged 60, and the Chanina who with Ziszel had children registered in Prekopa in 1855 and 1860.",
+      "events": [],
+      "evidence": [
+        {
+          "source": "Beregsárrét (Kálnik) civil death register 1900–1906, 1902 no. 27: Markovics Eszter, wife of Szachin Léba (DAZO 1606-7-361; FamilySearch DGS 124970484, image 155)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-K7T6-W1LC-P",
+          "match": "strong",
+          "data": "Registered 11 Apr 1902. Deceased: Markovics Eszter, married, wife of Szachin Léba; Jewish; housewife; living at Bereg-Szilvás (Kuzmino); born at Prikopa, Ung county; aged 55. Husband: Szachin Léba (living). Father: the late Markovics Chanine, late smallholder of Prikopa. Mother: the late, name unknown. Died at Bereg-Szilvás on 9 Apr 1902 at 2 pm, of pneumonia. Informant: Niederman Mózes, smallholder of Bereg-Szilvás.",
+          "record": "beregsarret-kalnik-civil-death-register-1900-1906-1902-no-27"
+        },
+        {
+          "source": "Sobrance Jewish deaths 1857–1895 (DAZO 1606/16/7), 1873 no. 179",
+          "url": "https://commons.wikimedia.org/wiki/File:ДАЗО_Ф._1606,_оп._16,_спр_7._1857-1895._Собранце._Смерть.pdf?page=12",
+          "match": "probable",
+          "data": "no. 179: 'Markovits Chanina, Prekopa, 60 év', died of cholera in 1873. Read from the index-style page; it gives no parents.",
+          "status": "probable",
+          "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1873-no-179"
+        },
+        {
+          "source": "Velké Kapušany and villages Jewish birth register 1849–1885 (DAZO 1606-16-10), Prekopa section, sheets 50–51: children of Chanina and Ziszel Markovics",
+          "url": "https://commons.wikimedia.org/wiki/File%3A%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606%2C_%D0%BE%D0%BF._16%2C_%D1%81%D0%BF%D1%80_10._1849-1885._%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D1%96_%D0%9A%D0%BE%D0%BF%D1%83%D1%88%D0%B0%D0%BD%D0%B8_%D1%82%D0%B0_%D1%96%D0%BD%D1%88%D1%96_%D1%81%D0%B5%D0%BB%D0%B0._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf",
+          "match": "strong",
+          "data": "Prekopa births: Abraham Jacob, 19 Jul 1855, and Schreindel, 6 Mar 1860, children of Chanina and Ziszel Markovics. (An Abr. Jakob Markovits of Prekopa, aged 14 or 18, died in the 1873 cholera, the same year as Chanina.)",
+          "record": "velke-kapusany-and-villages-jewish-birth-register-1849-1885"
+        }
+      ],
+      "claims": {}
+    },
+    {
+      "id": "ziszel_markovics",
+      "name": "Ziszel Markovics",
+      "hebrew": "זיסל מרקוביץ",
+      "sex": "F",
+      "birth": null,
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "chanina_markovics",
+      "relation": "4th-great-grandmother (probable mother of Eszter Markovics)",
+      "confidence": "possible",
+      "occupation": "",
+      "sources": [
+        "jg_hungary"
+      ],
+      "notes": "Wife of Chanina Markovics of Prekopa, with children registered there in 1855 and 1860. Probably Eszter's mother, but no record names Eszter's mother: the informant at Eszter's 1902 death did not know her name, and Eszter was born before the Prekopa births begin.",
+      "events": [],
+      "evidence": [
+        {
+          "source": "Velké Kapušany and villages Jewish birth register 1849–1885 (DAZO 1606-16-10), Prekopa section, sheets 50–51: children of Chanina and Ziszel Markovics",
+          "url": "https://commons.wikimedia.org/wiki/File%3A%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606%2C_%D0%BE%D0%BF._16%2C_%D1%81%D0%BF%D1%80_10._1849-1885._%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D1%96_%D0%9A%D0%BE%D0%BF%D1%83%D1%88%D0%B0%D0%BD%D0%B8_%D1%82%D0%B0_%D1%96%D0%BD%D1%88%D1%96_%D1%81%D0%B5%D0%BB%D0%B0._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf",
+          "match": "strong",
+          "data": "Prekopa births: Abraham Jacob, 19 Jul 1855, and Schreindel, 6 Mar 1860, children of Chanina and Ziszel Markovics. (An Abr. Jakob Markovits of Prekopa, aged 14 or 18, died in the 1873 cholera, the same year as Chanina.)",
+          "record": "velke-kapusany-and-villages-jewish-birth-register-1849-1885"
+        }
+      ],
+      "claims": {}
     }
   ],
   "sources": [
@@ -21856,6 +21941,33 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-29T12:28+01:00",
+      "text": "Markovics: a new generation on the Markovics line. Eszter's father, Chanina Markovics, smallholder of Prekopa, born c. 1813, died of cholera in 1873; his wife Ziszel was probably her mother. See record.",
+      "links": [
+        {
+          "text": "Chanina Markovics",
+          "id": "chanina_markovics"
+        },
+        {
+          "text": "Ziszel",
+          "id": "ziszel_markovics"
+        },
+        {
+          "text": "Eszter",
+          "id": "eszter_markovics"
+        },
+        {
+          "text": "died of cholera in 1873",
+          "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1873-no-179"
+        },
+        {
+          "text": "See record",
+          "record": "velke-kapusany-and-villages-jewish-birth-register-1849-1885",
+          "tail": true
+        }
+      ]
+    },
     {
       "time": "2026-12-29T12:17+01:00",
       "text": "Markovics: Eszter Markovics, wife of Leba Szachin, died at Kuzmino on 9 Apr 1902, aged 55. Her civil death entry gives her birthplace as Prikopa and names her father, the late Chanine Markovics, smallholder there.",

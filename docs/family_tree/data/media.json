@@ -4693,6 +4693,37 @@
     }
    ]
   },
+  "chanina_markovics": {
+   "images": [
+    {
+     "src": "media/archives/prekopa_births_1855_1860_children_of_Chanina_and_Ziszel_Markovics_marked.jpg",
+     "thumb": "media/archives/prekopa_births_1855_1860_children_of_Chanina_and_Ziszel_Markovics_marked.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File%3A%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606%2C_%D0%BE%D0%BF._16%2C_%D1%81%D0%BF%D1%80_10._1849-1885._%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D1%96_%D0%9A%D0%BE%D0%BF%D1%83%D1%88%D0%B0%D0%BD%D0%B8_%D1%82%D0%B0_%D1%96%D0%BD%D1%88%D1%96_%D1%81%D0%B5%D0%BB%D0%B0._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf",
+     "caption": "Prekopa Jewish births: Abraham Jacob (1855) and Schreindel (1860), children of Chanina and Ziszel Markovics",
+     "source": "Wikimedia Commons (DAZO 1606-16-10)",
+     "evidence_source_contains": "children of Chanina and Ziszel Markovics",
+     "record": "velke-kapusany-and-villages-jewish-birth-register-1849-1885"
+    },
+    {
+     "src": "media/archives/sobrance_deaths_1873_no179_chanina_no182_abr_jakob_markovits_prekopa.jpg",
+     "thumb": "media/archives/sobrance_deaths_1873_no179_chanina_no182_abr_jakob_markovits_prekopa.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File:ДАЗО_Ф._1606,_оп._16,_спр_7._1857-1895._Собранце._Смерть.pdf?page=12",
+     "caption": "Sobrance deaths 1873, no. 179: Chanina Markovits of Prekopa, aged 60, cholera",
+     "source": "DAZO f.1606 op.16 spr.7 (Wikimedia Commons)",
+     "evidence_source_contains": "1873 no. 179",
+     "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1873-no-179"
+    },
+    {
+     "src": "media/archives/FS_Kalnik_deaths_DGS124970484_img155_1902_no27_Markovics_Eszter_wife_of_Szachin_Leba_marked.jpg",
+     "thumb": "media/archives/FS_Kalnik_deaths_DGS124970484_img155_1902_no27_Markovics_Eszter_wife_of_Szachin_Leba_marked.jpg",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-K7T6-W1LC-P",
+     "caption": "Kálnik civil deaths, 1902 no. 27: Markovics Eszter, wife of Szachin Léba, daughter of the late Chanine Markovics",
+     "source": "FamilySearch (DAZO)",
+     "evidence_source_contains": "1902 no. 27: Markovics Eszter",
+     "record": "beregsarret-kalnik-civil-death-register-1900-1906-1902-no-27"
+    }
+   ]
+  },
   "jakob_singer": {
    "images": [
     {
@@ -4922,6 +4953,19 @@
      "source": "Yad Vashem",
      "evidence_source_contains": "16000534",
      "record": "transport-list-of-mainly-hungarian-jews-from-auschwitz-to"
+    }
+   ]
+  },
+  "ziszel_markovics": {
+   "images": [
+    {
+     "src": "media/archives/prekopa_births_1855_1860_children_of_Chanina_and_Ziszel_Markovics_marked.jpg",
+     "thumb": "media/archives/prekopa_births_1855_1860_children_of_Chanina_and_Ziszel_Markovics_marked.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File%3A%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606%2C_%D0%BE%D0%BF._16%2C_%D1%81%D0%BF%D1%80_10._1849-1885._%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D1%96_%D0%9A%D0%BE%D0%BF%D1%83%D1%88%D0%B0%D0%BD%D0%B8_%D1%82%D0%B0_%D1%96%D0%BD%D1%88%D1%96_%D1%81%D0%B5%D0%BB%D0%B0._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf",
+     "caption": "Prekopa Jewish births: Abraham Jacob (1855) and Schreindel (1860), children of Chanina and Ziszel Markovics",
+     "source": "Wikimedia Commons (DAZO 1606-16-10)",
+     "evidence_source_contains": "children of Chanina and Ziszel Markovics",
+     "record": "velke-kapusany-and-villages-jewish-birth-register-1849-1885"
     }
    ]
   }
