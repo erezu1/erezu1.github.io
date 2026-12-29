@@ -11279,7 +11279,7 @@
       "spouse": "yehoshua_kessler",
       "relation": "2nd-great-grandmother (Hillel's mother)",
       "confidence": "probable",
-      "notes": "2nd-great-grandmother (hillel's mother).  [Shorashim p. 28] A \"Klein Etel\" born 1883 appears in the Ungvár births index, possibly her. In the 1921 census she was a widow, born in December 1881 in Užhorod, heading her own household at Árpád vezér út 58 with her son and three daughters; the house is entered as owned by 'Keszler Samuelová', the widow of Samuel Keszler.",
+      "notes": "2nd-great-grandmother (hillel's mother).  [Shorashim p. 28] A \"Klein Etel\" born 1883 appears in the Ungvár births index, possibly her. In the 1921 census she was a widow, born in December 1881 in Užhorod, heading her own household at Árpád vezér út 58 with her son and three daughters; the house is entered as owned by 'Keszler Samuelová', the widow of Samuel Keszler. The Ungvár Jewish birth index lists a Klein Etel born late in 1881 (register p. 47, no. 109), probably her; it gives no parents, so whether she was a sister of Leah Klein (Yona Yuta's mother, a daughter of Chaim and Frumet Klein) is open. A wartime list of the Jews of Ungvár records a widow Keszler, wife of Samu, at Jókai utca 21, probably her.",
       "events": [],
       "sources": [
         "shorashim"
@@ -11299,6 +11299,20 @@
           "match": "strong",
           "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
           "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+        },
+        {
+          "source": "Ungvár Jewish birth name index 1850–1896 (DAZO 1606-16-94), 1881: Klein Etel, register p. 47, no. 109",
+          "url": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606,_%D0%BE%D0%BF._16,_%D1%81%D0%BF%D1%80._94._1850-1896._%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4._%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D1%96%D1%82._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf&page=70",
+          "match": "probable",
+          "data": "1881 list: 'Klein Etel', register page 47, entry 109. Entries for 1881 run to about 121, so no. 109 falls in the last weeks of the year, matching her December 1881 birth in the 1921 census. The index gives no parents; the 1881 register itself is not online.",
+          "record": "ungvar-jewish-birth-name-index-1850-1896-dazo-1606-16-94-1881"
+        },
+        {
+          "source": "Yad Vashem names database, item 6403510, 'List of Jews from Ungvar': Keszler, widow of Samu, Jókai utca 21",
+          "url": "https://collections.yadvashem.org/en/names/6403510",
+          "match": "probable",
+          "data": "Keszler, female, first name not given, widow, husband's first name Samu; permanent residence Ungvár, Jókai str. 21; recorded in census.",
+          "record": "yad-vashem-names-database-item-6403510-list-of-jews-from-ungvar"
         }
       ],
       "claims": {
@@ -11343,7 +11357,7 @@
       "spouse": null,
       "relation": "great-grand-aunt (Hillel's sister)",
       "confidence": "probable",
-      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28] In the 1921 census, at her widowed mother Etela's home, Árpád vezér út 58, Užhorod (city-school pupil in 1921). Entered as Malvína, the usual civil name for Malka.",
+      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28] In the 1921 census, at her widowed mother Etela's home, Árpád vezér út 58, Užhorod (city-school pupil in 1921). Entered as Malvína, the usual civil name for Malka. Possibly the Malvin Keszler, born in Ungvár, single, seamstress, who registered with DEGOB in Budapest in 1945 as a returning survivor (Yad Vashem 7483195); her mother's name on the card is illegible.",
       "events": [],
       "sources": [
         "shorashim"

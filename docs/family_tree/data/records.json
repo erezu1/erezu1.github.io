@@ -718,6 +718,45 @@
    "collection": "jg_hungary"
   },
   {
+   "id": "ungvar-jewish-birth-name-index-1850-1896-dazo-1606-16-94-1881",
+   "title": "Ungvár Jewish birth name index 1850–1896 (DAZO 1606-16-94), 1881: Klein Etel, register p. 47, no. 109",
+   "kind": "register index",
+   "date": "1850",
+   "place": "",
+   "repository": "Wikimedia Commons",
+   "reference": "",
+   "url": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606,_%D0%BE%D0%BF._16,_%D1%81%D0%BF%D1%80._94._1850-1896._%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4._%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D1%96%D1%82._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf&page=70",
+   "permalink": true,
+   "sort": "1850",
+   "transcript": [
+    {
+     "text": "1881 list: 'Klein Etel', register page 47, entry 109. Entries for 1881 run to about 121, so no. 109 falls in the last weeks of the year, matching her December 1881 birth in the 1921 census. The index gives no parents; the 1881 register itself is not online.",
+     "people": [
+      "etel_klein"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/Ungvar_births_index_1881_p70_Klein_Etel_47-109_marked.png",
+     "thumb": "media/archives/Ungvar_births_index_1881_p70_Klein_Etel_47-109_marked.png",
+     "link": "https://commons.wikimedia.org/w/index.php?title=File:%D0%94%D0%90%D0%97%D0%9E_%D0%A4._1606,_%D0%BE%D0%BF._16,_%D1%81%D0%BF%D1%80._94._1850-1896._%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4._%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D1%96%D1%82._%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F.pdf&page=70",
+     "caption": "Ungvár Jewish birth index, 1881: Klein Etel, register p. 47, no. 109",
+     "source": "Wikimedia Commons (DAZO)",
+     "people": [
+      "etel_klein"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "etel_klein",
+     "role": "listed"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
    "id": "subcarpathia-and-vicinity-births-marriages-volovets-area-births",
    "title": "Subcarpathia and Vicinity Births & Marriages: Volovets area births 1851-1885, Fund 1606/16/5 p.43 no.5",
    "kind": "register index",
@@ -13212,6 +13251,33 @@
    "people": [
     {
      "id": "yehoshua_oksenfeld",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem"
+  },
+  {
+   "id": "yad-vashem-names-database-item-6403510-list-of-jews-from-ungvar",
+   "title": "Yad Vashem names database, item 6403510, 'List of Jews from Ungvar': Keszler, widow of Samu, Jókai utca 21",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "",
+   "url": "https://collections.yadvashem.org/en/names/6403510",
+   "permalink": true,
+   "sort": "",
+   "transcript": [
+    {
+     "text": "Keszler, female, first name not given, widow, husband's first name Samu; permanent residence Ungvár, Jókai str. 21; recorded in census.",
+     "people": [
+      "etel_klein"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "etel_klein",
      "role": "mentioned"
     }
    ],
