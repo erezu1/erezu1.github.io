@@ -3370,6 +3370,45 @@
    ]
   },
   {
+   "id": "beregsarret-kalnik-civil-death-register-1900-1906-1902-no-27",
+   "title": "Beregsárrét (Kálnik) civil death register 1900–1906, 1902 no. 27: Markovics Eszter, wife of Szachin Léba",
+   "kind": "death",
+   "date": "1900",
+   "place": "",
+   "repository": "FamilySearch",
+   "reference": "DAZO 1606-7-361; FamilySearch DGS 124970484, image 155",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-K7T6-W1LC-P",
+   "permalink": true,
+   "sort": "1900",
+   "transcript": [
+    {
+     "text": "Registered 11 Apr 1902. Deceased: Markovics Eszter, married, wife of Szachin Léba; Jewish; housewife; living at Bereg-Szilvás (Kuzmino); born at Prikopa, Ung county; aged 55. Husband: Szachin Léba (living). Father: the late Markovics Chanine, late smallholder of Prikopa. Mother: the late, name unknown. Died at Bereg-Szilvás on 9 Apr 1902 at 2 pm, of pneumonia. Informant: Niederman Mózes, smallholder of Bereg-Szilvás.",
+     "people": [
+      "eszter_markovics"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/FS_Kalnik_deaths_DGS124970484_img155_1902_no27_Markovics_Eszter_wife_of_Szachin_Leba_marked.jpg",
+     "thumb": "media/archives/FS_Kalnik_deaths_DGS124970484_img155_1902_no27_Markovics_Eszter_wife_of_Szachin_Leba_marked.jpg",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-K7T6-W1LC-P",
+     "caption": "Kálnik civil deaths, 1902 no. 27: Markovics Eszter, wife of Szachin Léba, daughter of the late Chanine Markovics",
+     "source": "FamilySearch (DAZO)",
+     "people": [
+      "eszter_markovics"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "eszter_markovics",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
    "id": "chrzanow-jewish-deaths-1900-act-13",
    "title": "Chrzanów Jewish deaths 1900, act 13",
    "kind": "death",

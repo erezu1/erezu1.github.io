@@ -16679,7 +16679,7 @@
       "relation": "3rd-great-grandfather (father of Roza Markovics)",
       "confidence": "confirmed",
       "occupation": "Farmer (zsellér) in Kuzmino",
-      "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven). Two Szachjen children died in Kuzmino, Markusz (1868, aged 1) and Eszter (1869, aged 5), possibly his and Eszter's first children; if so he was born c. 1835–40. Possible parents or close relatives: the two Szachin households of Kuzmino in his generation, Jonás and Szure Spiegel, and Herskó and Rifke Leie Weinberger. He named a son Zalman Hersko in 1879, which by custom points to a late relative named Hersko. Not proven. Probable brother: Szachje Szachin, farmer at Kuzmino no. 50, with wife Eidel Hartstein (two of their children died in 1886 and 1888). Herskó Szachin of Kuzmino was alive in Jan 1876 and probably died in 1876–79, before Leba named a son Zalman Hersko; he may be Leba's father. The 1884 marriage entry of his probable brother Szachje, read from the register, names Szachje's parents as Herskó Szachin and Rifke Weinberger of Kuzmino, so they are Leba's probable parents if the two men were brothers.",
+      "notes": "Of Kuzmino. Jonasz (c. 1832–1873) and Hersko Szachin of Kuzmino were probably his brothers; all three named a son Szachje, suggesting their father was a Szachje (Zechariah) Szachin (unproven). Two Szachjen children died in Kuzmino, Markusz (1868, aged 1) and Eszter (1869, aged 5), possibly his and Eszter's first children; if so he was born c. 1835–40. Possible parents or close relatives: the two Szachin households of Kuzmino in his generation, Jonás and Szure Spiegel, and Herskó and Rifke Leie Weinberger. He named a son Zalman Hersko in 1879, which by custom points to a late relative named Hersko. Not proven. Probable brother: Szachje Szachin, farmer at Kuzmino no. 50, with wife Eidel Hartstein (two of their children died in 1886 and 1888). Herskó Szachin of Kuzmino was alive in Jan 1876 and probably died in 1876–79, before Leba named a son Zalman Hersko; he may be Leba's father. The 1884 marriage entry of his probable brother Szachje, read from the register, names Szachje's parents as Herskó Szachin and Rifke Weinberger of Kuzmino, so they are Leba's probable parents if the two men were brothers. He was still living in April 1902, when his wife Eszter died at Kuzmino; his own death is not in the Kálnik civil death books up to May 1906.",
       "events": [],
       "sources": [
         "jg_hungary"
@@ -16765,18 +16765,18 @@
       "hebrew": "אסתר מרקוביץ",
       "sex": "F",
       "birth": {
-        "date": "c. 1850",
+        "date": "c. 1847",
         "place": "Prikopa (Prekopa), Ung county",
-        "source_ref": 0,
-        "status": "probable",
-        "status_why": "An estimate from the family's other dates; no record states it."
+        "source_ref": 6,
+        "status": "documented",
+        "status_why": "Her birthplace and age (55) are stated in her 1902 civil death entry."
       },
       "death": {
-        "date": "before Jun 1915",
-        "place": "(\"the late\", in her child's 1915 marriage entry)",
-        "source_ref": 0,
-        "status": "probable",
-        "status_why": "An estimate from the family's other dates; no record states it."
+        "date": "1902-04-09",
+        "place": "Bereg-Szilvás (Kuzmino), Bereg county",
+        "source_ref": 6,
+        "status": "documented",
+        "status_why": "Her civil death entry, read from the register."
       },
       "father": null,
       "mother": null,
@@ -16784,7 +16784,7 @@
       "relation": "3rd-great-grandmother (mother of Roza Markovics)",
       "confidence": "confirmed",
       "occupation": "",
-      "notes": "Not born in Prekopa in 1850–79 (registers read in full), so born earlier or elsewhere. Two possible parent couples in Prekopa: Baruch (Burich) and Leah Markovits, whose daughter Gitel (born c.1849) married Markusz Schwarcz in 1870 (Sobrance marriages no. 71); or Chanina and Ziszel Markovics (children born 1855, 1860). Neither is proven. Probable candidate for her father: Chanina Markovits of Prekopa, died 1873 aged 60 (born c.1813), husband of Ziszel. Not proven.",
+      "notes": "Not born in Prekopa in 1850–79 (registers read in full), so born earlier or elsewhere. Two possible parent couples in Prekopa: Baruch (Burich) and Leah Markovits, whose daughter Gitel (born c.1849) married Markusz Schwarcz in 1870 (Sobrance marriages no. 71); or Chanina and Ziszel Markovics (children born 1855, 1860). Neither is proven. Her 1902 civil death entry names her father as the late Markovics Chanine, smallholder of Prikopa (her mother's name was unknown to the informant). He is almost certainly Chanina Markovits of Prekopa, who died in 1873 aged 60 (born c.1813), husband of Ziszel, so Ziszel was probably her mother.",
       "events": [],
       "sources": [
         "jg_hungary"
@@ -16845,6 +16845,13 @@
           "reason": "Probably the Chanina of the Chanina and Ziszel Markovics couple with children in Prekopa in 1855 and 1860; Eszter's home was Prekopa.",
           "status": "possible",
           "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1873-no-179"
+        },
+        {
+          "source": "Beregsárrét (Kálnik) civil death register 1900–1906, 1902 no. 27: Markovics Eszter, wife of Szachin Léba (DAZO 1606-7-361; FamilySearch DGS 124970484, image 155)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHJ-K7T6-W1LC-P",
+          "match": "strong",
+          "data": "Registered 11 Apr 1902. Deceased: Markovics Eszter, married, wife of Szachin Léba; Jewish; housewife; living at Bereg-Szilvás (Kuzmino); born at Prikopa, Ung county; aged 55. Husband: Szachin Léba (living). Father: the late Markovics Chanine, late smallholder of Prikopa. Mother: the late, name unknown. Died at Bereg-Szilvás on 9 Apr 1902 at 2 pm, of pneumonia. Informant: Niederman Mózes, smallholder of Bereg-Szilvás.",
+          "record": "beregsarret-kalnik-civil-death-register-1900-1906-1902-no-27"
         }
       ],
       "claims": {
@@ -21849,6 +21856,24 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-29T12:17+01:00",
+      "text": "Markovics: Eszter Markovics, wife of Leba Szachin, died at Kuzmino on 9 Apr 1902, aged 55. Her civil death entry gives her birthplace as Prikopa and names her father, the late Chanine Markovics, smallholder there.",
+      "links": [
+        {
+          "text": "Eszter Markovics",
+          "id": "eszter_markovics"
+        },
+        {
+          "text": "Leba Szachin",
+          "id": "leba_szachin"
+        },
+        {
+          "text": "civil death entry",
+          "record": "beregsarret-kalnik-civil-death-register-1900-1906-1902-no-27"
+        }
+      ]
+    },
     {
       "time": "2026-12-29T11:43+01:00",
       "text": "Szachin: the 1884 marriage of Szachje Szachin, probable brother of Leba, read from the Benedike register, names his parents as Herskó Szachin and Rifke Weinberger of Kuzmino, so they are probably Leba's parents too.",
