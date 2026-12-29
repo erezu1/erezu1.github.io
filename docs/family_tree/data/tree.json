@@ -11979,7 +11979,7 @@
       "spouse": null,
       "relation": "Yona's sister",
       "confidence": "documented",
-      "notes": "Great-grand-uncle/aunt (yona's sibling).  [Shorashim p. 28, 29, 30, 32] Married name Farb; her husband's first name is unknown. In the summer of 1941 Hungary expelled from Subcarpathia the Jews it treated as foreign, mostly Polish citizens and Galician-born families, trucked them into Galicia, and most were shot at Kamianets-Podilskyi on 26–28 Aug 1941. Mina and her children were among them, so her household was very probably counted as Polish: Farb is a Galician surname, and a married woman held her husband's citizenship. This is likely the origin of the family memory that she married a Polish man and went to Poland. Their Ungvár marriage record (about 1922) would name the husband; it is not online. Her husband was probably Lazar Farb: the Uzhhorod birth indexes list seven Jotta children born 1921–32 (Jenő 1921, Rezi 1923, Magdalena 1924, Jolán 1926, Aladár 1928, Desider 1930, Andor 1932), cross-referenced to Farb, and Andor's entry notes that Lazar Farb acknowledged paternity. Children registered under the mother's name and later legitimated point to a religious-only marriage, with no civil marriage (none is in the 1920–30 marriage index). The index does not name the mother, and these civil names need not match the four children on the Pages (Zuzana, Shlomo, Yehudit, Zalman); the full register entries would name the mother and give Lazar Farb's birthplace. A Soviet-era list of Uzhhorod Jews who perished names Dezider Jotta (b. 30 Mar 1930, a pupil) and Sima Jotta (b. 1900), both deported in 1944. Dezider matches the 'Jotta Desider 1930, see Farb' of the civil index, so he was probably one of Lazar Farb's children; that he was deported in 1944, not killed at Kamenets in 1941, complicates the Page. Who the mother of the Jotta–Farb children was, Mina or another Jotta woman who kept her maiden name (perhaps the Sima of the same list), is open until the full birth entries are read. Her daughter Magdalena's full 1924 birth entry names the mother as Mina Jotta, a 24-year-old housewife living at Železniční 191; the child was born in her parents' house at Kapušanská 27. The father, Ludvík Farb, 35, a shoemaker's assistant who could not write, acknowledged the child in the margin; Magdalena died in 1925. Ludvík is the Czech form of Lajos, often used for Lázár, so he is very probably the 'Lazar Farb' of 1932. Since Mina was born around 1900, the 'Sima Jotta, born 1900' deported from Uzhhorod in 1944 alongside Dezider Jotta (b. 1930) on the Soviet list is very probably Mina herself, which would mean she was deported in 1944 rather than killed at Kamianets-Podilskyi in 1941. The other children's birth registers (1921, 1923, 1926–32) are not online; they are in the Zakarpattia regional archive (DAZO).",
+      "notes": "Great-grand-uncle/aunt (yona's sibling).  [Shorashim p. 28, 29, 30, 32] Married name Farb; her husband's first name is unknown. In the summer of 1941 Hungary expelled from Subcarpathia the Jews it treated as foreign, mostly Polish citizens and Galician-born families, trucked them into Galicia, and most were shot at Kamianets-Podilskyi on 26–28 Aug 1941. Mina and her children were among them, so her household was very probably counted as Polish: Farb is a Galician surname, and a married woman held her husband's citizenship. This is likely the origin of the family memory that she married a Polish man and went to Poland. Their Ungvár marriage record (about 1922) would name the husband; it is not online. Her husband was probably Lazar Farb: the Uzhhorod birth indexes list seven Jotta children born 1921–32 (Jenő 1921, Rezi 1923, Magdalena 1924, Jolán 1926, Aladár 1928, Desider 1930, Andor 1932), cross-referenced to Farb, and Andor's entry notes that Lazar Farb acknowledged paternity. Children registered under the mother's name and later legitimated point to a religious-only marriage, with no civil marriage (none is in the 1920–30 marriage index). The index does not name the mother, and these civil names need not match the four children on the Pages (Zuzana, Shlomo, Yehudit, Zalman); the full register entries would name the mother and give Lazar Farb's birthplace. A Soviet-era list of Uzhhorod Jews who perished names Dezider Jotta (b. 30 Mar 1930, a pupil) and Sima Jotta (b. 1900), both deported in 1944. Dezider matches the 'Jotta Desider 1930, see Farb' of the civil index, so he was probably one of Lazar Farb's children; that he was deported in 1944, not killed at Kamenets in 1941, complicates the Page. Who the mother of the Jotta–Farb children was, Mina or another Jotta woman who kept her maiden name (perhaps the Sima of the same list), is open until the full birth entries are read. Her daughter Magdalena's full 1924 birth entry names the mother as Mina Jotta, a 24-year-old housewife living at Železniční 191; the child was born in her parents' house at Kapušanská 27. The father, Ludvík Farb, 35, a shoemaker's assistant who could not write, acknowledged the child in the margin; Magdalena died in 1925. Ludvík is the Czech form of Lajos, often used for Lázár, so he is very probably the 'Lazar Farb' of 1932. Since Mina was born around 1900, the 'Sima Jotta, born 1900' deported from Uzhhorod in 1944 alongside Dezider Jotta (b. 1930) on the Soviet list is very probably Mina herself, which would mean she was deported in 1944 rather than killed at Kamianets-Podilskyi in 1941. The other children's birth registers (1921, 1923, 1926–32) are not online; they are in the Zakarpattia regional archive (DAZO). The 1921 census lists her, born 1900 in Užhorod, as Mina Farb née Jotta at Kapušanská 35 with her husband (born 1890) and children Zuzana (1919) and Jenő (1920), in the same house as her brother Vilmos.",
       "events": [
         {
           "date": "1941-08",
@@ -12060,6 +12060,13 @@
           "data": "Farb Ludvík, izr., 35 roků starý obuvnický pomocník užhorodský obyvatel dítě za svoje vlastní uznává · death 412/1925",
           "status": "documented",
           "record": "uzhhorod-civil-birth-register-may-1923-sep-1925-familysearch-2"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 35, rows 9–12: Farb household (Hungaricana, image 37)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=36&layout=s",
+          "match": "strong",
+          "data": "Row 9: Farb [Ludvík], head, born 1890. Row 10: Farb née Jotta Mina, wife, born 1900 in Užhorod. Row 11: Farb Zuzana, daughter, born 1919. Row 12: Farb Jenő, son, born 1920. Same house as Vilmos Jotta's household.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-2"
         }
       ],
       "claims": {
@@ -12281,10 +12288,10 @@
       },
       "father": "azriel_yuta",
       "mother": "leah_klein",
-      "spouse": null,
+      "spouse": "roza_katz_jotta",
       "relation": "great-grand-uncle/aunt (Yona's sibling)",
       "confidence": "probable",
-      "notes": "Great-grand-uncle/aunt (yona's sibling).  [Shorashim p. 28, 29, 30, 32] His Pages of Testimony give b. 1892 (354047) and 1896 (431528); the Ungvár birth index gives 1893. Page 354047 says he died in Uzhhorod in 1944; Page 431528 says Auschwitz, via the Uzhhorod ghetto. Camp records show he did not die in 1944 as his Pages say: deported from the Ungvár ghetto in May 1944, he was selected for labour at Auschwitz and taken with his sons Miklós and Zoltán to Mauthausen and its Ebensee sub-camp, where he died on 6 Jan 1945. Two daughters survived Auschwitz and Stutthof: Flora (b. 1918) and Ibolya (b. 1922). Three more Jotta women were on the same 16 Aug 1944 Auschwitz–Stutthof transport and survived (Erzsébet b. 1919, Ella b. 1921, Ella b. 1923); one of the Ellas may be Dov's daughter. Possible: the Arolsen index lists post-war papers of a Jotta Rosalie née Katz together with Jotta Wilhelm (German for Vilmos), which would mean his wife Róza survived the war; the file has not been opened.",
+      "notes": "Great-grand-uncle/aunt (yona's sibling).  [Shorashim p. 28, 29, 30, 32] His Pages of Testimony give b. 1892 (354047) and 1896 (431528); the Ungvár birth index gives 1893. Page 354047 says he died in Uzhhorod in 1944; Page 431528 says Auschwitz, via the Uzhhorod ghetto. Camp records show he did not die in 1944 as his Pages say: deported from the Ungvár ghetto in May 1944, he was selected for labour at Auschwitz and taken with his sons Miklós and Zoltán to Mauthausen and its Ebensee sub-camp, where he died on 6 Jan 1945. Two daughters survived Auschwitz and Stutthof: Flora (b. 1918) and Ibolya (b. 1922). Three more Jotta women were on the same 16 Aug 1944 Auschwitz–Stutthof transport and survived (Erzsébet b. 1919, Ella b. 1921, Ella b. 1923); one of the Ellas may be Dov's daughter. Possible: the Arolsen index lists post-war papers of a Jotta Rosalie née Katz together with Jotta Wilhelm (German for Vilmos), which would mean his wife Róza survived the war; the file has not been opened. In the 1921 census he lived at Kapušanská (Kapos utca) 35 in Užhorod with his wife Róza née Katz (born 1896 in Munkács) and their daughter Flora; his sister Mina's Farb family lived in the same house.",
       "events": [
         {
           "date": "1944-06-08",
@@ -12425,6 +12432,13 @@
           "reason": "Same name and death date.",
           "status": "documented",
           "record": "victims-database-jotta-vilmos"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 35, rows 4–6: Jotta household (Hungaricana, image 36)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+          "match": "strong",
+          "data": "Row 4: Jotta [Vilmos], head, Jewish, born [18]83 (faint; other records give 1893) in Užhorod. Row 5: Jotta née Katz Róza, wife, born 1896 in Munkács. Row 6: Jotta Flora, daughter, born 1918 in Užhorod.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
         }
       ],
       "occupation": "Waggoner",
@@ -18695,7 +18709,7 @@
         "status_why": "From a Page of Testimony (Page of Testimony 8877224) only."
       },
       "father": "yuta_vilmos",
-      "mother": null,
+      "mother": "roza_katz_jotta",
       "spouse": null,
       "relation": "Son of Vilmos Juta",
       "confidence": "probable",
@@ -18754,7 +18768,7 @@
         "status_why": "From a Page of Testimony (Page of Testimony 8877224) only."
       },
       "father": "yuta_vilmos",
-      "mother": null,
+      "mother": "roza_katz_jotta",
       "spouse": null,
       "relation": "Son of Vilmos Juta",
       "confidence": "probable",
@@ -21627,7 +21641,7 @@
         "status_why": "Survived the war."
       },
       "father": "yuta_vilmos",
-      "mother": null,
+      "mother": "roza_katz_jotta",
       "spouse": null,
       "relation": "Daughter of Vilmos Jotta; survived the Holocaust",
       "confidence": "documented",
@@ -21647,6 +21661,13 @@
           "reason": "Birth date matches the June 1918 Ungvár birth notice of Vilmos and Róza's daughter.",
           "status": "documented",
           "record": "transport-list-of-mainly-hungarian-jews-from-auschwitz-to"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 35, rows 4–6: Jotta household (Hungaricana, image 36)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+          "match": "strong",
+          "data": "Row 4: Jotta [Vilmos], head, Jewish, born [18]83 (faint; other records give 1893) in Užhorod. Row 5: Jotta née Katz Róza, wife, born 1896 in Munkács. Row 6: Jotta Flora, daughter, born 1918 in Užhorod.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
         }
       ]
     },
@@ -21670,7 +21691,7 @@
         "status_why": "Survived the war."
       },
       "father": "yuta_vilmos",
-      "mother": null,
+      "mother": "roza_katz_jotta",
       "spouse": null,
       "relation": "Daughter of Vilmos Jotta; survived the Holocaust",
       "confidence": "documented",
@@ -21839,6 +21860,39 @@
         }
       ],
       "claims": {}
+    },
+    {
+      "id": "roza_katz_jotta",
+      "name": "Róza (Regina Rivka) Jotta née Katz",
+      "hebrew": "",
+      "sex": "F",
+      "birth": {
+        "date": "1896",
+        "place": "Munkács (Mukachevo)",
+        "source_ref": 0,
+        "status": "documented",
+        "status_why": "Stated in the 1921 census."
+      },
+      "death": null,
+      "father": null,
+      "mother": null,
+      "spouse": "yuta_vilmos",
+      "relation": "Wife of Vilmos Yuta",
+      "confidence": "probable",
+      "occupation": "",
+      "sources": [],
+      "notes": "Wife of Vilmos Jotta; in the 1921 census she was born in 1896 in Munkács. Her daughter Ibolya's 1945 registration names her mother as Katz Róza, and the Pages of Testimony for her sons Moshe and Zalman name their mother as Regina Rivka née Katz. Possible: the Arolsen index lists post-war papers of a Rosalie Jotta née Katz with Wilhelm Jotta, which would mean she survived the war; not opened.",
+      "events": [],
+      "evidence": [
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 35, rows 4–6: Jotta household (Hungaricana, image 36)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+          "match": "strong",
+          "data": "Row 4: Jotta [Vilmos], head, Jewish, born [18]83 (faint; other records give 1893) in Užhorod. Row 5: Jotta née Katz Róza, wife, born 1896 in Munkács. Row 6: Jotta Flora, daughter, born 1918 in Užhorod.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
+        }
+      ],
+      "claims": {}
     }
   ],
   "sources": [
@@ -21960,6 +22014,37 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-29T13:05+01:00",
+      "text": "Jotta: the 1921 Užhorod census shows Vilmos Jotta at Kapušanská 35 with his wife Róza née Katz, born 1896 in Munkács, and their daughter Flora; his sister Mina Farb née Jotta, born 1900, lived in the same house with her husband and two children. See record.",
+      "links": [
+        {
+          "text": "Vilmos Jotta",
+          "id": "yuta_vilmos"
+        },
+        {
+          "text": "Róza née Katz",
+          "id": "roza_katz_jotta"
+        },
+        {
+          "text": "Flora",
+          "id": "vilmos_daughter_flora"
+        },
+        {
+          "text": "Mina Farb née Jotta",
+          "id": "yuta_mina"
+        },
+        {
+          "text": "1921 Užhorod census",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
+        },
+        {
+          "text": "See record",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-2",
+          "tail": true
+        }
+      ]
+    },
     {
       "time": "2026-12-29T12:28+01:00",
       "text": "Markovics: a new generation on the Markovics line. Eszter's father, Chanina Markovics, smallholder of Prekopa, born c. 1813, died of cholera in 1873; his wife Ziszel was probably her mother. See record.",

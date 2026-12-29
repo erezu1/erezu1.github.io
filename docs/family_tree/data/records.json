@@ -6153,6 +6153,94 @@
    ]
   },
   {
+   "id": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3",
+   "title": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 35, rows 4–6: Jotta household",
+   "kind": "census",
+   "date": "1921",
+   "place": "",
+   "repository": "Hungaricana",
+   "reference": "Hungaricana, image 36",
+   "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+   "permalink": true,
+   "sort": "1921",
+   "transcript": [
+    {
+     "text": "Row 4: Jotta [Vilmos], head, Jewish, born [18]83 (faint; other records give 1893) in Užhorod. Row 5: Jotta née Katz Róza, wife, born 1896 in Munkács. Row 6: Jotta Flora, daughter, born 1918 in Užhorod.",
+     "people": [
+      "yuta_vilmos",
+      "vilmos_daughter_flora",
+      "roza_katz_jotta"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "thumb": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+     "caption": "1921 census, Užhorod, Kapušanská 35: Vilmos Jotta, Róza née Katz (1896, Munkács) and Flora (1918)",
+     "source": "Hungaricana",
+     "people": [
+      "yuta_vilmos",
+      "vilmos_daughter_flora",
+      "roza_katz_jotta"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yuta_vilmos",
+     "role": "listed"
+    },
+    {
+     "id": "vilmos_daughter_flora",
+     "role": "listed"
+    },
+    {
+     "id": "roza_katz_jotta",
+     "role": "listed"
+    }
+   ]
+  },
+  {
+   "id": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-2",
+   "title": "1921 Czechoslovak census, Užhorod (Ungvár), Kapušanská ul. (Kapos utca) 35, rows 9–12: Farb household",
+   "kind": "census",
+   "date": "1921",
+   "place": "",
+   "repository": "Hungaricana",
+   "reference": "Hungaricana, image 37",
+   "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=36&layout=s",
+   "permalink": true,
+   "sort": "1921",
+   "transcript": [
+    {
+     "text": "Row 9: Farb [Ludvík], head, born 1890. Row 10: Farb née Jotta Mina, wife, born 1900 in Užhorod. Row 11: Farb Zuzana, daughter, born 1919. Row 12: Farb Jenő, son, born 1920. Same house as Vilmos Jotta's household.",
+     "people": [
+      "yuta_mina"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_Kapos35_img37_Farb_Jotta_Mina_household_marked.png",
+     "thumb": "media/archives/1921_Ungvar_Kapos35_img37_Farb_Jotta_Mina_household_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=36&layout=s",
+     "caption": "1921 census, Užhorod, Kapušanská 35: the Farb household with Mina née Jotta (1900)",
+     "source": "Hungaricana",
+     "people": [
+      "yuta_mina"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yuta_mina",
+     "role": "listed"
+    }
+   ]
+  },
+  {
    "id": "s-s-princess-matoika-arrived-new-york-3-sep-1921",
    "title": "S.S. Princess Matoika, arrived New York 3 Sep 1921",
    "kind": "passenger list",

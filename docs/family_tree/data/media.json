@@ -2071,6 +2071,15 @@
      "record": "uzhhorod-civil-birth-index-1920-1930-jotta-children-cross"
     },
     {
+     "src": "media/archives/1921_Ungvar_Kapos35_img37_Farb_Jotta_Mina_household_marked.png",
+     "thumb": "media/archives/1921_Ungvar_Kapos35_img37_Farb_Jotta_Mina_household_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=36&layout=s",
+     "caption": "1921 census, Užhorod, Kapušanská 35: the Farb household with Mina née Jotta (1900)",
+     "source": "Hungaricana",
+     "evidence_source_contains": "rows 9–12: Farb household",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-2"
+    },
+    {
      "src": "media/archives/FS_Uzhhorod_birth_index_1920-1930_Jotta_Rezi_1923_no121_v_Farb_DGS124794936_img175_marked.png",
      "thumb": "media/archives/FS_Uzhhorod_birth_index_1920-1930_Jotta_Rezi_1923_no121_v_Farb_DGS124794936_img175_marked.png",
      "link": "https://www.familysearch.org/ark:/61903/3:1:3QHK-87TW-LSB9-Q",
@@ -2222,6 +2231,15 @@
   },
   "yuta_vilmos": {
    "images": [
+    {
+     "src": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "thumb": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+     "caption": "1921 census, Užhorod, Kapušanská 35: Vilmos Jotta, Róza née Katz (1896, Munkács) and Flora (1918)",
+     "source": "Hungaricana",
+     "evidence_source_contains": "rows 4–6: Jotta household",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
+    },
     {
      "src": "media/archives/mauthausen_numbers_list_p176_8jun1944_vilmos_miklos_marked.jpg",
      "thumb": "media/archives/mauthausen_numbers_list_p176_8jun1944_vilmos_miklos_marked.jpg",
@@ -4946,6 +4964,15 @@
   "vilmos_daughter_flora": {
    "images": [
     {
+     "src": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "thumb": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+     "caption": "1921 census, Užhorod, Kapušanská 35: Vilmos Jotta, Róza née Katz (1896, Munkács) and Flora (1918)",
+     "source": "Hungaricana",
+     "evidence_source_contains": "rows 4–6: Jotta household",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
+    },
+    {
      "src": "media/archives/yv_16000534_flora_jotta_auschwitz_stutthof_marked.jpg",
      "thumb": "media/archives/yv_16000534_flora_jotta_auschwitz_stutthof_marked.jpg",
      "link": "https://collections.yadvashem.org/en/names/16000534",
@@ -4975,6 +5002,19 @@
      "source": "DAZO f.1606 op.16 spr.7 (Wikimedia Commons)",
      "evidence_source_contains": "1876 no. 310: Ziszel",
      "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1876-no-310"
+    }
+   ]
+  },
+  "roza_katz_jotta": {
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "thumb": "media/archives/1921_Ungvar_Kapos35_img36_Jotta_Vilmos_household_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__233_Uzshorod-Ungvar_Kapos/?pg=35&layout=s",
+     "caption": "1921 census, Užhorod, Kapušanská 35: Vilmos Jotta, Róza née Katz (1896, Munkács) and Flora (1918)",
+     "source": "Hungaricana",
+     "evidence_source_contains": "rows 4–6: Jotta household",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
     }
    ]
   }
