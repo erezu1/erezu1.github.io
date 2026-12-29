@@ -21797,8 +21797,20 @@
       "name": "Ziszel Markovics",
       "hebrew": "זיסל מרקוביץ",
       "sex": "F",
-      "birth": null,
-      "death": null,
+      "birth": {
+        "date": "c. 1813",
+        "place": "",
+        "source_ref": 1,
+        "status": "probable",
+        "status_why": "From her age (63) at death in 1876."
+      },
+      "death": {
+        "date": "1876",
+        "place": "Prikopa (Prekopa), Ung county",
+        "source_ref": 1,
+        "status": "probable",
+        "status_why": "The only Ziszel Markovits death in the Sobrance book; a widow of the right age, three years after Chanina."
+      },
       "father": null,
       "mother": null,
       "spouse": "chanina_markovics",
@@ -21808,7 +21820,7 @@
       "sources": [
         "jg_hungary"
       ],
-      "notes": "Wife of Chanina Markovics of Prekopa, with children registered there in 1855 and 1860. Probably Eszter's mother, but no record names Eszter's mother: the informant at Eszter's 1902 death did not know her name, and Eszter was born before the Prekopa births begin.",
+      "notes": "Wife of Chanina Markovics of Prekopa, with children registered there in 1855 and 1860. Probably Eszter's mother, but no record names Eszter's mother: the informant at Eszter's 1902 death did not know her name, and Eszter was born before the Prekopa births begin. A widow Ziszel Márkovits of Prekopa died in early 1876 aged 63 (born c. 1813), three years after Chanina; almost certainly her.",
       "events": [],
       "evidence": [
         {
@@ -21817,6 +21829,13 @@
           "match": "strong",
           "data": "Prekopa births: Abraham Jacob, 19 Jul 1855, and Schreindel, 6 Mar 1860, children of Chanina and Ziszel Markovics. (An Abr. Jakob Markovits of Prekopa, aged 14 or 18, died in the 1873 cholera, the same year as Chanina.)",
           "record": "velke-kapusany-and-villages-jewish-birth-register-1849-1885"
+        },
+        {
+          "source": "Sobrance Jewish deaths 1857–1895 (DAZO 1606/16/7), 1876 no. 310: Ziszel Márkovits",
+          "url": "https://commons.wikimedia.org/wiki/File:ДАЗО_Ф._1606,_оп._16,_спр_7._1857-1895._Собранце._Смерть.pdf?page=15",
+          "match": "probable",
+          "data": "no. 310: 'Ziszel Márkovits', marked özv. (widow), of Prekopa, female, aged 63; died 16/2 (or 3) 1876 of old age; buried at Prekopa.",
+          "record": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1876-no-310"
         }
       ],
       "claims": {}

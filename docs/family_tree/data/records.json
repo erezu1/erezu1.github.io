@@ -954,6 +954,45 @@
    "collection": "jg_hungary"
   },
   {
+   "id": "sobrance-jewish-deaths-1857-1895-dazo-1606-16-7-1876-no-310",
+   "title": "Sobrance Jewish deaths 1857–1895 (DAZO 1606/16/7), 1876 no. 310: Ziszel Márkovits",
+   "kind": "death",
+   "date": "1857",
+   "place": "Sobrance",
+   "repository": "Wikimedia Commons",
+   "reference": "",
+   "url": "https://commons.wikimedia.org/wiki/File:ДАЗО_Ф._1606,_оп._16,_спр_7._1857-1895._Собранце._Смерть.pdf?page=15",
+   "permalink": true,
+   "sort": "1857",
+   "transcript": [
+    {
+     "text": "no. 310: 'Ziszel Márkovits', marked özv. (widow), of Prekopa, female, aged 63; died 16/2 (or 3) 1876 of old age; buried at Prekopa.",
+     "people": [
+      "ziszel_markovics"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/Sobrance_deaths_DAZO1606-16-7_p15_1876_no310_Markovits_Ziszel_Prekopa_left_marked.jpg",
+     "thumb": "media/archives/Sobrance_deaths_DAZO1606-16-7_p15_1876_no310_Markovits_Ziszel_Prekopa_left_marked.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File:ДАЗО_Ф._1606,_оп._16,_спр_7._1857-1895._Собранце._Смерть.pdf?page=15",
+     "caption": "Sobrance deaths 1876, no. 310: Ziszel Márkovits of Prekopa, widow, aged 63",
+     "source": "DAZO f.1606 op.16 spr.7 (Wikimedia Commons)",
+     "people": [
+      "ziszel_markovics"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "ziszel_markovics",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
    "id": "szczucin-jewish-deaths-1857-no-17",
    "title": "Szczucin Jewish deaths 1857 no. 17",
    "kind": "death",
