@@ -3249,6 +3249,123 @@
    "collection": "jri_krakow"
   },
   {
+   "id": "ungvar-civil-birth-index-1895-1908-dazo-1606-14-95",
+   "title": "Ungvár civil birth index 1895–1908 (DAZO 1606-14-95",
+   "kind": "register index",
+   "date": "1895",
+   "place": "",
+   "repository": "FamilySearch",
+   "reference": "",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37R5-QBSF",
+   "permalink": true,
+   "sort": "1895",
+   "transcript": [
+    {
+     "text": "'Keszler Hille', year 1902, register no. 574 (late in 1902). No parents in the index. The 1903 list (nos. 1–598) has no Keszler Béla or Hillel.",
+     "people": [
+      "hillel_k"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/FS_Ungvar_birth_index_1895-1908_Keszler_Hillel_1902_no574_DGS124521431_img199_marked.png",
+     "thumb": "media/archives/FS_Ungvar_birth_index_1895-1908_Keszler_Hillel_1902_no574_DGS124521431_img199_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37R5-QBSF",
+     "caption": "Ungvár civil birth index 1895–1908: Keszler Hille, 1902, no. 574",
+     "source": "FamilySearch (DAZO)",
+     "people": [
+      "hillel_k"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "hillel_k",
+     "role": "listed"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
+   "id": "ungvar-civil-birth-index-1895-1908-dazo-1606-14-95-2",
+   "title": "Ungvár civil birth index 1895–1908 (DAZO 1606-14-95",
+   "kind": "register index",
+   "date": "1895",
+   "place": "",
+   "repository": "FamilySearch",
+   "reference": "",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37R5-QBS1",
+   "permalink": true,
+   "sort": "1895",
+   "transcript": [
+    {
+     "text": "'Keszler Elza', 1906, register no. 283, fitting her 8 June 1906 birth in the 1921 census. No parents in the index.",
+     "people": [
+      "kessler_elza"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/FS_Ungvar_birth_index_1895-1908_Keszler_Elza_1906_no283_DGS124521431_img210_marked.png",
+     "thumb": "media/archives/FS_Ungvar_birth_index_1895-1908_Keszler_Elza_1906_no283_DGS124521431_img210_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHK-37R5-QBS1",
+     "caption": "Ungvár civil birth index 1895–1908: Keszler Elza, 1906, no. 283",
+     "source": "FamilySearch (DAZO)",
+     "people": [
+      "kessler_elza"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "kessler_elza",
+     "role": "listed"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
+   "id": "ungvar-civil-birth-index-1895-1908-dazo-1606-14-95-3",
+   "title": "Ungvár civil birth index 1895–1908 (DAZO 1606-14-95",
+   "kind": "register index",
+   "date": "1895",
+   "place": "",
+   "repository": "FamilySearch",
+   "reference": "",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-Z7R5-M912-J",
+   "permalink": true,
+   "sort": "1895",
+   "transcript": [
+    {
+     "text": "'Keszler Margit', 1907, register no. 467, fitting her 23 October 1907 birth in the 1921 census. No parents in the index.",
+     "people": [
+      "kessler_margaret"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/FS_Ungvar_birth_index_1895-1908_Keszler_Margit_1907_no467_DGS124521431_img214_marked.png",
+     "thumb": "media/archives/FS_Ungvar_birth_index_1895-1908_Keszler_Margit_1907_no467_DGS124521431_img214_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-Z7R5-M912-J",
+     "caption": "Ungvár civil birth index 1895–1908: Keszler Margit, 1907, no. 467",
+     "source": "FamilySearch (DAZO)",
+     "people": [
+      "kessler_margaret"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "kessler_margaret",
+     "role": "listed"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
    "id": "lithuania-taxpayers-and-voters-rabbi-electors-1897-kra-i-49-1",
    "title": "Lithuania Taxpayers and Voters: Rabbi Electors 1897, KRA I-49/1/19637, entry “Breshch, Shimel”",
    "kind": "register",
@@ -5042,6 +5159,45 @@
     }
    ],
    "collection": "jg_lithuania_sa"
+  },
+  {
+   "id": "ungvar-civil-birth-index-1909-1919-dazo-1606-14-96",
+   "title": "Ungvár civil birth index 1909–1919 (DAZO 1606-14-96",
+   "kind": "register index",
+   "date": "1909",
+   "place": "",
+   "repository": "FamilySearch",
+   "reference": "",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H8HT-Q",
+   "permalink": true,
+   "sort": "1909",
+   "transcript": [
+    {
+     "text": "'Keszler Malvin', 1909, register no. 101, fitting her 13 February 1909 birth in the 1921 census. No parents in the index.",
+     "people": [
+      "kessler_malka"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/FS_Ungvar_birth_index_1909-1919_Keszler_Malvin_1909_no101_DGS124794944_img157_marked.png",
+     "thumb": "media/archives/FS_Ungvar_birth_index_1909-1919_Keszler_Malvin_1909_no101_DGS124794944_img157_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H8HT-Q",
+     "caption": "Ungvár civil birth index 1909–1919: Keszler Malvin, 1909, no. 101",
+     "source": "FamilySearch (DAZO)",
+     "people": [
+      "kessler_malka"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "kessler_malka",
+     "role": "listed"
+    }
+   ],
+   "collection": "jg_hungary"
   },
   {
    "id": "krakow-kazimierz-jewish-residents-1910-krakow-state-archive-2",
