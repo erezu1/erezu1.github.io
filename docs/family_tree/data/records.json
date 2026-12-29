@@ -6241,6 +6241,84 @@
    ]
   },
   {
+   "id": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows",
+   "title": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household",
+   "kind": "census",
+   "date": "1921",
+   "place": "",
+   "repository": "Hungaricana",
+   "reference": "Hungaricana, image 171",
+   "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+   "permalink": true,
+   "sort": "1921",
+   "transcript": [
+    {
+     "text": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+     "people": [
+      "hillel_k",
+      "yehoshua_kessler",
+      "etel_klein",
+      "kessler_malka",
+      "kessler_elza",
+      "kessler_margaret"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: Keszler Etela (widow, b. Dec 1881), Vojtěch (b. 28 Nov 1902), Elza, Markéta and Malvína",
+     "source": "Hungaricana",
+     "people": [
+      "hillel_k",
+      "etel_klein",
+      "kessler_malka",
+      "kessler_elza",
+      "kessler_margaret"
+     ]
+    },
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_owner_Keszler_Samuelova_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_owner_Keszler_Samuelova_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: house owner 'Keszler Samuelová' (Mrs Samuel Keszler)",
+     "source": "Hungaricana",
+     "people": [
+      "yehoshua_kessler",
+      "etel_klein"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "hillel_k",
+     "role": "listed"
+    },
+    {
+     "id": "yehoshua_kessler",
+     "role": "listed"
+    },
+    {
+     "id": "etel_klein",
+     "role": "listed"
+    },
+    {
+     "id": "kessler_malka",
+     "role": "listed"
+    },
+    {
+     "id": "kessler_elza",
+     "role": "listed"
+    },
+    {
+     "id": "kessler_margaret",
+     "role": "listed"
+    }
+   ]
+  },
+  {
    "id": "s-s-princess-matoika-arrived-new-york-3-sep-1921",
    "title": "S.S. Princess Matoika, arrived New York 3 Sep 1921",
    "kind": "passenger list",

@@ -10183,7 +10183,7 @@
       "spouse": "yona_yuta",
       "relation": "mother's mother's father (great-grandfather)",
       "confidence": "probable",
-      "notes": "Mother's mother's father (great-grandfather).  [Shorashim p. 28, 29, 32, 33] His 1903 Ungvár birth is not in the indexed registers; later Ungvár births are not indexed. Hobbies: car racing, chemistry, inventions (Shorashim). Ungvár's weekly 'Ung' printed three births to 'Keszler Samu and Klein Etel' (Jun 1906, Oct 1907, Feb 1909), probably his parents and three younger sisters, whose names were not printed.",
+      "notes": "Mother's mother's father (great-grandfather).  [Shorashim p. 28, 29, 32, 33] His 1903 Ungvár birth is not in the indexed registers; later Ungvár births are not indexed. Hobbies: car racing, chemistry, inventions (Shorashim). Ungvár's weekly 'Ung' printed three births to 'Keszler Samu and Klein Etel' (Jun 1906, Oct 1907, Feb 1909), probably his parents and three younger sisters, whose names were not printed. In the 1921 census the only son in his mother Etela's household is Keszler Vojtěch (the Czech form of Béla), born 28 Nov 1902 in Užhorod, an apprentice machinist at Mór Gross's machine works. He is probably Hillel under his civil name: the date is two days and a year from the family's 30 Nov 1903, and machine work fits Hillel's remembered love of cars, chemistry and inventions. Not proven; the 1902 or 1903 birth entry would settle it.",
       "events": [
         {
           "date": "",
@@ -10255,6 +10255,13 @@
           "reason": "Same surname, same mother's name (Etel Klein) and same town as Hillel's family. His own 1903 birth is not in these lists.",
           "status": "probable",
           "record": "ung-weekly-ungvar-civil-registry-digests-17-jun-1906-oct-1907"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household (Hungaricana, image 171)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+          "match": "probable",
+          "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
         }
       ],
       "occupation": "Academic; graduate of a higher school of economics and international trade",
@@ -11199,7 +11206,7 @@
       "spouse": "etel_klein",
       "relation": "2nd-great-grandfather (Hillel's father)",
       "confidence": "probable",
-      "notes": "2nd-great-grandfather (hillel's father).  [Shorashim p. 28] In Ungvár's civil birth lists of 1906–09 the father of the Keszler–Klein children is named 'Keszler Samu' (Samuel), so his civil name may have been Samu (Shmuel); the family remembers him as Yehoshua. Probable, not proven. Possible: 'Keszler Sámuel, Jewish, aged 57, cattle drover' died in Ungvár in July 1917 (Ung weekly, 15 Jul 1917), born c.1860. The Ungvár death index for 1911–1919 lists 'Keszler Sámuel, 1917, no. 562', the only Keszler in 1916–17, which fits the July 1917 death the Ung weekly reported; the index gives no age or family, and the 1917 register itself is not online.",
+      "notes": "2nd-great-grandfather (hillel's father).  [Shorashim p. 28] In Ungvár's civil birth lists of 1906–09 the father of the Keszler–Klein children is named 'Keszler Samu' (Samuel), so his civil name may have been Samu (Shmuel); the family remembers him as Yehoshua. Probable, not proven. Possible: 'Keszler Sámuel, Jewish, aged 57, cattle drover' died in Ungvár in July 1917 (Ung weekly, 15 Jul 1917), born c.1860. The Ungvár death index for 1911–1919 lists 'Keszler Sámuel, 1917, no. 562', the only Keszler in 1916–17, which fits the July 1917 death the Ung weekly reported; the index gives no age or family, and the 1917 register itself is not online. In the 1921 census his wife Etela is a widow and the house is entered as owned by 'Keszler Samuelová', Mrs Samuel Keszler, which supports Samu (Samuel) as his civil name and his death before 1921.",
       "events": [],
       "sources": [
         "shorashim"
@@ -11221,6 +11228,13 @@
           "data": "Keszler Sámuel · 1917 · 562",
           "reason": "Possibly the 'Keszler Samu' of the 1906–09 birth notices, whom the family may remember as Yehoshua; not proven.",
           "record": "uzhhorod-civil-death-index-1911-1919-keszler-samuel-1917-no-562"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household (Hungaricana, image 171)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+          "match": "probable",
+          "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
         }
       ],
       "claims": {
@@ -11247,10 +11261,11 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": "",
-        "status": "reported",
-        "status_why": "No date or place is recorded; only the person's existence is attested."
+        "date": "1881-12",
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 1,
+        "status": "documented",
+        "status_why": "Stated in the 1921 census (day unclear)."
       },
       "death": {
         "date": "1944",
@@ -11264,7 +11279,7 @@
       "spouse": "yehoshua_kessler",
       "relation": "2nd-great-grandmother (Hillel's mother)",
       "confidence": "probable",
-      "notes": "2nd-great-grandmother (hillel's mother).  [Shorashim p. 28] A \"Klein Etel\" born 1883 appears in the Ungvár births index, possibly her.",
+      "notes": "2nd-great-grandmother (hillel's mother).  [Shorashim p. 28] A \"Klein Etel\" born 1883 appears in the Ungvár births index, possibly her. In the 1921 census she was a widow, born in December 1881 in Užhorod, heading her own household at Árpád vezér út 58 with her son and three daughters; the house is entered as owned by 'Keszler Samuelová', the widow of Samuel Keszler.",
       "events": [],
       "sources": [
         "shorashim"
@@ -11277,6 +11292,13 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "2nd-great-grandmother (Hillel's mother) · d. 1944, Holocaust",
           "record": "shorashim-roots-project"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household (Hungaricana, image 171)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+          "match": "strong",
+          "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
         }
       ],
       "claims": {
@@ -11303,10 +11325,11 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": "",
-        "status": "reported",
-        "status_why": "No date or place is recorded; only the person's existence is attested."
+        "date": "1909-02-13",
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 1,
+        "status": "documented",
+        "status_why": "Stated in the 1921 census."
       },
       "death": {
         "date": "1944",
@@ -11320,7 +11343,7 @@
       "spouse": null,
       "relation": "great-grand-aunt (Hillel's sister)",
       "confidence": "probable",
-      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28]",
+      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28] In the 1921 census, at her widowed mother Etela's home, Árpád vezér út 58, Užhorod (city-school pupil in 1921). Entered as Malvína, the usual civil name for Malka.",
       "events": [],
       "sources": [
         "shorashim"
@@ -11333,6 +11356,13 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-aunt (Hillel's sister) · d. 1944, Holocaust",
           "record": "shorashim-roots-project"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household (Hungaricana, image 171)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+          "match": "strong",
+          "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
         }
       ],
       "claims": {
@@ -11366,10 +11396,11 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": "",
-        "status": "reported",
-        "status_why": "No date or place is recorded; only the person's existence is attested."
+        "date": "1906-06-08",
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 1,
+        "status": "documented",
+        "status_why": "Stated in the 1921 census."
       },
       "death": {
         "date": "1944",
@@ -11383,7 +11414,7 @@
       "spouse": null,
       "relation": "great-grand-aunt (Hillel's sister)",
       "confidence": "probable",
-      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28]",
+      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28] In the 1921 census, at her widowed mother Etela's home, Árpád vezér út 58, Užhorod (city-school pupil in 1921).",
       "events": [],
       "sources": [
         "shorashim"
@@ -11396,6 +11427,13 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-aunt (Hillel's sister) · d. 1944, Holocaust",
           "record": "shorashim-roots-project"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household (Hungaricana, image 171)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+          "match": "strong",
+          "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
         }
       ],
       "claims": {
@@ -11429,10 +11467,11 @@
       "other_names": [],
       "sex": "F",
       "birth": {
-        "date": "",
-        "place": "",
-        "status": "reported",
-        "status_why": "No date or place is recorded; only the person's existence is attested."
+        "date": "1907-10-23",
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 1,
+        "status": "documented",
+        "status_why": "Stated in the 1921 census."
       },
       "death": {
         "date": "1944",
@@ -11446,7 +11485,7 @@
       "spouse": null,
       "relation": "great-grand-aunt (Hillel's sister)",
       "confidence": "probable",
-      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28]",
+      "notes": "Great-grand-aunt (hillel's sister).  [Shorashim p. 27, 28] In the 1921 census, at her widowed mother Etela's home, Árpád vezér út 58, Užhorod (apprentice milliner in 1921). Entered as Markéta, the Czech form of Margit.",
       "events": [],
       "sources": [
         "shorashim"
@@ -11459,6 +11498,13 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "great-grand-aunt (Hillel's sister) · d. 1944, Holocaust",
           "record": "shorashim-roots-project"
+        },
+        {
+          "source": "1921 Czechoslovak census, Užhorod (Ungvár), Árpád vezér út 58, rows 1–5: Keszler household (Hungaricana, image 171)",
+          "url": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+          "match": "strong",
+          "data": "House owner: 'Keszler Samuelová' (Mrs Samuel Keszler). Row 1: Keszler Etela, head, widow, born December 1881 in Užhorod, Jewish, runs the household. Row 2: Keszler Vojtěch, son, single, born 28 Nov 1902 in Užhorod, apprentice machinist at Mór Gross's machine works. Row 3: Keszler Elza, daughter, born 8 Jun 1906 in Užhorod, city-school pupil. Row 4: Keszler Markéta, daughter, born 23 Oct 1907 in Užhorod, apprentice milliner with Regina Grünwald. Row 5: Keszler Malvína, daughter, born 13 Feb 1909 in Užhorod, city-school pupil.",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
         }
       ],
       "claims": {
@@ -22014,6 +22060,40 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-29T13:46+01:00",
+      "text": "Kessler: found in the 1921 Užhorod census at Árpád vezér út 58: Etela Keszler, a widow born in December 1881, with her son Vojtěch, born 28 Nov 1902 and probably Hillel under his civil name, and her daughters Elza (1906), Markéta (1907) and Malvína (1909). The house is entered as owned by Mrs Samuel Keszler.",
+      "links": [
+        {
+          "text": "Etela Keszler",
+          "id": "etel_klein"
+        },
+        {
+          "text": "Hillel",
+          "id": "hillel_k"
+        },
+        {
+          "text": "Elza",
+          "id": "kessler_elza"
+        },
+        {
+          "text": "Markéta",
+          "id": "kessler_margaret"
+        },
+        {
+          "text": "Malvína",
+          "id": "kessler_malka"
+        },
+        {
+          "text": "Mrs Samuel Keszler",
+          "id": "yehoshua_kessler"
+        },
+        {
+          "text": "1921 Užhorod census",
+          "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+        }
+      ]
+    },
     {
       "time": "2026-12-29T13:05+01:00",
       "text": "Jotta: the 1921 Užhorod census shows Vilmos Jotta at Kapušanská 35 with his wife Róza née Katz, born 1896 in Munkács, and their daughter Flora; his sister Mina Farb née Jotta, born 1900, lived in the same house with her husband and two children. See record.",

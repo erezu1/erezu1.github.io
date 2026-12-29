@@ -653,6 +653,15 @@
    },
    "images": [
     {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: Keszler Etela (widow, b. Dec 1881), Vojtěch (b. 28 Nov 1902), Elza, Markéta and Malvína",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+    },
+    {
      "src": "media/shorashim/p29_hillel.jpg",
      "caption": "Hillel Kessler (captioned \"Hillel\") (Shorashim p. 29)",
      "source": "Shorashim roots project (family document), p. 29",
@@ -1994,13 +2003,79 @@
      "source": "FamilySearch",
      "evidence_source_contains": "Uzhhorod civil death index 1911–1919, Keszler",
      "record": "uzhhorod-civil-death-index-1911-1919-keszler-samuel-1917-no-562"
+    },
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_owner_Keszler_Samuelova_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_owner_Keszler_Samuelova_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: house owner 'Keszler Samuelová' (Mrs Samuel Keszler)",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
     }
    ]
   },
-  "etel_klein": {},
-  "kessler_malka": {},
-  "kessler_elza": {},
-  "kessler_margaret": {},
+  "etel_klein": {
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: Keszler Etela (widow, b. Dec 1881), Vojtěch (b. 28 Nov 1902), Elza, Markéta and Malvína",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+    },
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_owner_Keszler_Samuelova_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_owner_Keszler_Samuelova_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: house owner 'Keszler Samuelová' (Mrs Samuel Keszler)",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+    }
+   ]
+  },
+  "kessler_malka": {
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: Keszler Etela (widow, b. Dec 1881), Vojtěch (b. 28 Nov 1902), Elza, Markéta and Malvína",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+    }
+   ]
+  },
+  "kessler_elza": {
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: Keszler Etela (widow, b. Dec 1881), Vojtěch (b. 28 Nov 1902), Elza, Markéta and Malvína",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+    }
+   ]
+  },
+  "kessler_margaret": {
+   "images": [
+    {
+     "src": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "thumb": "media/archives/1921_Ungvar_ArpadVezer58_img171_Keszler_Etela_rows1-5_left_marked.png",
+     "link": "https://library.hungaricana.hu/hu/view/KANepszaml_019_Ungvar_Ungvar__232_Uzshorod-Ungvar_arpad-vezer-ut/?pg=170&layout=s",
+     "caption": "1921 census, Užhorod, Árpád vezér út 58: Keszler Etela (widow, b. Dec 1881), Vojtěch (b. 28 Nov 1902), Elza, Markéta and Malvína",
+     "source": "Hungaricana",
+     "evidence_source_contains": "Árpád vezér út 58, rows 1–5",
+     "record": "1921-czechoslovak-census-uzhorod-ungvar-arpad-vezer-ut-58-rows"
+    }
+   ]
+  },
   "yuta_regina": {
    "images": [
     {
