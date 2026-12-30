@@ -452,7 +452,7 @@
     // Pages of Testimony this person filed for others: their records too
     const pid = p ? String(p.id) : '';
     for (const r of state.records ? state.records.list : []) {
-      if (r.submitter && str(r.submitter.id) === pid && !by.has(r.id)) by.set(r.id, { rec: r, evs: [], filed: true });
+      if (r.submitter && str(r.submitter.id) === pid) { if (by.has(r.id)) by.get(r.id).filed = true; else by.set(r.id, { rec: r, evs: [], filed: true }); }
     }
     const list = [...by.values()];
     for (const x of list) x.s = Math.max(0, ...x.evs.map(({ e }) => MATCH_RANK[str(e.match).toLowerCase()] || 0));
@@ -2572,9 +2572,10 @@
       return H('li', { class: `ev rec ev-${match}`, 'data-rec': r.id },
         recordTitle(r, pid, 'div'),
         recordMeta(r),
-        filed ? H('div', { class: 'rec-about rec-filed-by' }, sexKey(p) === 'f' ? 'She filed this testimony' : sexKey(p) === 'm' ? 'He filed this testimony' : 'Filed this testimony',
-          victims.length ? [' for ', victims.map((x, i) => [i ? ', ' : '', personLink(String(x.id), false)])] : null,
-          str(r.submitter.relation) && str(r.submitter.relation) !== 'self' ? ` (as ${str(r.submitter.relation)})` : null, '.') : null,
+        filed && !(str(r.submitter.relation) === 'self' && !victims.length) ? (() => { const gave = str(r.submitter.verb) === 'gave'; const verb = gave ? 'gave' : 'filed';
+          return H('div', { class: 'rec-about rec-filed-by' }, sexKey(p) === 'f' ? `She ${verb} this testimony` : sexKey(p) === 'm' ? `He ${verb} this testimony` : `${gave ? 'Gave' : 'Filed'} this testimony`,
+          victims.length ? [gave ? '; it names ' : ' for ', victims.map((x, i) => [i ? ', ' : '', personLink(String(x.id), false)])] : null,
+          !gave && str(r.submitter.relation) && str(r.submitter.relation) !== 'self' ? ` (as ${str(r.submitter.relation)})` : null, '.'); })() : null,
         recordNote(r, 'rec-hint'),
         recordHint(r),
         recordMedia(r, pid, 4, shown),
@@ -3396,7 +3397,7 @@
           r.permalink === false ? 'Open the database ↗' : 'Open the original ↗') : null,
         ppl.length ? H('span', { class: 'pill' }, `${ppl.length} ${ppl.length === 1 ? 'person' : 'people'}`) : null),
       recordHint(r),
-      r.submitter && typeof r.submitter === 'object' ? H('div', { class: 'rec-where rec-filed' }, H('span', { class: 'rec-hint-k' }, 'Filed by: '),
+      r.submitter && typeof r.submitter === 'object' ? H('div', { class: 'rec-where rec-filed' }, H('span', { class: 'rec-hint-k' }, str(r.submitter.verb) === 'gave' ? 'Given by: ' : 'Filed by: '),
         r.submitter.id && m.byId.has(String(r.submitter.id)) ? personLink(String(r.submitter.id), false) : str(r.submitter.name),
         str(r.submitter.relation) ? (str(r.submitter.relation) === 'self' ? ' (about themselves)' : ` (${str(r.submitter.relation)})`) : null) : null,
       recordNote(r, 'rec-where'),

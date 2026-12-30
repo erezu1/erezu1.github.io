@@ -7736,18 +7736,24 @@
    "people": [
     {
      "id": "charlotte",
-     "role": "mentioned"
+     "role": "filed the testimony"
     },
     {
      "id": "ephraim_farkas",
-     "role": "spouse"
+     "role": "mentioned"
     },
     {
      "id": "regina_weiss",
-     "role": "victim"
+     "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Charlotte (Sarah) Friedman née Farkas",
+    "relation": "her own testimony",
+    "id": "charlotte",
+    "verb": "gave"
+   }
   },
   {
    "id": "degob-registration-sheet-torzslap-budapest-1945-farkas-piroska",
