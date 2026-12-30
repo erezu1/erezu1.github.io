@@ -4610,14 +4610,6 @@
      "caption": "Tarnów deaths 1891 no. 323: Samuel Dawid Flur, iron-goods merchant, son of Markus Flur and Lea (brother of Mojżesz)",
      "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": ""
-    },
-    {
-     "src": "media/archives/hamagid_1897_tarnow_yechezkel_fluhr.png",
-     "thumb": "media/archives/hamagid_1897_tarnow_yechezkel_fluhr.png",
-     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mgd18970708-01.2.18",
-     "caption": "HaMagid, 8 Jul 1897: Tarnów committee list, with Yechezkel Fluhr (boxed in red)",
-     "source": "National Library of Israel, Historical Jewish Press",
-     "evidence_source_contains": ""
     }
    ]
   },
@@ -4734,6 +4726,18 @@
      "thumb": "media/archives/tarnow_deaths_1880_akt294_neche_flur_wife_of_mojzesz_scrap_iron_dau_of_salomon_fingerhut.jpg",
      "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832197?_Jednostka_delta=1&_Jednostka_cur=220",
      "caption": "Tarnów deaths 1880 no. 294: Neche Flur, wife of Mojżesz Flur, daughter of Salomon Fingerhut, assessor of the rabbinate, and Mala",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": ""
+    }
+   ]
+  },
+  "samuel_dawid_flur": {
+   "images": [
+    {
+     "src": "media/archives/tarnow_deaths_1891_akt323_samuel_dawid_flur_iron_merchant_son_of_markus_flur_and_lea.jpg",
+     "thumb": "media/archives/tarnow_deaths_1891_akt323_samuel_dawid_flur_iron_merchant_son_of_markus_flur_and_lea.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832199?_Jednostka_delta=1&_Jednostka_cur=215",
+     "caption": "Tarnów deaths 1891 no. 323: Samuel Dawid Flur, iron-goods merchant, son of Markus Flur and Lea (brother of Mojżesz)",
      "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
      "evidence_source_contains": ""
     }
@@ -4950,6 +4954,46 @@
      "source": "Yiddish Book Center, via the Internet Archive",
      "evidence_source_contains": "Ezrat Torah",
      "record": "yuvl-ha-arbaim-shel-ezrat-torah-new-york-1956-hebrew-section-p"
+    }
+   ]
+  },
+  "chaskel_flur": {
+   "images": [
+    {
+     "src": "media/archives/tarnow_births_1851_no128_joseph_markus_flur_corrected_1904_to_chaskel_markus_son_of_samuel_david_marked.jpg",
+     "thumb": "media/archives/tarnow_births_1851_no128_joseph_markus_flur_corrected_1904_to_chaskel_markus_son_of_samuel_david_marked.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832124?_Jednostka_delta=1&_Jednostka_cur=41",
+     "caption": "Tarnów births 1851, no. 128: Joseph Markus Flur, son of Samuel David Flur, with the 1904 correction to Chaskel Markus (boxed in red)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Tarnów Jewish births 1849-1858",
+     "record": "tarnow-jewish-births-1849-1858-ank-33-276-0-1-no-128"
+    },
+    {
+     "src": "media/archives/hamagid_1897_tarnow_yechezkel_fluhr.png",
+     "thumb": "media/archives/hamagid_1897_tarnow_yechezkel_fluhr.png",
+     "link": "https://www.nli.org.il/he/newspapers/?a=d&d=mgd18970708-01.2.18",
+     "caption": "HaMagid, 8 Jul 1897: Tarnów committee list, with Yechezkel Fluhr (boxed in red)",
+     "source": "National Library of Israel, Historical Jewish Press",
+     "evidence_source_contains": "HaMagid, 8 Jul 1897",
+     "record": "hamagid-8-jul-1897-tarnow-list-for-the-galician-colony-in-eretz"
+    },
+    {
+     "src": "media/archives/hamitzpeh_1909_07_02_nr27_tarnow_dowry_society_jechezkel_fluhr_marked.jpg",
+     "thumb": "media/archives/hamitzpeh_1909_07_02_nr27_tarnow_dowry_society_jechezkel_fluhr_marked.jpg",
+     "link": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000089_1909_027/page/n7/mode/1up",
+     "caption": "HaMitzpeh, 2 Jul 1909: the Tarnów dowry society's office 'in the house of Jechezkel Fluhr' (boxed in red)",
+     "source": "HaMitzpeh, via the Internet Archive (Jagiellonian Library)",
+     "evidence_source_contains": "HaMitzpeh (Kraków), 2 Jul 1909",
+     "record": "hamitzpeh-krakow-2-jul-1909-nr-27-p-8"
+    },
+    {
+     "src": "media/archives/tarnow_deaths_1929_no56_chawa_fluhr_nee_mechlowicz_married_age78_marked.jpg",
+     "thumb": "media/archives/tarnow_deaths_1929_no56_chawa_fluhr_nee_mechlowicz_married_age78_marked.jpg",
+     "link": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/5832126?_Jednostka_delta=1&_Jednostka_cur=14",
+     "caption": "Tarnów deaths 1929, no. 56: Chawa Fluhr née Mechlowicz, aged 78, married (boxed in red)",
+     "source": "National Archive in Kraków, via szukajwarchiwach.gov.pl",
+     "evidence_source_contains": "Tarnów Jewish deaths 1929",
+     "record": "tarnow-jewish-deaths-1929-no-56"
     }
    ]
   },
