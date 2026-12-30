@@ -3297,10 +3297,10 @@
           ref(p.father) ? claimChip(claimOf(p, 'father'), p, 'Father') : null),
         H('dt', null, 'Mother'), H('dd', null, mo ? personLink(mo) : H('span', { class: 'muted' }, ref(p.mother) ? `unresolved (${ref(p.mother)})` : 'not yet found'),
           ref(p.mother) ? claimChip(claimOf(p, 'mother'), p, 'Mother') : null),
+        stepPar.length ? [H('dt', null, (() => { const sx = new Set(stepPar.map((x) => sexKey(m.byId.get(x.id)))); const pl = stepPar.length > 1 ? 's' : ''; return sx.size === 1 && sx.has('f') ? 'Stepmother' + pl : sx.size === 1 && sx.has('m') ? 'Stepfather' + pl : 'Step-parent' + pl; })()), H('dd', null, linkList(stepPar))] : null,
         sps.length ? [H('dt', null, sps.length > 1 ? 'Spouses' : 'Spouse'), H('dd', null, linkList(sps))] : null,
         sibs.length ? [H('dt', null, 'Siblings'), H('dd', null, linkList(sibs))] : null,
         kids.length ? [H('dt', null, 'Children'), H('dd', null, linkList(kids))] : null,
-        stepPar.length ? [H('dt', null, stepPar.length > 1 ? 'Step-parents' : (sexKey(m.byId.get(stepPar[0].id)) === 'f' ? 'Stepmother' : sexKey(m.byId.get(stepPar[0].id)) === 'm' ? 'Stepfather' : 'Step-parent')), H('dd', null, linkList(stepPar))] : null,
         stepKids.length ? [H('dt', null, 'Stepchildren'), H('dd', null, linkList(stepKids))] : null)),
 
       section('Photos', (() => { const ph = photosOf(p); return ph.length ? galleryFor(String(p.id), ph) : null; })()),
