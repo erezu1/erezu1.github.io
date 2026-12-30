@@ -1173,11 +1173,38 @@
    },
    "images": [
     {
+     "src": "media/archives/jg_subcarpathia_marriage_1929_gat_grunbaum_miksa_iczkovics_markita_marked.jpg",
+     "thumb": "media/archives/jg_subcarpathia_marriage_1929_gat_grunbaum_miksa_iczkovics_markita_marked.jpg",
+     "link": "https://www.jewishgen.org/databases/Hungary/",
+     "caption": "JewishGen Subcarpathia marriages index: Miksa Grünbaum and Markita Iczkovics, Gát, 10 Mar 1929 (boxed in red)",
+     "source": "JewishGen Hungary database (index of DAZO 1606/1/491)",
+     "evidence_source_contains": "Gát area marriages",
+     "record": "jewishgen-subcarpathia-and-vicinity-marriages-gat-area"
+    },
+    {
+     "src": "media/archives/yv_pot_731239_margit_gruenbaum_1950s_marked.jpg",
+     "thumb": "media/archives/yv_pot_731239_margit_gruenbaum_1950s_marked.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13469762",
+     "caption": "Page of Testimony for Margit Grünbaum née Iczkovics (1950s): husband 'Miksa Gruenbaum, Munkács, USSR' (boxed in red)",
+     "source": "Yad Vashem",
+     "evidence_source_contains": "Margit Grünbaum",
+     "record": "yad-vashem-pages-of-testimony-for-margit-grunbaum-nee-iczkovics"
+    },
+    {
      "src": "media/shorashim/p33_imre_menachem_laszlo.jpg",
      "caption": "Imre, Menachem (Grinbaum) and Laszlo (captioned, names listed right to left) (Shorashim p. 33)",
      "source": "Shorashim roots project (family document), p. 33",
      "evidence_source_contains": "Shorashim roots project",
      "record": "shorashim-roots-project"
+    },
+    {
+     "src": "media/archives/yv_pot_1297532_margit_gruenbaum_by_emerich_marked.jpg",
+     "thumb": "media/archives/yv_pot_1297532_margit_gruenbaum_by_emerich_marked.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13469762",
+     "caption": "Page of Testimony for Margit Grünbaum née Iczkovics, filed in 1998 by her son Emerich (Imre) Grinbaum (boxed in red)",
+     "source": "Yad Vashem",
+     "evidence_source_contains": "Margit Grünbaum",
+     "record": "yad-vashem-pages-of-testimony-for-margit-grunbaum-nee-iczkovics"
     }
    ]
   },
@@ -1189,6 +1216,15 @@
      "source": "Shorashim roots project (family document), p. 33",
      "evidence_source_contains": "Shorashim roots project",
      "record": "shorashim-roots-project"
+    },
+    {
+     "src": "media/archives/yv_pot_1297532_margit_gruenbaum_by_emerich_marked.jpg",
+     "thumb": "media/archives/yv_pot_1297532_margit_gruenbaum_by_emerich_marked.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13469762",
+     "caption": "Page of Testimony for Margit Grünbaum née Iczkovics, filed in 1998 by her son Emerich (Imre) Grinbaum (boxed in red)",
+     "source": "Yad Vashem",
+     "evidence_source_contains": "Margit Grünbaum",
+     "record": "yad-vashem-pages-of-testimony-for-margit-grunbaum-nee-iczkovics"
     }
    ]
   },

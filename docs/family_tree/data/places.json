@@ -720,6 +720,23 @@
    ],
    "used": true
   },
+  "gat": {
+   "id": "gat",
+   "name": "Gát",
+   "local_names": [
+    "Gát",
+    "Hať"
+   ],
+   "modern_name": "Hat",
+   "country": "Ukraine",
+   "lat": 48.1878,
+   "lon": 22.6386,
+   "aliases": [
+    "gat",
+    "hat"
+   ],
+   "used": true
+  },
   "ungvar": {
    "id": "ungvar",
    "name": "Ungvár",
@@ -1762,6 +1779,12 @@
    "detail": "Galicia; later of Czepiele (Kopiele), Brody district"
   },
   "Ganei Barak, 21 Yerushalayim St. (Ziv Centre)": null,
+  "Gát": {
+   "ids": [
+    "gat"
+   ],
+   "detail": ""
+  },
   "HaSharon Hospital (Petah Tikva)": {
    "ids": [
     "petah_tikva"

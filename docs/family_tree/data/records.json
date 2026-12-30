@@ -6801,6 +6801,46 @@
    ]
   },
   {
+   "id": "jewishgen-subcarpathia-and-vicinity-marriages-gat-area",
+   "title": "JewishGen Subcarpathia and Vicinity Marriages: Gát area marriages 1926-1939 (DAZO 1606/1/491, p. 31, no. 11)",
+   "kind": "register index",
+   "date": "1926",
+   "place": "",
+   "repository": "JewishGen · Hungary Database",
+   "reference": "DAZO 1606/15/155, p. 57",
+   "url": "https://www.jewishgen.org/databases/Hungary/",
+   "permalink": false,
+   "sort": "1926",
+   "search_hint": "JewishGen › Hungary Database › JewishGen Subcarpathia and Vicinity Marriages: Gát area marriages 1926-1939 (DAZO 1606/1/491, p. 31, no. 11)",
+   "transcript": [
+    {
+     "text": "Index entries: groom Miksa Grünbaum, born Munkács 22 Feb 1897, parents Károly Grünbaum and Róza Klein; bride Markita (Margit) Iczkovics, born Gát 29 Mar 1896, parents József Iczkovics and Katalin Hübner; witnesses Zoltán and Evžen Iczkovics. The Munkács birth index gives him as 'Miksa / Mendel'. Their sons, born in Nagyszőllős in 1930 and 1931, are Imre (Emerich) and László (Ladislav), the names the family gives for Menachem's sons.",
+     "people": [
+      "menachem_grinbaum"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/jg_subcarpathia_marriage_1929_gat_grunbaum_miksa_iczkovics_markita_marked.jpg",
+     "thumb": "media/archives/jg_subcarpathia_marriage_1929_gat_grunbaum_miksa_iczkovics_markita_marked.jpg",
+     "link": "https://www.jewishgen.org/databases/Hungary/",
+     "caption": "JewishGen Subcarpathia marriages index: Miksa Grünbaum and Markita Iczkovics, Gát, 10 Mar 1929 (boxed in red)",
+     "source": "JewishGen Hungary database (index of DAZO 1606/1/491)",
+     "people": [
+      "menachem_grinbaum"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "menachem_grinbaum",
+     "role": "listed"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
    "id": "lithuania-deaths-lvia-1817-1-43-joniskis-rabbinate-1929-m15",
    "title": "Lithuania Deaths: LVIA 1817/1/43, Joniskis rabbinate 1929, M15",
    "kind": "register index",
@@ -7945,6 +7985,33 @@
    "people": [
     {
      "id": "farkas_etta",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem"
+  },
+  {
+   "id": "yad-vashem-names-database-7522392-card-file-of-survivors-who",
+   "title": "Yad Vashem names database 7522392: card file of survivors who returned to Hungary, DEGOB, 1945-1946",
+   "kind": "testimony",
+   "date": "1945",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "",
+   "url": "https://collections.yadvashem.org/en/names/7522392",
+   "permalink": true,
+   "sort": "1945",
+   "transcript": [
+    {
+     "text": "Miksa Grünbaum, photographer, mother Róza; post-war home Munkács. His son Imre (photographer, mother Margit) is on the same card file (names database 14902385).",
+     "people": [
+      "menachem_grinbaum"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "menachem_grinbaum",
      "role": "mentioned"
     }
    ],
@@ -13938,6 +14005,56 @@
     "relation": "self",
     "id": "charlotte"
    }
+  },
+  {
+   "id": "yad-vashem-pages-of-testimony-for-margit-grunbaum-nee-iczkovics",
+   "title": "Yad Vashem, Pages of Testimony for Margit Grünbaum née Iczkovics, items 731239 (1950s) and 1297532",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "1998",
+   "url": "https://collections.yadvashem.org/en/names/13469762",
+   "permalink": true,
+   "sort": "1944-05-10",
+   "transcript": [
+    {
+     "text": "Both Pages name her husband as Miksa Grünbaum; the 1950s Page gives his address as 'Munkács, USSR'. The 1998 Page was filed by their son Emerich (Imre) Grinbaum and gives 10 May 1944, Auschwitz.",
+     "people": [
+      "menachem_grinbaum"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv_pot_731239_margit_gruenbaum_1950s_marked.jpg",
+     "thumb": "media/archives/yv_pot_731239_margit_gruenbaum_1950s_marked.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13469762",
+     "caption": "Page of Testimony for Margit Grünbaum née Iczkovics (1950s): husband 'Miksa Gruenbaum, Munkács, USSR' (boxed in red)",
+     "source": "Yad Vashem",
+     "people": [
+      "menachem_grinbaum"
+     ]
+    },
+    {
+     "src": "media/archives/yv_pot_1297532_margit_gruenbaum_by_emerich_marked.jpg",
+     "thumb": "media/archives/yv_pot_1297532_margit_gruenbaum_by_emerich_marked.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13469762",
+     "caption": "Page of Testimony for Margit Grünbaum née Iczkovics, filed in 1998 by her son Emerich (Imre) Grinbaum (boxed in red)",
+     "source": "Yad Vashem",
+     "people": [
+      "menachem_grinbaum",
+      "imre_grinbaum"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "menachem_grinbaum",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem"
   },
   {
    "id": "yeshiva-world-news-article-on-jme",

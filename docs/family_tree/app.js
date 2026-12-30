@@ -2431,7 +2431,12 @@
     const refs = Number.isInteger(o.source_ref) ? [o.source_ref]
       : ['documented', 'corroborated'].includes(statusOf(o.status)) && idc ? idc.evidence : [];
     const chip = p ? factChip(o.status, o.status_why, p, refs) : null;
-    if (chip) parts.push(chip);
+    // keep the chip on the same line as the place (or the date when there is no place)
+    if (chip) {
+      const last = parts.findIndex((x) => x.classList && x.classList.contains('v-place'));
+      if (last >= 0) parts[last] = H('span', { class: 'v-place' }, placeText(place), ' ', chip);
+      else parts.push(' ', chip);
+    }
     return parts;
   }
   function prettyKey(k) { return String(k).replace(/[_-]+/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/^./, (c) => c.toUpperCase()); }

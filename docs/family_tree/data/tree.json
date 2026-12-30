@@ -11015,13 +11015,17 @@
       "id": "menachem_grinbaum",
       "name": "Menachem Grinbaum",
       "hebrew": "מנחם גרינבאום",
-      "other_names": [],
+      "other_names": [
+        "Miksa (Maximilian) Grünbaum",
+        "Mendel Grünbaum"
+      ],
       "sex": "M",
       "birth": {
-        "date": "",
-        "place": "",
-        "status": "reported",
-        "status_why": "No date or place is recorded; only the person's existence is attested."
+        "date": "1897-02-22",
+        "place": "Munkács",
+        "source_ref": 1,
+        "status": "probable",
+        "status_why": "Munkács birth index (JewishGen): 'Miksa / Mendel' Grünbaum, 1897, son of Károly Grünbaum and Róza Klein. Probable, because no record yet calls him Menachem or links him to Yona."
       },
       "death": null,
       "father": null,
@@ -11029,8 +11033,44 @@
       "spouse": "yona_yuta",
       "relation": "Yona's third husband",
       "confidence": "probable",
-      "notes": "Married Yona in 1968; lived in Munkács; his two sons were adults by then. Unrelated to the Łódź Grinbaum lead as far as the Shorashim document shows.",
-      "events": [],
+      "notes": "Married Yona in 1968; his two sons were adults by then. Very probably Miksa (Mendel) Grünbaum, born in Munkács in 1897, son of Károly Grünbaum and Róza Klein; a photographer. His first wife, Margit née Iczkovics (b. 1896 in Gát, daughter of József Iczkovics and Katalin Hübner), was murdered at Auschwitz in May 1944; he and their son Imre survived and returned to Munkács. Probable brother: Ignácz (Eizik Leib) Grünbaum, b. 1888 in Munkács, same parents. Unrelated to the Łódź Grinbaum lead as far as the Shorashim document shows.",
+      "events": [
+        {
+          "date": "1897-02-22",
+          "type": "birth",
+          "place": "Munkács",
+          "text": "Born in Munkács (birth index: 'Miksa / Mendel' Grünbaum)",
+          "source_ref": 1
+        },
+        {
+          "date": "1929-03-10",
+          "type": "marriage",
+          "place": "Gát",
+          "text": "Married Margit (Markita) Iczkovics at Gát",
+          "source_ref": 1
+        },
+        {
+          "date": "1944-05",
+          "type": "event",
+          "place": "Auschwitz",
+          "text": "His wife Margit was murdered at Auschwitz",
+          "source_ref": 2
+        },
+        {
+          "date": "1945",
+          "type": "event",
+          "place": "Munkács",
+          "text": "Returned to Munkács after surviving the war; photographer",
+          "source_ref": 3
+        },
+        {
+          "date": "1968",
+          "type": "marriage",
+          "place": "Munkács",
+          "text": "Married Yona (Antonia) Kessler née Yuta",
+          "source_ref": 0
+        }
+      ],
       "sources": [
         "shorashim"
       ],
@@ -11042,6 +11082,30 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "Yona's third husband",
           "record": "shorashim-roots-project"
+        },
+        {
+          "source": "JewishGen Subcarpathia and Vicinity Marriages: Gát area marriages 1926-1939 (DAZO 1606/1/491, p. 31, no. 11); Munkács alphabetical births 1895-1906 (DAZO 1606/15/155, p. 57)",
+          "url": "https://www.jewishgen.org/databases/Hungary/",
+          "match": "likely",
+          "claim": "Miksa (Mendel) Grünbaum, b. 22 Feb 1897 Munkács, son of Károly Grünbaum and Róza Klein, married Margit Iczkovics at Gát on 10 Mar 1929",
+          "data": "Index entries: groom Miksa Grünbaum, born Munkács 22 Feb 1897, parents Károly Grünbaum and Róza Klein; bride Markita (Margit) Iczkovics, born Gát 29 Mar 1896, parents József Iczkovics and Katalin Hübner; witnesses Zoltán and Evžen Iczkovics. The Munkács birth index gives him as 'Miksa / Mendel'. Their sons, born in Nagyszőllős in 1930 and 1931, are Imre (Emerich) and László (Ladislav), the names the family gives for Menachem's sons.",
+          "record": "jewishgen-subcarpathia-and-vicinity-marriages-gat-area"
+        },
+        {
+          "source": "Yad Vashem, Pages of Testimony for Margit Grünbaum née Iczkovics, items 731239 (1950s) and 1297532 (1998)",
+          "url": "https://collections.yadvashem.org/en/names/13469762",
+          "match": "likely",
+          "claim": "His first wife, Margit née Iczkovics, was murdered at Auschwitz in May 1944",
+          "data": "Both Pages name her husband as Miksa Grünbaum; the 1950s Page gives his address as 'Munkács, USSR'. The 1998 Page was filed by their son Emerich (Imre) Grinbaum and gives 10 May 1944, Auschwitz.",
+          "record": "yad-vashem-pages-of-testimony-for-margit-grunbaum-nee-iczkovics"
+        },
+        {
+          "source": "Yad Vashem names database 7522392: card file of survivors who returned to Hungary, DEGOB, 1945-1946",
+          "url": "https://collections.yadvashem.org/en/names/7522392",
+          "match": "likely",
+          "claim": "Survived the Holocaust and returned to Munkács",
+          "data": "Miksa Grünbaum, photographer, mother Róza; post-war home Munkács. His son Imre (photographer, mother Margit) is on the same card file (names database 14902385).",
+          "record": "yad-vashem-names-database-7522392-card-file-of-survivors-who"
         }
       ],
       "claims": {
@@ -11053,17 +11117,20 @@
           ]
         },
         "identity": {
-          "status": "reported",
-          "why": "From the family's account (Shorashim project) only.",
+          "status": "probable",
+          "why": "The family's Menachem Grinbaum of Munkács is very probably Miksa (Mendel) Grünbaum, born in Munkács in 1897: Mendel is the usual short form of Menachem, he lived in Munkács after the war, and his sons were Imre and László, as the family records. No record yet names him Menachem or links him to Yona.",
           "evidence": [
-            0
+            0,
+            1,
+            2,
+            3
           ]
         }
       }
     },
     {
       "id": "imre_grinbaum",
-      "name": "Imre (Grinbaum)",
+      "name": "Imre (Emerich) Grinbaum",
       "hebrew": "אימרה",
       "other_names": [],
       "sex": "M",
@@ -11079,7 +11146,7 @@
       "spouse": null,
       "relation": "Leah's step-brother",
       "confidence": "probable",
-      "notes": "",
+      "notes": "Son of Menachem (Miksa) Grünbaum and his first wife Margit née Iczkovics, who was murdered at Auschwitz in May 1944. Stepbrother of Leah.",
       "events": [],
       "sources": [
         "shorashim"
@@ -11113,7 +11180,7 @@
     },
     {
       "id": "laszlo_grinbaum",
-      "name": "Laszlo (Grinbaum)",
+      "name": "Laszlo (László) Grinbaum",
       "hebrew": "לאסלו",
       "other_names": [],
       "sex": "M",
@@ -11129,7 +11196,7 @@
       "spouse": null,
       "relation": "Leah's step-brother",
       "confidence": "probable",
-      "notes": "",
+      "notes": "Son of Menachem (Miksa) Grünbaum and his first wife Margit née Iczkovics, who was murdered at Auschwitz in May 1944. Stepbrother of Leah.",
       "events": [],
       "sources": [
         "shorashim"
@@ -22118,6 +22185,28 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-30T21:37",
+      "text": "Menachem Grinbaum, Yona's third husband, is very probably Miksa (Mendel) Grünbaum, born in Munkács in 1897. His first wife Margit was murdered at Auschwitz in 1944; he and their son Imre survived.",
+      "links": [
+        {
+          "text": "Menachem Grinbaum",
+          "id": "menachem_grinbaum"
+        },
+        {
+          "text": "Yona's",
+          "id": "yona_yuta"
+        },
+        {
+          "text": "Imre",
+          "id": "imre_grinbaum"
+        },
+        {
+          "text": "first wife Margit",
+          "record": "yad-vashem-pages-of-testimony-for-margit-grunbaum-nee-iczkovics"
+        }
+      ]
+    },
     {
       "time": "2026-12-30T21:05:34+01:00",
       "text": "Regina Farkas née Weisz: Charlotte's 1945 DEGOB testimony says that at the Auschwitz selection in May 1944 her father and stepmother were sent the other way.",
