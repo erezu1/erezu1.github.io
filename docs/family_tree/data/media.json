@@ -5171,6 +5171,55 @@
      "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos-3"
     }
    ]
+  },
+  "regina_weiss": {
+   "images": [
+    {
+     "src": "media/archives/jg_marriages_weisz_goldberger_1888_farkas_weisz_1924_marked.png",
+     "thumb": "media/archives/jg_marriages_weisz_goldberger_1888_farkas_weisz_1924_marked.png",
+     "link": "https://www.jewishgen.org/databases/Hungary/",
+     "caption": "JewishGen Munkács marriages index: Adolf Weisz and Betti Goldberger, 1888; Ferenc Farkas and Rezsi Weisz, 1924 (boxed in red)",
+     "source": "JewishGen Hungary database",
+     "evidence_source_contains": "Munkács marriages 1888",
+     "record": "jewishgen-subcarpathia-and-vicinity-munkacs-marriages-1888-dazo"
+    },
+    {
+     "src": "media/archives/fs_116932288_img24_munkacs_births_1889_no212_marked.png",
+     "thumb": "media/archives/fs_116932288_img24_munkacs_births_1889_no212_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTN-7?i=23&cat=1159553",
+     "caption": "Munkács Jewish births 1889, no. 212: Rechel, daughter of Adolf (Izrael) Weisz and Beile Goldberger, born 2 Oct 1889 (boxed in red)",
+     "source": "DAZO 1606-17-592, via FamilySearch",
+     "evidence_source_contains": "Munkács Jewish birth register 1889",
+     "record": "munkacs-jewish-birth-register-1889-no-212"
+    },
+    {
+     "src": "media/archives/jg_births_weisz_goldberger_1889_1892_marked.png",
+     "thumb": "media/archives/jg_births_weisz_goldberger_1889_1892_marked.png",
+     "link": "https://www.jewishgen.org/databases/Hungary/",
+     "caption": "JewishGen Munkács births index: Rechel (1889) and Salamon (1892), children of Adolf/Israel Weisz and Beile/Berta Goldberger (boxed in red)",
+     "source": "JewishGen Hungary database",
+     "evidence_source_contains": "Munkács marriages 1888",
+     "record": "jewishgen-subcarpathia-and-vicinity-munkacs-marriages-1888-dazo"
+    },
+    {
+     "src": "media/archives/jg_deaths_goldberger_bek_1887_1901_1919_marked.png",
+     "thumb": "media/archives/jg_deaths_goldberger_bek_1887_1901_1919_marked.png",
+     "link": "https://www.jewishgen.org/databases/Hungary/",
+     "caption": "JewishGen Munkács deaths index: Salamon Goldberger (1887), Rezi Bek (1901), Beile Weisz née Goldberger (1919) (boxed in red)",
+     "source": "JewishGen Hungary database",
+     "evidence_source_contains": "Munkács marriages 1888",
+     "record": "jewishgen-subcarpathia-and-vicinity-munkacs-marriages-1888-dazo"
+    },
+    {
+     "src": "media/archives/jg_death_weisz_adolf_1932_marked.png",
+     "thumb": "media/archives/jg_death_weisz_adolf_1932_marked.png",
+     "link": "https://www.jewishgen.org/databases/Hungary/",
+     "caption": "JewishGen Munkács deaths index: Adolf Weisz, 10 Oct 1932, aged 72, born Alsónémeti (boxed in red)",
+     "source": "JewishGen Hungary database",
+     "evidence_source_contains": "Munkács marriages 1888",
+     "record": "jewishgen-subcarpathia-and-vicinity-munkacs-marriages-1888-dazo"
+    }
+   ]
   }
  }
 }

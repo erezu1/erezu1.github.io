@@ -9624,9 +9624,9 @@
       "birth": {
         "date": "1889-10-02",
         "place": "Munkács",
-        "source_ref": 0,
+        "source_ref": 3,
         "status": "documented",
-        "status_why": "Stated in JewishGen Hungary index (marriages)."
+        "status_why": "Read in the Munkács Jewish birth register for 1889 (entry 212)."
       },
       "death": {
         "date": "May 1944",
@@ -9640,8 +9640,15 @@
       "spouse": "ephraim_farkas",
       "relation": "Charlotte's stepmother",
       "confidence": "confirmed",
-      "notes": "Very religious, strict and intelligent; her family fled a German-speaking area in WWII (family account). Daughter of Adolf (Izrael) Weisz and Beile Goldberger. Married Ferenc Farkas three months after his first wife Roza died.",
+      "notes": "Very religious, strict and intelligent; the family recalls that her family came from a German-speaking area. Her father was in fact born in Alsónémeti (Nižné Nemecké, 'Lower German [village]') in Ung county, which may be the source of that memory. Daughter of Adolf (Izrael) Weisz, a baker's assistant (1860–1932), and Beile Goldberger (1859–1919), who married in Munkács in 1888; maternal grandparents Salamon Goldberger (d. 1887) and Rezi (Marjem) Bek of Homonna (d. 1901). Brother: Salamon (Samu), b. 1892. Married Ferenc Farkas three months after his first wife Roza died.",
       "events": [
+        {
+          "date": "1889-10-02",
+          "type": "birth",
+          "place": "Munkács",
+          "text": "Born in Munkács, Kórház utca",
+          "source_ref": 3
+        },
         {
           "date": "1924-02-26",
           "place": "Munkács",
@@ -9683,6 +9690,22 @@
           "claim": "Separated from her husband at the Auschwitz selection on arrival, late May 1944",
           "data": "Charlotte's own testimony, recorded in July 1945: on arrival at Auschwitz (23 May 1944) her father was sent one way and her mother the other. Her mother had died in 1923, so the woman with them was her stepmother Regina. The protocol does not say that she died; a selection on arrival almost always meant death that day.",
           "record": "degob-protocol-no-2956-recorded-30-july-1945-in-budapest"
+        },
+        {
+          "source": "Munkács Jewish birth register 1889, no. 212 (DAZO 1606-17-592; FamilySearch DGS 116932288, image 24)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTN-7?i=23&cat=1159553",
+          "match": "strong",
+          "claim": "Born 2 Oct 1889 in Munkács, daughter of Adolf (Izrael) Weisz, baker's assistant, and Beile Goldberger",
+          "data": "Entry 212: Rechel, born 2 October 1889, Munkács; father Weisz Adolf (Izrael), baker's assistant, born in Munkács (per the register); mother Beile Goldberger, of Munkács; address Kórház utca.",
+          "record": "munkacs-jewish-birth-register-1889-no-212"
+        },
+        {
+          "source": "JewishGen Subcarpathia and Vicinity: Munkács marriages 1888 (DAZO 1606/15/35, p. 15, no. 3) and deaths 1919, 1932 (1606/15/119)",
+          "url": "https://www.jewishgen.org/databases/Hungary/",
+          "match": "likely",
+          "claim": "Her parents married in Munkács on 29 Feb 1888; her mother died in 1919 and her father in 1932",
+          "data": "Marriage index: Adolf (Israel Aron) Weisz, 28, baker's assistant from Jenke (Ung county), son of Abraham and Rechel Weisz, and Betti (Beile) Goldberger, 26, of Munkács-Oroszvég, daughter of Salamon Goldberger and Marjem (Rezi) Bek. Deaths: Beile Weisz née Goldberger, 19 Jun 1919, aged 60; Adolf Weisz, 10 Oct 1932, aged 72, born in Alsónémeti (Nižné Nemecké), Ung county. Her brother Salamon (Samu) Weisz was born in Munkács on 20 May 1892.",
+          "record": "jewishgen-subcarpathia-and-vicinity-munkacs-marriages-1888-dazo"
         }
       ],
       "claims": {
@@ -22185,6 +22208,20 @@
     }
   ],
   "log": [
+    {
+      "time": "2026-12-30T21:50",
+      "text": "Regina Farkas née Weisz: her 1889 Munkács birth entry, read in the register, names her parents Adolf Weisz, a baker's assistant, and Beile Goldberger. Her father was born in Alsónémeti ('Lower German village').",
+      "links": [
+        {
+          "text": "Regina Farkas née Weisz",
+          "id": "regina_weiss"
+        },
+        {
+          "text": "1889 Munkács birth entry",
+          "record": "munkacs-jewish-birth-register-1889-no-212"
+        }
+      ]
+    },
     {
       "time": "2026-12-30T21:37",
       "text": "Menachem Grinbaum, Yona's third husband, is very probably Miksa (Mendel) Grünbaum, born in Munkács in 1897. His first wife Margit was murdered at Auschwitz in 1944; he and their son Imre survived.",
