@@ -1181,7 +1181,11 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
   .map-credit { display: none; }
   .map-journey { left: 8px; right: 8px; top: 68px; max-width: none; }
   .mj-close { width: 44px; height: 44px; top: 0; right: 0; }
-  .mj-stop { min-height: 44px; }
+  .mj-stop { min-height: 32px; }
+  .map-journey { padding-right: 40px; }
+  .mj-stops { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin-top: 2px; }
+  .mj-stops::-webkit-scrollbar { display: none; }
+  .mj-stops li { flex: none; }
   .pl-chip { min-height: 44px; padding: 4px 13px; border-radius: 22px; }
   .pl-near-b { min-height: 44px; }
   .pl-filter { min-height: 44px; font-size: 16px; }

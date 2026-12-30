@@ -449,6 +449,11 @@
       if (!by.has(r.id)) by.set(r.id, { rec: r, evs: [] });
       by.get(r.id).evs.push({ e, i });
     });
+    // Pages of Testimony this person filed for others: their records too
+    const pid = p ? String(p.id) : '';
+    for (const r of state.records ? state.records.list : []) {
+      if (r.submitter && str(r.submitter.id) === pid && !by.has(r.id)) by.set(r.id, { rec: r, evs: [], filed: true });
+    }
     const list = [...by.values()];
     for (const x of list) x.s = Math.max(0, ...x.evs.map(({ e }) => MATCH_RANK[str(e.match).toLowerCase()] || 0));
     list.sort((a, b) => b.s - a.s || recYear(a.rec) - recYear(b.rec) || a.rec.title.localeCompare(b.rec.title));
@@ -2481,8 +2486,8 @@
   }
   // The record's scans and crops (thumbnails into the lightbox) and its other links. On a card,
   // a record with many pictures (the Shorashim project) shows only this person's.
-  function recordMedia(r, pid, max = 4) {
-    let imgs = (Array.isArray(r.images) ? r.images : []).map((x) => ({ ...normItem(x), people: x.people, page: x.page, record: r.id })).filter((x) => x.src || x.link);
+  function recordMedia(r, pid, max = 4, skip = null) {
+    let imgs = (Array.isArray(r.images) ? r.images : []).map((x) => ({ ...normItem(x), people: x.people, page: x.page, record: r.id })).filter((x) => (x.src || x.link) && !(skip && x.src && skip.has(x.src)));
     if (pid && imgs.length > 8) imgs = imgs.filter((x) => Array.isArray(x.people) && x.people.includes(pid));
     const pics = imgs.filter((it) => it.src);
     const links = imgs.filter((it) => !it.src && it.link);
@@ -2552,13 +2557,18 @@
     const list = personRecords(p);
     if (!list.length) return null;
     const pid = String(p.id);
-    return H('ol', { class: 'evidence records' }, list.map(({ rec: r, evs, s }) => {
+    const shown = new Set(photosOf(p).map((it) => it.src));
+    return H('ol', { class: 'evidence records' }, list.map(({ rec: r, evs, s, filed }) => {
       const match = ['', 'weak', 'likely', 'strong'][s] || 'unrated';
+      const victims = filed ? (Array.isArray(r.people) ? r.people : []).filter((x) => x && String(x.id) !== pid && x.role !== 'filed the testimony' && state.model.byId.has(String(x.id))) : [];
       return H('li', { class: `ev rec ev-${match}`, 'data-rec': r.id },
         recordTitle(r, pid, 'div'),
         recordMeta(r),
+        filed ? H('div', { class: 'rec-about rec-filed-by' }, sexKey(p) === 'f' ? 'She filed this testimony' : sexKey(p) === 'm' ? 'He filed this testimony' : 'Filed this testimony',
+          victims.length ? [' for ', victims.map((x, i) => [i ? ', ' : '', personLink(String(x.id))])] : null,
+          str(r.submitter.relation) && str(r.submitter.relation) !== 'self' ? ` (as ${str(r.submitter.relation)})` : null, '.') : null,
         recordHint(r),
-        recordMedia(r, pid),
+        recordMedia(r, pid, 4, shown),
         recordTranscript(r, pid),
         recordAbout(evs),
         recordAlso(r, pid));
@@ -2566,8 +2576,20 @@
   }
   // The pictures of a person that belong to none of their records (portraits, photos, documents
   // not cited as evidence).
+  // Photographs of the person (portraits, family and wedding pictures), not documents.
+  const DOC_RE = /\b(map|identity|id card|card|certificate|document|primer|pages?|letter|passport|diploma|stamp|cover|form|list|register|newspaper|clipping|notice|gravestone|headstone|grave|tombstone|record|scan|book|plaque|memorial|testimony|visa|trowel|candlesticks?|poster)\b/i;
+  function isPhoto(it) {
+    if (!it || !it.src) return false;
+    const c = str(it.caption);
+    if (/media\/shorashim\//.test(it.src)) return /\b(photograph|photo)\b|\bas a young man\b/i.test(c) && !/\b(map|primer|visa|identity card \(|trowel|candlesticks?|poster)\b/i.test(c) || !DOC_RE.test(c.replace(/\(Shorashim p[^)]*\)/g, ''));
+    return /\b(portrait|photograph|photo of)\b/i.test(c) && !DOC_RE.test(c);
+  }
+  function photosOf(p) {
+    const seen = new Set();
+    return mediaFor(String(p.id)).images.filter((it) => isPhoto(it) && !seen.has(it.src) && seen.add(it.src));
+  }
   function looseImages(p) {
-    const inRec = new Set();
+    const inRec = new Set(photosOf(p).map((it) => it.src));
     for (const { rec } of personRecords(p)) for (const x of Array.isArray(rec.images) ? rec.images : []) inRec.add(str(x.src) || str(x.link));
     return mediaFor(String(p.id)).images.filter((it) => !inRec.has(it.src || it.link));
   }
@@ -3241,10 +3263,12 @@
         sibs.length ? [H('dt', null, 'Siblings'), H('dd', null, linkList(sibs))] : null,
         kids.length ? [H('dt', null, 'Children'), H('dd', null, linkList(kids))] : null)),
 
+      section('Photos', (() => { const ph = photosOf(p); return ph.length ? galleryFor(String(p.id), ph) : null; })()),
+
       section('Timeline', timelineFor(p)),
 
       section('Records', evList ? [showLegend ? statusLegend() : null, evList] : null),
-      section('Documents & photos', galleryFor(String(p.id), looseImages(p))),
+      section('Other documents', (() => { const li = looseImages(p); return li.length ? galleryFor(String(p.id), li) : null; })()),
       section('Notes', str(p.notes) ? H('p', { class: 'p-notes' }, linkedText(str(p.notes))) : null),
       section('Other details', unknown.length ? H('dl', { class: 'p-dl' }, unknown.map((k) => [
         H('dt', null, prettyKey(k)),
@@ -3324,6 +3348,9 @@
           r.permalink === false ? 'Open the database ↗' : 'Open the original ↗') : null,
         ppl.length ? H('span', { class: 'pill' }, `${ppl.length} ${ppl.length === 1 ? 'person' : 'people'}`) : null),
       recordHint(r),
+      r.submitter && typeof r.submitter === 'object' ? H('div', { class: 'rec-where rec-filed' }, H('span', { class: 'rec-hint-k' }, 'Filed by: '),
+        r.submitter.id && m.byId.has(String(r.submitter.id)) ? personLink(String(r.submitter.id)) : str(r.submitter.name),
+        str(r.submitter.relation) ? (str(r.submitter.relation) === 'self' ? ' (about themselves)' : ` (${str(r.submitter.relation)})`) : null) : null,
       str(r.place) && placeIds(r.place).length ? H('div', { class: 'rec-where' }, H('span', { class: 'rec-hint-k' }, 'Where: '), placeText(r.place),
         (() => { const pl = placeById(placeIds(r.place)[0]); return pl && pl.lat != null ? [' · ', H('a', { href: `https://www.google.com/maps/search/?api=1&query=${pl.lat},${pl.lon}`, target: '_blank', rel: 'noopener' }, 'Google Maps ↗')] : null; })()) : null,
       section('Images', recordMedia(r, null, 12)),
@@ -3452,7 +3479,12 @@
     if (opts.fromHistory) return;
     // a card over the Highlights page: closing it is Back to the page's own entry
     if (state.hl && (history.state || {}).hlp) { state.hlNoScroll = true; history.go(-((history.state || {}).hlpDepth || 1)); return; }
-    if (keepPath) { history.pushState({ mode: 'map' }, '', hashFor({ view: 'map', path: keepPath })); return; }
+    if (keepPath) {
+      history.pushState({ mode: 'map' }, '', hashFor({ view: 'map', path: keepPath }));
+      // the card is gone: fit the path to the whole map (on phones it was squeezed above the sheet)
+      requestAnimationFrame(() => { if (state.journey === keepPath && state.mode === 'map') setJourney(keepPath, { fit: true }); });
+      return;
+    }
     history.replaceState({ mode: state.mode }, '', location.pathname + location.search + hashFor({}));
   }
 

@@ -8270,6 +8270,19 @@
      ]
     }
    ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1095740",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_mina",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "yuta_mina",
@@ -8277,10 +8290,15 @@
     },
     {
      "id": "dov_daughter_yehudit",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "page-of-testimony-980593",
@@ -8308,6 +8326,17 @@
     }
    ],
    "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_980593_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_980593_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/980593",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_chana",
+      "dov_daughter_yehudit"
+     ]
+    },
     {
      "src": "media/archives/YV_PoT_980593_Hani_Ickowicz_nee_Juta_rows1-9_marked.jpg",
      "thumb": "media/archives/YV_PoT_980593_Hani_Ickowicz_nee_Juta_rows1-9_marked.jpg",
@@ -8337,10 +8366,15 @@
     },
     {
      "id": "dov_daughter_yehudit",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "south-african-jewry-1967-68-entry-leiman-rachel-freda",
@@ -11045,6 +11079,17 @@
    "transcript": [],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1028181_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1028181_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1028181",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farb_zuzana",
+      "dov_daughter_yehudit"
+     ]
+    },
+    {
      "src": "media/archives/YV_PoT_1028181_Zuzana_Farb_1923_mother_Mina_rows1-8_marked.jpg",
      "thumb": "media/archives/YV_PoT_1028181_Zuzana_Farb_1923_mother_Mina_rows1-8_marked.jpg",
      "link": "https://collections.yadvashem.org/en/names/1028181",
@@ -11059,9 +11104,18 @@
     {
      "id": "farb_zuzana",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "page-of-testimony-1127410",
@@ -11084,6 +11138,16 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1127410_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1127410_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1127410",
+     "caption": "The whole Page of Testimony, filed by Iolana (Jolana) Miller",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "hillel_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1127410_rivka_kesler.jpg",
      "thumb": "media/archives/yv/yv_pot_1127410_rivka_kesler.jpg",
      "link": "https://collections.yadvashem.org/en/names/1127410",
@@ -11100,7 +11164,11 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Iolana (Jolana) Miller",
+    "relation": "niece"
+   }
   },
   {
    "id": "page-of-testimony-1130616",
@@ -11123,6 +11191,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1130616_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1130616_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1130616",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "ephraim_farkas",
+      "charlotte"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1130616_ferenc_farkas.jpg",
      "thumb": "media/archives/yv/yv_pot_1130616_ferenc_farkas.jpg",
      "link": "https://collections.yadvashem.org/en/names/1130616",
@@ -11138,9 +11217,18 @@
     {
      "id": "ephraim_farkas",
      "role": "victim"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "daughter",
+    "id": "charlotte"
+   }
   },
   {
    "id": "page-of-testimony-1286585",
@@ -11154,13 +11242,35 @@
    "permalink": true,
    "sort": "",
    "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1286585_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1286585_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1286585",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "lajos_ickowicz",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "lajos_ickowicz",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece by marriage",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "page-of-testimony-1286586",
@@ -11174,13 +11284,35 @@
    "permalink": true,
    "sort": "",
    "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1286586_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1286586_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1286586",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "ickowicz_zalman",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "ickowicz_zalman",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "page-of-testimony-1411803",
@@ -11203,6 +11335,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1411803",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_son_lojos",
+      "leah_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
      "thumb": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
      "link": "https://collections.yadvashem.org/en/names/1411803",
@@ -11218,9 +11361,18 @@
     {
      "id": "yona_son_lojos",
      "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
   },
   {
    "id": "page-of-testimony-1463228",
@@ -11243,6 +11395,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1463228_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1463228_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1463228",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farkas_etta",
+      "charlotte"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1463228_etel_farkas.jpg",
      "thumb": "media/archives/yv/yv_pot_1463228_etel_farkas.jpg",
      "link": "https://collections.yadvashem.org/en/names/1463228",
@@ -11258,9 +11421,18 @@
     {
      "id": "farkas_etta",
      "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "sister",
+    "id": "charlotte"
+   }
   },
   {
    "id": "page-of-testimony-1480229",
@@ -11284,6 +11456,18 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1480229_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1480229_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480229",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_yuta",
+      "yona_son_shimon",
+      "leah_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1480229_simon_keszler.jpg",
      "thumb": "media/archives/yv/yv_pot_1480229_simon_keszler.jpg",
      "link": "https://collections.yadvashem.org/en/names/1480229",
@@ -11304,9 +11488,18 @@
     {
      "id": "yona_son_shimon",
      "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
   },
   {
    "id": "page-of-testimony-1480230",
@@ -11329,6 +11522,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1480230_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1480230_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480230",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "hillel_k",
+      "leah_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1480230_agnes_keszler.jpg",
      "thumb": "media/archives/yv/yv_pot_1480230_agnes_keszler.jpg",
      "link": "https://collections.yadvashem.org/en/names/1480230",
@@ -11344,9 +11548,18 @@
     {
      "id": "hillel_k",
      "role": "mentioned"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "half-sister",
+    "id": "leah_k"
+   }
   },
   {
    "id": "page-of-testimony-1500761",
@@ -11375,6 +11588,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1500761_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1500761_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1500761",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_dov",
+      "dov_daughter_yehudit"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1500761_bela_jotta.jpg",
      "thumb": "media/archives/yv/yv_pot_1500761_bela_jotta.jpg",
      "link": "https://collections.yadvashem.org/en/names/1500761",
@@ -11393,10 +11617,15 @@
     },
     {
      "id": "dov_daughter_yehudit",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "daughter",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "page-of-testimony-1796588",
@@ -11419,6 +11648,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1796588_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1796588_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1796588",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farkas_ignac",
+      "charlotte"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1796588_ignac_farkas.jpg",
      "thumb": "media/archives/yv/yv_pot_1796588_ignac_farkas.jpg",
      "link": "https://collections.yadvashem.org/en/names/1796588",
@@ -11434,9 +11674,18 @@
     {
      "id": "farkas_ignac",
      "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "sister",
+    "id": "charlotte"
+   }
   },
   {
    "id": "page-of-testimony-1828506",
@@ -11459,6 +11708,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1828506_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1828506_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1828506",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farkas_lajos",
+      "charlotte"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1828506_lajos_farkas.jpg",
      "thumb": "media/archives/yv/yv_pot_1828506_lajos_farkas.jpg",
      "link": "https://collections.yadvashem.org/en/names/1828506",
@@ -11474,9 +11734,18 @@
     {
      "id": "farkas_lajos",
      "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "sister",
+    "id": "charlotte"
+   }
   },
   {
    "id": "page-of-testimony-1994849",
@@ -11500,6 +11769,18 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1994849_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1994849_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1994849",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "lea_kamp",
+      "berish_kampf",
+      "yaakov_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1994849_berish_kampf.jpg",
      "thumb": "media/archives/yv/yv_pot_1994849_berish_kampf.jpg",
      "link": "https://collections.yadvashem.org/en/names/1994849",
@@ -11522,9 +11803,18 @@
     {
      "id": "berish_kampf",
      "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "nephew",
+    "id": "yaakov_zinger"
+   }
   },
   {
    "id": "page-of-testimony-2040573",
@@ -11547,6 +11837,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_2040573_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_2040573_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/2040573",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_son_miklos",
+      "leah_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_2040573_miklos_keszler.jpg",
      "thumb": "media/archives/yv/yv_pot_2040573_miklos_keszler.jpg",
      "link": "https://collections.yadvashem.org/en/names/2040573",
@@ -11562,9 +11863,18 @@
     {
      "id": "yona_son_miklos",
      "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
   },
   {
    "id": "page-of-testimony-330036",
@@ -11588,6 +11898,18 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_330036_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_330036_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/330036",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "dvora_kamp",
+      "lea_kamp",
+      "yaakov_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_330036_debora_singer.jpg",
      "thumb": "media/archives/yv/yv_pot_330036_debora_singer.jpg",
      "link": "https://collections.yadvashem.org/en/names/330036",
@@ -11608,9 +11930,18 @@
     {
      "id": "lea_kamp",
      "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "son",
+    "id": "yaakov_zinger"
+   }
   },
   {
    "id": "page-of-testimony-337879",
@@ -11633,6 +11964,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_337879_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_337879_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/337879",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "esther_zinger",
+      "yaakov_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_337879_ester_singer.jpg",
      "thumb": "media/archives/yv/yv_pot_337879_ester_singer.jpg",
      "link": "https://collections.yadvashem.org/en/names/337879",
@@ -11648,9 +11990,18 @@
     {
      "id": "esther_zinger",
      "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "brother",
+    "id": "yaakov_zinger"
+   }
   },
   {
    "id": "page-of-testimony-354047",
@@ -11682,6 +12033,19 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_354047_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_354047_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/354047",
+     "caption": "The whole Page of Testimony, filed by Moshe Iuta (Yuta)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "azriel_yuta",
+      "leah_klein",
+      "yuta_vilmos",
+      "dov_son_moshe"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_354047_vilmos_juta.jpg",
      "thumb": "media/archives/yv/yv_pot_354047_vilmos_juta.jpg",
      "link": "https://collections.yadvashem.org/en/names/354047",
@@ -11710,10 +12074,15 @@
     },
     {
      "id": "dov_son_moshe",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Moshe Iuta (Yuta)",
+    "relation": "relative",
+    "id": "dov_son_moshe"
+   }
   },
   {
    "id": "page-of-testimony-3614042",
@@ -11736,6 +12105,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_3614042_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_3614042_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/3614042",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "roza_markovich",
+      "charlotte"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_3614042_roza_farkas.jpg",
      "thumb": "media/archives/yv/yv_pot_3614042_roza_farkas.jpg",
      "link": "https://collections.yadvashem.org/en/names/3614042",
@@ -11751,9 +12131,18 @@
     {
      "id": "roza_markovich",
      "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "daughter",
+    "id": "charlotte"
+   }
   },
   {
    "id": "page-of-testimony-371091",
@@ -11783,6 +12172,18 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_371091_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_371091_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/371091",
+     "caption": "The whole Page of Testimony, filed by Moshe Iuta (Yuta)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "azriel_yuta",
+      "yuta_dov",
+      "dov_son_moshe"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_371091_bernard_juta.jpg",
      "thumb": "media/archives/yv/yv_pot_371091_bernard_juta.jpg",
      "link": "https://collections.yadvashem.org/en/names/371091",
@@ -11806,10 +12207,15 @@
     },
     {
      "id": "dov_son_moshe",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Moshe Iuta (Yuta)",
+    "relation": "son",
+    "id": "dov_son_moshe"
+   }
   },
   {
    "id": "page-of-testimony-431528",
@@ -11837,6 +12243,17 @@
     }
    ],
    "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_431528_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_431528_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/431528",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_vilmos",
+      "dov_daughter_yehudit"
+     ]
+    },
     {
      "src": "media/archives/YV_PoT_1095740_Mina_Farb_nee_Juta_rows1-9_marked.jpg",
      "thumb": "media/archives/YV_PoT_1095740_Mina_Farb_nee_Juta_rows1-9_marked.jpg",
@@ -11879,10 +12296,15 @@
     },
     {
      "id": "dov_daughter_yehudit",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "page-of-testimony-4326565",
@@ -11914,6 +12336,19 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_4326565_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_4326565_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4326565",
+     "caption": "The whole Page of Testimony, filed by Tehila Abramov (Katz)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "tehila_katz",
+      "ben_zion_katz",
+      "shalom_katz",
+      "bluma_katz"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_4326565_chaim_ben_zion_katz.jpg",
      "thumb": "media/archives/yv/yv_pot_4326565_chaim_ben_zion_katz.jpg",
      "link": "https://collections.yadvashem.org/en/names/4326565",
@@ -11930,7 +12365,7 @@
    "people": [
     {
      "id": "tehila_katz",
-     "role": "mentioned"
+     "role": "filed the testimony"
     },
     {
      "id": "ben_zion_katz",
@@ -11945,7 +12380,12 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Tehila Abramov (Katz)",
+    "relation": "granddaughter",
+    "id": "tehila_katz"
+   }
   },
   {
    "id": "page-of-testimony-4340476",
@@ -11968,6 +12408,16 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_4340476_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_4340476_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4340476",
+     "caption": "The whole Page of Testimony, filed by Sharolta Rub née Fridman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "shmiel_f"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_4340476_sara_fridman.jpg",
      "thumb": "media/archives/yv/yv_pot_4340476_sara_fridman.jpg",
      "link": "https://collections.yadvashem.org/en/names/4340476",
@@ -11984,7 +12434,11 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sharolta Rub née Fridman",
+    "relation": "niece"
+   }
   },
   {
    "id": "page-of-testimony-5252958",
@@ -12008,6 +12462,19 @@
     }
    ],
    "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_5252958_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_5252958_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/5252958",
+     "caption": "The whole Page of Testimony, filed by Tehila Abramov (Katz)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "gelika_katz",
+      "shmuel_breshtz",
+      "golda_breshtz",
+      "tehila_katz"
+     ]
+    },
     {
      "src": "media/archives/yv/yv_pot_5252958_rachel_glika_katz.jpg",
      "thumb": "media/archives/yv/yv_pot_5252958_rachel_glika_katz.jpg",
@@ -12033,9 +12500,18 @@
     {
      "id": "golda_breshtz",
      "role": "mentioned"
+    },
+    {
+     "id": "tehila_katz",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Tehila Abramov (Katz)",
+    "relation": "granddaughter",
+    "id": "tehila_katz"
+   }
   },
   {
    "id": "page-of-testimony-547621",
@@ -12058,6 +12534,17 @@
     }
    ],
    "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_547621_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_547621_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/547621",
+     "caption": "The whole Page of Testimony, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yosef_f",
+      "malci_feierberger"
+     ]
+    },
     {
      "src": "media/archives/yv_pot_547621_malci_fridman_spouse_yosef.jpg",
      "thumb": "media/archives/yv_pot_547621_malci_fridman_spouse_yosef.jpg",
@@ -12089,7 +12576,11 @@
      "role": "victim"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "sister"
+   }
   },
   {
    "id": "page-of-testimony-549359",
@@ -12112,6 +12603,16 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_549359_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_549359_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/549359",
+     "caption": "The whole Page of Testimony, filed by Malka Zaks née Feuerwerker",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "malci_feierberger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_549359_aharon_kern.jpg",
      "thumb": "media/archives/yv/yv_pot_549359_aharon_kern.jpg",
      "link": "https://collections.yadvashem.org/en/names/549359",
@@ -12128,7 +12629,11 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks née Feuerwerker",
+    "relation": "daughter"
+   }
   },
   {
    "id": "page-of-testimony-555241",
@@ -12151,6 +12656,16 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_555241_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_555241_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/555241",
+     "caption": "The whole Page of Testimony, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "malci_feierberger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_555241_hani_faierwerker.jpg",
      "thumb": "media/archives/yv/yv_pot_555241_hani_faierwerker.jpg",
      "link": "https://collections.yadvashem.org/en/names/555241",
@@ -12167,7 +12682,11 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "daughter"
+   }
   },
   {
    "id": "page-of-testimony-671759",
@@ -12190,6 +12709,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_671759_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_671759_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/671759",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "zinger_brother_murdered",
+      "yaakov_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_671759_eliyahu_singer.jpg",
      "thumb": "media/archives/yv/yv_pot_671759_eliyahu_singer.jpg",
      "link": "https://collections.yadvashem.org/en/names/671759",
@@ -12206,9 +12736,18 @@
     {
      "id": "zinger_brother_murdered",
      "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "brother",
+    "id": "yaakov_zinger"
+   }
   },
   {
    "id": "page-of-testimony-734270",
@@ -12231,6 +12770,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_734270_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_734270_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/734270",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "rivka_kampf",
+      "yaakov_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_734270_rifka_kampf.jpg",
      "thumb": "media/archives/yv/yv_pot_734270_rifka_kampf.jpg",
      "link": "https://collections.yadvashem.org/en/names/734270",
@@ -12246,9 +12796,18 @@
     {
      "id": "rivka_kampf",
      "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "nephew by marriage",
+    "id": "yaakov_zinger"
+   }
   },
   {
    "id": "page-of-testimony-747680",
@@ -12271,6 +12830,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_747680_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_747680_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/747680",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_son_ochi",
+      "leah_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_747680_ocsi_keszler.jpg",
      "thumb": "media/archives/yv/yv_pot_747680_ocsi_keszler.jpg",
      "link": "https://collections.yadvashem.org/en/names/747680",
@@ -12286,9 +12856,18 @@
     {
      "id": "yona_son_ochi",
      "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
   },
   {
    "id": "page-of-testimony-835961",
@@ -12311,6 +12890,17 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_835961_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_835961_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/835961",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "avraham_zinger",
+      "yaakov_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_835961_avraham_zinger.jpg",
      "thumb": "media/archives/yv/yv_pot_835961_avraham_zinger.jpg",
      "link": "https://collections.yadvashem.org/en/names/835961",
@@ -12328,9 +12918,18 @@
     {
      "id": "avraham_zinger",
      "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "brother",
+    "id": "yaakov_zinger"
+   }
   },
   {
    "id": "page-of-testimony-920870",
@@ -12353,6 +12952,16 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_920870_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_920870_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/920870",
+     "caption": "The whole Page of Testimony, filed by Sala Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "menachem_mendel_zinger"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_920870_mendel_zinger.jpg",
      "thumb": "media/archives/yv/yv_pot_920870_mendel_zinger.jpg",
      "link": "https://collections.yadvashem.org/en/names/920870",
@@ -12369,7 +12978,11 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sala Zinger",
+    "relation": "niece"
+   }
   },
   {
    "id": "page-of-testimony-2-records-item-548533-and-8642350-14983060",
@@ -12392,6 +13005,26 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_548533_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_548533_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14983060",
+     "caption": "The whole Page of Testimony (side 1), filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yankele_friedman"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14983060",
+     "caption": "The whole Page of Testimony (side 2), filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yankele_friedman"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_14983060_yaakov_fridman.jpg",
      "thumb": "media/archives/yv/yv_pot_14983060_yaakov_fridman.jpg",
      "link": "https://collections.yadvashem.org/en/names/14983060",
@@ -12409,7 +13042,11 @@
      "role": "victim"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "aunt"
+   }
   },
   {
    "id": "page-of-testimony-2-records-item-548565-and-8642349-13732701",
@@ -12432,6 +13069,26 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_548565_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_548565_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13732701",
+     "caption": "The whole Page of Testimony (side 1), filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "sidi_friedman"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13732701",
+     "caption": "The whole Page of Testimony (side 2), filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "sidi_friedman"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_13732701_sidi_fridman.jpg",
      "thumb": "media/archives/yv/yv_pot_13732701_sidi_fridman.jpg",
      "link": "https://collections.yadvashem.org/en/names/13732701",
@@ -12449,7 +13106,11 @@
      "role": "victim"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "aunt"
+   }
   },
   {
    "id": "page-of-testimony-2-records-item-549409-and-8642351-13769963",
@@ -12472,6 +13133,26 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_549409_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_549409_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13769963",
+     "caption": "The whole Page of Testimony (side 1), filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "miki_friedman"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13769963",
+     "caption": "The whole Page of Testimony (side 2), filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "miki_friedman"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_13769963_miki_fridman.jpg",
      "thumb": "media/archives/yv/yv_pot_13769963_miki_fridman.jpg",
      "link": "https://collections.yadvashem.org/en/names/13769963",
@@ -12489,7 +13170,11 @@
      "role": "victim"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "aunt"
+   }
   },
   {
    "id": "page-of-testimony-submitter-s-own-entry-2-records-16021433",
@@ -12512,6 +13197,26 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_1480229_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1480229_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/16130650",
+     "caption": "The whole Page of Testimony (side 1), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "leah_k"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/16130650",
+     "caption": "The whole Page of Testimony (side 2), filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "leah_k"
+     ]
+    },
+    {
      "src": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
      "thumb": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
      "link": "https://collections.yadvashem.org/en/names/16130650",
@@ -12525,10 +13230,15 @@
    "people": [
     {
      "id": "leah_k",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "self",
+    "id": "leah_k"
+   }
   },
   {
    "id": "page-of-testimony-5626832",
@@ -12551,6 +13261,16 @@
    ],
    "images": [
     {
+     "src": "media/archives/yv/full/yv_pot_5626832_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_5626832_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/5626832",
+     "caption": "The whole Page of Testimony, filed by Chaim Mat (formerly Monderer)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "jakob_fluhr"
+     ]
+    },
+    {
      "src": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
      "thumb": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
      "link": "https://collections.yadvashem.org/en/names/5626832",
@@ -12567,7 +13287,11 @@
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Chaim Mat (formerly Monderer)",
+    "relation": "grandson"
+   }
   },
   {
    "id": "pages-of-testimony-8877224-and-8877225",
@@ -12589,6 +13313,20 @@
      ]
     }
    ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_8877224_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8877224_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/8877224",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "vilmos_son_moshe",
+      "vilmos_son_zalman",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "vilmos_son_moshe",
@@ -12597,9 +13335,18 @@
     {
      "id": "vilmos_son_zalman",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "population-register-c-1930",
@@ -13377,13 +14124,39 @@
      ]
     }
    ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1280623_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1280623_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1280623",
+     "caption": "The whole Page of Testimony (side 1), filed by Yosef (Iosif) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1280627_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1280627_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1280623",
+     "caption": "The whole Page of Testimony (side 2), filed by Yosef (Iosif) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "yehoshua_oksenfeld",
      "role": "mentioned"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yosef (Iosif) Oksenfeld",
+    "relation": "son"
+   }
   },
   {
    "id": "yad-vashem-pages-of-testimony-1835976-and-1750231-filed-by",
@@ -13404,13 +14177,40 @@
      ]
     }
    ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1835976_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1835976_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1835976",
+     "caption": "The whole Page of Testimony (side 1), filed by Shaia (Yeshayahu) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1750231_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1750231_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1835976",
+     "caption": "The whole Page of Testimony (side 2), filed by Shaia (Yeshayahu) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "yehoshua_oksenfeld",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shaia (Yeshayahu) Oksenfeld",
+    "relation": "husband of Mala",
+    "id": "yehoshua_oksenfeld"
+   }
   },
   {
    "id": "yad-vashem-names-database-item-6403510-list-of-jews-from-ungvar",
@@ -13458,13 +14258,70 @@
      ]
     }
    ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1130616_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1130616_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14959243",
+     "caption": "The whole Page of Testimony (side 1), filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "charlotte"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_3614042_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_3614042_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14959243",
+     "caption": "The whole Page of Testimony (side 2), filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "charlotte"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1463228_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1463228_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14959243",
+     "caption": "The whole Page of Testimony (side 3), filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "charlotte"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1828506_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1828506_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14959243",
+     "caption": "The whole Page of Testimony (side 4), filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "charlotte"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1796588_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1796588_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14959243",
+     "caption": "The whole Page of Testimony (side 5), filed by Sarolta Friedman née Farkas",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "charlotte"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "charlotte",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "self",
+    "id": "charlotte"
+   }
   },
   {
    "id": "yeshiva-world-news-article-on-jme",
@@ -13608,13 +14465,35 @@
    "permalink": true,
    "sort": "",
    "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/8196542",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farb_shlomo",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "farb_shlomo",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "record-8196543",
@@ -13628,13 +14507,35 @@
    "permalink": true,
    "sort": "",
    "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/8196543",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farb_yehudit",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "farb_yehudit",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "record-8196544",
@@ -13648,13 +14549,35 @@
    "permalink": true,
    "sort": "",
    "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/8196544",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farb_zalman",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "farb_zalman",
      "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
   },
   {
    "id": "survivor-record-16756860",
@@ -13668,13 +14591,40 @@
    "permalink": true,
    "sort": "",
    "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_371091_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_371091_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/16756860",
+     "caption": "The whole Page of Testimony (side 1), filed by Moshe Iuta (Yuta)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "dov_son_moshe"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1648882_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1648882_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/16756860",
+     "caption": "The whole Page of Testimony (side 2), filed by Moshe Iuta (Yuta)",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "dov_son_moshe"
+     ]
+    }
+   ],
    "people": [
     {
      "id": "dov_son_moshe",
-     "role": "mentioned"
+     "role": "filed the testimony"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Moshe Iuta (Yuta)",
+    "relation": "self",
+    "id": "dov_son_moshe"
+   }
   },
   {
    "id": "tracing-and-documentation-case-116-754-jotta-antonia-also",
