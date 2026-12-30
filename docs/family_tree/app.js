@@ -3251,6 +3251,13 @@
     };
     const stepPar = [...new Set([f, mo].filter(Boolean).flatMap((par) => spousesOf(m, par).filter((s) => s !== f && s !== mo && s !== id && isStep(id, par, s))))]
       .map((s) => ({ id: s }));
+    // step-siblings: a step-parent's children by someone else (not this person's half-siblings)
+    const sibSet = new Set(siblingsOf(m, id).map((x) => x.id));
+    // (alive when the step-parent married this person's parent)
+    const stepSibs = [...new Set([f, mo].filter(Boolean).flatMap((par) => spousesOf(m, par)
+      .filter((sp) => stepPar.some((x) => x.id === sp))
+      .flatMap((sp) => { const wy = wedYear(par, sp); return (m.children.get(sp) || []).filter((c) => { const cd = dy0(c); return !(wy && cd && cd <= wy); }); })))]
+      .filter((c) => c !== id && !sibSet.has(c) && c !== f && c !== mo).map((c) => ({ id: c }));
     const myKids = new Set(m.children.get(id) || []);
     const stepKids = [...new Set(spousesOf(m, id).flatMap((s) => (m.children.get(s) || []).filter((c) => !myKids.has(c) && isStep(c, s, id))))]
       .map((c) => ({ id: c }));
@@ -3300,6 +3307,7 @@
         stepPar.length ? [H('dt', null, (() => { const sx = new Set(stepPar.map((x) => sexKey(m.byId.get(x.id)))); const pl = stepPar.length > 1 ? 's' : ''; return sx.size === 1 && sx.has('f') ? 'Stepmother' + pl : sx.size === 1 && sx.has('m') ? 'Stepfather' + pl : 'Step-parent' + pl; })()), H('dd', null, linkList(stepPar))] : null,
         sps.length ? [H('dt', null, sps.length > 1 ? 'Spouses' : 'Spouse'), H('dd', null, linkList(sps))] : null,
         sibs.length ? [H('dt', null, 'Siblings'), H('dd', null, linkList(sibs))] : null,
+        stepSibs.length ? [H('dt', null, (() => { const sx = new Set(stepSibs.map((x) => sexKey(m.byId.get(x.id)))); const pl = stepSibs.length > 1 ? 's' : ''; return sx.size === 1 && sx.has('m') ? 'Stepbrother' + pl : sx.size === 1 && sx.has('f') ? 'Stepsister' + pl : 'Step-sibling' + pl; })()), H('dd', null, linkList(stepSibs))] : null,
         kids.length ? [H('dt', null, 'Children'), H('dd', null, linkList(kids))] : null,
         stepKids.length ? [H('dt', null, 'Stepchildren'), H('dd', null, linkList(stepKids))] : null)),
 
