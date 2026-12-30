@@ -590,7 +590,8 @@ body.panel-open .legend, body.panel-open .crumbs { max-width: calc(100% - var(--
   width: var(--panel-w); max-width: 100vw;
   background: var(--bg);
   border-left: 1px solid var(--line2);
-  box-shadow: -24px 0 48px -36px rgba(0,0,0,.35);
+  --card-shadow: -24px 0 48px -36px rgba(0,0,0,.35);
+  box-shadow: var(--card-shadow);
   transform: translateX(102%);
   transition: transform 0.36s cubic-bezier(.2,.7,.2,1);
   z-index: 10;
@@ -619,6 +620,43 @@ button.lb-close { --xbar: 18px; }
 .panel-body { overflow-y: auto; padding: 26px 30px 70px; flex: 1; overscroll-behavior: contain; }
 .panel-grip { display: none; }
 .sheet-head { display: none; }
+
+/* A record or place opened from a person's card: stacked over theirs, a little narrower,
+   so a shaded strip of the person's card shows at its left edge (click it to go back). */
+.panel { --shade: rgba(18,18,18,.16); }
+.panel-shade {
+  position: absolute; inset: 0; z-index: 3;
+  background: transparent; opacity: 0; pointer-events: none;
+  transition: opacity 0.22s; cursor: pointer;
+}
+.panel.stacked > .panel-shade { opacity: 1; pointer-events: auto; }
+.panel.stacked > .panel-close { visibility: hidden; }
+.panel-top {
+  position: absolute; top: 0; bottom: 0; right: 0; left: 18px; z-index: 4;
+  display: flex; flex-direction: column;
+  background: var(--bg);
+  border-left: 1px solid var(--line2);
+  box-shadow: var(--card-shadow);
+  animation: stack-in 0.24s cubic-bezier(.2,.7,.2,1);
+}
+.panel-top[hidden] { display: none; }
+.panel-top.leaving { animation: stack-out 0.2s ease-in forwards; pointer-events: none; }
+@keyframes stack-in { from { transform: translateX(36px); opacity: 0; } }
+@keyframes stack-out { to { transform: translateX(36px); opacity: 0; } }
+.top-head {
+  flex: none; display: flex; align-items: center; min-height: 60px; padding: 0 60px 0 30px;
+  border-bottom: 1px solid transparent; transition: border-color 0.2s;
+}
+.panel-top.scrolled .top-head { border-bottom-color: var(--line); }
+.top-head .sheet-title { display: none; }
+.top-slot { min-width: 0; }
+.stack-back {
+  display: block; max-width: 100%; padding: 6px 0; border: 0; background: none; cursor: pointer;
+  font: 600 13px/1.3 var(--sans); color: var(--ink2); text-align: left;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.stack-back:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+.panel-top > .panel-body { padding-top: 4px; }
 
 .p-head { display: flex; align-items: flex-start; gap: 18px; padding-right: 34px; }
 .p-head-text { flex: 1; min-width: 0; }
@@ -958,7 +996,8 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
     overscroll-behavior: contain;
     border-left: 0; border-top: 1px solid var(--line2);
     border-radius: 12px 12px 0 0;
-    box-shadow: 0 -18px 40px -20px rgba(0,0,0,.45);
+    --card-shadow: 0 -18px 40px -20px rgba(0,0,0,.45);
+    box-shadow: var(--card-shadow);
     transform: translateY(104%);
   }
   .panel.sheet-full { height: calc(100svh - 56px); }
@@ -971,16 +1010,46 @@ a.ev-src:hover { color: var(--link); text-decoration-color: currentColor; }
     border-bottom: 1px solid transparent; transition: border-color 0.2s;
     border-radius: 12px 12px 0 0;
   }
-  .panel.dragging .sheet-head { cursor: grabbing; }
-  .panel.scrolled .sheet-head { border-bottom-color: var(--line); }
+  .panel.dragging .sheet-head, .panel.dragging .top-head { cursor: grabbing; }
+  .panel.scrolled > .sheet-head { border-bottom-color: var(--line); }
   .panel-grip { display: block; position: absolute; top: 8px; left: 50%; margin-left: -20px; width: 40px; height: 5px; border-radius: 3px; background: var(--line2); }
   .sheet-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; opacity: 0; transform: translateY(4px); transition: opacity 0.18s, transform 0.18s; }
-  .panel.scrolled .sheet-title { opacity: 1; transform: none; }
+  .panel.scrolled > .sheet-head .sheet-title { opacity: 1; transform: none; }
   .sheet-kicker { font: 600 10.5px/1.2 var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--lc, var(--ink2)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .sheet-name { font: 700 17px/1.2 var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .panel-body { padding: 2px 18px calc(40px + env(safe-area-inset-bottom)); }
   .panel-body > :first-child { margin-top: 0; }
   .panel-close { width: 44px; height: 44px; top: 10px; right: 10px; }
+  /* Stacked on a phone: the person's sheet stays underneath, its name strip showing above
+     the top sheet, which takes the full width and the usual three heights. */
+  .panel.stacked { height: calc(64svh + 30px); max-height: calc(100svh - 26px); }
+  .panel.stacked.sheet-full { height: calc(100svh - 26px); }
+  .panel.stacked > .sheet-head { min-height: 30px; padding-top: 6px; }
+  .panel.stacked > .sheet-head .panel-grip, .panel.stacked > .sheet-head .sheet-kicker { display: none; }
+  .panel.stacked > .sheet-head .sheet-title { opacity: 1; transform: none; }
+  .panel.stacked > .sheet-head .sheet-name { font-size: 15px; }
+  .panel-shade { border-radius: 12px 12px 0 0; }
+  .panel-top {
+    top: 30px; left: 0; border-left: 0; border-top: 1px solid var(--line2);
+    border-radius: 12px 12px 0 0; box-shadow: var(--card-shadow);
+    animation-name: stack-up;
+  }
+  .panel-top.leaving { animation-name: stack-down; }
+  @keyframes stack-up { from { transform: translateY(48px); opacity: 0; } }
+  @keyframes stack-down { to { transform: translateY(48px); opacity: 0; } }
+  .top-head {
+    display: block; position: relative; min-height: 60px; padding: 19px 66px 6px 18px;
+    touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none;
+    border-radius: 12px 12px 0 0;
+  }
+  .panel.sheet-peek .top-head { cursor: pointer; }
+  /* the back label, until the card scrolls; then the record's compact title in its place */
+  .top-slot { display: grid; }
+  .top-slot > * { grid-area: 1 / 1; transition: opacity 0.18s, transform 0.18s; }
+  .top-head .sheet-title { display: flex; }
+  .stack-back { min-height: 36px; padding: 0; font-size: 14px; }
+  .panel-top.scrolled .top-head .sheet-title { opacity: 1; transform: none; }
+  .panel-top.scrolled .stack-back { opacity: 0; pointer-events: none; }
   .p-head { padding-right: 46px; gap: 12px; }
   .p-name { font-size: 25px; }
   .p-portrait { width: 76px; margin-top: 18px; }
@@ -1199,6 +1268,8 @@ body.panel-open .map-credit { right: calc(var(--panel-w) + 16px); }
   .panel.sheet-peek { height: calc(var(--peek-h, max(210px, 30svh)) + env(safe-area-inset-bottom)); }
   .panel.sheet-peek .sheet-head { cursor: pointer; }
   .panel.sheet-peek .sheet-title { opacity: 0; transform: translateY(4px); }
+  .panel.stacked.sheet-peek { height: calc(var(--peek-h, max(210px, 30svh)) + 30px + env(safe-area-inset-bottom)); }
+  .panel.sheet-peek .panel-top .stack-back { opacity: 1; pointer-events: auto; }
   .panel.sheet-peek .panel-body { overflow: hidden; touch-action: none; }
   /* below full height a vertical drag on the card moves the sheet, not the text */
   .panel:not(.sheet-full):not(.sheet-peek) .panel-body { touch-action: pan-x; }
@@ -1943,3 +2014,4 @@ html { -webkit-tap-highlight-color: transparent; }
 :focus:not(:focus-visible) { outline: none; }
 /* the text fields mark focus with their own ink border (.search-input, .pl-filter, .rl-q) */
 input:not([type="checkbox"]):not([type="radio"]):focus, textarea:focus { outline: none; }
+@media (prefers-color-scheme: dark) { .panel { --shade: rgba(0,0,0,.42); } }

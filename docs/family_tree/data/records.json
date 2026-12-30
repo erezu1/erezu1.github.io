@@ -7707,6 +7707,18 @@
      "people": [
       "charlotte"
      ]
+    },
+    {
+     "text": "Charlotte's own testimony, recorded in July 1945: on arrival at Auschwitz (23 May 1944) her father was sent one way and her (step)mother the other.",
+     "people": [
+      "ephraim_farkas"
+     ]
+    },
+    {
+     "text": "Charlotte's own testimony, recorded in July 1945: on arrival at Auschwitz (23 May 1944) her father was sent one way and her mother the other. Her mother had died in 1923, so the woman with them was her stepmother Regina. The protocol does not say that she died; a selection on arrival almost always meant death that day.",
+     "people": [
+      "regina_weiss"
+     ]
     }
    ],
    "images": [
@@ -7725,6 +7737,14 @@
     {
      "id": "charlotte",
      "role": "mentioned"
+    },
+    {
+     "id": "ephraim_farkas",
+     "role": "spouse"
+    },
+    {
+     "id": "regina_weiss",
+     "role": "victim"
     }
    ],
    "collection": "yadvashem"
@@ -8246,68 +8266,13 @@
    ]
   },
   {
-   "id": "page-of-testimony-1095740",
-   "title": "Page of Testimony #1095740",
-   "kind": "testimony",
-   "date": "16 Jan 1957",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "submitted 16 Jan 1957 by Yehudit Noiman, niece",
-   "url": "https://collections.yadvashem.org/en/names/1095740",
-   "permalink": true,
-   "sort": "1957-01-16",
-   "transcript": [
-    {
-     "text": "Last name: Farb · First name: Mina · Maiden name: Juta · Born 1895, Uzhorod · Father: Yisrael Yuta · Mother: Lea · Married · Place of death: Kamieniec Podolski, 1941, 'by the Dniester' · Children under 18: Shlomo 16, Yehudit 11, Zalman 8 · Husband's name: blank",
-     "people": [
-      "yuta_mina"
-     ]
-    },
-    {
-     "text": "Submitter of Page 1095740 (for Mina Farb née Juta): Yehudit Noiman, niece",
-     "people": [
-      "dov_daughter_yehudit"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1095740",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yuta_mina",
-      "dov_daughter_yehudit"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yuta_mina",
-     "role": "mentioned"
-    },
-    {
-     "id": "dov_daughter_yehudit",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Yehudit Noiman",
-    "relation": "niece",
-    "id": "dov_daughter_yehudit"
-   }
-  },
-  {
    "id": "page-of-testimony-980593",
-   "title": "Page of Testimony #980593",
+   "title": "Page of Testimony for Chana Ickowicz née Yuta, filed 1957",
    "kind": "testimony",
    "date": "16 Jan 1957",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "submitted 16 Jan 1957 by Yehudit Noiman, niece",
+   "reference": "item 980593; submitted 16 Jan 1957 by Yehudit Noiman, niece",
    "url": "https://collections.yadvashem.org/en/names/980593",
    "permalink": true,
    "sort": "1957-01-16",
@@ -8330,31 +8295,11 @@
      "src": "media/archives/yv/full/yv_pot_980593_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_980593_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/980593",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "yuta_chana",
-      "dov_daughter_yehudit"
-     ]
-    },
-    {
-     "src": "media/archives/YV_PoT_980593_Hani_Ickowicz_nee_Juta_rows1-9_marked.jpg",
-     "thumb": "media/archives/YV_PoT_980593_Hani_Ickowicz_nee_Juta_rows1-9_marked.jpg",
-     "link": "https://collections.yadvashem.org/en/names/980593",
-     "caption": "Page of Testimony for Hani Ickowicz née Juta of Uzhhorod, daughter of Yisrael and Lea (Yad Vashem 980593)",
-     "source": "Yad Vashem, Pages of Testimony",
-     "people": [
-      "yuta_chana"
-     ]
-    },
-    {
-     "src": "media/archives/YV_PoT_980593_Hani_Ickowicz_rows8-14_Auschwitz_husband_Lajos_marked.jpg",
-     "thumb": "media/archives/YV_PoT_980593_Hani_Ickowicz_rows8-14_Auschwitz_husband_Lajos_marked.jpg",
-     "link": "https://collections.yadvashem.org/en/names/980593",
-     "caption": "Hani Ickowicz's Page: husband Lajos, murdered at Auschwitz in 1944 (Yad Vashem 980593)",
-     "source": "Yad Vashem, Pages of Testimony",
-     "people": [
-      "yuta_chana",
+      "dov_daughter_yehudit",
       "lajos_ickowicz"
      ]
     }
@@ -8362,6 +8307,64 @@
    "people": [
     {
      "id": "yuta_chana",
+     "role": "mentioned"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece",
+    "id": "dov_daughter_yehudit"
+   }
+  },
+  {
+   "id": "page-of-testimony-1095740",
+   "title": "Page of Testimony for Mina Farb née Yuta and her three children, filed 1957",
+   "kind": "testimony",
+   "date": "16 Jan 1957",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1095740; submitted 16 Jan 1957 by Yehudit Noiman, niece",
+   "url": "https://collections.yadvashem.org/en/names/1095740",
+   "permalink": true,
+   "sort": "1957-01-16",
+   "transcript": [
+    {
+     "text": "Last name: Farb · First name: Mina · Maiden name: Juta · Born 1895, Uzhorod · Father: Yisrael Yuta · Mother: Lea · Married · Place of death: Kamieniec Podolski, 1941, 'by the Dniester' · Children under 18: Shlomo 16, Yehudit 11, Zalman 8 · Husband's name: blank",
+     "people": [
+      "yuta_mina"
+     ]
+    },
+    {
+     "text": "Submitter of Page 1095740 (for Mina Farb née Juta): Yehudit Noiman, niece",
+     "people": [
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1095740",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_mina",
+      "dov_daughter_yehudit",
+      "farb_shlomo",
+      "farb_yehudit",
+      "farb_zalman"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yuta_mina",
      "role": "mentioned"
     },
     {
@@ -11066,391 +11069,21 @@
    ]
   },
   {
-   "id": "page-of-testimony-1028181",
-   "title": "Page of Testimony #1028181",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "submitted 1957 by Yehudit Noiman, cousin",
-   "url": "https://collections.yadvashem.org/en/names/1028181",
-   "permalink": true,
-   "sort": "",
-   "transcript": [],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1028181_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1028181_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1028181",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "farb_zuzana",
-      "dov_daughter_yehudit"
-     ]
-    },
-    {
-     "src": "media/archives/YV_PoT_1028181_Zuzana_Farb_1923_mother_Mina_rows1-8_marked.jpg",
-     "thumb": "media/archives/YV_PoT_1028181_Zuzana_Farb_1923_mother_Mina_rows1-8_marked.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1028181",
-     "caption": "Page of Testimony for Zuzana Farb, born 1923 in Uzhhorod, mother Mina (Yad Vashem 1028181)",
-     "source": "Yad Vashem, Pages of Testimony",
-     "people": [
-      "farb_zuzana"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "farb_zuzana",
-     "role": "victim"
-    },
-    {
-     "id": "dov_daughter_yehudit",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Yehudit Noiman",
-    "relation": "cousin",
-    "id": "dov_daughter_yehudit"
-   }
-  },
-  {
-   "id": "page-of-testimony-1127410",
-   "title": "Page of Testimony #1127410",
+   "id": "page-of-testimony-submitter-s-own-entry-2-records-16021433",
+   "title": "Page of Testimony (submitter's own entry, 2 records: 16021433, 16043826) #16130650",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
    "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1127410",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Kesler · First Name: Rivka · Maiden Name: Shlomonovich · Date of Birth: 1908 · Place of Birth: Uzhgorod · Father's First Name: Gyzo / Giza · Mother's First Name: Gizela · Spouse's First Name: Gilo / Hilu · Residence: Uzhgorod · Profession: Housewife · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
-     "people": [
-      "hillel_k"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1127410_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1127410_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1127410",
-     "caption": "The whole Page of Testimony, filed by Iolana (Jolana) Miller",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "hillel_k"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1127410_rivka_kesler.jpg",
-     "thumb": "media/archives/yv/yv_pot_1127410_rivka_kesler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1127410",
-     "caption": "Page of Testimony for Rivka Kesler née Shlomonovich (another Hillel Kessler family in Uzhhorod; weak match)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1127410 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "hillel_k"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "hillel_k",
-     "role": "mentioned"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Iolana (Jolana) Miller",
-    "relation": "niece"
-   }
-  },
-  {
-   "id": "page-of-testimony-1130616",
-   "title": "Page of Testimony #1130616",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1130616",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Farkas · First Name: Ferentz · Gender: Male · Date of Birth: 1889 · Place of Birth: Mezokaszony (Mezőkaszony, Berehovo district), Carpathian Ruthenia · Marital Status: Married · Spouse's First Name: Roza · Spouse's Maiden Name: Markovich · Residence: Munkac (Mukacevo) · Profession: Shoemaker · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
-     "people": [
-      "ephraim_farkas"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1130616_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1130616_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1130616",
-     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "ephraim_farkas",
-      "charlotte"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1130616_ferenc_farkas.jpg",
-     "thumb": "media/archives/yv/yv_pot_1130616_ferenc_farkas.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1130616",
-     "caption": "Page of Testimony for Ferenc (Ephraim) Farkas, filed by his daughter Sarolta (Charlotte) Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1130616 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "charlotte",
-      "ephraim_farkas"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "ephraim_farkas",
-     "role": "victim"
-    },
-    {
-     "id": "charlotte",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Sarolta Friedman née Farkas",
-    "relation": "daughter",
-    "id": "charlotte"
-   }
-  },
-  {
-   "id": "page-of-testimony-1286585",
-   "title": "Page of Testimony #1286585",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "submitted 1957 by Yehudit Noiman",
-   "url": "https://collections.yadvashem.org/en/names/1286585",
+   "url": "https://collections.yadvashem.org/en/names/16130650",
    "permalink": true,
    "sort": "",
-   "transcript": [],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1286585_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1286585_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1286585",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "lajos_ickowicz",
-      "dov_daughter_yehudit"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "lajos_ickowicz",
-     "role": "victim"
-    },
-    {
-     "id": "dov_daughter_yehudit",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Yehudit Noiman",
-    "relation": "niece by marriage",
-    "id": "dov_daughter_yehudit"
-   }
-  },
-  {
-   "id": "page-of-testimony-1286586",
-   "title": "Page of Testimony #1286586",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "submitted 1957 by Yehudit Noiman, cousin",
-   "url": "https://collections.yadvashem.org/en/names/1286586",
-   "permalink": true,
-   "sort": "",
-   "transcript": [],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1286586_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1286586_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1286586",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "ickowicz_zalman",
-      "dov_daughter_yehudit"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "ickowicz_zalman",
-     "role": "victim"
-    },
-    {
-     "id": "dov_daughter_yehudit",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Yehudit Noiman",
-    "relation": "cousin",
-    "id": "dov_daughter_yehudit"
-   }
-  },
-  {
-   "id": "page-of-testimony-1411803",
-   "title": "Page of Testimony #1411803",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1411803",
-   "permalink": true,
-   "sort": "1943",
    "transcript": [
     {
-     "text": "Last Name: Keszler · First Name: Zoltan · Date of Birth: 1936 · Place of Birth: Ungvar · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Date of Death: 1943 · Status: murdered",
+     "text": "Last Name: Keszler / Friedman · First Name: Lea · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Residence: Ungvar · Status: alive post war",
      "people": [
-      "yona_son_lojos"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1411803_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1411803_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1411803",
-     "caption": "The whole Page of Testimony, filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yona_son_lojos",
       "leah_k"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
-     "thumb": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1411803",
-     "caption": "Page of Testimony for Zoltán Keszler (the family document calls the fourth son Lajos), filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1411803 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yona_son_lojos",
-      "leah_k"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yona_son_lojos",
-     "role": "victim"
-    },
-    {
-     "id": "leah_k",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Lea Friedman",
-    "relation": "sister",
-    "id": "leah_k"
-   }
-  },
-  {
-   "id": "page-of-testimony-1463228",
-   "title": "Page of Testimony #1463228",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1463228",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Farkas / Farkash · First Name: Etel · Age: 27 · Date of Birth: 1917 · Place of Birth: Munkacs · Father's First Name: Ferentz · Mother's First Name: Roza · Mother's Maiden Name: Markovich / Markovitz · Marital Status: Single · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
-     "people": [
-      "farkas_etta"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1463228_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1463228_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1463228",
-     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "farkas_etta",
-      "charlotte"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1463228_etel_farkas.jpg",
-     "thumb": "media/archives/yv/yv_pot_1463228_etel_farkas.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1463228",
-     "caption": "Page of Testimony for Etel (Etta) Farkas, filed by her sister Sarolta (Charlotte) Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1463228 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "charlotte",
-      "farkas_etta"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "farkas_etta",
-     "role": "mentioned"
-    },
-    {
-     "id": "charlotte",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Sarolta Friedman née Farkas",
-    "relation": "sister",
-    "id": "charlotte"
-   }
-  },
-  {
-   "id": "page-of-testimony-1480229",
-   "title": "Page of Testimony #1480229",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1480229",
-   "permalink": true,
-   "sort": "1943",
-   "transcript": [
-    {
-     "text": "Last Name: Keszler · First Name: Simon · Gender: Male · Date of Birth: 1930 · Place of Birth: Ungvar (Uzhhorod) · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Residence: Ungvar · Date of Death: 1943 · Status: murdered",
-     "people": [
-      "yona_yuta",
-      "yona_son_shimon"
      ]
     }
    ],
@@ -11458,37 +11091,25 @@
     {
      "src": "media/archives/yv/full/yv_pot_1480229_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1480229_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1480229",
-     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "link": "https://collections.yadvashem.org/en/names/16130650",
+     "caption": "The whole Page of Testimony for Shimon Keszler, filed by Lea Friedman",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "yona_yuta",
-      "yona_son_shimon",
       "leah_k"
      ]
     },
     {
-     "src": "media/archives/yv/yv_pot_1480229_simon_keszler.jpg",
-     "thumb": "media/archives/yv/yv_pot_1480229_simon_keszler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1480229",
-     "caption": "Page of Testimony for Shimon (Simon) Keszler, son of Antonia (Yona), filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480229 (victim's section of the scanned Page; submitter details cropped off)",
+     "src": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/16130650",
+     "caption": "The whole Page of Testimony for Zoltán Keszler, filed by Lea Friedman",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "yona_yuta",
-      "yona_son_shimon",
       "leah_k"
      ]
     }
    ],
    "people": [
-    {
-     "id": "yona_yuta",
-     "role": "mother"
-    },
-    {
-     "id": "yona_son_shimon",
-     "role": "victim"
-    },
     {
      "id": "leah_k",
      "role": "filed the testimony"
@@ -11497,18 +11118,18 @@
    "collection": "yadvashem",
    "submitter": {
     "name": "Lea Friedman",
-    "relation": "sister",
+    "relation": "self",
     "id": "leah_k"
    }
   },
   {
    "id": "page-of-testimony-1480230",
-   "title": "Page of Testimony #1480230",
+   "title": "Page of Testimony for Agnes Keszler, filed 1998",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
+   "reference": "item 1480230",
    "url": "https://collections.yadvashem.org/en/names/1480230",
    "permalink": true,
    "sort": "1943",
@@ -11525,19 +11146,8 @@
      "src": "media/archives/yv/full/yv_pot_1480230_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1480230_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/1480230",
-     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman in 1998",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "hillel_k",
-      "leah_k"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1480230_agnes_keszler.jpg",
-     "thumb": "media/archives/yv/yv_pot_1480230_agnes_keszler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1480230",
-     "caption": "Page of Testimony for Agnes Keszler, Hillel's daughter by his first wife, filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1480230 (victim's section of the scanned Page; submitter details cropped off)",
      "people": [
       "hillel_k",
       "leah_k"
@@ -11562,199 +11172,107 @@
    }
   },
   {
-   "id": "page-of-testimony-1500761",
-   "title": "Page of Testimony #1500761",
+   "id": "page-of-testimony-549359",
+   "title": "Page of Testimony for Aharon Adolf Kern, filed 1998",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1500761",
+   "reference": "item 549359",
+   "url": "https://collections.yadvashem.org/en/names/549359",
    "permalink": true,
-   "sort": "1944",
+   "sort": "1888",
    "transcript": [
     {
-     "text": "Last Name: Jotta / Iuta · First Name: Bela / Dov · Date of Birth: 1877 · Place of Birth: Uzhhorod · Father's First Name: Yisrael · Mother's First Name: Lea · Spouse's First Name: Rivka · Spouse's Maiden Name: Ebert · Residence: Uzhhorod · Profession: Shoemaker · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
+     "text": "Last Name: Kern · First Name: Aharon / Adolf · Age: 56 · Date of Birth: 1888 · Place of Birth: Kiev · Spouse's First Name: Ani · Spouse's Maiden Name: Faierverker · Residence: Munkacs · Status: murdered",
      "people": [
-      "yuta_dov"
-     ]
-    },
-    {
-     "text": "Submitter of Page 1500761 (for Bela/Dov Jotta): Yehudit Noiman, daughter",
-     "people": [
-      "dov_daughter_yehudit"
+      "malci_feierberger"
      ]
     }
    ],
    "images": [
     {
-     "src": "media/archives/yv/full/yv_pot_1500761_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1500761_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1500761",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "src": "media/archives/yv/full/yv_pot_549359_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_549359_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/549359",
+     "caption": "The whole Page of Testimony, filed by Malka Zaks née Feuerwerker in 1998",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "yuta_dov",
-      "dov_daughter_yehudit"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1500761_bela_jotta.jpg",
-     "thumb": "media/archives/yv/yv_pot_1500761_bela_jotta.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1500761",
-     "caption": "Page of Testimony for Bela Dov Jotta, filed by his daughter Yehudit Noiman (weak match)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1500761 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yuta_dov",
-      "dov_daughter_yehudit"
+      "malci_feierberger"
      ]
     }
    ],
    "people": [
     {
-     "id": "yuta_dov",
+     "id": "malci_feierberger",
      "role": "mentioned"
-    },
-    {
-     "id": "dov_daughter_yehudit",
-     "role": "filed the testimony"
     }
    ],
    "collection": "yadvashem",
    "submitter": {
-    "name": "Yehudit Noiman",
-    "relation": "daughter",
-    "id": "dov_daughter_yehudit"
+    "name": "Malka Zaks née Feuerwerker",
+    "relation": "daughter"
    }
   },
   {
-   "id": "page-of-testimony-1796588",
-   "title": "Page of Testimony #1796588",
+   "id": "page-of-testimony-835961",
+   "title": "Page of Testimony for Avraham Simcha Zinger and his two children, filed 1956",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1796588",
+   "reference": "item 835961",
+   "url": "https://collections.yadvashem.org/en/names/835961",
    "permalink": true,
-   "sort": "1914",
+   "sort": "1942",
    "transcript": [
     {
-     "text": "Last Name: Farkas / Farkash · First Name: Ignac / Ignatz · Date of Birth: 1914 · Place of Birth: Munkacs · Father's First Name: Ferentz · Mother's First Name: Roza · Mother's Maiden Name: Markovich / Markovitz · Marital Status: Single · Place during war: Hungarian forced labour battalions (MUSZ) · Place of Death: Ukraine (USSR) · Status: murdered",
+     "text": "Last Name: Sniger / Zinger · First Name: Abraham / Avraham · Gender: Male · Age: 26 · Place of Birth: Szczucin, Dabrowa, Krakow · Father's First Name: Menakhem / Gabriel · Mother's First Name: Dobra · Marital Status: Married · Residence: Mielec · Place of Death: Mielec · Date of Death: 1942 · Status: murdered",
      "people": [
-      "farkas_ignac"
+      "avraham_zinger"
      ]
     }
    ],
    "images": [
     {
-     "src": "media/archives/yv/full/yv_pot_1796588_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1796588_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1796588",
-     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
+     "src": "media/archives/yv/full/yv_pot_835961_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_835961_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/835961",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger in 1956",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "farkas_ignac",
-      "charlotte"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1796588_ignac_farkas.jpg",
-     "thumb": "media/archives/yv/yv_pot_1796588_ignac_farkas.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1796588",
-     "caption": "Page of Testimony for Ignác Farkas, filed by his sister Sarolta (Charlotte) Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1796588 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "charlotte",
-      "farkas_ignac"
+      "avraham_zinger",
+      "yaakov_zinger",
+      "menachem_mendel_zinger",
+      "dvora_kamp"
      ]
     }
    ],
    "people": [
     {
-     "id": "farkas_ignac",
-     "role": "mentioned"
+     "id": "avraham_zinger",
+     "role": "victim"
     },
     {
-     "id": "charlotte",
+     "id": "yaakov_zinger",
      "role": "filed the testimony"
     }
    ],
    "collection": "yadvashem",
    "submitter": {
-    "name": "Sarolta Friedman née Farkas",
-    "relation": "sister",
-    "id": "charlotte"
-   }
-  },
-  {
-   "id": "page-of-testimony-1828506",
-   "title": "Page of Testimony #1828506",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1828506",
-   "permalink": true,
-   "sort": "1911",
-   "transcript": [
-    {
-     "text": "Last Name: Farkas / Farkash · First Name: Lajos / Laiosh · Gender: Male · Date of Birth: 1911 · Place of Birth: Munkacs, Carpathian Ruthenia, Czechoslovakia · Father's First Name: Ferentz · Mother's First Name: Roza · Mother's Maiden Name: Markovich / Markovitz · Marital Status: Single · Residence: Munkacs · Place during war: Hungarian forced labour battalions (MUSZ) · Place of Death: Ukraine (USSR) · Status: murdered",
-     "people": [
-      "farkas_lajos"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1828506_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1828506_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1828506",
-     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "farkas_lajos",
-      "charlotte"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1828506_lajos_farkas.jpg",
-     "thumb": "media/archives/yv/yv_pot_1828506_lajos_farkas.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1828506",
-     "caption": "Page of Testimony for Lajos Farkas, filed by his sister Sarolta (Charlotte) Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1828506 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "charlotte",
-      "farkas_lajos"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "farkas_lajos",
-     "role": "mentioned"
-    },
-    {
-     "id": "charlotte",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Sarolta Friedman née Farkas",
-    "relation": "sister",
-    "id": "charlotte"
+    "name": "Shalom Yaakov Zinger",
+    "relation": "brother",
+    "id": "yaakov_zinger"
    }
   },
   {
    "id": "page-of-testimony-1994849",
-   "title": "Page of Testimony #1994849",
+   "title": "Page of Testimony for Berish Kampf, filed 1956",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
+   "reference": "item 1994849",
    "url": "https://collections.yadvashem.org/en/names/1994849",
    "permalink": true,
    "sort": "1942",
@@ -11772,25 +11290,13 @@
      "src": "media/archives/yv/full/yv_pot_1994849_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1994849_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/1994849",
-     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger in 1956",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "lea_kamp",
       "berish_kampf",
-      "yaakov_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1994849_berish_kampf.jpg",
-     "thumb": "media/archives/yv/yv_pot_1994849_berish_kampf.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1994849",
-     "caption": "Page of Testimony for Berish Kampf, son of Eliyahu and Lea, filed by his nephew Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 1994849 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "dvora_kamp",
       "yaakov_zinger",
-      "lea_kamp",
-      "berish_kampf",
+      "dvora_kamp",
       "eliyahu_kamp"
      ]
     }
@@ -11817,503 +11323,13 @@
    }
   },
   {
-   "id": "page-of-testimony-2040573",
-   "title": "Page of Testimony #2040573",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/2040573",
-   "permalink": true,
-   "sort": "1943",
-   "transcript": [
-    {
-     "text": "Last Name: Keszler · First Name: Miklos · Date of Birth: 1934 · Place of Birth: Ungvar · Father's First Name: Dezso / Hiler · Mother's First Name: Antonia / Yotta · Date of Death: 1943 · Status: murdered",
-     "people": [
-      "yona_son_miklos"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_2040573_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_2040573_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/2040573",
-     "caption": "The whole Page of Testimony, filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yona_son_miklos",
-      "leah_k"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_2040573_miklos_keszler.jpg",
-     "thumb": "media/archives/yv/yv_pot_2040573_miklos_keszler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/2040573",
-     "caption": "Page of Testimony for Miklós Keszler, son of Antonia (Yona), filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 2040573 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yona_son_miklos",
-      "leah_k"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yona_son_miklos",
-     "role": "victim"
-    },
-    {
-     "id": "leah_k",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Lea Friedman",
-    "relation": "sister",
-    "id": "leah_k"
-   }
-  },
-  {
-   "id": "page-of-testimony-330036",
-   "title": "Page of Testimony #330036",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/330036",
-   "permalink": true,
-   "sort": "1942",
-   "transcript": [
-    {
-     "text": "Last Name: Singer / Zinger · First Name: Debora / Dobra / Dvora · Gender: Female · Age: 59 · Place of Birth: Szczuczyn (sic - Yad Vashem geocoded to Szczuczyn, Nowogrodek; the family town is Szczucin) · Father's First Name: Eliahu · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Menakhem / Gabriel · Residence: Szczucin · Place of Death: Tarnow · Date of Death: 1942 · Status: murdered",
-     "people": [
-      "dvora_kamp",
-      "lea_kamp"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_330036_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_330036_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/330036",
-     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "dvora_kamp",
-      "lea_kamp",
-      "yaakov_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_330036_debora_singer.jpg",
-     "thumb": "media/archives/yv/yv_pot_330036_debora_singer.jpg",
-     "link": "https://collections.yadvashem.org/en/names/330036",
-     "caption": "Page of Testimony for Debora (Dvora) Singer née Kamp, filed by her son Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 330036 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "dvora_kamp",
-      "yaakov_zinger",
-      "lea_kamp"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "dvora_kamp",
-     "role": "victim"
-    },
-    {
-     "id": "lea_kamp",
-     "role": "victim"
-    },
-    {
-     "id": "yaakov_zinger",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Shalom Yaakov Zinger",
-    "relation": "son",
-    "id": "yaakov_zinger"
-   }
-  },
-  {
-   "id": "page-of-testimony-337879",
-   "title": "Page of Testimony #337879",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/337879",
-   "permalink": true,
-   "sort": "1942",
-   "transcript": [
-    {
-     "text": "Last Name: Singer / Zinger · First Name: Ester · Gender: Female · Age: 28 · Place of Birth: Szczucin (geocoded as Szczuczyn) · Father's First Name: Menakhem / Gabriel · Mother's First Name: Dobra · Residence: Szczucin · Place of Death: Tarnow ghetto · Date of Death: 1942 · Status: murdered",
-     "people": [
-      "esther_zinger"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_337879_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_337879_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/337879",
-     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "esther_zinger",
-      "yaakov_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_337879_ester_singer.jpg",
-     "thumb": "media/archives/yv/yv_pot_337879_ester_singer.jpg",
-     "link": "https://collections.yadvashem.org/en/names/337879",
-     "caption": "Page of Testimony for Ester Singer, filed by her brother Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 337879 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yaakov_zinger",
-      "esther_zinger"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "esther_zinger",
-     "role": "victim"
-    },
-    {
-     "id": "yaakov_zinger",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Shalom Yaakov Zinger",
-    "relation": "brother",
-    "id": "yaakov_zinger"
-   }
-  },
-  {
-   "id": "page-of-testimony-354047",
-   "title": "Page of Testimony #354047",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/354047",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Juta / Iuta · First Name: Wolf / Volf · Gender: Male · Date of Birth: 1892 · Place of Birth: Uszorot (Uzhhorod) · Father's First Name: Azriel · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Roza · Residence: Uzhhorod · Profession: Waggoner · Place of Death: Uzhhorod · Date of Death: 1944 · Status: murdered",
-     "people": [
-      "azriel_yuta",
-      "leah_klein",
-      "yuta_vilmos"
-     ]
-    },
-    {
-     "text": "Submitter: Moshe Iuta, relative (nephew)",
-     "people": [
-      "dov_son_moshe"
-     ],
-     "via": "Yad Vashem"
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_354047_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_354047_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/354047",
-     "caption": "The whole Page of Testimony, filed by Moshe Iuta (Yuta)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "azriel_yuta",
-      "leah_klein",
-      "yuta_vilmos",
-      "dov_son_moshe"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_354047_vilmos_juta.jpg",
-     "thumb": "media/archives/yv/yv_pot_354047_vilmos_juta.jpg",
-     "link": "https://collections.yadvashem.org/en/names/354047",
-     "caption": "Page of Testimony for Vilmos (Wolf) Juta, son of Azriel and Lea, filed by Moshe Iuta",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 354047 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "azriel_yuta",
-      "leah_klein",
-      "yuta_vilmos",
-      "dov_son_moshe"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "azriel_yuta",
-     "role": "mentioned"
-    },
-    {
-     "id": "leah_klein",
-     "role": "mentioned"
-    },
-    {
-     "id": "yuta_vilmos",
-     "role": "mentioned"
-    },
-    {
-     "id": "dov_son_moshe",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Moshe Iuta (Yuta)",
-    "relation": "relative",
-    "id": "dov_son_moshe"
-   }
-  },
-  {
-   "id": "page-of-testimony-3614042",
-   "title": "Page of Testimony #3614042",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/3614042",
-   "permalink": true,
-   "sort": "1895",
-   "transcript": [
-    {
-     "text": "Last Name: Farkas · First Name: Roza · Maiden Name: Markovics · Gender: Female · Date of Birth: 1895 · Place of Birth: Beregszilvas (near Mukacevo), Carpathian Ruthenia · Father's First Name: Laszlo · Mother's First Name: Piroska · Marital Status: Married · Spouse's First Name: Ferentz · Residence: Munkacevo · Profession: Housewife · Place during war: camp, Germany · Place of Death: Germany · Status: murdered",
-     "people": [
-      "roza_markovich"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_3614042_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_3614042_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/3614042",
-     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "roza_markovich",
-      "charlotte"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_3614042_roza_farkas.jpg",
-     "thumb": "media/archives/yv/yv_pot_3614042_roza_farkas.jpg",
-     "link": "https://collections.yadvashem.org/en/names/3614042",
-     "caption": "Page of Testimony for Roza Farkas née Markovics, filed by her daughter Sarolta (Charlotte) Friedman; names Roza's parents Laszlo and Piroska Markovics",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 3614042 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "charlotte",
-      "roza_markovich"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "roza_markovich",
-     "role": "mentioned"
-    },
-    {
-     "id": "charlotte",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Sarolta Friedman née Farkas",
-    "relation": "daughter",
-    "id": "charlotte"
-   }
-  },
-  {
-   "id": "page-of-testimony-371091",
-   "title": "Page of Testimony #371091",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/371091",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Juta / Iuta · First Name: Bernard · Gender: Male · Date of Birth: 1902 · Place of Birth: Uszorot (Uzhhorod) · Father's First Name: Azriel · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Rivka · Residence: Uzhhorod · Profession: Shoemaker · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
-     "people": [
-      "azriel_yuta",
-      "yuta_dov"
-     ]
-    },
-    {
-     "text": "Submitter: Moshe Ata (Iuta), son",
-     "people": [
-      "dov_son_moshe"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_371091_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_371091_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/371091",
-     "caption": "The whole Page of Testimony, filed by Moshe Iuta (Yuta)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "azriel_yuta",
-      "yuta_dov",
-      "dov_son_moshe"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_371091_bernard_juta.jpg",
-     "thumb": "media/archives/yv/yv_pot_371091_bernard_juta.jpg",
-     "link": "https://collections.yadvashem.org/en/names/371091",
-     "caption": "Page of Testimony for Dov (Bernard) Juta, filed by his son Moshe Ata (Iuta)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 371091 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "azriel_yuta",
-      "yuta_dov",
-      "dov_son_moshe"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "azriel_yuta",
-     "role": "mentioned"
-    },
-    {
-     "id": "yuta_dov",
-     "role": "mentioned"
-    },
-    {
-     "id": "dov_son_moshe",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Moshe Iuta (Yuta)",
-    "relation": "son",
-    "id": "dov_son_moshe"
-   }
-  },
-  {
-   "id": "page-of-testimony-431528",
-   "title": "Page of Testimony #431528",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/431528",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Jotta / Iuta · First Name: Wilmos / Volf · Date of Birth: 1896 · Place of Birth: Uzhhorod · Father's First Name: Yisrael · Mother's First Name: Lea · Spouse's First Name: Rivka · Spouse's Maiden Name: Katz · Residence: Uzhhorod · Profession: Waggoner · Place during war: Uzhhorod ghetto · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
-     "people": [
-      "yuta_vilmos"
-     ]
-    },
-    {
-     "text": "Submitter of Page 431528 (for Wolf/Vilmos Jotta): Yehudit Noiman, niece",
-     "people": [
-      "dov_daughter_yehudit"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_431528_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_431528_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/431528",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yuta_vilmos",
-      "dov_daughter_yehudit"
-     ]
-    },
-    {
-     "src": "media/archives/YV_PoT_1095740_Mina_Farb_nee_Juta_rows1-9_marked.jpg",
-     "thumb": "media/archives/YV_PoT_1095740_Mina_Farb_nee_Juta_rows1-9_marked.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1095740",
-     "caption": "Page of Testimony for Mina Farb née Juta, born 1895 in Uzhhorod, daughter of Yisrael and Lea (Yad Vashem 1095740)",
-     "source": "Yad Vashem, Pages of Testimony",
-     "people": [
-      "yuta_mina"
-     ]
-    },
-    {
-     "src": "media/archives/YV_PoT_1095740_Mina_Farb_rows8-14_Kamenets_1941_children_marked.jpg",
-     "thumb": "media/archives/YV_PoT_1095740_Mina_Farb_rows8-14_Kamenets_1941_children_marked.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1095740",
-     "caption": "Mina Farb's Page: place of death Kamieniec Podolski, 1941, and her children Shlomo, Yehudit and Zalman (Yad Vashem 1095740)",
-     "source": "Yad Vashem, Pages of Testimony",
-     "people": [
-      "yuta_mina",
-      "farb_shlomo",
-      "farb_yehudit",
-      "farb_zalman"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_431528_vilmos_jotta.jpg",
-     "thumb": "media/archives/yv/yv_pot_431528_vilmos_jotta.jpg",
-     "link": "https://collections.yadvashem.org/en/names/431528",
-     "caption": "Second Page of Testimony for Vilmos Juta, filed by Yehudit Noiman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 431528 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yuta_vilmos",
-      "dov_daughter_yehudit"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yuta_vilmos",
-     "role": "mentioned"
-    },
-    {
-     "id": "dov_daughter_yehudit",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Yehudit Noiman",
-    "relation": "niece",
-    "id": "dov_daughter_yehudit"
-   }
-  },
-  {
    "id": "page-of-testimony-4326565",
-   "title": "Page of Testimony #4326565",
+   "title": "Page of Testimony for Chaim Ben Zion Katz, filed 1991",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
+   "reference": "item 4326565",
    "url": "https://collections.yadvashem.org/en/names/4326565",
    "permalink": true,
    "sort": "1942",
@@ -12339,21 +11355,8 @@
      "src": "media/archives/yv/full/yv_pot_4326565_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_4326565_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/4326565",
-     "caption": "The whole Page of Testimony, filed by Tehila Abramov (Katz)",
+     "caption": "The whole Page of Testimony, filed by Tehila Abramov (Katz) in 1991",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "tehila_katz",
-      "ben_zion_katz",
-      "shalom_katz",
-      "bluma_katz"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_4326565_chaim_ben_zion_katz.jpg",
-     "thumb": "media/archives/yv/yv_pot_4326565_chaim_ben_zion_katz.jpg",
-     "link": "https://collections.yadvashem.org/en/names/4326565",
-     "caption": "Page of Testimony for Chaim Ben Zion Katz, filed by Tehila Abramov Katz; names his parents Shalom and Bluma",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4326565 (victim's section of the scanned Page; submitter details cropped off)",
      "people": [
       "tehila_katz",
       "ben_zion_katz",
@@ -12388,66 +11391,851 @@
    }
   },
   {
-   "id": "page-of-testimony-4340476",
-   "title": "Page of Testimony #4340476",
+   "id": "page-of-testimony-371091",
+   "title": "Page of Testimony for Dov Yuta, filed 1957",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/4340476",
+   "reference": "item 371091",
+   "url": "https://collections.yadvashem.org/en/names/371091",
    "permalink": true,
-   "sort": "",
+   "sort": "1944",
    "transcript": [
     {
-     "text": "Last Name: Fridman · First Name: Sara · Place of Birth: Olenovo, Berehovo district, Carpathian Ruthenia · Father's First Name: Khaim / Yitzkhak · Mother's First Name: Khana · Residence: unstated · Place during war: Slovakia · Status: murdered",
+     "text": "Last Name: Juta / Iuta · First Name: Bernard · Gender: Male · Date of Birth: 1902 · Place of Birth: Uszorot (Uzhhorod) · Father's First Name: Azriel · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Rivka · Residence: Uzhhorod · Profession: Shoemaker · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
      "people": [
-      "shmiel_f"
+      "azriel_yuta",
+      "yuta_dov"
+     ]
+    },
+    {
+     "text": "Submitter: Moshe Ata (Iuta), son",
+     "people": [
+      "dov_son_moshe"
      ]
     }
    ],
    "images": [
     {
-     "src": "media/archives/yv/full/yv_pot_4340476_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_4340476_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/4340476",
-     "caption": "The whole Page of Testimony, filed by Sharolta Rub née Fridman",
+     "src": "media/archives/yv/full/yv_pot_371091_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_371091_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/371091",
+     "caption": "The whole Page of Testimony, filed by Moshe Iuta (Yuta) in 1957",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "shmiel_f"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_4340476_sara_fridman.jpg",
-     "thumb": "media/archives/yv/yv_pot_4340476_sara_fridman.jpg",
-     "link": "https://collections.yadvashem.org/en/names/4340476",
-     "caption": "Page of Testimony for Sara Fridman, filed by a Sharolta Fridman Rub (possible relative; weak match)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 4340476 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "shmiel_f"
+      "azriel_yuta",
+      "yuta_dov",
+      "dov_son_moshe"
      ]
     }
    ],
    "people": [
     {
-     "id": "shmiel_f",
+     "id": "azriel_yuta",
+     "role": "mentioned"
+    },
+    {
+     "id": "yuta_dov",
+     "role": "mentioned"
+    },
+    {
+     "id": "dov_son_moshe",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Moshe Iuta (Yuta)",
+    "relation": "son",
+    "id": "dov_son_moshe"
+   }
+  },
+  {
+   "id": "page-of-testimony-1500761",
+   "title": "Page of Testimony for Dov Yuta, filed 1957",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1500761",
+   "url": "https://collections.yadvashem.org/en/names/1500761",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Jotta / Iuta · First Name: Bela / Dov · Date of Birth: 1877 · Place of Birth: Uzhhorod · Father's First Name: Yisrael · Mother's First Name: Lea · Spouse's First Name: Rivka · Spouse's Maiden Name: Ebert · Residence: Uzhhorod · Profession: Shoemaker · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
+     "people": [
+      "yuta_dov"
+     ]
+    },
+    {
+     "text": "Submitter of Page 1500761 (for Bela/Dov Jotta): Yehudit Noiman, daughter",
+     "people": [
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1500761_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1500761_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1500761",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_dov",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yuta_dov",
+     "role": "mentioned"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "daughter",
+    "id": "dov_daughter_yehudit"
+   }
+  },
+  {
+   "id": "page-of-testimony-330036",
+   "title": "Page of Testimony for Dvora Zinger née Kamp, filed 1956",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 330036",
+   "url": "https://collections.yadvashem.org/en/names/330036",
+   "permalink": true,
+   "sort": "1942",
+   "transcript": [
+    {
+     "text": "Last Name: Singer / Zinger · First Name: Debora / Dobra / Dvora · Gender: Female · Age: 59 · Place of Birth: Szczuczyn (sic - Yad Vashem geocoded to Szczuczyn, Nowogrodek; the family town is Szczucin) · Father's First Name: Eliahu · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Menakhem / Gabriel · Residence: Szczucin · Place of Death: Tarnow · Date of Death: 1942 · Status: murdered",
+     "people": [
+      "dvora_kamp",
+      "lea_kamp"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_330036_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_330036_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/330036",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger in 1956",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "dvora_kamp",
+      "lea_kamp",
+      "yaakov_zinger"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "dvora_kamp",
+     "role": "victim"
+    },
+    {
+     "id": "lea_kamp",
+     "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "son",
+    "id": "yaakov_zinger"
+   }
+  },
+  {
+   "id": "page-of-testimony-671759",
+   "title": "Page of Testimony for Eliyahu Zinger, filed 1956",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 671759",
+   "url": "https://collections.yadvashem.org/en/names/671759",
+   "permalink": true,
+   "sort": "1939",
+   "transcript": [
+    {
+     "text": "Last Name: Singer / Zinger · First Name: Elijahu / Eliahu · Gender: Male · Age: 26 · Place of Birth: Szczucin (geocoded as Szczuczyn) · Father's First Name: Menakh · Residence: Szczucin · Profession: Brushes (brush maker) · Place of Death: Szczucin · Date of Death: 1939 · Status: murdered",
+     "people": [
+      "zinger_brother_murdered"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_671759_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_671759_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/671759",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger in 1956",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "zinger_brother_murdered",
+      "yaakov_zinger",
+      "eli_zinger"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "zinger_brother_murdered",
+     "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "brother",
+    "id": "yaakov_zinger"
+   }
+  },
+  {
+   "id": "page-of-testimony-1130616",
+   "title": "Page of Testimony for Ephraim Ferenc Farkas, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1130616",
+   "url": "https://collections.yadvashem.org/en/names/1130616",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Farkas · First Name: Ferentz · Gender: Male · Date of Birth: 1889 · Place of Birth: Mezokaszony (Mezőkaszony, Berehovo district), Carpathian Ruthenia · Marital Status: Married · Spouse's First Name: Roza · Spouse's Maiden Name: Markovich · Residence: Munkac (Mukacevo) · Profession: Shoemaker · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
+     "people": [
+      "ephraim_farkas"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1130616_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1130616_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1130616",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "ephraim_farkas",
+      "charlotte"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "ephraim_farkas",
+     "role": "victim"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "daughter",
+    "id": "charlotte"
+   }
+  },
+  {
+   "id": "page-of-testimony-337879",
+   "title": "Page of Testimony for Esther Zinger, filed 1956",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 337879",
+   "url": "https://collections.yadvashem.org/en/names/337879",
+   "permalink": true,
+   "sort": "1942",
+   "transcript": [
+    {
+     "text": "Last Name: Singer / Zinger · First Name: Ester · Gender: Female · Age: 28 · Place of Birth: Szczucin (geocoded as Szczuczyn) · Father's First Name: Menakhem / Gabriel · Mother's First Name: Dobra · Residence: Szczucin · Place of Death: Tarnow ghetto · Date of Death: 1942 · Status: murdered",
+     "people": [
+      "esther_zinger"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_337879_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_337879_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/337879",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger in 1956",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "esther_zinger",
+      "yaakov_zinger"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "esther_zinger",
+     "role": "victim"
+    },
+    {
+     "id": "yaakov_zinger",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shalom Yaakov Zinger",
+    "relation": "brother",
+    "id": "yaakov_zinger"
+   }
+  },
+  {
+   "id": "page-of-testimony-1463228",
+   "title": "Page of Testimony for Etta Farkas, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1463228",
+   "url": "https://collections.yadvashem.org/en/names/1463228",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Farkas / Farkash · First Name: Etel · Age: 27 · Date of Birth: 1917 · Place of Birth: Munkacs · Father's First Name: Ferentz · Mother's First Name: Roza · Mother's Maiden Name: Markovich / Markovitz · Marital Status: Single · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
+     "people": [
+      "farkas_etta"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1463228_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1463228_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1463228",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farkas_etta",
+      "charlotte"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "farkas_etta",
+     "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "sister",
+    "id": "charlotte"
+   }
+  },
+  {
+   "id": "page-of-testimony-555241",
+   "title": "Page of Testimony for Hani Faierwerker, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 555241",
+   "url": "https://collections.yadvashem.org/en/names/555241",
+   "permalink": true,
+   "sort": "1888",
+   "transcript": [
+    {
+     "text": "Last Name: Faierwerker / Faierverker · First Name: Hani / Heni · Gender: Female · Age: 56 · Date of Birth: 1888 · Place of Birth: Solotvina (Solotvino), Carpathian Ruthenia · Father's First Name: Mekhel · Mother's First Name: Sheindl · Spouse's First Name: Aharon / Adolf · Residence: Munkacs · Status: murdered",
+     "people": [
+      "malci_feierberger"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_555241_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_555241_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/555241",
+     "caption": "The whole Page of Testimony, filed by Malka Zaks in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "malci_feierberger"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "malci_feierberger",
      "role": "mentioned"
     }
    ],
    "collection": "yadvashem",
    "submitter": {
-    "name": "Sharolta Rub née Fridman",
-    "relation": "niece"
+    "name": "Malka Zaks",
+    "relation": "daughter"
    }
   },
   {
-   "id": "page-of-testimony-5252958",
-   "title": "Page of Testimony #5252958",
+   "id": "page-of-testimony-1796588",
+   "title": "Page of Testimony for Ignác Farkas, filed 1998",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
+   "reference": "item 1796588",
+   "url": "https://collections.yadvashem.org/en/names/1796588",
+   "permalink": true,
+   "sort": "1914",
+   "transcript": [
+    {
+     "text": "Last Name: Farkas / Farkash · First Name: Ignac / Ignatz · Date of Birth: 1914 · Place of Birth: Munkacs · Father's First Name: Ferentz · Mother's First Name: Roza · Mother's Maiden Name: Markovich / Markovitz · Marital Status: Single · Place during war: Hungarian forced labour battalions (MUSZ) · Place of Death: Ukraine (USSR) · Status: murdered",
+     "people": [
+      "farkas_ignac"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1796588_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1796588_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1796588",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farkas_ignac",
+      "charlotte"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "farkas_ignac",
+     "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "sister",
+    "id": "charlotte"
+   }
+  },
+  {
+   "id": "page-of-testimony-1828506",
+   "title": "Page of Testimony for Lajos Farkas, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1828506",
+   "url": "https://collections.yadvashem.org/en/names/1828506",
+   "permalink": true,
+   "sort": "1911",
+   "transcript": [
+    {
+     "text": "Last Name: Farkas / Farkash · First Name: Lajos / Laiosh · Gender: Male · Date of Birth: 1911 · Place of Birth: Munkacs, Carpathian Ruthenia, Czechoslovakia · Father's First Name: Ferentz · Mother's First Name: Roza · Mother's Maiden Name: Markovich / Markovitz · Marital Status: Single · Residence: Munkacs · Place during war: Hungarian forced labour battalions (MUSZ) · Place of Death: Ukraine (USSR) · Status: murdered",
+     "people": [
+      "farkas_lajos"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1828506_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1828506_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1828506",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farkas_lajos",
+      "charlotte"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "farkas_lajos",
+     "role": "mentioned"
+    },
+    {
+     "id": "charlotte",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "sister",
+    "id": "charlotte"
+   }
+  },
+  {
+   "id": "page-of-testimony-1286585",
+   "title": "Page of Testimony for Lajos Ickowicz and his two children, filed 1957",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1286585; submitted 1957 by Yehudit Noiman",
+   "url": "https://collections.yadvashem.org/en/names/1286585",
+   "permalink": true,
+   "sort": "",
+   "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1286585_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1286585_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1286585",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "lajos_ickowicz",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "lajos_ickowicz",
+     "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece by marriage",
+    "id": "dov_daughter_yehudit"
+   }
+  },
+  {
+   "id": "page-of-testimony-1286586",
+   "title": "Page of Testimony for Lajos Ickowicz's son Zalman, filed 1957",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1286586; submitted 1957 by Yehudit Noiman, cousin",
+   "url": "https://collections.yadvashem.org/en/names/1286586",
+   "permalink": true,
+   "sort": "",
+   "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1286586_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1286586_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1286586",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "ickowicz_zalman",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "ickowicz_zalman",
+     "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
+  },
+  {
+   "id": "page-of-testimony-547621",
+   "title": "Page of Testimony for Malci Friedman née Feuerwerker, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 547621",
+   "url": "https://collections.yadvashem.org/en/names/547621",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Fridman · First Name: Malci / Maltzi / Amalia · Maiden Name: Faierberger / Feierberger · Gender: Female · Date of Birth: 1915 · Place of Birth: Munkacs, Carpathian Ruthenia, Czechoslovakia · Mother's First Name: Heni · Spouse's First Name: Yosef · Permanent residence: Munkacs · Profession: Seamstress · Place during war: Munkacs · Place of Death: Auschwitz · Date of Death: 20/05/1944 · Status: murdered · Item ID: 547621 · note: automatic translation from Hebrew",
+     "people": [
+      "yosef_f",
+      "malci_feierberger"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_547621_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_547621_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/547621",
+     "caption": "The whole Page of Testimony, filed by Malka Zaks in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yosef_f",
+      "malci_feierberger"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yosef_f",
+     "role": "spouse"
+    },
+    {
+     "id": "malci_feierberger",
+     "role": "victim"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "sister"
+   }
+  },
+  {
+   "id": "page-of-testimony-920870",
+   "title": "Page of Testimony for Mendel Zinger",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 920870",
+   "url": "https://collections.yadvashem.org/en/names/920870",
+   "permalink": true,
+   "sort": "1882",
+   "transcript": [
+    {
+     "text": "Mendel Zinger, b. 1882 Szczucin (Dąbrowa, Kraków), merchant, married to Karolina, lived in Szczucin, murdered; submitted by Sala Zinger (niece).",
+     "people": [
+      "menachem_mendel_zinger"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_920870_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_920870_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/920870",
+     "caption": "The whole Page of Testimony, filed by Sala Zinger",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "menachem_mendel_zinger"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "menachem_mendel_zinger",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sala Zinger",
+    "relation": "niece"
+   }
+  },
+  {
+   "id": "page-of-testimony-2040573",
+   "title": "Page of Testimony for Miklós Keszler, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 2040573",
+   "url": "https://collections.yadvashem.org/en/names/2040573",
+   "permalink": true,
+   "sort": "1943",
+   "transcript": [
+    {
+     "text": "Last Name: Keszler · First Name: Miklos · Date of Birth: 1934 · Place of Birth: Ungvar · Father's First Name: Dezso / Hiler · Mother's First Name: Antonia / Yotta · Date of Death: 1943 · Status: murdered",
+     "people": [
+      "yona_son_miklos"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_2040573_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_2040573_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/2040573",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_son_miklos",
+      "leah_k"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yona_son_miklos",
+     "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
+  },
+  {
+   "id": "pages-of-testimony-8877224-and-8877225",
+   "title": "Page of Testimony for Moshe and Zalman Jotta, filed 1957",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "items 8877224 and 8877225",
+   "url": "https://collections.yadvashem.org/en/names/8877224",
+   "permalink": true,
+   "sort": "",
+   "transcript": [
+    {
+     "text": "Moshe Jotta/Iuta, male, age 12, father Volf, mother Regina Rivka nee Katz, child, Uzhorod, Uzhorod ghetto, murdered. Zalman Jotta/Iuta, male, age 9, same parents (#8877225).",
+     "people": [
+      "vilmos_son_moshe",
+      "vilmos_son_zalman"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_8877224_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8877224_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/8877224",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "vilmos_son_moshe",
+      "vilmos_son_zalman",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "vilmos_son_moshe",
+     "role": "victim"
+    },
+    {
+     "id": "vilmos_son_zalman",
+     "role": "victim"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "cousin",
+    "id": "dov_daughter_yehudit"
+   }
+  },
+  {
+   "id": "page-of-testimony-747680",
+   "title": "Page of Testimony for Ochi Keszler, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 747680",
+   "url": "https://collections.yadvashem.org/en/names/747680",
+   "permalink": true,
+   "sort": "1943",
+   "transcript": [
+    {
+     "text": "Last Name: Keszler · First Name: Ocsi · Date of Birth: 1932 · Place of Birth: Ungvar · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Date of Death: 1943 · Status: murdered",
+     "people": [
+      "yona_son_ochi"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_747680_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_747680_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/747680",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_son_ochi",
+      "leah_k"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yona_son_ochi",
+     "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
+  },
+  {
+   "id": "page-of-testimony-5252958",
+   "title": "Page of Testimony for Rachel Glika Katz née Breshch, filed 1991",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 5252958",
    "url": "https://collections.yadvashem.org/en/names/5252958",
    "permalink": true,
    "sort": "1942",
@@ -12466,25 +12254,13 @@
      "src": "media/archives/yv/full/yv_pot_5252958_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_5252958_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/5252958",
-     "caption": "The whole Page of Testimony, filed by Tehila Abramov (Katz)",
+     "caption": "The whole Page of Testimony, filed by Tehila Abramov (Katz) in 1991",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "gelika_katz",
       "shmuel_breshtz",
       "golda_breshtz",
       "tehila_katz"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_5252958_rachel_glika_katz.jpg",
-     "thumb": "media/archives/yv/yv_pot_5252958_rachel_glika_katz.jpg",
-     "link": "https://collections.yadvashem.org/en/names/5252958",
-     "caption": "Page of Testimony for Rachel Glika Katz, filed by Tehila Abramov; names her parents Shmuel and Golda",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 5252958 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "gelika_katz",
-      "shmuel_breshtz",
-      "golda_breshtz"
      ]
     }
    ],
@@ -12514,249 +12290,13 @@
    }
   },
   {
-   "id": "page-of-testimony-547621",
-   "title": "Page of Testimony #547621",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/547621",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Fridman · First Name: Malci / Maltzi / Amalia · Maiden Name: Faierberger / Feierberger · Gender: Female · Date of Birth: 1915 · Place of Birth: Munkacs, Carpathian Ruthenia, Czechoslovakia · Mother's First Name: Heni · Spouse's First Name: Yosef · Permanent residence: Munkacs · Profession: Seamstress · Place during war: Munkacs · Place of Death: Auschwitz · Date of Death: 20/05/1944 · Status: murdered · Item ID: 547621 · note: automatic translation from Hebrew",
-     "people": [
-      "yosef_f",
-      "malci_feierberger"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_547621_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_547621_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/547621",
-     "caption": "The whole Page of Testimony, filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yosef_f",
-      "malci_feierberger"
-     ]
-    },
-    {
-     "src": "media/archives/yv_pot_547621_malci_fridman_spouse_yosef.jpg",
-     "thumb": "media/archives/yv_pot_547621_malci_fridman_spouse_yosef.jpg",
-     "link": "https://collections.yadvashem.org/en/names/547621",
-     "caption": "Yad Vashem Page of Testimony for Malci (Amalia) Fridman née Faierberger, b. 1915 Munkács, murdered in Auschwitz 20 May 1944; field 8, her husband, reads \"יוסף פרידמן\" (Yosef Fridman) (victim's details only; spouse field marked in red)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 547621",
-     "people": [
-      "yosef_f"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_547621_malci_fridman.jpg",
-     "thumb": "media/archives/yv/yv_pot_547621_malci_fridman.jpg",
-     "link": "https://collections.yadvashem.org/en/names/547621",
-     "caption": "Page of Testimony for Malci (Amalia) Fridman née Feierberger, wife of Yosef, filed by her sister Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 547621 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "malci_feierberger"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yosef_f",
-     "role": "spouse"
-    },
-    {
-     "id": "malci_feierberger",
-     "role": "victim"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Malka Zaks",
-    "relation": "sister"
-   }
-  },
-  {
-   "id": "page-of-testimony-549359",
-   "title": "Page of Testimony #549359",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/549359",
-   "permalink": true,
-   "sort": "1888",
-   "transcript": [
-    {
-     "text": "Last Name: Kern · First Name: Aharon / Adolf · Age: 56 · Date of Birth: 1888 · Place of Birth: Kiev · Spouse's First Name: Ani · Spouse's Maiden Name: Faierverker · Residence: Munkacs · Status: murdered",
-     "people": [
-      "malci_feierberger"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_549359_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_549359_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/549359",
-     "caption": "The whole Page of Testimony, filed by Malka Zaks née Feuerwerker",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "malci_feierberger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_549359_aharon_kern.jpg",
-     "thumb": "media/archives/yv/yv_pot_549359_aharon_kern.jpg",
-     "link": "https://collections.yadvashem.org/en/names/549359",
-     "caption": "Page of Testimony for Aharon Adolf Kern, filed by his daughter Malka Faierverker Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 549359 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "malci_feierberger"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "malci_feierberger",
-     "role": "mentioned"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Malka Zaks née Feuerwerker",
-    "relation": "daughter"
-   }
-  },
-  {
-   "id": "page-of-testimony-555241",
-   "title": "Page of Testimony #555241",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/555241",
-   "permalink": true,
-   "sort": "1888",
-   "transcript": [
-    {
-     "text": "Last Name: Faierwerker / Faierverker · First Name: Hani / Heni · Gender: Female · Age: 56 · Date of Birth: 1888 · Place of Birth: Solotvina (Solotvino), Carpathian Ruthenia · Father's First Name: Mekhel · Mother's First Name: Sheindl · Spouse's First Name: Aharon / Adolf · Residence: Munkacs · Status: murdered",
-     "people": [
-      "malci_feierberger"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_555241_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_555241_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/555241",
-     "caption": "The whole Page of Testimony, filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "malci_feierberger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_555241_hani_faierwerker.jpg",
-     "thumb": "media/archives/yv/yv_pot_555241_hani_faierwerker.jpg",
-     "link": "https://collections.yadvashem.org/en/names/555241",
-     "caption": "Page of Testimony for Hani Faierwerker, filed by her daughter Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 555241 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "malci_feierberger"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "malci_feierberger",
-     "role": "mentioned"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Malka Zaks",
-    "relation": "daughter"
-   }
-  },
-  {
-   "id": "page-of-testimony-671759",
-   "title": "Page of Testimony #671759",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/671759",
-   "permalink": true,
-   "sort": "1939",
-   "transcript": [
-    {
-     "text": "Last Name: Singer / Zinger · First Name: Elijahu / Eliahu · Gender: Male · Age: 26 · Place of Birth: Szczucin (geocoded as Szczuczyn) · Father's First Name: Menakh · Residence: Szczucin · Profession: Brushes (brush maker) · Place of Death: Szczucin · Date of Death: 1939 · Status: murdered",
-     "people": [
-      "zinger_brother_murdered"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_671759_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_671759_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/671759",
-     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "zinger_brother_murdered",
-      "yaakov_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_671759_eliyahu_singer.jpg",
-     "thumb": "media/archives/yv/yv_pot_671759_eliyahu_singer.jpg",
-     "link": "https://collections.yadvashem.org/en/names/671759",
-     "caption": "Page of Testimony for Eliyahu Singer, killed in Szczucin in 1939, filed by his brother Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 671759 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yaakov_zinger",
-      "zinger_brother_murdered",
-      "eli_zinger"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "zinger_brother_murdered",
-     "role": "victim"
-    },
-    {
-     "id": "yaakov_zinger",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Shalom Yaakov Zinger",
-    "relation": "brother",
-    "id": "yaakov_zinger"
-   }
-  },
-  {
    "id": "page-of-testimony-734270",
-   "title": "Page of Testimony #734270",
+   "title": "Page of Testimony for Rivka Kampf, filed 1956",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
+   "reference": "item 734270",
    "url": "https://collections.yadvashem.org/en/names/734270",
    "permalink": true,
    "sort": "1942",
@@ -12773,22 +12313,11 @@
      "src": "media/archives/yv/full/yv_pot_734270_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_734270_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/734270",
-     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger in 1956",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "rivka_kampf",
       "yaakov_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_734270_rifka_kampf.jpg",
-     "thumb": "media/archives/yv/yv_pot_734270_rifka_kampf.jpg",
-     "link": "https://collections.yadvashem.org/en/names/734270",
-     "caption": "Page of Testimony for Rifka Kampf, filed by Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 734270 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yaakov_zinger",
-      "rivka_kampf"
      ]
     }
    ],
@@ -12810,51 +12339,192 @@
    }
   },
   {
-   "id": "page-of-testimony-747680",
-   "title": "Page of Testimony #747680",
+   "id": "page-of-testimony-1127410",
+   "title": "Page of Testimony for Rivka Kesler née Shlomonovich, filed 1999",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/747680",
+   "reference": "item 1127410",
+   "url": "https://collections.yadvashem.org/en/names/1127410",
    "permalink": true,
-   "sort": "1943",
+   "sort": "1944",
    "transcript": [
     {
-     "text": "Last Name: Keszler · First Name: Ocsi · Date of Birth: 1932 · Place of Birth: Ungvar · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Date of Death: 1943 · Status: murdered",
+     "text": "Last Name: Kesler · First Name: Rivka · Maiden Name: Shlomonovich · Date of Birth: 1908 · Place of Birth: Uzhgorod · Father's First Name: Gyzo / Giza · Mother's First Name: Gizela · Spouse's First Name: Gilo / Hilu · Residence: Uzhgorod · Profession: Housewife · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
      "people": [
-      "yona_son_ochi"
+      "hillel_k"
      ]
     }
    ],
    "images": [
     {
-     "src": "media/archives/yv/full/yv_pot_747680_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_747680_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/747680",
-     "caption": "The whole Page of Testimony, filed by Lea Friedman",
+     "src": "media/archives/yv/full/yv_pot_1127410_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1127410_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1127410",
+     "caption": "The whole Page of Testimony, filed by Iolana (Jolana) Miller in 1999",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "yona_son_ochi",
-      "leah_k"
+      "hillel_k"
      ]
+    }
+   ],
+   "people": [
+    {
+     "id": "hillel_k",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Iolana (Jolana) Miller",
+    "relation": "niece"
+   }
+  },
+  {
+   "id": "page-of-testimony-3614042",
+   "title": "Page of Testimony for Roza Farkas née Markovics, filed 1992",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 3614042",
+   "url": "https://collections.yadvashem.org/en/names/3614042",
+   "permalink": true,
+   "sort": "1895",
+   "transcript": [
+    {
+     "text": "Last Name: Farkas · First Name: Roza · Maiden Name: Markovics · Gender: Female · Date of Birth: 1895 · Place of Birth: Beregszilvas (near Mukacevo), Carpathian Ruthenia · Father's First Name: Laszlo · Mother's First Name: Piroska · Marital Status: Married · Spouse's First Name: Ferentz · Residence: Munkacevo · Profession: Housewife · Place during war: camp, Germany · Place of Death: Germany · Status: murdered",
+     "people": [
+      "roza_markovich"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_3614042_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_3614042_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/3614042",
+     "caption": "The whole Page of Testimony, filed by Sarolta Friedman née Farkas in 1992",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "roza_markovich",
+      "charlotte"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "roza_markovich",
+     "role": "mentioned"
     },
     {
-     "src": "media/archives/yv/yv_pot_747680_ocsi_keszler.jpg",
-     "thumb": "media/archives/yv/yv_pot_747680_ocsi_keszler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/747680",
-     "caption": "Page of Testimony for Ochi Keszler, son of Antonia (Yona), filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 747680 (victim's section of the scanned Page; submitter details cropped off)",
+     "id": "charlotte",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "note": "This Page very probably describes Charlotte's stepmother, Regina Weisz, rather than her mother Roza. Roza died in Munkács on 27 Nov 1923 (civil death register 1923 no. 435), and Ferenc Farkas remarried, as a widower, in Feb 1924. The Page's other details (born 1895, parents László and Piroska, died in a camp in Germany) do not match Roza's records. Charlotte's own 1945 testimony places Regina at the Auschwitz selection in May 1944.",
+   "note_links": [
+    {
+     "text": "Regina Weisz",
+     "id": "regina_weiss"
+    },
+    {
+     "text": "Roza",
+     "id": "roza_markovich"
+    }
+   ],
+   "submitter": {
+    "name": "Sarolta Friedman née Farkas",
+    "relation": "daughter",
+    "id": "charlotte"
+   }
+  },
+  {
+   "id": "page-of-testimony-4340476",
+   "title": "Page of Testimony for Sara Fridman, filed 2001",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 4340476",
+   "url": "https://collections.yadvashem.org/en/names/4340476",
+   "permalink": true,
+   "sort": "",
+   "transcript": [
+    {
+     "text": "Last Name: Fridman · First Name: Sara · Place of Birth: Olenovo, Berehovo district, Carpathian Ruthenia · Father's First Name: Khaim / Yitzkhak · Mother's First Name: Khana · Residence: unstated · Place during war: Slovakia · Status: murdered",
      "people": [
-      "yona_son_ochi",
+      "shmiel_f"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_4340476_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_4340476_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/4340476",
+     "caption": "The whole Page of Testimony, filed by Sharolta Rub née Fridman in 2001",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "shmiel_f"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "shmiel_f",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Sharolta Rub née Fridman",
+    "relation": "niece"
+   }
+  },
+  {
+   "id": "page-of-testimony-1480229",
+   "title": "Page of Testimony for Shimon Keszler, filed 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1480229",
+   "url": "https://collections.yadvashem.org/en/names/1480229",
+   "permalink": true,
+   "sort": "1943",
+   "transcript": [
+    {
+     "text": "Last Name: Keszler · First Name: Simon · Gender: Male · Date of Birth: 1930 · Place of Birth: Ungvar (Uzhhorod) · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Residence: Ungvar · Date of Death: 1943 · Status: murdered",
+     "people": [
+      "yona_yuta",
+      "yona_son_shimon"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1480229_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1480229_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1480229",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman in 1998",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yona_yuta",
+      "yona_son_shimon",
       "leah_k"
      ]
     }
    ],
    "people": [
     {
-     "id": "yona_son_ochi",
+     "id": "yona_yuta",
+     "role": "mother"
+    },
+    {
+     "id": "yona_son_shimon",
      "role": "victim"
     },
     {
@@ -12870,384 +12540,136 @@
    }
   },
   {
-   "id": "page-of-testimony-835961",
-   "title": "Page of Testimony #835961",
+   "id": "page-of-testimony-354047",
+   "title": "Page of Testimony for Vilmos Yuta, filed 1957",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/835961",
+   "reference": "item 354047",
+   "url": "https://collections.yadvashem.org/en/names/354047",
    "permalink": true,
-   "sort": "1942",
+   "sort": "1944",
    "transcript": [
     {
-     "text": "Last Name: Sniger / Zinger · First Name: Abraham / Avraham · Gender: Male · Age: 26 · Place of Birth: Szczucin, Dabrowa, Krakow · Father's First Name: Menakhem / Gabriel · Mother's First Name: Dobra · Marital Status: Married · Residence: Mielec · Place of Death: Mielec · Date of Death: 1942 · Status: murdered",
+     "text": "Last Name: Juta / Iuta · First Name: Wolf / Volf · Gender: Male · Date of Birth: 1892 · Place of Birth: Uszorot (Uzhhorod) · Father's First Name: Azriel · Mother's First Name: Lea · Marital Status: Married · Spouse's First Name: Roza · Residence: Uzhhorod · Profession: Waggoner · Place of Death: Uzhhorod · Date of Death: 1944 · Status: murdered",
      "people": [
-      "avraham_zinger"
+      "azriel_yuta",
+      "leah_klein",
+      "yuta_vilmos"
      ]
+    },
+    {
+     "text": "Submitter: Moshe Iuta, relative (nephew)",
+     "people": [
+      "dov_son_moshe"
+     ],
+     "via": "Yad Vashem"
     }
    ],
    "images": [
     {
-     "src": "media/archives/yv/full/yv_pot_835961_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_835961_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/835961",
-     "caption": "The whole Page of Testimony, filed by Shalom Yaakov Zinger",
+     "src": "media/archives/yv/full/yv_pot_354047_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_354047_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/354047",
+     "caption": "The whole Page of Testimony, filed by Moshe Iuta (Yuta) in 1957",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "avraham_zinger",
-      "yaakov_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_835961_avraham_zinger.jpg",
-     "thumb": "media/archives/yv/yv_pot_835961_avraham_zinger.jpg",
-     "link": "https://collections.yadvashem.org/en/names/835961",
-     "caption": "Page of Testimony for Avraham Zinger of Mielec, filed by his brother Shalom Yaakov Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 835961 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "menachem_mendel_zinger",
-      "dvora_kamp",
-      "yaakov_zinger",
-      "avraham_zinger"
+      "azriel_yuta",
+      "leah_klein",
+      "yuta_vilmos",
+      "dov_son_moshe"
      ]
     }
    ],
    "people": [
     {
-     "id": "avraham_zinger",
-     "role": "victim"
-    },
-    {
-     "id": "yaakov_zinger",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Shalom Yaakov Zinger",
-    "relation": "brother",
-    "id": "yaakov_zinger"
-   }
-  },
-  {
-   "id": "page-of-testimony-920870",
-   "title": "Page of Testimony #920870",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/920870",
-   "permalink": true,
-   "sort": "1882",
-   "transcript": [
-    {
-     "text": "Mendel Zinger, b. 1882 Szczucin (Dąbrowa, Kraków), merchant, married to Karolina, lived in Szczucin, murdered; submitted by Sala Zinger (niece).",
-     "people": [
-      "menachem_mendel_zinger"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_920870_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_920870_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/920870",
-     "caption": "The whole Page of Testimony, filed by Sala Zinger",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "menachem_mendel_zinger"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_920870_mendel_zinger.jpg",
-     "thumb": "media/archives/yv/yv_pot_920870_mendel_zinger.jpg",
-     "link": "https://collections.yadvashem.org/en/names/920870",
-     "caption": "Page of Testimony for a Mendel Zinger (candidate record, not confirmed as Frida's father)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 920870 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "menachem_mendel_zinger"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "menachem_mendel_zinger",
+     "id": "azriel_yuta",
      "role": "mentioned"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Sala Zinger",
-    "relation": "niece"
-   }
-  },
-  {
-   "id": "page-of-testimony-2-records-item-548533-and-8642350-14983060",
-   "title": "Page of Testimony (2 records: item 548533 and 8642350) #14983060",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/14983060",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Fridman · First Name: Jakob / Inkel / Yaakov / Yankele · Gender: Male · Age: 4 (rec.1) / 5 (rec.2) · Place of Birth: Munkacs · Father's First Name: Yosef · Mother's First Name: Amalia · Mother's Maiden Name: Feiverger (rec.2) · Residence: Munkacs · Date of Death: 20/05/1944 · Status: murdered",
-     "people": [
-      "yankele_friedman"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_548533_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_548533_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/14983060",
-     "caption": "The whole Page of Testimony (side 1), filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yankele_friedman"
-     ]
     },
     {
-     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/14983060",
-     "caption": "The whole Page of Testimony (side 2), filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yankele_friedman"
-     ]
+     "id": "leah_klein",
+     "role": "mentioned"
     },
     {
-     "src": "media/archives/yv/yv_pot_14983060_yaakov_fridman.jpg",
-     "thumb": "media/archives/yv/yv_pot_14983060_yaakov_fridman.jpg",
-     "link": "https://collections.yadvashem.org/en/names/14983060",
-     "caption": "Page of Testimony for Yaakov (Yankele) Fridman, son of Yosef and Amalia, filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 14983060 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yosef_f",
-      "yankele_friedman"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yankele_friedman",
-     "role": "victim"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Malka Zaks",
-    "relation": "aunt"
-   }
-  },
-  {
-   "id": "page-of-testimony-2-records-item-548565-and-8642349-13732701",
-   "title": "Page of Testimony (2 records: item 548565 and 8642349) #13732701",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "submitted by Malka Zaks (rec.1) / Malka Saks (rec.2), niece (i.e. submitter is aunt)",
-   "url": "https://collections.yadvashem.org/en/names/13732701",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Fridman · First Name: Sidi / Sodi · Gender: Female · Age: 8 (rec.1) / 7 (rec.2) · Place of Birth: Munkacs · Father's First Name: Yosef / (rec.1) · Mother's First Name: Maltzi / Amalia · Mother's Maiden Name: Feiverger (rec.2) · Residence: Munkacs · Date of Death: 20/05/1944 · Status: murdered",
-     "people": [
-      "sidi_friedman"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_548565_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_548565_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/13732701",
-     "caption": "The whole Page of Testimony (side 1), filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "sidi_friedman"
-     ]
+     "id": "yuta_vilmos",
+     "role": "mentioned"
     },
     {
-     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/13732701",
-     "caption": "The whole Page of Testimony (side 2), filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "sidi_friedman"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_13732701_sidi_fridman.jpg",
-     "thumb": "media/archives/yv/yv_pot_13732701_sidi_fridman.jpg",
-     "link": "https://collections.yadvashem.org/en/names/13732701",
-     "caption": "Page of Testimony for Sidi Fridman, daughter of Yosef and Malci, filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 13732701 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yosef_f",
-      "sidi_friedman"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "sidi_friedman",
-     "role": "victim"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Malka Zaks",
-    "relation": "aunt"
-   }
-  },
-  {
-   "id": "page-of-testimony-2-records-item-549409-and-8642351-13769963",
-   "title": "Page of Testimony (2 records: item 549409 and 8642351) #13769963",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/13769963",
-   "permalink": true,
-   "sort": "1944",
-   "transcript": [
-    {
-     "text": "Last Name: Fridman · First Name: Miki / Mikhael · Age: 0 (rec.2) · Place of Birth: Munkacs · Father's First Name: Yosef / Ioska / Iosef · Mother's First Name: Maltzi / Amalia · Mother's Maiden Name: Feiverger (rec.2) · Residence: Munkacs · Date of Death: 20/05/1944 · Status: murdered",
-     "people": [
-      "miki_friedman"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_549409_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_549409_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/13769963",
-     "caption": "The whole Page of Testimony (side 1), filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "miki_friedman"
-     ]
-    },
-    {
-     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/13769963",
-     "caption": "The whole Page of Testimony (side 2), filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "miki_friedman"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_13769963_miki_fridman.jpg",
-     "thumb": "media/archives/yv/yv_pot_13769963_miki_fridman.jpg",
-     "link": "https://collections.yadvashem.org/en/names/13769963",
-     "caption": "Page of Testimony for Mikhael (Miki) Fridman, son of 'Ioska' (Yoshka) and Malci, filed by Malka Zaks",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 13769963 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "yosef_f",
-      "miki_friedman"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "miki_friedman",
-     "role": "victim"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Malka Zaks",
-    "relation": "aunt"
-   }
-  },
-  {
-   "id": "page-of-testimony-submitter-s-own-entry-2-records-16021433",
-   "title": "Page of Testimony (submitter's own entry, 2 records: 16021433, 16043826) #16130650",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/16130650",
-   "permalink": true,
-   "sort": "",
-   "transcript": [
-    {
-     "text": "Last Name: Keszler / Friedman · First Name: Lea · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Residence: Ungvar · Status: alive post war",
-     "people": [
-      "leah_k"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1480229_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1480229_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/16130650",
-     "caption": "The whole Page of Testimony (side 1), filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "leah_k"
-     ]
-    },
-    {
-     "src": "media/archives/yv/full/yv_pot_1411803_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1411803_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/16130650",
-     "caption": "The whole Page of Testimony (side 2), filed by Lea Friedman",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "leah_k"
-     ]
-    },
-    {
-     "src": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
-     "thumb": "media/archives/yv/yv_pot_1411803_zoltan_keszler.jpg",
-     "link": "https://collections.yadvashem.org/en/names/16130650",
-     "caption": "Lea Friedman née Keszler's own record: the scan shown is one of the Pages she filed (the Page for Zoltán Keszler)",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names, item 16130650 (victim's section of the scanned Page; submitter details cropped off)",
-     "people": [
-      "leah_k"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "leah_k",
+     "id": "dov_son_moshe",
      "role": "filed the testimony"
     }
    ],
    "collection": "yadvashem",
    "submitter": {
-    "name": "Lea Friedman",
-    "relation": "self",
-    "id": "leah_k"
+    "name": "Moshe Iuta (Yuta)",
+    "relation": "relative",
+    "id": "dov_son_moshe"
+   }
+  },
+  {
+   "id": "page-of-testimony-431528",
+   "title": "Page of Testimony for Vilmos Yuta, filed 1957",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 431528",
+   "url": "https://collections.yadvashem.org/en/names/431528",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Jotta / Iuta · First Name: Wilmos / Volf · Date of Birth: 1896 · Place of Birth: Uzhhorod · Father's First Name: Yisrael · Mother's First Name: Lea · Spouse's First Name: Rivka · Spouse's Maiden Name: Katz · Residence: Uzhhorod · Profession: Waggoner · Place during war: Uzhhorod ghetto · Place of Death: Auschwitz · Date of Death: 1944 · Status: murdered",
+     "people": [
+      "yuta_vilmos"
+     ]
+    },
+    {
+     "text": "Submitter of Page 431528 (for Wolf/Vilmos Jotta): Yehudit Noiman, niece",
+     "people": [
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_431528_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_431528_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/431528",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yuta_vilmos",
+      "dov_daughter_yehudit"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yuta_vilmos",
+     "role": "mentioned"
+    },
+    {
+     "id": "dov_daughter_yehudit",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yehudit Noiman",
+    "relation": "niece",
+    "id": "dov_daughter_yehudit"
    }
   },
   {
    "id": "page-of-testimony-5626832",
-   "title": "Page of Testimony 5626832",
+   "title": "Page of Testimony for Yosef Flor, filed 1999",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "Yosef Flor, Bochnia; filed 1999 by his grandson",
+   "reference": "item 5626832; Yosef Flor, Bochnia; filed 1999 by his grandson",
    "url": "https://collections.yadvashem.org/en/names/5626832",
    "permalink": true,
    "sort": "1942",
@@ -13264,18 +12686,8 @@
      "src": "media/archives/yv/full/yv_pot_5626832_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_5626832_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/5626832",
-     "caption": "The whole Page of Testimony, filed by Chaim Mat (formerly Monderer)",
+     "caption": "The whole Page of Testimony, filed by Chaim Mat (formerly Monderer) in 1999",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "jakob_fluhr"
-     ]
-    },
-    {
-     "src": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
-     "thumb": "media/archives/yadvashem_5626832_yosef_flor_bochnia_victim_part.jpg",
-     "link": "https://collections.yadvashem.org/en/names/5626832",
-     "caption": "Yad Vashem Page of Testimony for Yosef Flor of Bochnia, b. 1855: iron-shop owner near the salt mine, wife Mindel, nine children, killed 1940. Probably Jakób's brother (submitter details cropped off)",
-     "source": "Yad Vashem, Hall of Names",
      "people": [
       "jakob_fluhr"
      ]
@@ -13294,46 +12706,82 @@
    }
   },
   {
-   "id": "pages-of-testimony-8877224-and-8877225",
-   "title": "Pages of Testimony 8877224 and 8877225",
+   "id": "page-of-testimony-1411803",
+   "title": "Page of Testimony for Zoltán Keszler, filed 1998",
    "kind": "testimony",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/8877224",
+   "reference": "item 1411803",
+   "url": "https://collections.yadvashem.org/en/names/1411803",
    "permalink": true,
-   "sort": "",
+   "sort": "1943",
    "transcript": [
     {
-     "text": "Moshe Jotta/Iuta, male, age 12, father Volf, mother Regina Rivka nee Katz, child, Uzhorod, Uzhorod ghetto, murdered. Zalman Jotta/Iuta, male, age 9, same parents (#8877225).",
+     "text": "Last Name: Keszler · First Name: Zoltan · Date of Birth: 1936 · Place of Birth: Ungvar · Father's First Name: Dezso / Hilel · Mother's First Name: Antonia / Yotta · Date of Death: 1943 · Status: murdered",
      "people": [
-      "vilmos_son_moshe",
-      "vilmos_son_zalman"
+      "yona_son_lojos"
      ]
     }
    ],
    "images": [
     {
-     "src": "media/archives/yv/full/yv_pot_8877224_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_8877224_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/8877224",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "src": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1411803_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1411803",
+     "caption": "The whole Page of Testimony, filed by Lea Friedman in 1998",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
-      "vilmos_son_moshe",
-      "vilmos_son_zalman",
+      "yona_son_lojos",
+      "leah_k"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yona_son_lojos",
+     "role": "victim"
+    },
+    {
+     "id": "leah_k",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Lea Friedman",
+    "relation": "sister",
+    "id": "leah_k"
+   }
+  },
+  {
+   "id": "page-of-testimony-1028181",
+   "title": "Page of Testimony for Zuzana Farb, filed 1957",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "item 1028181; submitted 1957 by Yehudit Noiman, cousin",
+   "url": "https://collections.yadvashem.org/en/names/1028181",
+   "permalink": true,
+   "sort": "",
+   "transcript": [],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1028181_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1028181_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1028181",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "farb_zuzana",
       "dov_daughter_yehudit"
      ]
     }
    ],
    "people": [
     {
-     "id": "vilmos_son_moshe",
-     "role": "victim"
-    },
-    {
-     "id": "vilmos_son_zalman",
+     "id": "farb_zuzana",
      "role": "victim"
     },
     {
@@ -13346,6 +12794,275 @@
     "name": "Yehudit Noiman",
     "relation": "cousin",
     "id": "dov_daughter_yehudit"
+   }
+  },
+  {
+   "id": "yad-vashem-pages-of-testimony-1280623-and-1280627-filed-by-his",
+   "title": "Pages of Testimony for Froim and Frimet Oksenfeld, filed 1979",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "items 1280623 and 1280627",
+   "url": "https://collections.yadvashem.org/en/names/1280623",
+   "permalink": true,
+   "sort": "",
+   "transcript": [
+    {
+     "text": "Froim (Efraim) son of Shaya and Blyuma; Frimet née Grimberg, daughter of Zalmen and Gitl Dora; of Długosiodło; murdered at Belynichi",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1280623_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1280623_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1280623",
+     "caption": "The whole Page of Testimony for Froim Oksenfeld, filed by Yosef (Iosif) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1280627_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1280627_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1280623",
+     "caption": "The whole Page of Testimony for Frimet Oksenfeld, filed by Yosef (Iosif) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yehoshua_oksenfeld",
+     "role": "mentioned"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Yosef (Iosif) Oksenfeld",
+    "relation": "son"
+   }
+  },
+  {
+   "id": "yad-vashem-pages-of-testimony-1835976-and-1750231-filed-by",
+   "title": "Pages of Testimony for Malya Gitl Oksenfeld and her son Noach, filed 1979",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "items 1835976 and 1750231",
+   "url": "https://collections.yadvashem.org/en/names/1835976",
+   "permalink": true,
+   "sort": "1939",
+   "transcript": [
+    {
+     "text": "Malya Gitl (Mala) née Baldyga, b. 1906 Golystok, daughter of Nakhum and Sara; son Noach, b. 1939 Długosiodło; murdered in Mogilev",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_1835976_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1835976_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1835976",
+     "caption": "The whole Page of Testimony for Malya Gitl Oksenfeld, filed by Shaia (Yeshayahu) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_1750231_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_1750231_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/1835976",
+     "caption": "The whole Page of Testimony for Noach Oksenfeld, filed by Shaia (Yeshayahu) Oksenfeld",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yehoshua_oksenfeld"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yehoshua_oksenfeld",
+     "role": "filed the testimony"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Shaia (Yeshayahu) Oksenfeld",
+    "relation": "husband of Mala",
+    "id": "yehoshua_oksenfeld"
+   }
+  },
+  {
+   "id": "page-of-testimony-2-records-item-549409-and-8642351-13769963",
+   "title": "Pages of Testimony for Miki Friedman, filed 1956 and 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "items 549409 and 8642351 (record 13769963)",
+   "url": "https://collections.yadvashem.org/en/names/13769963",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Fridman · First Name: Miki / Mikhael · Age: 0 (rec.2) · Place of Birth: Munkacs · Father's First Name: Yosef / Ioska / Iosef · Mother's First Name: Maltzi / Amalia · Mother's Maiden Name: Feiverger (rec.2) · Residence: Munkacs · Date of Death: 20/05/1944 · Status: murdered",
+     "people": [
+      "miki_friedman"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_549409_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_549409_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13769963",
+     "caption": "The whole Page of Testimony for Miki Friedman, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "miki_friedman",
+      "yosef_f"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13769963",
+     "caption": "The whole Page of Testimony for Amalie Friedman and her three children, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "miki_friedman"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "miki_friedman",
+     "role": "victim"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "aunt"
+   }
+  },
+  {
+   "id": "page-of-testimony-2-records-item-548565-and-8642349-13732701",
+   "title": "Pages of Testimony for Sidi Friedman, filed 1956 and 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "items 548565 and 8642349 (record 13732701); submitted by Malka Zaks (rec.1) / Malka Saks (rec.2), niece (i.e. submitter is aunt)",
+   "url": "https://collections.yadvashem.org/en/names/13732701",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Fridman · First Name: Sidi / Sodi · Gender: Female · Age: 8 (rec.1) / 7 (rec.2) · Place of Birth: Munkacs · Father's First Name: Yosef / (rec.1) · Mother's First Name: Maltzi / Amalia · Mother's Maiden Name: Feiverger (rec.2) · Residence: Munkacs · Date of Death: 20/05/1944 · Status: murdered",
+     "people": [
+      "sidi_friedman"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_548565_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_548565_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13732701",
+     "caption": "The whole Page of Testimony for Sidi Friedman, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "sidi_friedman",
+      "yosef_f"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/13732701",
+     "caption": "The whole Page of Testimony for Amalie Friedman and her three children, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "sidi_friedman"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "sidi_friedman",
+     "role": "victim"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "aunt"
+   }
+  },
+  {
+   "id": "page-of-testimony-2-records-item-548533-and-8642350-14983060",
+   "title": "Pages of Testimony for Yaakov Friedman, filed 1956 and 1998",
+   "kind": "testimony",
+   "date": "",
+   "place": "",
+   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
+   "reference": "items 548533 and 8642350 (record 14983060)",
+   "url": "https://collections.yadvashem.org/en/names/14983060",
+   "permalink": true,
+   "sort": "1944",
+   "transcript": [
+    {
+     "text": "Last Name: Fridman · First Name: Jakob / Inkel / Yaakov / Yankele · Gender: Male · Age: 4 (rec.1) / 5 (rec.2) · Place of Birth: Munkacs · Father's First Name: Yosef · Mother's First Name: Amalia · Mother's Maiden Name: Feiverger (rec.2) · Residence: Munkacs · Date of Death: 20/05/1944 · Status: murdered",
+     "people": [
+      "yankele_friedman"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/yv/full/yv_pot_548533_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_548533_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14983060",
+     "caption": "The whole Page of Testimony for Yaakov Friedman, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yankele_friedman",
+      "yosef_f"
+     ]
+    },
+    {
+     "src": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "thumb": "media/archives/yv/full/yv_pot_8642349_full.jpg",
+     "link": "https://collections.yadvashem.org/en/names/14983060",
+     "caption": "The whole Page of Testimony for Amalie Friedman and her three children, filed by Malka Zaks",
+     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
+     "people": [
+      "yankele_friedman"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yankele_friedman",
+     "role": "victim"
+    }
+   ],
+   "collection": "yadvashem",
+   "submitter": {
+    "name": "Malka Zaks",
+    "relation": "aunt"
    }
   },
   {
@@ -14106,113 +13823,6 @@
    "collection": "yadvashem"
   },
   {
-   "id": "yad-vashem-pages-of-testimony-1280623-and-1280627-filed-by-his",
-   "title": "Yad Vashem Pages of Testimony 1280623 and 1280627, filed by his brother Yosef Oksenfeld",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1280623",
-   "permalink": true,
-   "sort": "",
-   "transcript": [
-    {
-     "text": "Froim (Efraim) son of Shaya and Blyuma; Frimet née Grimberg, daughter of Zalmen and Gitl Dora; of Długosiodło; murdered at Belynichi",
-     "people": [
-      "yehoshua_oksenfeld"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1280623_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1280623_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1280623",
-     "caption": "The whole Page of Testimony (side 1), filed by Yosef (Iosif) Oksenfeld",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yehoshua_oksenfeld"
-     ]
-    },
-    {
-     "src": "media/archives/yv/full/yv_pot_1280627_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1280627_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1280623",
-     "caption": "The whole Page of Testimony (side 2), filed by Yosef (Iosif) Oksenfeld",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yehoshua_oksenfeld"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yehoshua_oksenfeld",
-     "role": "mentioned"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Yosef (Iosif) Oksenfeld",
-    "relation": "son"
-   }
-  },
-  {
-   "id": "yad-vashem-pages-of-testimony-1835976-and-1750231-filed-by",
-   "title": "Yad Vashem Pages of Testimony 1835976 and 1750231, filed by Shaia Oksenfeld",
-   "kind": "testimony",
-   "date": "",
-   "place": "",
-   "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
-   "reference": "",
-   "url": "https://collections.yadvashem.org/en/names/1835976",
-   "permalink": true,
-   "sort": "1939",
-   "transcript": [
-    {
-     "text": "Malya Gitl (Mala) née Baldyga, b. 1906 Golystok, daughter of Nakhum and Sara; son Noach, b. 1939 Długosiodło; murdered in Mogilev",
-     "people": [
-      "yehoshua_oksenfeld"
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "media/archives/yv/full/yv_pot_1835976_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1835976_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1835976",
-     "caption": "The whole Page of Testimony (side 1), filed by Shaia (Yeshayahu) Oksenfeld",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yehoshua_oksenfeld"
-     ]
-    },
-    {
-     "src": "media/archives/yv/full/yv_pot_1750231_full.jpg",
-     "thumb": "media/archives/yv/full/yv_pot_1750231_full.jpg",
-     "link": "https://collections.yadvashem.org/en/names/1835976",
-     "caption": "The whole Page of Testimony (side 2), filed by Shaia (Yeshayahu) Oksenfeld",
-     "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
-     "people": [
-      "yehoshua_oksenfeld"
-     ]
-    }
-   ],
-   "people": [
-    {
-     "id": "yehoshua_oksenfeld",
-     "role": "filed the testimony"
-    }
-   ],
-   "collection": "yadvashem",
-   "submitter": {
-    "name": "Shaia (Yeshayahu) Oksenfeld",
-    "relation": "husband of Mala",
-    "id": "yehoshua_oksenfeld"
-   }
-  },
-  {
    "id": "yad-vashem-names-database-item-6403510-list-of-jews-from-ungvar",
    "title": "Yad Vashem names database, item 6403510, 'List of Jews from Ungvar': Keszler, widow of Samu, Jókai utca 21",
    "kind": "testimony",
@@ -14263,7 +13873,7 @@
      "src": "media/archives/yv/full/yv_pot_1130616_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1130616_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/14959243",
-     "caption": "The whole Page of Testimony (side 1), filed by Sarolta Friedman née Farkas",
+     "caption": "The whole Page of Testimony for Ferenc Farkas, filed by Sarolta Friedman née Farkas",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "charlotte"
@@ -14273,7 +13883,7 @@
      "src": "media/archives/yv/full/yv_pot_3614042_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_3614042_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/14959243",
-     "caption": "The whole Page of Testimony (side 2), filed by Sarolta Friedman née Farkas",
+     "caption": "The whole Page of Testimony for Roza Farkas, filed by Sarolta Friedman née Farkas",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "charlotte"
@@ -14283,7 +13893,7 @@
      "src": "media/archives/yv/full/yv_pot_1463228_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1463228_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/14959243",
-     "caption": "The whole Page of Testimony (side 3), filed by Sarolta Friedman née Farkas",
+     "caption": "The whole Page of Testimony for Etel Farkas, filed by Sarolta Friedman née Farkas",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "charlotte"
@@ -14293,7 +13903,7 @@
      "src": "media/archives/yv/full/yv_pot_1828506_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1828506_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/14959243",
-     "caption": "The whole Page of Testimony (side 4), filed by Sarolta Friedman née Farkas",
+     "caption": "The whole Page of Testimony for Lajos Farkas, filed by Sarolta Friedman née Farkas",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "charlotte"
@@ -14303,7 +13913,7 @@
      "src": "media/archives/yv/full/yv_pot_1796588_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1796588_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/14959243",
-     "caption": "The whole Page of Testimony (side 5), filed by Sarolta Friedman née Farkas",
+     "caption": "The whole Page of Testimony for Ignác Farkas, filed by Sarolta Friedman née Farkas",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "charlotte"
@@ -14470,7 +14080,7 @@
      "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/8196542",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "farb_shlomo",
@@ -14512,7 +14122,7 @@
      "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/8196543",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "farb_yehudit",
@@ -14554,7 +14164,7 @@
      "src": "media/archives/yv/full/yv_pot_1095740_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1095740_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/8196544",
-     "caption": "The whole Page of Testimony, filed by Yehudit Noiman",
+     "caption": "The whole Page of Testimony, filed by Yehudit Noiman in 1957",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "farb_zalman",
@@ -14596,7 +14206,7 @@
      "src": "media/archives/yv/full/yv_pot_371091_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_371091_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/16756860",
-     "caption": "The whole Page of Testimony (side 1), filed by Moshe Iuta (Yuta)",
+     "caption": "The whole Page of Testimony for Dov (Bernard) Juta, filed by Moshe Iuta (Yuta)",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "dov_son_moshe"
@@ -14606,7 +14216,7 @@
      "src": "media/archives/yv/full/yv_pot_1648882_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_1648882_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/16756860",
-     "caption": "The whole Page of Testimony (side 2), filed by Moshe Iuta (Yuta)",
+     "caption": "The whole Page of Testimony for Rywka Juta, filed by Moshe Iuta (Yuta)",
      "source": "Yad Vashem, Central Database of Shoah Victims' Names; the submitter's contact details are covered",
      "people": [
       "dov_son_moshe"

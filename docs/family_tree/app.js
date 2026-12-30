@@ -2398,11 +2398,12 @@
     return { title, lineage };
   }
 
+  // (`extra` false: the name alone, no years)
   function personLink(id, extra) {
     const m = state.model;
     const p = m.byId.get(id);
     if (!p) return H('span', { class: 'muted' }, id);
-    const ls = lifespan(p);
+    const ls = extra === false ? '' : lifespan(p);
     return H('span', null,
       H('button', { class: `plink conf-${conf(p)}`, type: 'button', onclick: () => goToPerson(id, { push: false }) }, displayName(p)),
       extra ? H('span', { class: 'plink-years' }, extra) : null,
@@ -2465,6 +2466,13 @@
   // ---- records on a card and in the record view
   // The title opens the record view; ↗ beside it opens the original (or the database, with the
   // search hint shown when there is no direct link).
+  // A researcher's note on a record (r.note; r.note_links: [{text, id}] link names to cards).
+  function recordNote(r, cls) {
+    const t = str(r.note);
+    if (!t) return null;
+    return H('div', { class: `${cls} rec-note` }, H('span', { class: 'rec-hint-k' }, 'Note: '),
+      linkedText(t, { links: Array.isArray(r.note_links) ? r.note_links : null }));
+  }
   function recordTitle(r, pid, tag = 'span') {
     const url = str(r.url), safe = /^https?:\/\//i.test(url);
     return H(tag, { class: 'rec-head' },
@@ -2565,8 +2573,9 @@
         recordTitle(r, pid, 'div'),
         recordMeta(r),
         filed ? H('div', { class: 'rec-about rec-filed-by' }, sexKey(p) === 'f' ? 'She filed this testimony' : sexKey(p) === 'm' ? 'He filed this testimony' : 'Filed this testimony',
-          victims.length ? [' for ', victims.map((x, i) => [i ? ', ' : '', personLink(String(x.id))])] : null,
+          victims.length ? [' for ', victims.map((x, i) => [i ? ', ' : '', personLink(String(x.id), false)])] : null,
           str(r.submitter.relation) && str(r.submitter.relation) !== 'self' ? ` (as ${str(r.submitter.relation)})` : null, '.') : null,
+        recordNote(r, 'rec-hint'),
         recordHint(r),
         recordMedia(r, pid, 4, shown),
         recordTranscript(r, pid),
@@ -3104,6 +3113,7 @@
     id = visibleId(id);
     const m = state.model;
     if (!m || !m.byId.has(id)) return;
+    if (state.stack && id === state.stack.id) { closeTop(); return; }
     // from a card over the Highlights page: the next card opens over the page too
     if (state.hl && !forceTree && document.body.classList.contains('panel-open')) { select(id, { keepHl: true }); return; }
     if (state.mode === 'map' && !forceTree) { select(id, { center: true, push }); return; }
@@ -3216,6 +3226,34 @@
     const showLegend = hasStatuses(p, m);
     const evList = recordsFor(p);
     const kids = (m.children.get(id) || []).map((c) => ({ id: c }));
+    // step-parents: a parent's other spouse, unless they died before this person was born;
+    // step-children: a spouse's children by someone else, by the same rule
+    const by0 = (x) => yearOf((m.byId.get(x) || {}).birth && (m.byId.get(x).birth.date || m.byId.get(x).birth));
+    const dy0 = (x) => { const d = (m.byId.get(x) || {}).death; return yearOf(d && typeof d === 'object' ? d.date : d); };
+    // the year a and b married, from a marriage event of either that names the other
+    const firstNames = (x) => { const n = str((m.byId.get(x) || {}).name).replace(/\bnée\b.*$/, ''); const w = n.match(/[A-Za-zÀ-ž']{3,}/g) || []; return w.length > 1 ? w.slice(0, -1) : w; };
+    const wedYear = (a, b) => {
+      for (const [x, y] of [[a, b], [b, a]]) for (const e of (m.byId.get(x) || {}).events || []) {
+        if (!e || !/marri/i.test(str(e.type))) continue;
+        if (firstNames(y).some((w) => new RegExp('\\b' + w + '\\b').test(str(e.text)))) { const yy = yearOf(e.date); if (yy) return yy; }
+      }
+      return null;
+    };
+    // c counts as s's step-child (s married c's parent par) if c was alive at that wedding;
+    // with no wedding year, if c outlived their other parent q (the step-parent came after q)
+    const isStep = (c, par, s) => {
+      const cd = dy0(c), cb = by0(c), sd = dy0(s);
+      if (cb && sd && sd < cb) return false;
+      const wy = wedYear(par, s);
+      if (wy) return !(cd && cd <= wy);
+      const pc = parentsOf(m, c), q = pc.f === par ? pc.mo : pc.f, qd = q ? dy0(q) : null;
+      return !(cd && qd && cd <= qd);
+    };
+    const stepPar = [...new Set([f, mo].filter(Boolean).flatMap((par) => spousesOf(m, par).filter((s) => s !== f && s !== mo && s !== id && isStep(id, par, s))))]
+      .map((s) => ({ id: s }));
+    const myKids = new Set(m.children.get(id) || []);
+    const stepKids = [...new Set(spousesOf(m, id).flatMap((s) => (m.children.get(s) || []).filter((c) => !myKids.has(c) && isStep(c, s, id))))]
+      .map((c) => ({ id: c }));
     const fresh = (state.fresh.get(id) || 0) > Date.now();
     const occ = typeof p.occupation === 'string' || typeof p.occupation === 'number' ? str(p.occupation) : '';
     const unknown = Object.keys(p).filter((k) => !KNOWN_FIELDS.has(k) && !(k === 'occupation' && occ) && p[k] != null && p[k] !== '');
@@ -3261,7 +3299,9 @@
           ref(p.mother) ? claimChip(claimOf(p, 'mother'), p, 'Mother') : null),
         sps.length ? [H('dt', null, sps.length > 1 ? 'Spouses' : 'Spouse'), H('dd', null, linkList(sps))] : null,
         sibs.length ? [H('dt', null, 'Siblings'), H('dd', null, linkList(sibs))] : null,
-        kids.length ? [H('dt', null, 'Children'), H('dd', null, linkList(kids))] : null)),
+        kids.length ? [H('dt', null, 'Children'), H('dd', null, linkList(kids))] : null,
+        stepPar.length ? [H('dt', null, stepPar.length > 1 ? 'Step-parents' : (sexKey(m.byId.get(stepPar[0].id)) === 'f' ? 'Stepmother' : sexKey(m.byId.get(stepPar[0].id)) === 'm' ? 'Stepfather' : 'Step-parent')), H('dd', null, linkList(stepPar))] : null,
+        stepKids.length ? [H('dt', null, 'Stepchildren'), H('dd', null, linkList(stepKids))] : null)),
 
       section('Photos', (() => { const ph = photosOf(p); return ph.length ? galleryFor(String(p.id), ph) : null; })()),
 
@@ -3318,7 +3358,7 @@
 
   // One record, with everyone in it (#record=<id>, in the same panel or sheet as the cards).
   function renderRecordPanel() {
-    const body = $('panel-body');
+    const body = pBody();
     const r = recordById(state.recordSel);
     const m = state.model;
     if (!r || !m) { closePanel(); return; }
@@ -3349,8 +3389,9 @@
         ppl.length ? H('span', { class: 'pill' }, `${ppl.length} ${ppl.length === 1 ? 'person' : 'people'}`) : null),
       recordHint(r),
       r.submitter && typeof r.submitter === 'object' ? H('div', { class: 'rec-where rec-filed' }, H('span', { class: 'rec-hint-k' }, 'Filed by: '),
-        r.submitter.id && m.byId.has(String(r.submitter.id)) ? personLink(String(r.submitter.id)) : str(r.submitter.name),
+        r.submitter.id && m.byId.has(String(r.submitter.id)) ? personLink(String(r.submitter.id), false) : str(r.submitter.name),
         str(r.submitter.relation) ? (str(r.submitter.relation) === 'self' ? ' (about themselves)' : ` (${str(r.submitter.relation)})`) : null) : null,
+      recordNote(r, 'rec-where'),
       str(r.place) && placeIds(r.place).length ? H('div', { class: 'rec-where' }, H('span', { class: 'rec-hint-k' }, 'Where: '), placeText(r.place),
         (() => { const pl = placeById(placeIds(r.place)[0]); return pl && pl.lat != null ? [' · ', H('a', { href: `https://www.google.com/maps/search/?api=1&query=${pl.lat},${pl.lon}`, target: '_blank', rel: 'noopener' }, 'Google Maps ↗')] : null; })()) : null,
       section('Images', recordMedia(r, null, 12)),
@@ -3371,8 +3412,13 @@
     const r = recordById(id);
     if (!r) return;
     const keepHl = opts.keepHl != null ? opts.keepHl : !!state.hl;
+    const st = stackFor(opts);
     if (!keepHl) closeHighlights();
     const hs0 = history.state || {};
+    if (st === 'new') pushStack(); else if (!st) dropStack();
+    // a record opened from the stacked card takes its place (its entry too: Back and ×
+    // still lead to the person underneath)
+    const replace = opts.replace || st === 'top';
     state.panelMode = 'record';
     state.recordSel = r.id;
     state.selected = null; state.selectedKey = null; state.placeSel = null;
@@ -3380,19 +3426,107 @@
     applyFocus();
     hideTip();
     renderRecordPanel();
-    $('panel-body').scrollTop = 0;
-    $('panel').classList.remove('scrolled');
+    pBody().scrollTop = 0;
+    pScrollBox().classList.remove('scrolled');
     openPanel(opts.snap || (isPhone() ? 'full' : undefined));
     if (opts.fromHistory) return;
+    const stk = state.stack ? { stack: state.stack.id } : {};
     if (keepHl && state.hl) {
       // over the Highlights page, like a card: closing it returns to the page
       if (!hs0.hlp) history.replaceState({ ...hs0, hlScroll: hlGetScroll() }, '');
-      const depth = hs0.hlp ? (hs0.hlpDepth || 1) + 1 : 1;
-      history.pushState({ mode: state.mode, hl: true, hlp: true, hlpDepth: depth, hlScroll: hs0.hlScroll }, '', hashFor({ view: 'highlights', record: r.id, hl: true }));
+      const depth = hs0.hlp ? (hs0.hlpDepth || 1) + (replace ? 0 : 1) : 1;
+      history[replace && hs0.hlp ? 'replaceState' : 'pushState']({ mode: state.mode, hl: true, hlp: true, hlpDepth: depth, hlScroll: hs0.hlScroll, ...stk }, '', hashFor({ view: 'highlights', record: r.id, hl: true }));
       return;
     }
-    history[opts.replace ? 'replaceState' : 'pushState']({ mode: state.mode }, '', hashFor({ record: r.id }));
+    history[replace ? 'replaceState' : 'pushState']({ mode: state.mode, ...stk }, '', hashFor({ record: r.id }));
   }
+
+  // ---- stacked cards: a record or place opened from a person's card lies over that card,
+  // which stays underneath, shaded and untouched (same scroll; on phones the same sheet height,
+  // with its name strip showing above). ×, the back label, the shade, Escape or a swipe down
+  // close the top card and return to the person; Back does the same. At most two cards:
+  // what opens from the top card replaces it, and a person opened from it clears the stack.
+  // While stacked, `state` describes the top card; `state.stack` keeps the person's.
+  let clickSrc = null;   // 'card' | 'top' while a click inside the panel is being handled
+  let stackPop = false;  // × went Back: the popstate that follows needs no routing
+  const STRIP = 30;      // phones: the person's sheet shows this much above the top card
+  const pBody = () => $(state.stack ? 'top-body' : 'panel-body');
+  const pScrollBox = () => $(state.stack ? 'panel-top' : 'panel');
+  const stripOff = () => (state.stack && isPhone() ? STRIP : 0);
+  $('panel-body').addEventListener('click', () => { clickSrc = 'card'; setTimeout(() => { clickSrc = null; }, 0); }, true);
+  $('top-body').addEventListener('click', () => { clickSrc = 'top'; setTimeout(() => { clickSrc = null; }, 0); }, true);
+  // Does a record or place about to open go on a stack? 'new' (over the person's card now
+  // open), 'top' (replacing the top card), or null (the panel as before).
+  function stackFor(opts, place = false) {
+    if (!document.body.classList.contains('panel-open')) return null;
+    if (state.stack) return clickSrc === 'top' || opts.stack === state.stack.id ? 'top' : null;
+    if (place && state.hl) return null;   // a place leaves the Highlights page: no card to return to
+    if (state.panelMode !== 'person' || !state.selected) return null;
+    return clickSrc === 'card' || (opts.stack && opts.stack === state.selected) ? 'new' : null;
+  }
+  function pushStack() {
+    const p = state.model && state.model.byId.get(state.selected);
+    state.stack = { id: state.selected, key: state.selectedKey, mode: state.mode, snap: isPhone() ? sheetSnap() : null, scroll: $('panel-body').scrollTop };
+    clearTimeout(pushStack.t);
+    const top = $('panel-top');
+    top.classList.remove('leaving');
+    top.hidden = false;
+    $('top-body').textContent = '';
+    $('stack-back').textContent = '← ' + displayName(p);
+    $('stack-back').setAttribute('aria-label', 'Back to ' + displayName(p));
+    $('panel').classList.add('stacked');
+    // the top card uses the sheet's usual heights; from the peek it rises to half
+    if (isPhone() && state.stack.snap === 'peek') setSheetSnap('half');
+  }
+  // Hide the top card (sliding out unless `now`), and forget the stack.
+  function hideTop(now) {
+    const top = $('panel-top');
+    state.stack = null;
+    $('panel').classList.remove('stacked');
+    clearTimeout(pushStack.t);
+    if (now || REDUCED || top.hidden) { top.hidden = true; top.classList.remove('leaving', 'scrolled'); $('top-body').textContent = ''; return; }
+    top.classList.add('leaving');
+    pushStack.t = setTimeout(() => { top.hidden = true; top.classList.remove('leaving', 'scrolled'); $('top-body').textContent = ''; }, 200);
+  }
+  // Something else takes the panel: drop the stack without restoring the person.
+  function dropStack() { if (state.stack) hideTop(true); }
+  // Back to the person's card, as it was.
+  function unstack() {
+    const s = state.stack;
+    if (!s) return false;
+    hideTop(false);
+    state.panelMode = 'person';
+    state.selected = s.id; state.selectedKey = s.key; state.placeSel = null; state.recordSel = null;
+    for (const el of state.els.values()) el.classList.toggle('selected', el.dataset.id === s.id);
+    applyFocus();
+    if (isPhone() && s.snap) setSheetSnap(s.snap);
+    $('panel-body').scrollTop = s.scroll;
+    syncPeek();
+    // a place switched to the map: return to the view the card was opened in
+    if (s.mode !== state.mode) setMode(s.mode, { fromHistory: true });
+    else if (state.mode === 'map') scheduleMapOverlay();
+    $('panel-body').scrollTop = s.scroll;
+    return true;
+  }
+  // ×, the back label, the shade: like Back when the entry below is the person's card.
+  function closeTop() {
+    const s = state.stack;
+    if (!s) return;
+    const hs = history.state || {};
+    unstack();
+    if (hs.stack === s.id) { stackPop = true; history.back(); return; }
+    const over = state.hl && hs.hlp;
+    history.replaceState(over ? { ...hs, stack: undefined, hlpDepth: Math.max(1, (hs.hlpDepth || 2) - 1) } : { mode: state.mode }, '',
+      over ? hashFor({ view: 'highlights', person: s.id, hl: true }) : hashFor({ person: s.id }));
+  }
+  // × and Escape: the top card if there is one, else the panel.
+  function closeCard() { if (state.stack) closeTop(); else closePanel(); }
+  $('top-close').addEventListener('click', closeTop);
+  $('stack-back').addEventListener('click', closeTop);
+  $('panel-shade').addEventListener('click', closeTop);
+  $('top-body').addEventListener('scroll', () => {
+    $('panel-top').classList.toggle('scrolled', $('top-body').scrollTop > 56);
+  }, { passive: true });
 
   // ---- phones: the panel is a bottom sheet that rests at one of three heights:
   // peek (about 30%: head, name, dates and the buttons, with the tree or map live above it),
@@ -3409,7 +3543,7 @@
   // the header's buttons (a person's pills; a place's header): a long name never hides them.
   function syncPeek() {
     if (!isPhone()) return;
-    const panel = $('panel'), body = $('panel-body'), head = $('sheet-head');
+    const panel = $('panel'), body = pBody(), head = $(state.stack ? 'top-head' : 'sheet-head');
     const vh = sheetProbe.getBoundingClientRect().height || window.innerHeight;
     const el = body.querySelector(':scope > .p-pills') || body.querySelector(':scope > .p-head');
     let need = vh * 0.3;
@@ -3426,7 +3560,7 @@
   // Where the sheet's top edge settles (viewport y), or null when there is no sheet.
   function sheetTop() {
     if (!isPhone() || !document.body.classList.contains('panel-open')) return null;
-    return window.innerHeight - sheetSnaps()[sheetSnap()];
+    return window.innerHeight - sheetSnaps()[sheetSnap()] - stripOff();
   }
   function setSheetSnap(to, { fromPx = false } = {}) {
     const panel = $('panel');
@@ -3436,10 +3570,10 @@
     panel.classList.toggle('sheet-peek', to === 'peek');
     if (fromPx) {
       // after a drag: animate from the dragged height, then hand back to CSS
-      panel.style.height = sheetSnaps()[to] + 'px';
+      panel.style.height = sheetSnaps()[to] + stripOff() + 'px';
       setTimeout(() => { if (!panel.classList.contains('dragging')) panel.style.height = ''; }, 360);
     } else panel.style.height = '';
-    if (to === 'peek') $('panel-body').scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
+    if (to === 'peek') pBody().scrollTo({ top: 0, behavior: REDUCED ? 'auto' : 'smooth' });
     if (to !== from) sheetMoved();
   }
   // The visible strip above the sheet changed: keep the open card (tree) or path (map) in it.
@@ -3467,6 +3601,7 @@
   }
   function closePanel(opts = {}) {
     if (!document.body.classList.contains('panel-open') && !state.selected && !state.placeSel && !state.recordSel) return;
+    dropStack();
     // on the map, closing a person's card leaves their life path drawn (its own history
     // entry, #view=map&path=…, so Back reopens the card)
     const keepPath = state.mode === 'map' && state.panelMode === 'person' && state.journey && state.journey === state.selected ? state.journey : null;
@@ -3539,6 +3674,9 @@
   function select(id, opts = {}) {
     id = visibleId(id);
     if (!state.model || !state.model.byId.has(id)) return;
+    // the person under the stacked card: return to their card as it was
+    if (state.stack && id === state.stack.id && !opts.fromHistory) { closeTop(); return; }
+    dropStack();
     // moving from one open card to another is its own history entry, so Back and Forward
     // step through the cards
     const cardToCard = !opts.fromHistory && document.body.classList.contains('panel-open')
@@ -3578,13 +3716,14 @@
     }
   }
 
-  $('panel-close').addEventListener('click', () => closePanel());
+  $('panel-close').addEventListener('click', () => closeCard());
 
   // Compact title pinned in the sheet's head on phones; shown once the big name scrolls away.
   function setSheetTitle(kicker, name, line) {
-    $('sheet-kicker').textContent = kicker || '';
-    $('sheet-name').textContent = name || '';
-    $('sheet-head').style.setProperty('--lc', line ? `var(--l-${line})` : 'var(--ink)');
+    const head = $(state.stack ? 'top-head' : 'sheet-head');
+    head.querySelector('.sheet-kicker').textContent = kicker || '';
+    head.querySelector('.sheet-name').textContent = name || '';
+    head.style.setProperty('--lc', line ? `var(--l-${line})` : 'var(--ink)');
   }
   $('panel-body').addEventListener('scroll', () => {
     $('panel').classList.toggle('scrolled', $('panel-body').scrollTop > 56);
@@ -3593,14 +3732,16 @@
   // Bottom sheet on phones. The head (grip + compact title) is pinned; the body scrolls on
   // its own. Drag the head at any time, or the body when it is scrolled to the top, to move
   // the sheet between half and full height, or down to close it.
-  (() => {
-    const panel = $('panel'), head = $('sheet-head'), body = $('panel-body');
+  // The stacked card has its own head and body that drive the same sheet (offset by the
+  // person's strip above it); pulled down to close, it returns to the person instead.
+  function sheetDrag(head, body) {
+    const panel = $('panel');
     const SLOP = 6;
     const snaps = sheetSnaps;
     let drag = null;   // { y0, h0, h, samples, active, source }
 
     function begin(y, source) {
-      drag = { y0: y, h0: panel.getBoundingClientRect().height, h: 0, samples: [[performance.now(), y]], active: false, source, peek: panel.classList.contains('sheet-peek') };
+      drag = { y0: y, h0: panel.getBoundingClientRect().height - stripOff(), h: 0, samples: [[performance.now(), y]], active: false, source, peek: panel.classList.contains('sheet-peek') };
     }
     function move(y) {
       if (!drag) return false;
@@ -3614,7 +3755,7 @@
       let h = drag.h0 - dy;
       if (h > full) h = full + (h - full) * 0.25;   // rubber band above full height
       drag.h = Math.max(0, h);
-      panel.style.height = drag.h + 'px';
+      panel.style.height = drag.h + stripOff() + 'px';
       const now = performance.now();
       drag.samples.push([now, y]);
       while (drag.samples.length > 2 && now - drag.samples[0][0] > 100) drag.samples.shift();
@@ -3637,6 +3778,7 @@
       else if (v > 0.45) to = ([...order].reverse().find(([, h]) => h < d.h - 2) || order[0])[0];
       else if (d.h < sn.peek - 50) to = 'close';   // pulled clearly below the peek
       else to = order.reduce((a, o) => (Math.abs(o[1] - d.h) < Math.abs(a[1] - d.h) ? o : a))[0];
+      if (to === 'close' && state.stack) { closeTop(); return; }
       if (to === 'close') {
         closePanel();
         setTimeout(() => { if (!document.body.classList.contains('panel-open')) { panel.style.height = ''; panel.classList.remove('sheet-full', 'sheet-peek'); } }, 400);
@@ -3695,8 +3837,9 @@
     }, { passive: false });
     body.addEventListener('touchend', () => { if (drag && drag.source === 'body') end(); }, { passive: true });
     body.addEventListener('touchcancel', () => { if (drag && drag.source === 'body') end(); }, { passive: true });
-
-  })();
+  }
+  sheetDrag($('sheet-head'), $('panel-body'));
+  sheetDrag($('top-head'), $('top-body'));
 
   // ------------------------------------------------------------------ main render
 
@@ -3784,10 +3927,11 @@
       else {
         if (hp.view === 'map') setMode('map', { noHash: true });
         const path = !pid && state.mode === 'map' && hp.path && state.model.byId.has(hp.path) ? hp.path : null;
+        const under = rec0 && hs0 && hs0.stack && state.model.byId.has(hs0.stack) ? hs0.stack : null;
         if (pid) select(pid);
-        else if (rec0) openRecord(rec0, { fromHistory: true, keepHl: false });
+        else if (rec0) { if (under) select(under, { fromHistory: true }); openRecord(rec0, { fromHistory: true, keepHl: false, stack: under }); }
         else if (path) setJourney(path, { fit: true });
-        history.replaceState({ mode: state.mode }, '', hashFor({ person: pid, path, record: rec0 }));
+        history.replaceState({ mode: state.mode, ...(state.stack ? { stack: state.stack.id } : {}) }, '', hashFor({ person: pid, path, record: rec0 }));
       }
       // `&img=`: reopen that picture. A reload keeps its own entry (Back already leads to the
       // page under the picture); a shared link gets the page as an entry first, so Back
@@ -4015,8 +4159,8 @@
     }
     if (e.key === '/') { e.preventDefault(); focusSearch(); }
     else if (e.key === 'h' || e.key === 'H') { if (state.highlights) chooseView(state.hl && state.hlTab !== 'reclist' ? state.mode : 'highlights'); }
-    else if (state.hl) { if (/^[mt]$/i.test(e.key)) chooseView(/m/i.test(e.key) ? 'map' : 'full'); else if (e.key === 'l' || e.key === 'L') $('log-toggle').click(); else if (e.key === 'Escape') closePanel(); }
-    else if (e.key === 'Escape') closePanel();
+    else if (state.hl) { if (/^[mt]$/i.test(e.key)) chooseView(/m/i.test(e.key) ? 'map' : 'full'); else if (e.key === 'l' || e.key === 'L') $('log-toggle').click(); else if (e.key === 'Escape') closeCard(); }
+    else if (e.key === 'Escape') closeCard();
     else if (e.key === 'f' || e.key === 'F') doFit();
     else if (e.key === 'r' || e.key === 'R') toggleRelatives();
     else if (e.key === 'v' || e.key === 'V') { if (state.mode === 'tree' || state.mode === 'fan') setMode(state.mode === 'fan' ? 'tree' : 'fan'); }
@@ -5414,6 +5558,9 @@
   function openPlace(id, opts = {}) {
     const pl = placeById(id);
     if (!pl) return;
+    const st = stackFor(opts, true);
+    const hs0 = history.state || {};
+    if (st === 'new') pushStack(); else if (!st) dropStack();
     closeHighlights();
     if (state.mode !== 'map') setMode('map', { noHash: true });
     state.panelMode = 'place';
@@ -5423,18 +5570,20 @@
     applyFocus();
     placeFilter.q = ''; placeFilter.cat = 'all';
     renderPlacePanel();
-    $('panel-body').scrollTop = 0;
-    $('panel').classList.remove('scrolled');
+    pBody().scrollTop = 0;
+    pScrollBox().classList.remove('scrolled');
     openPanel(opts.snap);
     if (opts.peek) setPeek(true);
-    if (!opts.fromHistory) history[opts.replace ? 'replaceState' : 'pushState']({ mode: 'map' }, '', hashFor({ view: 'map', place: id }));
+    // (a place opened from the stacked card replaces it, entry and all)
+    const replace = opts.replace || (st === 'top' && hs0.stack === state.stack.id);
+    if (!opts.fromHistory) history[replace ? 'replaceState' : 'pushState']({ mode: 'map', ...(state.stack ? { stack: state.stack.id } : {}) }, '', hashFor({ view: 'map', place: id }));
     if (opts.fly !== false) setTimeout(() => flyToPlace(id, opts.members), 30);
     scheduleMapOverlay();
   }
 
   const placeFilter = { q: '', cat: 'all' };
   function renderPlacePanel() {
-    const body = $('panel-body');
+    const body = pBody();
     const id = state.placeSel, pl = placeById(id), idx = placeIndex();
     if (!pl) { closePanel(); return; }
     const b = placeBucket(id, idx);
@@ -7232,6 +7381,8 @@
     if (!state.model) return;
     const hs = e.state || {};
     const hp = parseHash();
+    // × on a stacked card already returned to the person; this is its Back landing
+    if (stackPop) { stackPop = false; if (hashMatchesState(hp) && !hp.img && !hs.lb) return; }
     // Picture mode: Back closes the viewer and Forward reopens it, over the card as it was
     // (same person, same scroll); only a different page underneath is routed again.
     const wantLb = !!(hp.img || hs.lb);
@@ -7250,6 +7401,11 @@
     history.replaceState(rest, '', lbHash(null));
   }
   function route(hs, hp) {
+    // Back from a stacked card to the person underneath: uncover their card as it was
+    if (state.stack && !hp.record && !hp.place && hp.person && visibleId(hp.person) === state.stack.id) {
+      unstack();
+      if (hashMatchesState(hp)) return;
+    }
     if (hp.view === 'highlights' && state.highlights) {
       const pid = hp.person && state.model.byId.has(visibleId(hp.person)) ? visibleId(hp.person) : null;
       const open = document.body.classList.contains('panel-open') && state.panelMode === 'person' ? state.selected : null;
@@ -7260,13 +7416,13 @@
       const rec = !pid && recordById(hp.record) ? hp.record : null;
       if (hp.tab === 'reclist' && rlSetSort(hp.sort) && state.hl && state.hlTab === 'reclist') state.hlDirty = true;
       openHighlights({ fromHistory: true, tab: hp.tab, scroll: hs.hlScroll, keepPanel: same || !!rec });
-      if (rec) openRecord(rec, { fromHistory: true, keepHl: true });
+      if (rec) openRecord(rec, { fromHistory: true, keepHl: true, stack: hs.stack });
       else if (pid && !same) hlOpenPerson(pid, hp.ev, { fromHistory: true });
       else if (toTarget) hlScrollToTarget(hp, false);
       return;
     }
     closeHighlights();
-    if (hp.place) { openPlace(hp.place, { fromHistory: true }); return; }
+    if (hp.place) { openPlace(hp.place, { fromHistory: true, stack: hs.stack }); return; }
     const view = hp.view || (hs.mode === 'pedigree' || hs.mode === 'family' ? 'tree' : hs.mode) || 'full';
     const pid = hp.person && state.model.byId.has(visibleId(hp.person)) ? visibleId(hp.person) : null;
     const rec = !pid && recordById(hp.record) ? hp.record : null;
@@ -7277,7 +7433,7 @@
     else if (rootChanged && view !== 'map') refreshChart();
     renderRootChip();
     if (pid) select(pid, { center: true, fromHistory: true });
-    else if (rec) openRecord(rec, { fromHistory: true, keepHl: false });
+    else if (rec) openRecord(rec, { fromHistory: true, keepHl: false, stack: hs.stack });
     else if (view === 'map') {
       const path = hp.path && state.model.byId.has(hp.path) ? hp.path : null;
       if (path !== state.journey) setJourney(path, { fit: !!path });
