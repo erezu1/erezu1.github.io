@@ -10132,7 +10132,7 @@
           "type": "holocaust",
           "text": "Probably taken from Budapest in the autumn 1944 round-ups of Jewish women, marched toward Hegyeshalom on the Austrian border and made to dig trenches near Sopron, before being held at Lichtenwörth",
           "status": "probable",
-          "status_why": "Lichtenwörth held Budapest Jewish women taken this way; all six DEGOB testimonies of Lichtenwörth survivors describe this route, and her card gives Budapest as her home and Lichtenwörth as her only camp. No record names her on a march.",
+          "status_why": "Lichtenwörth held Budapest Jewish women taken this way: all ten DEGOB testimonies that mention Lichtenwörth are by Budapest women from the October–December 1944 marches, and none of the 122 testimonies by Munkács-born women mentions it. Her card gives Budapest as her home and Lichtenwörth as her only camp. No record names her on a march.",
           "source": "DEGOB protocols 194, 599, 671, 1028, 1207, 2444 (Lichtenwörth survivors)",
           "link": "https://degob.hu"
         },
@@ -10155,6 +10155,16 @@
           "link": "https://collections.yadvashem.org/en/names/7159324",
           "status": "documented",
           "source_ref": 2
+        },
+        {
+          "date": "1945-07-30",
+          "place": "Budapest",
+          "type": "family",
+          "text": "Her sister Charlotte, back in Budapest, tells DEGOB that the only one of her family she has found is her younger sister",
+          "status": "probable",
+          "status_why": "The testimony does not name the sister; Etta had died in March 1945, so it is Piroska.",
+          "source_ref": 3,
+          "record": "degob-protocol-no-2956-recorded-30-july-1945-in-budapest"
         }
       ],
       "sources": [
@@ -10188,6 +10198,15 @@
           "reason": "Name, mother and birthplace match; fits the family account that she survived a camp in Austria and lived in Budapest.",
           "status": "documented",
           "record": "degob-registration-sheet-torzslap-budapest-1945-farkas-piroska"
+        },
+        {
+          "source": "DEGOB protocol no. 2956, recorded 30 July 1945 in Budapest (National Committee for Attending Deportees)",
+          "url": "https://degob.hu",
+          "match": "probable",
+          "claim": "Charlotte says that since her return she has searched for her family constantly and has so far found only her younger sister. Etta had died at Balf in March 1945, so the sister is Piroska.",
+          "data": "Azóta állandóan keresem a családomat, sajnos mindezideig csak a húgomat sikerült megtalálnom.",
+          "status": "probable",
+          "record": "degob-protocol-no-2956-recorded-30-july-1945-in-budapest"
         }
       ],
       "occupation": "Accountant at the central bank, Budapest",

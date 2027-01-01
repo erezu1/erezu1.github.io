@@ -8006,9 +8006,12 @@
    "place": "",
    "repository": "",
    "reference": "",
-   "url": "https://degob.hu/index.php?showjk=2956",
+   "url": "https://degob.hu",
    "permalink": true,
    "sort": "1945-07-30",
+   "other_links": [
+    "https://degob.hu/index.php?showjk=2956"
+   ],
    "transcript": [
     {
      "text": "The typed protocol names her only by initials ('F. S.'), but the scan gives 'Született: Munkács, 1919. XII. 12.' (her exact birth date), seamstress, last residence Munkács. Ghetto Munkács 4 weeks; camps: Auschwitz 23 May – October 1944 (about 6 months in the Birkenau 'Gypsy camp'), Ravensbrück 2 weeks, Barth November 1944 – 1 May 1945, 15-hour days in an aircraft factory. On arrival her father was sent one way and her (step)mother the other. Freed by Soviet troops on the evacuation march after 29 April 1945, back to Barth, then by bus to Prague; by July she had found only her younger sister.",
@@ -8027,6 +8030,12 @@
      "people": [
       "regina_weiss"
      ]
+    },
+    {
+     "text": "Azóta állandóan keresem a családomat, sajnos mindezideig csak a húgomat sikerült megtalálnom.",
+     "people": [
+      "farkas_piroska"
+     ]
     }
    ],
    "images": [
@@ -8036,6 +8045,27 @@
      "link": "https://degob.hu/index.php?showjk=2956",
      "caption": "DEGOB protocol no. 2956, recorded in Budapest on 30 July 1945: born \"Munkács, 1919. XII. 12.\", seamstress; ghetto Munkács 4 weeks; camps \"Auschwitz V. 23 – X., Ravensbrück 2 hét, Barth XI. – V. 1. 945\" (birth date and camps marked in red)",
      "source": "DEGOB (National Committee for Attending Deportees), Budapest 1945; scan at degob.hu",
+     "people": [
+      "charlotte"
+     ]
+    },
+    {
+     "src": "media/archives/degob_2956_p3_charlotte_found_only_younger_sister_30jul1945_marked.jpg",
+     "thumb": "media/archives/degob_2956_p3_charlotte_found_only_younger_sister_30jul1945_marked.jpg",
+     "link": "https://degob.hu",
+     "caption": "DEGOB protocol 2956, 30 July 1945: 'Since then I have been searching for my family constantly; so far I have only managed to find my younger sister. I still live alone.'",
+     "source": "DEGOB",
+     "people": [
+      "charlotte",
+      "farkas_piroska"
+     ]
+    },
+    {
+     "src": "media/archives/degob_2956_p2_charlotte_gypsy_camp_dr_mengele_selections_marked.jpg",
+     "thumb": "media/archives/degob_2956_p2_charlotte_gypsy_camp_dr_mengele_selections_marked.jpg",
+     "link": "https://degob.hu",
+     "caption": "DEGOB protocol 2956: in the Birkenau 'Gypsy camp', selections day after day by Dr Mengele",
+     "source": "DEGOB",
      "people": [
       "charlotte"
      ]
@@ -8053,6 +8083,10 @@
     {
      "id": "regina_weiss",
      "role": "mentioned"
+    },
+    {
+     "id": "farkas_piroska",
+     "role": "mentioned (the younger sister she had found)"
     }
    ],
    "collection": "yadvashem",
