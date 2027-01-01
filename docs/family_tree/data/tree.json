@@ -10132,7 +10132,7 @@
           "type": "holocaust",
           "text": "Probably taken from Budapest in the autumn 1944 round-ups of Jewish women, marched toward Hegyeshalom on the Austrian border and made to dig trenches near Sopron, before being held at Lichtenwörth",
           "status": "probable",
-          "status_why": "Lichtenwörth held Budapest Jewish women taken this way: all ten DEGOB testimonies that mention Lichtenwörth are by Budapest women from the October–December 1944 marches, and none of the 122 testimonies by Munkács-born women mentions it. Her card gives Budapest as her home and Lichtenwörth as her only camp. No record names her on a march.",
+          "status_why": "Lichtenwörth held Budapest Jewish women taken this way: all ten DEGOB testimonies that mention Lichtenwörth are by Budapest women from the October–December 1944 marches, and the other Munkács-born women registered from Lichtenwörth (Rózsi Salamon, b. 1904, and others) all gave Budapest addresses, as she did. No record shows anyone sent from Auschwitz to Lichtenwörth. Her card alone does not rule out an earlier Auschwitz stay, since DEGOB clerks usually wrote only one camp, often the last. No record names her on a march.",
           "source": "DEGOB protocols 194, 599, 671, 1028, 1207, 2444 (Lichtenwörth survivors)",
           "link": "https://degob.hu"
         },
@@ -22447,6 +22447,20 @@
     }
   ],
   "log": [
+    {
+      "time": "2027-01-01T21:50",
+      "text": "Lichtenwörth: the other Munkács-born women registered in 1945 from the Lichtenwörth camp all gave Budapest addresses, like Piroska Farkas, and no record shows anyone sent there from Auschwitz. So she was probably taken on the Budapest marches of late 1944, though her DEGOB card, which like most lists a single camp, cannot rule out an earlier Auschwitz stay.",
+      "links": [
+        {
+          "text": "Piroska Farkas",
+          "id": "farkas_piroska"
+        },
+        {
+          "text": "DEGOB card",
+          "record": "degob-registration-sheet-torzslap-budapest-1945-farkas-piroska"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T19:05",
       "text": "Piroska Farkas's 1945 DEGOB card, read in full: she survived Lichtenwörth and was back in Budapest by 7 June 1945. She was living in Budapest in 1944, and was probably taken in the autumn round-ups of Budapest women that ended at Lichtenwörth.",
