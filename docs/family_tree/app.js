@@ -4006,7 +4006,9 @@
     if (text) { try { doc = JSON.parse(text); } catch (_) { return false; } }   // mid-write: keep the last good one
     state.recordsText = text;
     state.records = recordsModel(doc);
+    state.recordsLoaded = true;
     syncViewBtns();
+    runPendingView();
     if (state.data && state.model) renderLog();   // the log links to records
     return true;
   }
@@ -4123,6 +4125,8 @@
   // Coming back from the map or Highlights, Tree returns to the tree that was left (full, or a
   // person's chart or fan, with its root); pressed inside the tree, it goes to the full tree.
   function chooseView(mode) {
+    if ((mode === 'records' || mode === 'highlights') && !viewReady(mode)) { state.pendingView = mode; return; }
+    state.pendingView = null;
     if (mode === 'records') { if (state.hl) { if (state.hlTab !== 'reclist') switchHlPage('reclist'); } else openHighlights({ tab: 'reclist' }); return; }
     if (mode === 'highlights') {
       if (state.hl && state.hlTab === 'reclist') { switchHlPage(state.hlLastTab || 'records'); return; }
@@ -5844,8 +5848,10 @@
     const items = hd && Array.isArray(hd.items) ? hd.items.filter((it) => it && typeof it === 'object' && str(it.title)) : [];
     state.hlText = text;
     state.highlights = items.length ? { ...hd, items } : null;
+    state.hlLoaded = true;
     $('view-highlights').hidden = !state.highlights;
     syncViewBtns();
+    runPendingView();
     if (!state.highlights && state.hl) chooseView(state.mode);
     else state.hlDirty = true;
     return true;
@@ -5856,7 +5862,19 @@
     for (const m of ['full', 'map']) $('view-' + m).setAttribute('aria-pressed', String(!state.hl && (m === 'full' ? state.mode !== 'map' : state.mode === m)));
     $('view-highlights').setAttribute('aria-pressed', String(state.hl && state.hlTab !== 'reclist'));
     $('view-records').setAttribute('aria-pressed', String(state.hl && state.hlTab === 'reclist'));
-    $('view-records').hidden = !(state.highlights && state.records && state.records.list.length);
+    // Shown from the first paint; hidden only once its data has loaded and turned out empty
+    $('view-records').hidden = (state.hlLoaded && !state.highlights) || (state.recordsLoaded && !(state.records && state.records.list.length));
+  }
+
+  // A click on Records or Highlights before their data has arrived waits for it
+  function viewReady(mode) {
+    return !!state.highlights && (mode !== 'records' || !!(state.records && state.records.list.length));
+  }
+  function runPendingView() {
+    const m = state.pendingView;
+    if (!m) return;
+    if (viewReady(m)) { state.pendingView = null; chooseView(m); }
+    else if (state.hlLoaded && (m !== 'records' || state.recordsLoaded)) state.pendingView = null;
   }
   // Between the Records view and the Highlights page (both drawn in the #hl box): each keeps
   // its own scroll position; a history entry of its own.
