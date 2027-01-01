@@ -7755,7 +7755,7 @@
   {
    "id": "list-of-jewish-inmates-in-sub-camps-of-gross-rosen-camp-1944",
    "title": "List of Jewish inmates in sub-camps of Gross-Rosen camp, 1944–1945",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "1944",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -7809,7 +7809,7 @@
   {
    "id": "register-of-prisoner-numbers-8-june-1944-p-176",
    "title": "register of prisoner numbers, 8 June 1944, p. 176",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "8 Jun 1944",
    "place": "",
    "repository": "Mauthausen concentration camp",
@@ -7869,7 +7869,7 @@
   {
    "id": "transport-list-of-mainly-hungarian-jews-from-auschwitz-to",
    "title": "transport list of mainly Hungarian Jews from Auschwitz to Stutthof, 16 Aug 1944",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "16 Aug 1944",
    "place": "",
    "repository": "Yad Vashem 16000534",
@@ -8066,7 +8066,7 @@
   {
    "id": "degob-registration-sheet-torzslap-budapest-1945-farkas-piroska",
    "title": "DEGOB registration sheet (Törzslap), Budapest 1945, Farkas Piroska",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "1945",
    "place": "",
    "repository": "Yad Vashem 7159324",
@@ -8105,7 +8105,7 @@
   {
    "id": "degob-registration-sheet-budapest-21-jul-1945",
    "title": "DEGOB registration sheet, Budapest, 21 Jul 1945",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "21 Jul 1945",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -8144,7 +8144,7 @@
   {
    "id": "degob-registration-sheet-budapest-june-1945",
    "title": "DEGOB registration sheet, Budapest, June 1945",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "Jun 1945",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -8183,7 +8183,7 @@
   {
    "id": "hungarian-1945-loss-list-card-catalogue-m-34-farkas-etelka",
    "title": "Hungarian 1945 loss-list card (catalogue M.34), Farkas Etelka",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "1945",
    "place": "",
    "repository": "Yad Vashem 6598793",
@@ -8222,7 +8222,7 @@
   {
    "id": "world-jewish-congress-hungarian-section-card-file-1945-46",
    "title": "World Jewish Congress, Hungarian section, card file 1945–46, Farkas Etelka",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "1945",
    "place": "",
    "repository": "Yad Vashem 7336057",
@@ -8261,7 +8261,7 @@
   {
    "id": "yad-vashem-names-database-7522392-card-file-of-survivors-who",
    "title": "Yad Vashem names database 7522392: card file of survivors who returned to Hungary, DEGOB, 1945-1946",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "1945",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -8880,7 +8880,7 @@
   {
    "id": "multiple-sources-list-of-jewish-residents-of-latvia-univ-of",
    "title": "Multiple sources: List of Jewish residents of Latvia (Univ. of Latvia/LVVA 2002), food-coupon list…",
-   "kind": "testimony",
+   "kind": "census",
    "date": "2002",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -9555,7 +9555,7 @@
   {
    "id": "central-database-of-shoah-victims-names-search-kamp-synonyms",
    "title": "Central Database of Shoah Victims' Names, search Kamp (synonyms) + Szczucin",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -9610,7 +9610,7 @@
   {
    "id": "ebensee-mauthausen-sub-camp-prisoners-hospital-card-u-69999",
    "title": "Ebensee (Mauthausen sub-camp) prisoners' hospital card, U 69999 Jotta Vilmos",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -9644,12 +9644,13 @@
      "role": "victim"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "note": "How to read the card: the large red cross is the camp clerk's mark for a prisoner who died, and the red date beside it, 6.1.45, is the day of death (6 January 1945). He had been admitted to the camp hospital on 18 December 1944 with swollen legs (Oedema crurium) and chronic heart disease (Myocarditis cronica). Yad Vashem files the card among the Jews who died in the Ebensee camp hospital."
   },
   {
    "id": "ebensee-prisoners-hospital-card-jotta-miklos-yad-vashem-7578918",
    "title": "Ebensee prisoners' hospital card, Jotta Miklós: Yad Vashem 7578918",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -9683,12 +9684,13 @@
      "role": "victim"
     }
    ],
-   "collection": "yadvashem"
+   "collection": "yadvashem",
+   "note": "\"verst. im Rev. 19.12.44\" is German shorthand for \"verstorben im Revier\": died in the camp infirmary on 19 December 1944."
   },
   {
    "id": "ebensee-prisoners-hospital-card-jotta-zoltan-yad-vashem-7578920",
    "title": "Ebensee prisoners' hospital card, Jotta Zoltán: Yad Vashem 7578920",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -10740,7 +10742,7 @@
   {
    "id": "list-of-jews-from-uzhgorod-who-perished-during-the-holocaust",
    "title": "List of Jews from Uzhgorod who perished during the Holocaust (Soviet-era, vol. 1 p. 52), Yotta Dezider and…",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -10779,7 +10781,7 @@
   {
    "id": "list-of-jews-in-szczucin-who-received-matzot-from-the-jdc-1940",
    "title": "List of Jews in Szczucin who received matzot from the JDC, 1940",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -10806,7 +10808,7 @@
   {
    "id": "list-of-stutthof-camp-inmates-nevek-jewish-women-in-stutthof-kz",
    "title": "List of Stutthof camp inmates (Nevek - Jewish women in Stutthof KZ, Klarsfeld Foundation / Yad Vashem…",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -10987,7 +10989,7 @@
   {
    "id": "multiple-sources-8-list-of-jewish-residents-of-latvia-personal",
    "title": "Multiple sources (8): List of Jewish residents of Latvia, personal documents, house registers #12325082",
-   "kind": "testimony",
+   "kind": "census",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -14100,7 +14102,7 @@
   {
    "id": "yad-vashem-9394013-p-54-file-51-list-of-jews-transported-from",
    "title": "Yad Vashem 9394013 (P.54, file 51): List of Jews transported from Budapest to Bergen-Belsen on the…",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -14139,7 +14141,7 @@
   {
    "id": "yad-vashem-central-database-of-shoah-victims-names",
    "title": "Yad Vashem Central Database of Shoah Victims' Names",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -14166,7 +14168,7 @@
   {
    "id": "yad-vashem-names-database-item-6403510-list-of-jews-from-ungvar",
    "title": "Yad Vashem names database, item 6403510, 'List of Jews from Ungvar': Keszler, widow of Samu, Jókai utca 21",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -14193,7 +14195,7 @@
   {
    "id": "yad-vashem-central-database-of-shoah-victims-names-record",
    "title": "Yad Vashem, Central Database of Shoah Victims' Names, record 14959243",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -14379,7 +14381,7 @@
   {
    "id": "list-of-foreign-deportees-at-the-melk-camp-austria-awaiting",
    "title": "list of foreign deportees at the Melk camp, Austria, awaiting repatriation, 1945",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",
@@ -14418,7 +14420,7 @@
   {
    "id": "list-of-victims-of-the-balf-camp-farkas-etelka-1917",
    "title": "list of victims of the Balf camp, Farkas Etelka 1917",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem 8155757",
@@ -14583,7 +14585,7 @@
   {
    "id": "survivor-record-16756860",
    "title": "survivor record 16756860",
-   "kind": "testimony",
+   "kind": "wartime",
    "date": "",
    "place": "",
    "repository": "Yad Vashem, Central Database of Shoah Victims' Names",

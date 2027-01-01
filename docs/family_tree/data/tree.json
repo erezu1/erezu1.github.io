@@ -12509,10 +12509,11 @@
           "date": "1945-01-06",
           "place": "Ebensee (Mauthausen)",
           "type": "death",
-          "text": "Dies in the Ebensee camp",
+          "text": "Dies in the Ebensee camp hospital; his hospital card is marked with a red cross, the clerk's sign of death, and the date 6.1.45",
           "source": "Ebensee hospital card",
           "link": "https://collections.yadvashem.org/en/names/7578919",
-          "status": "documented"
+          "status": "documented",
+          "record": "ebensee-mauthausen-sub-camp-prisoners-hospital-card-u-69999"
         },
         {
           "date": "",

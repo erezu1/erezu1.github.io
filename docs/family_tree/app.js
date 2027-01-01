@@ -477,7 +477,7 @@
     return r.title;
   }
   const REC_KIND = { birth: 'Birth record', marriage: 'Marriage record', death: 'Death record', census: 'Census or residents list',
-    'register index': 'Register index', newspaper: 'Newspaper', gravestone: 'Gravestone', testimony: 'Testimony', 'archive file': 'Archive file',
+    'register index': 'Register index', newspaper: 'Newspaper', gravestone: 'Gravestone', testimony: 'Testimony', wartime: 'Wartime list or card', 'archive file': 'Archive file',
     directory: 'Directory', book: 'Book', photo: 'Photograph', document: 'Document', 'family account': 'Family account', Shorashim: 'Family document',
     register: 'Register', 'population register': 'Population register', 'passenger list': 'Passenger list' };
   const recKindLabel = (r) => REC_KIND[str(r.kind)] || 'Record';
@@ -6278,7 +6278,7 @@
   // with a text filter and a chip per kind of record. Ordered by date, or by source: grouped by the
   // collection each record belongs to (#view=records&sort=source; the overview's "N collections").
   const RL_KIND = { birth: 'Births', marriage: 'Marriages', death: 'Deaths', census: 'Censuses & residents', 'register index': 'Indexes',
-    newspaper: 'Newspapers', gravestone: 'Gravestones', testimony: 'Testimonies', 'archive file': 'Archive files', directory: 'Directories',
+    newspaper: 'Newspapers', gravestone: 'Gravestones', testimony: 'Testimonies', wartime: 'Wartime lists & cards', 'archive file': 'Archive files', directory: 'Directories',
     book: 'Books', photo: 'Photographs', document: 'Documents', 'family account': 'Family accounts', Shorashim: 'Family document',
     register: 'Registers', 'population register': 'Population registers', 'passenger list': 'Passenger lists' };
   let rlRows = null, rlFor = null;
