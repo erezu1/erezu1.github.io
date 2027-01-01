@@ -10124,16 +10124,37 @@
       "spouse": null,
       "relation": "great-grand-uncle/aunt (Charlotte's sibling)",
       "confidence": "confirmed",
-      "notes": "Adopted by the childless lecturer 'Aunt Koto' (Kotonyi). Never married.",
+      "notes": "Adopted by the childless lecturer 'Aunt Koto' (Kotonyi). Never married. In 1944 she lived in Budapest, as did her sister Etta, not in Munkács: nothing puts her in the Munkács ghetto or in Auschwitz, and Charlotte's 1945 testimony names only herself and their parents in the ghetto. A Piroska Farkas b. 1922 in the Stutthof list (Yad Vashem 5312999) is another woman (born Nagyszőlős, mother Róza Klein).",
       "events": [
         {
-          "date": "1945",
+          "date": "1944-11",
+          "place": "Budapest",
+          "type": "holocaust",
+          "text": "Probably taken from Budapest in the autumn 1944 round-ups of Jewish women, marched toward Hegyeshalom on the Austrian border and made to dig trenches near Sopron, before being held at Lichtenwörth",
+          "status": "probable",
+          "status_why": "Lichtenwörth held Budapest Jewish women taken this way; all six DEGOB testimonies of Lichtenwörth survivors describe this route, and her card gives Budapest as her home and Lichtenwörth as her only camp. No record names her on a march.",
+          "source": "DEGOB protocols 194, 599, 671, 1028, 1207, 2444 (Lichtenwörth survivors)",
+          "link": "https://degob.hu"
+        },
+        {
+          "date": "1945-04",
           "place": "Lichtenwörth",
           "type": "event",
-          "text": "Survives the Lichtenwörth camp in Austria and registers with DEGOB in Budapest",
+          "text": "Survives the Lichtenwörth women's camp in Austria, liberated by the Red Army in early April 1945",
           "source": "DEGOB registration sheet",
           "link": "https://collections.yadvashem.org/en/names/7159324",
-          "status": "documented"
+          "status": "documented",
+          "source_ref": 2
+        },
+        {
+          "date": "1945-06-07",
+          "place": "Budapest",
+          "type": "event",
+          "text": "Back in Budapest, registers with DEGOB and receives a 1000-pengő grant",
+          "source": "DEGOB registration sheet",
+          "link": "https://collections.yadvashem.org/en/names/7159324",
+          "status": "documented",
+          "source_ref": 2
         }
       ],
       "sources": [
@@ -10162,8 +10183,8 @@
           "source": "Yad Vashem 7159324 · DEGOB registration sheet (Törzslap), Budapest 1945, Farkas Piroska",
           "url": "https://collections.yadvashem.org/en/names/7159324",
           "match": "strong",
-          "claim": "Farkas Piroska, mother Markovich Róza, born Munkács, residence Budapest; camp Lichtenwörth.",
-          "data": "Név: Farkas Piroska · Anyja neve: Markovich Róza · Lichtenwörth · Szül. hely: Munkács · lakhelye: Bpest",
+          "claim": "Survived the Lichtenwörth camp in Lower Austria, the only camp on the card. Registered with DEGOB in Budapest in May or June 1945; the card notes a cash grant 'VI/7 P 1000' (1000 pengő on 7 June 1945). Born Munkács, mother Markovich Róza, living in Budapest.",
+          "data": "Törzslap · Budapest, 1945 V[I?]… · Név: Farkas Piroska · Szül. hely: Munkács · Anyja neve: Markovich Róza · Jelenlegi lakhelye: Bpest · Lichtenwörth · Úti csomag / természetbeni ellátás: 24–31 · Megjegyzés: VI/7 P 1000.–",
           "reason": "Name, mother and birthplace match; fits the family account that she survived a camp in Austria and lived in Budapest.",
           "status": "documented",
           "record": "degob-registration-sheet-torzslap-budapest-1945-farkas-piroska"
@@ -22407,6 +22428,20 @@
     }
   ],
   "log": [
+    {
+      "time": "2027-01-01T19:05",
+      "text": "Piroska Farkas's 1945 DEGOB card, read in full: she survived Lichtenwörth and was back in Budapest by 7 June 1945. She was living in Budapest in 1944, and was probably taken in the autumn round-ups of Budapest women that ended at Lichtenwörth.",
+      "links": [
+        {
+          "text": "Piroska Farkas",
+          "id": "farkas_piroska"
+        },
+        {
+          "text": "1945 DEGOB card",
+          "record": "degob-registration-sheet-torzslap-budapest-1945-farkas-piroska"
+        }
+      ]
+    },
     {
       "time": "2026-12-30T21:52",
       "text": "Chaskel Markus Flur, born in Tarnów in 1851, grandson of Markus Flur, is very probably the Yechezkel Fluhr in whose house the Tarnów dowry society had its office in 1909.",
