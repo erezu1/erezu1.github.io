@@ -9229,6 +9229,32 @@
    ]
   },
   {
+   "id": "1-1-41-7-stutthof-prisoner-registration-forms-1944-keszler",
+   "title": "1.1.41.7 Stutthof prisoner registration forms 1944: KESZLER Toncsi, née YOTTA, prisoner no. 68131",
+   "kind": "record",
+   "date": "",
+   "place": "",
+   "repository": "Arolsen Archives 133440378",
+   "reference": "",
+   "url": "https://collections.arolsen-archives.org/en/document/133440378",
+   "permalink": true,
+   "sort": "2027-01-02",
+   "transcript": [
+    {
+     "text": "Index entry: KESZLER Toncsi · maiden name YOTTA · born 19.02.1908 · Ungnaron (sic), Ung. · Häftl.-Nr. 68131 · Mos. · Ung. · Schneid. (The scan could not be opened on 2 Jan 2027.)",
+     "people": [
+      "yona_yuta"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yona_yuta",
+     "role": "mentioned"
+    }
+   ]
+  },
+  {
    "id": "ank-oddzial-w-tarnowie-akta-stanu-cywilnego-izraelickiego",
    "title": "ANK Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie, Księga zgonów…",
    "kind": "death",

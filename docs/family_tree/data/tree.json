@@ -10449,12 +10449,12 @@
           "date": "1944-08-16",
           "place": "Stutthof",
           "type": "holocaust",
-          "text": "Sent from Auschwitz to Stutthof concentration camp, listed as 'Toncsi Keszler'",
+          "text": "Sent from Auschwitz to Stutthof concentration camp as 'Toncsi Keszler', née Yotta; prisoner no. 68131",
           "source_ref": 8,
           "source": "Yad Vashem 16002190 · Transport list of mainly Hungarian Jews deported from Auschwitz to Stutthof on 16 August 1944: Keszler Toncsi",
           "link": "https://collections.yadvashem.org/en/names/16002190",
-          "status": "probable",
-          "status_why": "Pet name, birthday and the Jotta relatives on the same list fit; the birth year on the list is 1908."
+          "status": "documented",
+          "status_why": "Transport list of 16 Aug 1944 and her Stutthof registration form (maiden name Yotta, born Ungvár, 19 Feb)."
         },
         {
           "date": "1945",
@@ -10614,9 +10614,19 @@
           "match": "strong",
           "claim": "Sent from Auschwitz to Stutthof on 16 August 1944, on the same transport list as the Jotta women of the family.",
           "data": "Last name: Keszler · First name: Toncsi · Female · Born 19/02/1908 · Citizenship: Hungary · Auschwitz camp → Stutthof camp · Status: camp inmate · Item 16002190",
-          "reason": "Toncsi is the Hungarian pet name for Antónia, the day and month (19 Feb) are her birthday, and the list also holds her Jotta relatives. The year 1908 is two years off, as in her Stutthof inmate record.",
-          "status": "probable",
+          "reason": "Toncsi is the Hungarian pet name for Antónia, the day and month (19 Feb) are her birthday, and the list also holds her Jotta relatives. The year 1908 is two years off, as in her Stutthof inmate record. Her Stutthof registration form (Arolsen 133440378) gives the same name and birthday with maiden name Yotta.",
+          "status": "documented",
           "record": "transport-list-of-mainly-hungarian-jews-deported-from-auschwitz"
+        },
+        {
+          "source": "Arolsen Archives 133440378 · 1.1.41.7 Stutthof prisoner registration forms 1944: KESZLER Toncsi, née YOTTA, prisoner no. 68131",
+          "url": "https://collections.arolsen-archives.org/en/document/133440378",
+          "match": "strong",
+          "claim": "Registered as a prisoner at Stutthof in 1944 as Toncsi Keszler, maiden name Yotta, born 19 Feb 1908 in Ungvár, no. 68131, Jewish, Hungarian, tailor.",
+          "data": "Index entry: KESZLER Toncsi · maiden name YOTTA · born 19.02.1908 · Ungnaron (sic), Ung. · Häftl.-Nr. 68131 · Mos. · Ung. · Schneid. (The scan could not be opened on 2 Jan 2027.)",
+          "reason": "The maiden name Yotta (= Jotta), birthplace Ungvár and birthday 19 Feb tie Toncsi Keszler to Yona; only the year (1908 vs 1906) differs.",
+          "status": "documented",
+          "record": "1-1-41-7-stutthof-prisoner-registration-forms-1944-keszler"
         }
       ],
       "claims": {
@@ -22500,6 +22510,20 @@
     }
   ],
   "log": [
+    {
+      "time": "2027-01-02T13:10",
+      "text": "Arolsen holds Yona's Stutthof prisoner registration form: Toncsi Keszler, née Yotta, born 19 Feb 1908 in Ungvár, prisoner no. 68131, tailor. Such forms often list husband and children; the scan could not be opened today. None of her four sons appears anywhere in Arolsen.",
+      "links": [
+        {
+          "text": "Yona",
+          "id": "yona_yuta"
+        },
+        {
+          "text": "Stutthof prisoner registration form",
+          "record": "1-1-41-7-stutthof-prisoner-registration-forms-1944-keszler"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T12:30",
       "text": "Jakab Keszler and Yona (Antónia 'Toni') Jotta married in Ungvár in 1929, entry no. 262 of the civil marriage index. Yona is also on the Auschwitz–Stutthof transport list of 16 August 1944 as 'Toncsi Keszler'. Her four sons are still not found in birth, camp or post-war records.",
