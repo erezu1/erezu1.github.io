@@ -165,6 +165,7 @@ p { text-wrap: pretty; }
   .nav .links a { font-size: 13px; padding: 6px 5px; }
   .nav .btn-sm { padding: 0 9px; font-size: 13px; }
 }
+@media (max-width: 600px) { .nav .links a[href="mac"] { display: none; } .nav .btn-sm .long { display: none; } }
 @media (max-width: 369px) { .nav .links { display: none; } }
 
 /* ---- the policy: one column ---- */
@@ -324,13 +325,14 @@ footer.foot-band { background: rgb(116 105 95); --scrim: 24 24 32; }
 </svg>
 
 <header class="nav away" aria-label="Site">
-  <a class="brand" href="#top" aria-label="Epsilon OCR, to the top"><svg class="eps" aria-hidden="true"><use href="#eps"/></svg></a>
+  <a class="brand" href="./" aria-label="Epsilon PDF viewer, home"><svg class="eps" aria-hidden="true"><use href="#eps"/></svg></a>
   <nav class="links" aria-label="Sections">
-    <a href="#how" data-t="How it works">How it works</a>
-    <a href="#install" data-t="Install">Install</a>
-    <a href="#faq" data-t="FAQ">FAQ</a>
+    <a href="features" data-t="Features">Features</a>
+    <a href="privacy" data-t="Privacy">Privacy</a>
+    <a href="releases" data-t="What's new">What's new</a>
+    <a href="mac" data-t="Mac">Mac</a>
   </nav>
-  <a class="btn btn-sm" href="ocr/Epsilon-OCR.zip" download>Download</a>
+  <a class="btn btn-sm" href="ocr/Epsilon-OCR.zip" download>Download<span class="long"> for Mac</span></a>
 </header>
 
 <header class="mac-hero">
