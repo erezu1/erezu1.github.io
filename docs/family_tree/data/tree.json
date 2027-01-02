@@ -21827,7 +21827,30 @@
           "status": "documented",
           "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
         }
-      ]
+      ],
+      "claims": {
+        "father": {
+          "status": "documented",
+          "why": "His civil birth entry (Uzhhorod 1937 no. 6) names his father Ludvík (Lajos) Ickovič and his mother Hani Jota.",
+          "evidence": [
+            0
+          ]
+        },
+        "mother": {
+          "status": "documented",
+          "why": "His civil birth entry (Uzhhorod 1937 no. 6) names his father Ludvík (Lajos) Ickovič and his mother Hani Jota.",
+          "evidence": [
+            0
+          ]
+        },
+        "identity": {
+          "status": "probable",
+          "why": "The parents' names, ages and street fit Chana Jotta and Lajos Ickowicz; no other record ties them together yet.",
+          "evidence": [
+            0
+          ]
+        }
+      }
     },
     {
       "id": "ickowicz_zalman",
