@@ -4,11 +4,11 @@
     <title>Epsilon OCR</title>
     <item>
       <title>Epsilon OCR 1.0</title>
-      <pubDate>Sat, 02 Jan 2027 17:16:55 GMT</pubDate>
-      <sparkle:version>202701021716</sparkle:version>
+      <pubDate>Sat, 02 Jan 2027 19:35:49 GMT</pubDate>
+      <sparkle:version>202701021935</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://erezu1.github.io/epsilon_pdf_viewer/ocr/Epsilon-OCR-1.0-202701021716.zip" length="41984972" type="application/octet-stream" sparkle:edSignature="tmCxi5uWD7T/DJG8+qXUx0IbXALJgAMIQDXoHPgUbQ5wxyIICadPghmb2WoEZZ9UCmh62ZESrU7WbjpiCdY6Bg=="/>
+      <enclosure url="https://erezu1.github.io/epsilon_pdf_viewer/ocr/Epsilon-OCR-1.0-202701021935.zip" length="41985503" type="application/octet-stream" sparkle:edSignature="Lw0JZQseqO/fer9EwuX+cqltah4sXTR3paUuRrIDGm4sVXNJjuDl381YTe7iPWcgjqd8Uv8/ccQgFFV+8JafDA=="/>
     </item>
   </channel>
 </rss>
