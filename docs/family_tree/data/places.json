@@ -626,7 +626,7 @@
     "stutthof",
     "sztutowo"
    ],
-   "used": false
+   "used": true
   },
   "auschwitz": {
    "id": "auschwitz",
@@ -2365,6 +2365,12 @@
   "Stryj, Galicia": {
    "ids": [
     "stryj"
+   ],
+   "detail": ""
+  },
+  "Stutthof": {
+   "ids": [
+    "stutthof"
    ],
    "detail": ""
   },

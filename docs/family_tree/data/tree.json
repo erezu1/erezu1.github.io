@@ -10425,15 +10425,15 @@
           "status_why": "From the family's account (Shorashim project) only."
         },
         {
-          "date": "before 1930",
-          "place": "",
+          "date": "1929",
+          "place": "Ungvár",
           "type": "marriage",
-          "text": "First marriage, to Jakab Keszler (d. 1939); four sons Shimon, Miklós, Ochi and Lajos/Zoltán, all murdered",
-          "source_ref": 4,
-          "source": "Subcarpathia and Vicinity Deaths (Mukacheve area deaths 1938-1941;…",
-          "link": "https://www.jewishgen.org/search/Global_Search.php",
+          "text": "Married Jakab Keszler (d. 1939) in a civil ceremony in Ungvár; four sons Shimon, Miklós, Ochi and Lajos/Zoltán, all murdered",
+          "source_ref": 7,
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil marriage index 1920–1930 (DAZO fond 1606), 1929 no. 262: Kesler Jakub × Jottaová Toni",
+          "link": "https://www.familysearch.org/search/film/124520891?i=214",
           "status": "documented",
-          "status_why": "Stated in Subcarpathia and Vicinity Deaths (Mukacheve area deaths 1938-1941."
+          "status_why": "Uzhhorod civil marriage index, 1929 no. 262."
         },
         {
           "date": "1944",
@@ -10444,6 +10444,17 @@
           "source": "Shorashim roots project",
           "status": "reported",
           "status_why": "From the family's account (Shorashim project) only."
+        },
+        {
+          "date": "1944-08-16",
+          "place": "Stutthof",
+          "type": "holocaust",
+          "text": "Sent from Auschwitz to Stutthof concentration camp, listed as 'Toncsi Keszler'",
+          "source_ref": 8,
+          "source": "Yad Vashem 16002190 · Transport list of mainly Hungarian Jews deported from Auschwitz to Stutthof on 16 August 1944: Keszler Toncsi",
+          "link": "https://collections.yadvashem.org/en/names/16002190",
+          "status": "probable",
+          "status_why": "Pet name, birthday and the Jotta relatives on the same list fit; the birth year on the list is 1908."
         },
         {
           "date": "1945",
@@ -10586,6 +10597,26 @@
           "reason": "Her civil name Antonia, married name Keszler and the family's birth date; the case contents are not shown online.",
           "status": "documented",
           "record": "tracing-and-documentation-case-116-754-jotta-antonia-also"
+        },
+        {
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil marriage index 1920–1930 (DAZO fond 1606), 1929 no. 262: Kesler Jakub × Jottaová Toni",
+          "url": "https://www.familysearch.org/search/film/124520891?i=214",
+          "match": "strong",
+          "claim": "Jakab Keszler and Antónia ('Toni') Jotta married in a civil ceremony in Ungvár in 1929, register entry no. 262 (late in the year). The same entry is indexed again under the bride, as 'Jottaová Toni' × 'Kesler Jakub'.",
+          "data": "K section: Kesler Jakub | Jottaová Toni | 1929 | 262. J section (image 183): Jottaová Toni | Kesler Jakub | 1929 | 262.",
+          "reason": "Groom's name, bride's surname and pet name (Toni = Antónia) and town match Jakab's 1939 death record, which names his wife Antonia Jotta and his home Ungvár.",
+          "status": "documented",
+          "record": "uzhhorod-ungvar-civil-marriage-index-1920-1930-dazo-fond-1606"
+        },
+        {
+          "source": "Yad Vashem 16002190 · Transport list of mainly Hungarian Jews deported from Auschwitz to Stutthof on 16 August 1944: Keszler Toncsi",
+          "url": "https://collections.yadvashem.org/en/names/16002190",
+          "match": "strong",
+          "claim": "Sent from Auschwitz to Stutthof on 16 August 1944, on the same transport list as the Jotta women of the family.",
+          "data": "Last name: Keszler · First name: Toncsi · Female · Born 19/02/1908 · Citizenship: Hungary · Auschwitz camp → Stutthof camp · Status: camp inmate · Item 16002190",
+          "reason": "Toncsi is the Hungarian pet name for Antónia, the day and month (19 Feb) are her birthday, and the list also holds her Jotta relatives. The year 1908 is two years off, as in her Stutthof inmate record.",
+          "status": "probable",
+          "record": "transport-list-of-mainly-hungarian-jews-deported-from-auschwitz"
         }
       ],
       "claims": {
@@ -10653,7 +10684,19 @@
       "relation": "Yona's first husband",
       "confidence": "confirmed",
       "notes": "His 1939 death record names his wife as Antonia Jotta (Yona) and his home as Ungvár. The Pages of Testimony that name the sons' father \"Dezső/Hillel\" probably merge Yona's two husbands. The family account says he died in the Holocaust in 1944; his civil death record gives 13 Nov 1939, Munkács.",
-      "events": [],
+      "events": [
+        {
+          "date": "1929",
+          "place": "Ungvár",
+          "type": "marriage",
+          "text": "Married Antónia (Yona) Jotta in a civil ceremony",
+          "source_ref": 2,
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil marriage index 1920–1930 (DAZO fond 1606), 1929 no. 262: Kesler Jakub × Jottaová Toni",
+          "link": "https://www.familysearch.org/search/film/124520891?i=214",
+          "status": "documented",
+          "status_why": "Uzhhorod civil marriage index, 1929 no. 262."
+        }
+      ],
       "sources": [
         "shorashim",
         "jg_hungary"
@@ -10675,6 +10718,16 @@
           "claim": "Family-recorded: name, relationship and dates",
           "data": "Yona's first husband · d. 1944, Holocaust",
           "record": "shorashim-roots-project"
+        },
+        {
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil marriage index 1920–1930 (DAZO fond 1606), 1929 no. 262: Kesler Jakub × Jottaová Toni",
+          "url": "https://www.familysearch.org/search/film/124520891?i=214",
+          "match": "strong",
+          "claim": "Jakab Keszler and Antónia ('Toni') Jotta married in a civil ceremony in Ungvár in 1929, register entry no. 262 (late in the year). The same entry is indexed again under the bride, as 'Jottaová Toni' × 'Kesler Jakub'.",
+          "data": "K section: Kesler Jakub | Jottaová Toni | 1929 | 262. J section (image 183): Jottaová Toni | Kesler Jakub | 1929 | 262.",
+          "reason": "Groom's name, bride's surname and pet name (Toni = Antónia) and town match Jakab's 1939 death record, which names his wife Antonia Jotta and his home Ungvár.",
+          "status": "documented",
+          "record": "uzhhorod-ungvar-civil-marriage-index-1920-1930-dazo-fond-1606"
         }
       ],
       "claims": {
@@ -22447,6 +22500,28 @@
     }
   ],
   "log": [
+    {
+      "time": "2027-01-02T12:30",
+      "text": "Jakab Keszler and Yona (Antónia 'Toni') Jotta married in Ungvár in 1929, entry no. 262 of the civil marriage index. Yona is also on the Auschwitz–Stutthof transport list of 16 August 1944 as 'Toncsi Keszler'. Her four sons are still not found in birth, camp or post-war records.",
+      "links": [
+        {
+          "text": "Jakab Keszler",
+          "id": "yona_husband1"
+        },
+        {
+          "text": "Yona",
+          "id": "yona_yuta"
+        },
+        {
+          "text": "civil marriage index",
+          "record": "uzhhorod-ungvar-civil-marriage-index-1920-1930-dazo-fond-1606"
+        },
+        {
+          "text": "transport list of 16 August 1944",
+          "record": "transport-list-of-mainly-hungarian-jews-deported-from-auschwitz"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T21:50",
       "text": "Lichtenwörth: the other Munkács-born women registered in 1945 from the Lichtenwörth camp all gave Budapest addresses, like Piroska Farkas, and no record shows anyone sent there from Auschwitz. So she was probably taken on the Budapest marches of late 1944, though her DEGOB card, which like most lists a single camp, cannot rule out an earlier Auschwitz stay.",
