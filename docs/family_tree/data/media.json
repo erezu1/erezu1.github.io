@@ -1026,6 +1026,15 @@
      "record": "1921-czechoslovak-census-uzhorod-ungvar-kapusanska-ul-kapos"
     },
     {
+     "src": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "thumb": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+     "caption": "Uzhhorod birth register 1937 no. 6: Tibor, born 25 Dec 1936, son of Ludvík Ickovič, merchant, and Hani Jota",
+     "source": "FamilySearch",
+     "evidence_source_contains": "1937 no. 6: Tibor",
+     "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
+    },
+    {
      "src": "media/archives/yv/full/yv_pot_980593_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_980593_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/980593",
@@ -5106,6 +5115,15 @@
   "lajos_ickowicz": {
    "images": [
     {
+     "src": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "thumb": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+     "caption": "Uzhhorod birth register 1937 no. 6: Tibor, born 25 Dec 1936, son of Ludvík Ickovič, merchant, and Hani Jota",
+     "source": "FamilySearch",
+     "evidence_source_contains": "1937 no. 6: Tibor",
+     "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
+    },
+    {
      "src": "media/archives/yv/full/yv_pot_980593_full.jpg",
      "thumb": "media/archives/yv/full/yv_pot_980593_full.jpg",
      "link": "https://collections.yadvashem.org/en/names/980593",
@@ -5316,6 +5334,28 @@
      "source": "JewishGen Hungary database",
      "evidence_source_contains": "Munkács marriages 1888",
      "record": "jewishgen-subcarpathia-and-vicinity-munkacs-marriages-1888-dazo"
+    }
+   ]
+  },
+  "ickowicz_tibor": {
+   "images": [
+    {
+     "src": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "thumb": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+     "caption": "Uzhhorod birth register 1937 no. 6: Tibor, born 25 Dec 1936, son of Ludvík Ickovič, merchant, and Hani Jota",
+     "source": "FamilySearch",
+     "evidence_source_contains": "1937 no. 6: Tibor",
+     "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
+    },
+    {
+     "src": "media/archives/fs_124799234_img127_uzhhorod_birth_6-1937_tibor_ickovic_death_note_marked.png",
+     "thumb": "media/archives/fs_124799234_img127_uzhhorod_birth_6-1937_tibor_ickovic_death_note_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-N",
+     "caption": "Remarks on the same entry: died 22 Jan 1937, death register no. 47/1937",
+     "source": "FamilySearch",
+     "evidence_source_contains": "1937 no. 6: Tibor",
+     "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
     }
    ]
   }

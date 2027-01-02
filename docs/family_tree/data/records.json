@@ -7619,6 +7619,67 @@
    "collection": "jri_szczucin"
   },
   {
+   "id": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606",
+   "title": "Uzhhorod (Ungvár) civil birth register 1936–37 (DAZO fond 1606), 1937 no. 6: Tibor Ickovič",
+   "kind": "birth",
+   "date": "1936",
+   "place": "",
+   "repository": "FamilySearch",
+   "reference": "",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+   "permalink": true,
+   "sort": "1936",
+   "transcript": [
+    {
+     "text": "No. 6 · leden (January) 1937 · born 25 prosinec (December) 1936 · Tibor · chlapec (boy) · isr. · Father: Ludvík Ickovič, obchodník (merchant), isr., age 36, born Užhorod · Mother: Hani Jota-ová, isr., age 35, born Radvanka · Residence: Užhorod, Úzká ul. č. 7 · Place of birth: Užhorod, Kapušanská ul. č. 18 · Remarks: 'Úmrtí pod čís. 47/1937 ze dne 22. ledna 1937' (death no. 47/1937 of 22 January 1937). Film 124799234, images 126–127.",
+     "people": [
+      "yuta_chana",
+      "lajos_ickowicz",
+      "ickowicz_tibor"
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "thumb": "media/archives/fs_124799234_img126_uzhhorod_birth_6-1937_tibor_ickovic_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+     "caption": "Uzhhorod birth register 1937 no. 6: Tibor, born 25 Dec 1936, son of Ludvík Ickovič, merchant, and Hani Jota",
+     "source": "FamilySearch",
+     "people": [
+      "yuta_chana",
+      "lajos_ickowicz",
+      "ickowicz_tibor"
+     ]
+    },
+    {
+     "src": "media/archives/fs_124799234_img127_uzhhorod_birth_6-1937_tibor_ickovic_death_note_marked.png",
+     "thumb": "media/archives/fs_124799234_img127_uzhhorod_birth_6-1937_tibor_ickovic_death_note_marked.png",
+     "link": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-N",
+     "caption": "Remarks on the same entry: died 22 Jan 1937, death register no. 47/1937",
+     "source": "FamilySearch",
+     "people": [
+      "ickowicz_tibor"
+     ]
+    }
+   ],
+   "people": [
+    {
+     "id": "yuta_chana",
+     "role": "mother"
+    },
+    {
+     "id": "lajos_ickowicz",
+     "role": "father"
+    },
+    {
+     "id": "ickowicz_tibor",
+     "role": "child"
+    }
+   ],
+   "collection": "jg_hungary"
+  },
+  {
    "id": "bolechow-jewish-marriages-index-book-1938-1942-przemysl-state",
    "title": "Bolechów Jewish Marriages index book 1938–1942 (Przemyśl State Archive), record 722:147",
    "kind": "register index",

@@ -12789,7 +12789,7 @@
         "place": "Ungvár (Uzhhorod)",
         "source_ref": 3,
         "status": "probable",
-        "status_why": "The birth index has 'Jota Háni, 1901 no. 94' (about mid-year) and no Jotta birth in 1909–11; the 1921 census gives 3 June 1910, most likely the same date with the year's digits swapped. 1901 also fits her Page (1898) and her husband's age (b. 1898)."
+        "status_why": "The birth index has 'Jota Háni, 1901 no. 94' (about mid-year) and no Jotta birth in 1909–11; the 1921 census gives 3 June 1910, most likely the same date with the year's digits swapped. 1901 also fits her Page (1898) and her husband's age (b. 1898). Her son Tibor's birth entry (Dec 1936) gives her age as 35 and birthplace Radvanka, which fits 1901."
       },
       "death": {
         "date": "1944",
@@ -12855,6 +12855,16 @@
           "reason": "No Jotta birth is indexed in 1909–1911; the 1901 register itself does not survive online, so parents and exact date are unread.",
           "status": "probable",
           "record": "uzhhorod-civil-birth-index-1895-1944-jota-hani-1901-no-94"
+        },
+        {
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil birth register 1936–37 (DAZO fond 1606), 1937 no. 6: Tibor Ickovič",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+          "match": "strong",
+          "claim": "Tibor, son of Ludvík (Lajos) Ickovič, merchant, 36, born Užhorod, and Hani Jota, 35, born Radvanka, was born on 25 Dec 1936 at Kapušanská ul. 18, Užhorod; the family lived at Úzká ul. 7. Registered 6 Jan 1937. A note says he died on 22 Jan 1937 (death register no. 47/1937).",
+          "data": "No. 6 · leden (January) 1937 · born 25 prosinec (December) 1936 · Tibor · chlapec (boy) · isr. · Father: Ludvík Ickovič, obchodník (merchant), isr., age 36, born Užhorod · Mother: Hani Jota-ová, isr., age 35, born Radvanka · Residence: Užhorod, Úzká ul. č. 7 · Place of birth: Užhorod, Kapušanská ul. č. 18 · Remarks: 'Úmrtí pod čís. 47/1937 ze dne 22. ledna 1937' (death no. 47/1937 of 22 January 1937). Film 124799234, images 126–127.",
+          "reason": "Mother Hani (Chana) Jota and father Lajos (Ludvík) Ickovič are the couple of the family account and of Chana's Page of Testimony; her age (35) fits her 1901 birth entry, his (36) his Page's 1898 within two years; Kapušanská was the Jotta family's street in 1921.",
+          "status": "documented",
+          "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
         }
       ],
       "claims": {
@@ -21762,6 +21772,60 @@
           "reason": "Wife Khana; his son's Page names the mother Khana née Iuta; same submitter.",
           "status": "documented",
           "record": "page-of-testimony-1286585"
+        },
+        {
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil birth register 1936–37 (DAZO fond 1606), 1937 no. 6: Tibor Ickovič",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+          "match": "strong",
+          "claim": "Tibor, son of Ludvík (Lajos) Ickovič, merchant, 36, born Užhorod, and Hani Jota, 35, born Radvanka, was born on 25 Dec 1936 at Kapušanská ul. 18, Užhorod; the family lived at Úzká ul. 7. Registered 6 Jan 1937. A note says he died on 22 Jan 1937 (death register no. 47/1937).",
+          "data": "No. 6 · leden (January) 1937 · born 25 prosinec (December) 1936 · Tibor · chlapec (boy) · isr. · Father: Ludvík Ickovič, obchodník (merchant), isr., age 36, born Užhorod · Mother: Hani Jota-ová, isr., age 35, born Radvanka · Residence: Užhorod, Úzká ul. č. 7 · Place of birth: Užhorod, Kapušanská ul. č. 18 · Remarks: 'Úmrtí pod čís. 47/1937 ze dne 22. ledna 1937' (death no. 47/1937 of 22 January 1937). Film 124799234, images 126–127.",
+          "reason": "Mother Hani (Chana) Jota and father Lajos (Ludvík) Ickovič are the couple of the family account and of Chana's Page of Testimony; her age (35) fits her 1901 birth entry, his (36) his Page's 1898 within two years; Kapušanská was the Jotta family's street in 1921.",
+          "status": "documented",
+          "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
+        }
+      ]
+    },
+    {
+      "id": "ickowicz_tibor",
+      "name": "Tibor Ickowicz",
+      "hebrew": "",
+      "other_names": [
+        "Tibor Ickovič"
+      ],
+      "sex": "M",
+      "birth": {
+        "date": "1936-12-25",
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0,
+        "status": "documented",
+        "status_why": "Uzhhorod civil birth register, 1937 no. 6."
+      },
+      "death": {
+        "date": "1937-01-22",
+        "place": "Ungvár (Uzhhorod)",
+        "source_ref": 0,
+        "status": "documented",
+        "status_why": "Note in his birth entry: death register no. 47/1937 of 22 Jan 1937."
+      },
+      "father": "lajos_ickowicz",
+      "mother": "yuta_chana",
+      "spouse": null,
+      "relation": "Son of Chana Yuta and Lajos Ickowicz",
+      "confidence": "probable",
+      "occupation": "",
+      "notes": "Died four weeks old. Not known to the family before this record.",
+      "events": [],
+      "sources": [],
+      "evidence": [
+        {
+          "source": "FamilySearch · Uzhhorod (Ungvár) civil birth register 1936–37 (DAZO fond 1606), 1937 no. 6: Tibor Ickovič",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B7TW-H6HG-F",
+          "match": "strong",
+          "claim": "Tibor, son of Ludvík (Lajos) Ickovič, merchant, 36, born Užhorod, and Hani Jota, 35, born Radvanka, was born on 25 Dec 1936 at Kapušanská ul. 18, Užhorod; the family lived at Úzká ul. 7. Registered 6 Jan 1937. A note says he died on 22 Jan 1937 (death register no. 47/1937).",
+          "data": "No. 6 · leden (January) 1937 · born 25 prosinec (December) 1936 · Tibor · chlapec (boy) · isr. · Father: Ludvík Ickovič, obchodník (merchant), isr., age 36, born Užhorod · Mother: Hani Jota-ová, isr., age 35, born Radvanka · Residence: Užhorod, Úzká ul. č. 7 · Place of birth: Užhorod, Kapušanská ul. č. 18 · Remarks: 'Úmrtí pod čís. 47/1937 ze dne 22. ledna 1937' (death no. 47/1937 of 22 January 1937). Film 124799234, images 126–127.",
+          "reason": "Mother Hani (Chana) Jota and father Lajos (Ludvík) Ickovič are the couple of the family account and of Chana's Page of Testimony; her age (35) fits her 1901 birth entry, his (36) his Page's 1898 within two years; Kapušanská was the Jotta family's street in 1921.",
+          "status": "documented",
+          "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
         }
       ]
     },
@@ -22510,6 +22574,32 @@
     }
   ],
   "log": [
+    {
+      "time": "2027-01-02T13:40",
+      "text": "A birth entry in Ungvár gives a son unknown to the family: Tibor Ickovič, born 25 Dec 1936 to Lajos Ickovič, merchant, and Hani (Chana) Jotta; he died four weeks later. It confirms Chana's 1901 birth year. No entry for Yona's son Zoltán was found in the 1936–37 register; the city book for mid-1935 to mid-1936 is not online.",
+      "links": [
+        {
+          "text": "Tibor Ickovič",
+          "id": "ickowicz_tibor"
+        },
+        {
+          "text": "Hani (Chana) Jotta",
+          "id": "yuta_chana"
+        },
+        {
+          "text": "Lajos Ickovič",
+          "id": "lajos_ickowicz"
+        },
+        {
+          "text": "Zoltán",
+          "id": "yona_son_lojos"
+        },
+        {
+          "text": "birth entry",
+          "record": "uzhhorod-ungvar-civil-birth-register-1936-37-dazo-fond-1606"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T13:10",
       "text": "Arolsen holds Yona's Stutthof prisoner registration form: Toncsi Keszler, née Yotta, born 19 Feb 1908 in Ungvár, prisoner no. 68131, tailor. Such forms often list husband and children; the scan could not be opened today. None of her four sons appears anywhere in Arolsen.",
